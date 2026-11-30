@@ -13,11 +13,11 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 231
+  "listed": 238
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 376
+  "listed": 374
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -45,11 +45,11 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 889
+  "listed": 887
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 532
+  "listed": 533
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 360
+  "listed": 359
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -73,7 +73,7 @@
  },
  "greenhouse:Netskope": {
   "ok": true,
-  "listed": 123
+  "listed": 124
  },
  "greenhouse:PagerDuty": {
   "ok": true,
@@ -101,7 +101,7 @@
  },
  "lever:Coupa": {
   "ok": true,
-  "listed": 41
+  "listed": 40
  },
  "lever:Saviynt": {
   "ok": true,
@@ -117,7 +117,7 @@
  },
  "lever:Palantir": {
   "ok": true,
-  "listed": 305
+  "listed": 301
  },
  "lever:Nium": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "workday:Mastercard": {
   "ok": true,
-  "listed": 105
+  "listed": 97
  },
  "workday:Autodesk": {
   "ok": true,
@@ -137,7 +137,7 @@
  },
  "workday:NVIDIA": {
   "ok": true,
-  "listed": 143
+  "listed": 142
  },
  "workday:Broadcom": {
   "ok": true,
@@ -153,11 +153,11 @@
  },
  "workday:Salesforce": {
   "ok": true,
-  "listed": 108
+  "listed": 105
  },
  "workday:Adobe": {
   "ok": true,
-  "listed": 64
+  "listed": 63
  },
  "workday:HP": {
   "ok": true,
@@ -165,15 +165,15 @@
  },
  "workday:Wells Fargo": {
   "ok": true,
-  "listed": 66
+  "listed": 46
  },
  "workday:Barclays": {
   "ok": true,
-  "listed": 138
+  "listed": 135
  },
  "workday:Citi": {
   "ok": true,
-  "listed": 263
+  "listed": 264
  },
  "workday:Capital One": {
   "ok": true,
@@ -227,7 +227,7 @@
  },
  "remote:Laravel Jobs": {
   "ok": true,
-  "listed": 8,
+  "listed": 7,
   "kept": 2,
   "undated_skipped": 0,
   "without_company": 0
