@@ -13,31 +13,31 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 238
+  "listed": 237
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 374
+  "listed": 366
  },
  "greenhouse:Druva": {
   "ok": true,
-  "listed": 24
+  "listed": 22
  },
  "greenhouse:Zscaler": {
   "ok": true,
-  "listed": 385
+  "listed": 390
  },
  "greenhouse:PubMatic": {
   "ok": true,
-  "listed": 78
+  "listed": 79
  },
  "greenhouse:DoorDash India": {
   "ok": true,
-  "listed": 13
+  "listed": 14
  },
  "greenhouse:Razorpay": {
   "ok": true,
-  "listed": 23
+  "listed": 22
  },
  "greenhouse:Graviton Research Capital": {
   "ok": true,
@@ -45,15 +45,15 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 887
+  "listed": 881
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 533
+  "listed": 539
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 771
+  "listed": 768
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -61,23 +61,23 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 359
+  "listed": 361
  },
  "greenhouse:Datadog": {
   "ok": true,
-  "listed": 392
+  "listed": 391
  },
  "greenhouse:MongoDB": {
   "ok": true,
-  "listed": 424
+  "listed": 417
  },
  "greenhouse:Netskope": {
   "ok": true,
-  "listed": 124
+  "listed": 123
  },
  "greenhouse:PagerDuty": {
   "ok": true,
-  "listed": 49
+  "listed": 47
  },
  "lever:JumpCloud": {
   "ok": true,
@@ -89,19 +89,19 @@
  },
  "lever:Smart Working Solutions": {
   "ok": true,
-  "listed": 9
+  "listed": 6
  },
  "lever:Meesho": {
   "ok": true,
-  "listed": 63
+  "listed": 60
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 198
+  "listed": 199
  },
  "lever:Coupa": {
   "ok": true,
-  "listed": 40
+  "listed": 38
  },
  "lever:Saviynt": {
   "ok": true,
@@ -113,11 +113,11 @@
  },
  "lever:CRED": {
   "ok": true,
-  "listed": 10
+  "listed": 12
  },
  "lever:Palantir": {
   "ok": true,
-  "listed": 301
+  "listed": 299
  },
  "lever:Nium": {
   "ok": true,
@@ -125,11 +125,11 @@
  },
  "workday:Accenture": {
   "ok": true,
-  "listed": 525
+  "listed": 535
  },
  "workday:Mastercard": {
   "ok": true,
-  "listed": 97
+  "listed": 90
  },
  "workday:Autodesk": {
   "ok": true,
@@ -137,11 +137,11 @@
  },
  "workday:NVIDIA": {
   "ok": true,
-  "listed": 142
+  "listed": 141
  },
  "workday:Broadcom": {
   "ok": true,
-  "listed": 12
+  "listed": 11
  },
  "workday:BMC Software": {
   "ok": true,
@@ -153,27 +153,27 @@
  },
  "workday:Salesforce": {
   "ok": true,
-  "listed": 105
+  "listed": 109
  },
  "workday:Adobe": {
   "ok": true,
-  "listed": 63
+  "listed": 59
  },
  "workday:HP": {
   "ok": true,
-  "listed": 84
+  "listed": 83
  },
  "workday:Wells Fargo": {
   "ok": true,
-  "listed": 46
+  "listed": 61
  },
  "workday:Barclays": {
   "ok": true,
-  "listed": 135
+  "listed": 115
  },
  "workday:Citi": {
   "ok": true,
-  "listed": 264
+  "listed": 262
  },
  "workday:Capital One": {
   "ok": true,
@@ -181,7 +181,7 @@
  },
  "workday:Intel": {
   "ok": true,
-  "listed": 83
+  "listed": 84
  },
  "workday:Qualcomm": {
   "ok": true,
@@ -193,11 +193,11 @@
  },
  "workday:PayPal": {
   "ok": true,
-  "listed": 37
+  "listed": 34
  },
  "workday:Workday": {
   "ok": true,
-  "listed": 24
+  "listed": 27
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -209,7 +209,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 294
+  "listed": 295
  },
  "remote:We Work Remotely": {
   "ok": true,
@@ -220,8 +220,8 @@
  },
  "remote:WordPress Jobs": {
   "ok": true,
-  "listed": 10,
-  "kept": 2,
+  "listed": 9,
+  "kept": 1,
   "undated_skipped": 0,
   "without_company": 0
  },

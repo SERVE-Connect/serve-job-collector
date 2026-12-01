@@ -1,85 +1,83 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-11-30 01:59 UTC
-10 jobs, best score first: 3 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-01 05:26 UTC
+10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **eAxle engineering order management | Bosch**
-   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-11-30 (0 days ago) | fresh | Score 74
-   - Fit: yes | discipline Minimum 3-5 years of relevant professional experience in one o
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - Requirements: Professional experience in the automotive industry or electrification/electric vehicle sector Demonstrated experience in supplier relationship management and performance monitoring Proven track record in supply chain risk identification, mitigation strategy development, and implementation
-   - ID: 744000164214437 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164214437
-
-2. **Associate, Business Operations | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-26 (4 days ago) | fallback | Score 73
-   - Fit: yes | or equivalent.&nbsp; 0-2 years of experience in customer support or a servi
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 4757678005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005
-
-3. **Machine Learning Engineer | HP**
-   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-11-27 (3 days ago) | fallback | Score 71
-   - Fit: yes | • Typically has 2-4 years of work experience, preferably in computer p
+1. **Knowledge Coordinator - Document Support | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 77
+   - Fit: yes | experience. Typically 2–4 years of experience in technical writing, content
    - Experience: 2-4 yrs | Qualification: Bachelor
-   - ID: 3171594-1 | open (ATS verified)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171594-1
+   - ID: 3170132-1 | open (ATS verified)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Knowledge-Coordinator---Intermediate-Document-Control-Support_3170132-1
 
-4. **Field Marketing Analyst, India | Salesforce**
-   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-27 (3 days ago) | fallback | Score 70
-   - Fit: yes | Minimum Requirements 3-5 years in B2B marketing operations or field marketi
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: JR369669 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Field-Marketing-Analyst--India_JR369669
-
-5. **Analyst, Tax - GIR Compliance | PayPal**
-   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-24 (6 days ago) | fallback | Score 70
-   - Fit: yes | Minimum Qualifications: 1+ years of relevant experience and a Bachelor's degr
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - Requirements: 1+ years of relevant experience and a Bachelor's degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications : Demonstrated experience with manual review and software aided review of W-8/W9, FATCA and CRS Self Certification form
-   - ID: R0138590 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Analyst--Tax---GIR-Compliance_R0138590
-
-6. **Order Fulfilment Specialist | Rubrik**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-26 (4 days ago) | fallback | Score 68
-   - Fit: yes | Experience you’ll need: 2+ years of relevant experience within Ops, Order Man
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 8410806 | open (ATS verified)
-   - Apply: https://www.rubrik.com/company/careers/departments/job.8410806?gh_jid=8410806
-
-7. **Technical Support Engineer - | Saviynt**
-   - Bengaluru, India | Work mode: hybrid | Section: IT Support / Operations
-   - Posted: 2026-11-23 (7 days ago) | fallback | Score 66
-   - Fit: yes | Bachelor’s degree and 2+ years of related experience; or an advanced degree
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: ca1c552d-692f-4c71-8bca-be4e0ae312a5 | open (ATS verified)
-   - Apply: https://jobs.lever.co/saviynt/ca1c552d-692f-4c71-8bca-be4e0ae312a5
-
-8. **Business Execution Consultant | Wells Fargo**
+2. **Business Execution Consultant (Prompt Design / LLM Document Extraction Specialist) | Wells Fargo**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-25 (5 days ago) | fallback | Score 65
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 77
    - Fit: yes | Qualifications: 2+ years of Business Execution, Implementation, or St
    - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: good understanding of global trends and practices in emerging trends, threat identification and monitoring and reporting. Ability to handle multiple priorities and work to tight deadlines, coupled with a commitment to the highest quality standards and an eye for detail Team player, with the ability
-   - ID: R-577196 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-577196
+   - ID: R-578149 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-578149
 
-9. **SAP S4HANA Data Migration – Manager | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-29 (1 days ago) | fresh | Score 53 | second job
-   - Fit: no | Engineering Experience: 15+ years of experience in SAP Data Migration with min
-   - Experience: 15+ yrs | Qualification: Bachelor
-   - ID: 744000164171864 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164171864
+3. **Outsystems | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 77
+   - Fit: yes | platforms. - 2-3 years practical experience in web application deve
+   - Experience: 2-3 yrs | Qualification: Bachelor
+   - ID: 744000164267369 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164267369
 
-10. **Software Development Engineer III | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-29 (1 days ago) | fresh | Score 49
-   - Fit: no | - 5+ years of non-internship professional software deve
+4. **Legal Entity Controller | Stripe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 71
+   - Fit: yes | and at least 3 years of progressive accounting experience, includ
+   - Experience: 3 yrs | Qualification: Bachelor
+   - ID: 8364864 | open (ATS verified)
+   - Apply: https://stripe.com/jobs/search?gh_jid=8364864
+
+5. **QAE II - FTC, IES Shopping (Trust, Nav and Latency) | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 64
+   - Fit: yes | - 4+ years of quality assurance engineering experience
+   - Experience: 4+ yrs
+   - ID: 10616367 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10616367/qae-ii-ftc-ies-shopping-trust-nav-and-latency
+
+6. **Senior Associate, New Initiatives Sales | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 58
+   - Fit: no | What you bring  4–7 years of B2B new-business sales experience with de
+   - Experience: 4-7 yrs | Qualification: Bachelor
+   - ID: 4757682005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757682005
+
+7. **Sr Product Analyst - Procure to Pay | Okta**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 58
+   - Fit: no | bring to the role 5+ years of dedicated experience in Expense Managemen
    - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 10616176 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii
+   - ID: 8420238 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238
+
+8. **Senior Software Development Engineer | Zscaler**
+   - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-01 (0 days ago) | fresh | Score 56
+   - Fit: no | or a related field 3+ years of experience in software test automation, t
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose. What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
+   - ID: 5298643007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5298643007
+
+9. **Senior Director, International Research Partnerships – MRL | Micron**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-01 (0 days ago) | fresh | Score 56
+   - Fit: no | related discipline. 10+ years of experience in research, innovation strate
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: JR119377 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Senior-Director--International-Research-Partnerships---MRL_JR119377
+
+10. **MTS/SMTS/LMTS/ Software Engineer | Salesforce**
+   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-11-30 (1 days ago) | fresh | Score 53
+   - Fit: no | / SMTS: 5–8 yrs / LMTS: 8+ yrs) with a proven track record of shipping prod
+   - Experience: 5-8 yrs | Qualification: Bachelor
+   - ID: JR345413 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413
