@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-02 17:02 UTC
+# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-02 18:18 UTC
 5 jobs, best score first: 3 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_Bosch Rexroth India_Engineer / Executive_Project Planning | Bosch**

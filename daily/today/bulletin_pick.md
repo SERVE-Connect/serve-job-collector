@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-02 17:02 UTC
+# SERVE bulletin picks, 2026-12-02 18:18 UTC
 6 jobs: 5 from today/yesterday, 1 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Technical Support Engineer 2 | Twilio**

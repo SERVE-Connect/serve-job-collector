@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-02 17:02 UTC
-Window: last 7 days. Boards read OK: 36. Boards failed: 20. Jobs: 278 (IT: 102).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Qualcomm (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-02 18:18 UTC
+Window: last 7 days. Boards read OK: 37. Boards failed: 19. Jobs: 279 (IT: 103).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (21)
+## IT / Software (22)
 
 ### Pune (1)
 
@@ -28,7 +28,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616535 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech
 
-### Bangalore (12)
+### Bangalore (13)
 
 **Business Intel Engineer I, CMT | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -61,6 +61,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10617926 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm
+
+**Software Development Engineer, Just Walk Out | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-02 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 70
+- Experience: 3+ yrs
+- ID: 10600480 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out
 
 **eAxle engineering order management | Bosch**
 - Location: Bengaluru, Karnataka, India | Work mode: unspecified
@@ -639,13 +647,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616990 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616990/software-development-manager-transportation-financial-systems
 
-**Software Development Engineer III | Amazon**
+**Software Development Engineer III, WHS Tech | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-11-29 (3 days ago) | New today: no
 - Fit: no | - 5+ years of non-internship professional software deve | Score: 43
 - Experience: 5+ yrs | Qualification: Bachelor
 - ID: 10616176 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii
+- Apply: https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii-whs-tech
 
 **Senior Software Engineer - Backend (Kirana Club) | Meesho**
 - Location: Bangalore, Karnataka | Work mode: onsite
@@ -1447,11 +1455,11 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 **Senior Associate, Emerging Business | Razorpay**
 - Location: Bengaluru | Work mode: unspecified
 - Posted: 2026-12-02 (0 days ago) | New today: yes
-- Fit: no | What We’re Looking For 2–5 years of experience in&nbsp; B2B sales , preferabl | Score: 61
+- Fit: no | What We’re Looking For 2–5 years of experience in B2B sales , preferably in f | Score: 61
 - Experience: 2-5 yrs | Qualification: Bachelor
-- Requirements: 2–5 years of experience in&nbsp; B2B sales , preferably in fintech, SaaS, or cross-border/export-focused products. Proven ability to manage sales targets, pipeline health, and revenue contribution. Strong communication, negotiation, and stakeholder management skills. Comfort with data-driven
-- ID: 4759910005 / 15029 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759910005
+- Requirements: 2–5 years of experience in B2B sales , preferably in fintech, SaaS, or cross-border/export-focused products. Proven ability to manage sales targets, pipeline health, and revenue contribution. Strong communication, negotiation, and stakeholder management skills. Comfort with data-driven decision
+- ID: 4759467005 / 15026 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759467005
 
 **Senior Product Analyst - Finance (RTR) | Okta**
 - Location: Bengaluru | Work mode: unspecified

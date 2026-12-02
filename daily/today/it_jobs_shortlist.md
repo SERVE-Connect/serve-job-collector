@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-02 17:02 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 29. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-02 18:18 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 30. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (20)
+## IT / Software (21)
 
 ### Pune (1)
 
@@ -27,7 +27,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616535 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech
 
-### Bangalore (11)
+### Bangalore (12)
 
 **Business Intel Engineer I, CMT | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -60,6 +60,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10617926 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm
+
+**Software Development Engineer, Just Walk Out | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-02 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 70
+- Experience: 3+ yrs
+- ID: 10600480 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out
 
 **IN_RBAI_Engineer - SMT Team Leader Production_IN | Bosch**
 - Location: Bengaluru, KA, India | Work mode: hybrid
