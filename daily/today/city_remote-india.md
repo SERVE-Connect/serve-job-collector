@@ -1,35 +1,34 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-01 05:26 UTC
-4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-02 16:15 UTC
+4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Investigation Specialist - EN (KYC) | Amazon**
-   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 83
-   - Fit: yes | - 1+ years of customer service experience - Speak, writ
-   - Experience: 1+ yrs
-   - ID: 10616239 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616239/investigation-specialist-en-kyc
+1. **Technical Support Engineer 2 | Twilio**
+   - Remote - India | Work mode: remote | Section: IT Support / Operations
+   - Posted: 2026-12-01 (1 days ago) | fresh | Score 92
+   - Fit: yes | to the table! Required 2+ years of Technical Support Experience or similar r
+   - Experience: 2+ yrs | Qualification: Diploma
+   - ID: 8414242 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8414242
 
-2. **Transportation Specialist, EU Fleet | Amazon**
+2. **CST Operations Executive, IN External Fulfillment | Amazon**
+   - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-01 (1 days ago) | fresh | Score 66
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 10617622 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10617622/cst-operations-executive-in-external-fulfillment
+
+3. **Transportation Specialist, EU Fleet | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 66 | second job
+   - Posted: 2026-11-30 (2 days ago) | fallback | Score 63 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10616350 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet
 
-3. **IN_RBIN_Deputy Manager_Sales Quality Warranty | Bosch**
-   - Chennai, TAMILNADU, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 63
-   - Fit: no | / Mechatronics with 11+ Years of experience. Requirements - Essential: + W
-   - Experience: 11+ yrs | Qualification: Bachelor
-   - Requirements: Essential: + Working knowledge on Quality management system, problem solving + Good understanding on Automobiles - Engine Management system , Brake system and sensors / electronics + Exposure to automotive service with respect to vehicle/engine diagnostic approaches, trouble shootings. complaint
-   - ID: 744000164268719 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164268719
-
-4. **Product Marketing Manager - India | JumpCloud**
-   - Bangalore, India - Remote | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-11-25 (6 days ago) | fallback | Score 49
-   - Fit: no
-   - Requirements: functional skills: Strong product positioning and messaging translation: Ability to translate complex technical software capabilities into simple, compelling value propositions. End-to-end GTM launch execution: Experience coordinating cross-functional launch activities across product, marketing,
-   - ID: c081ff01-afbc-41a0-a64c-22a42054d474 | open (ATS verified)
-   - Apply: https://jobs.lever.co/jumpcloud/c081ff01-afbc-41a0-a64c-22a42054d474
+4. **Engineering Manager, Devices - India | JumpCloud**
+   - Bangalore, India - Remote | Work mode: remote | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-11-26 (6 days ago) | fallback | Score 51
+   - Fit: no | potential team members. 4+ years of experience leading and building software
+   - Experience: 4+ yrs | Qualification: Bachelor
+   - ID: 135899b9-8cd1-4803-b3d8-919673540640 | open (ATS verified)
+   - Apply: https://jobs.lever.co/jumpcloud/135899b9-8cd1-4803-b3d8-919673540640
