@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-02 16:15 UTC
-Window: last 7 days. Boards read OK: 38. Boards failed: 18. Jobs: 278 (IT: 102).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-02 17:02 UTC
+Window: last 7 days. Boards read OK: 36. Boards failed: 20. Jobs: 278 (IT: 102).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Qualcomm (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -1606,6 +1606,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10618570 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10618570/senior-program-manager-cp-installments
 
+**Senior Product Manager - Tech, Transportation Financial Systems | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-02 (0 days ago) | New today: yes
+- Fit: no | - 5+ years of end to end product delivery experience - | Score: 52
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: 10619005 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10619005/senior-product-manager-tech-transportation-financial-systems
+
 **SDC Recruiter | Stripe**
 - Location: Bangalore | Work mode: unspecified
 - Posted: 2026-11-25 (7 days ago) | New today: no
@@ -1866,14 +1874,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10615664 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10615664/program-manager-ii-in-supply-chain
-
-**Finance Analyst II, Finance And Business Services (FABS) | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-11-27 (5 days ago) | New today: no
-- Fit: no | field experience - 6+ years of Accounts Receivable or Account Payable ex | Score: 42
-- Experience: 6+ yrs
-- ID: 10615642 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10615642/finance-analyst-ii-finance-and-business-services-fabs
 
 **Senior Customer Custodian - Quality Management Customer  | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified

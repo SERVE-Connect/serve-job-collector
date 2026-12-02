@@ -1,4 +1,4 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-02 16:15 UTC
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-02 17:02 UTC
 2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Trainee - Recruitment Coordinator | Meesho**
