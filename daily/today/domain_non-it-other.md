@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-03 21:12 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-03 22:09 UTC
+9 jobs, best score first: 6 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Product Designer - Remote | Termgrid**
    - India | Work mode: remote | Section: Non-IT / Other
@@ -74,10 +74,3 @@
    - Qualification: Bachelor
    - ID: 10620351 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10620351/content-editor-cs4-customer-service-stores-solutions-content
-
-10. **Associate, Executive Assistant | Capital One**
-   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (3 days ago) | fallback | Score 52
-   - Fit: unknown
-   - ID: R1000342 | unchecked (HTTP 429)
-   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Associate--Executive-Assistant_R1000342
