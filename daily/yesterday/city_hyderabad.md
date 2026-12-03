@@ -1,56 +1,34 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-01 05:26 UTC
-7 jobs, best score first: 6 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-02 18:18 UTC
+4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **CAD Enginner | Micron**
-   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (0 days ago) | fresh | Score 81
-   - Fit: yes | field Experience 2+ years (Senior: 2–5, adjust per req level) in: PDK
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: JR117692-1 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/CAD-Enginner_JR117692-1
-
-2. **Sales Compensation Tableau Associate Analyst | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (0 days ago) | fresh | Score 80
-   - Fit: yes | practical experience. 3+ years of relevant experience in sales compensation
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: JR366514 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
-
-3. **Global Support Contract Specialist | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 78 | second job
-   - Fit: yes | You're Our Person If... 2+ years sales operations or order management experie
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: JR367849 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Contract-Sales-Operations-Associate-Analyst_JR367849
-
-4. **Software Dev Engineer II, Amazon International Seller Services | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 73
-   - Fit: yes | - 3+ years of full software development life cycle, inc
-   - Experience: 3+ yrs
-   - ID: 10616301 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616301/software-dev-engineer-ii-amazon-international-seller-services
-
-5. **Lead Trade Services Processor | Wells Fargo**
+1. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (0 days ago) | fresh | Score 57
-   - Fit: no | Qualifications: 4+ years of Trade Services support experience, or equ
-   - Experience: 4+ yrs | Qualification: Bachelor
-   - ID: R-561071 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Trade-Services-Processor_R-561071
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 82
+   - Fit: yes | 24/7/365 environment - 2+ years of fraud identification and detection, inves
+   - Experience: 2+ yrs
+   - ID: 10614693 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10614693/risk-specialist-i-aws-payments-and-fraud-prevention
 
-6. **System Dev Engineer, WWRR Tech - F Fixed | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 57 | second job
-   - Fit: unknown
-   - ID: 10616709 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed
+2. **Technical Care Associate, AMZ Leo Global Business OPs | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 82 | second job
+   - Fit: yes | - Bachelor's degree - 2+ years of customer service experience
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10617802 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10617802/technical-care-associate-amz-leo-global-business-ops
 
-7. **Support Operations Trainer | DoorDash India**
+3. **Senior Workday Integration Developer | ServiceNow**
+   - Hyderabad, Telangana, India | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-01 (1 days ago) | fresh | Score 55
+   - Fit: no | practical experience. 5+ years of experience in Workday integrations, with
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - Requirements: Experience integrating Workday with enterprise systems such as HR, Payroll,
+   - ID: 744000164530265 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/ServiceNow/744000164530265
+
+4. **Support Operations Trainer | DoorDash India**
    - Hyderabad, TA  | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-27 (4 days ago) | fallback | Score 52
+   - Posted: 2026-11-27 (5 days ago) | fallback | Score 49
    - Fit: unknown
    - Qualification: Bachelor
    - Requirements: an advanced written and verbal English level&nbsp; You are a team player! You love helping people! You excel at managing multiple tasks simultaneously without compromising quality or efficiency. You are comfortable navigating uncertainty and can make informed decisions among changing circumstances.

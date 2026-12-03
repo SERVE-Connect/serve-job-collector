@@ -1,84 +1,69 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-01 05:26 UTC
-10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-02 18:18 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Change and Release manager + Automation and AI | Barclays**
-   - Pune, Gera Commerzone SEZ | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-01 (0 days ago) | fresh | Score 70
-   - Fit: no | AI and data security. 1–4 years of relevant experience (internships and pers
-   - Experience: 1-4 yrs | Qualification: Bachelor
-   - ID: JR-0000111501-1 | open (ATS verified)
-   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Change-and-Release-manager_JR-0000111501-1
-
-2. **Testing Group Manager - Senior Vice President | Citi**
-   - Pune Maharashtra India | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 68
-   - Fit: no | Must Have Skills · 15+ Years of overall IT experience with 10+ years of e
-   - Experience: 15+ yrs | Qualification: Bachelor
-   - Requirements: Skills · 15+ Years of overall IT experience with 10+ years of experience within the financial services QA · QA experience in Generative AI / AI model projects · Experience in leading QA teams, and managing team size of 15+ · Hands on with testing, QA automation, estimation, planning, strategy ·
-   - ID: 261010147 | open (ATS verified)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Testing-Group-Manager---Senior-Vice-President_261010147
-
-3. **Lead Data Engineer | Mastercard**
-   - Pune, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 67
-   - Fit: no | Required Experience • 10-12 years of experience delivering enterprise-scale Da
-   - Experience: 10-12 yrs | Qualification: Master
-   - ID: R-291934 | open (ATS verified)
-   - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934
-
-4. **Senior Product Engineer - Board Products | NVIDIA**
-   - India, Pune | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 67
-   - Fit: no | What we need to see: 5+ years’ proven experience in either Product Develop
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: JR2016886 | open (ATS verified)
-   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Product-Engineer---Board-Products_JR2016886
-
-5. **Manager, Solutions Architecture | MongoDB**
-   - Mumbai | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 66
-   - Fit: no | Candidate Profile 4+ years of pre-sales experience, with strong commerc
-   - Experience: 4+ yrs | Qualification: Bachelor
-   - ID: 8418985 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8418985
-
-6. **Senior Technical Consultant (Salesforce Core/Industry Clouds) | Salesforce**
-   - India - Mumbai India - Gurgaon India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 66
-   - Fit: no | or foreign equivalent 6+ years of relevant Salesforce experience, prior exp
-   - Experience: 6+ yrs | Qualification: Bachelor
-   - ID: JR369584 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Senior-Technical-Consultant--Salesforce-CG-Auto-Manufacturing-Domain-_JR369584
-
-7. **Sr. Mech Colo Regional Engineer, CRE | Amazon**
+1. **Sr. Solutions Architect | Databricks**
    - Mumbai, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 62
-   - Fit: no | - 6+ years of data center design, construction, operati
-   - Experience: 6+ yrs | Qualification: Bachelor
-   - ID: 10616489 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616489/sr-mech-colo-regional-engineer-cre
+   - Posted: 2026-12-01 (1 days ago) | fresh | Score 66
+   - Fit: no | What we look for: 15+ years in a data engineering, data science, technic
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - ID: 8874902002 | open (ATS verified)
+   - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002
 
-8. **Senior Software Development Engineer | Zscaler**
-   - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-01 (0 days ago) | fresh | Score 56
-   - Fit: no | or a related field 3+ years of experience in software test automation, t
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose. What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
-   - ID: 5298643007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5298643007
+2. **Snr. Regional Enviro Engineer, AWS Environmental | Amazon**
+   - Mumbai, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 65
+   - Fit: no | requirements - 7+ years of increasingly responsible roles in safety
+   - Experience: 7+ yrs | Qualification: Bachelor
+   - ID: 10618514 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10618514/snr-regional-enviro-engineer-aws-environmental
 
-9. **Sr. Engineer - Project Management and Quality - PPO | Bosch**
-   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-01 (0 days ago) | fresh | Score 56
-   - Fit: no | Automotive Engg with 2 to 6 years of experience. Key Result Area : Preventive
-   - Experience: 2-6 yrs | Qualification: Bachelor
-   - ID: 744000164467425 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164467425
+3. **Staff Engineer | Zinnia**
+   - Noida, Uttar Pradesh, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 59
+   - Fit: no | WHAT YOU’LL NEED: 12-16 years of experience in Microsoft .NET technologies
+   - Experience: 12-16 yrs | Qualification: Bachelor
+   - Requirements: 12-16 years of experience in Microsoft .NET technologies (C#, ASP.NET, MVC, .NET Core, Web API, microservices, SOAP, XML) with end-to-end Agile project life cycle experience. Strong command of design patterns, API-first design, and SOLID principles. Hands-on experience designing and deploying on
+   - ID: 4731917006 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4731917006
 
-10. **Senior Technology Business Systems Consultant - Business Transformation, Automation & AI | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-11-30 (1 days ago) | fresh | Score 54
-   - Fit: no | Qualifications: 4+ years of Business Systems Data experience, or equi
-   - Experience: 4+ yrs | Qualification: Bachelor
-   - ID: R-536528-1 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Technology-Business-Systems-Consultant-----Business-Transformation--Power-Apps-and-Power-Automate_R-536528-1
+4. **Staff Software Engineer | Okta**
+   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 56
+   - Fit: no | a cloud infrastructure 8+ years of Software Development in Java, preferably
+   - Experience: 8+ yrs | Qualification: Bachelor
+   - ID: 8236496 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496
+
+5. **Cost Engineering & Benchmarking | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 56
+   - Fit: no | Engg/ Mechatronics 7-11 Years
+   - Experience: 7-11 yrs | Qualification: Bachelor
+   - ID: 744000164813094 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164813094
+
+6. **Active Test Engineer- Specialist | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-02 (0 days ago) | fresh | Score 56 | second job
+   - Fit: no | engg 6 -10 years
+   - Experience: 6-10 yrs | Qualification: Bachelor
+   - ID: 744000164800705 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164800705
+
+7. **Senior Workday Integration Developer | ServiceNow**
+   - Hyderabad, Telangana, India | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-01 (1 days ago) | fresh | Score 55
+   - Fit: no | practical experience. 5+ years of experience in Workday integrations, with
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - Requirements: Experience integrating Workday with enterprise systems such as HR, Payroll,
+   - ID: 744000164530265 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/ServiceNow/744000164530265
+
+8. **Senior Manager, Software Engineering (L5) | Twilio**
+   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-01 (1 days ago) | fresh | Score 53
+   - Fit: no | the table! *Required: 15+ years of software engineering experience with at l
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+   - ID: 8406767 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8406767
