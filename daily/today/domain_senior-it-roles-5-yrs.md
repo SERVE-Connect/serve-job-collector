@@ -1,4 +1,4 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-03 20:35 UTC
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-03 21:12 UTC
 10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Lead Software Engineer in Test (8+ years) - 11982 | Coupa**

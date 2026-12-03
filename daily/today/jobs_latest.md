@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-03 20:35 UTC
-Window: last 7 days. Boards read OK: 37. Boards failed: 19. Jobs: 230 (IT: 91).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Qualcomm (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-03 21:12 UTC
+Window: last 7 days. Boards read OK: 37. Boards failed: 19. Jobs: 235 (IT: 91).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Qualcomm (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -786,7 +786,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000163964568 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000163964568
 
-## Non-IT / Other (139)
+## Non-IT / Other (144)
 
 ### Pune (3)
 
@@ -1099,7 +1099,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 4732255006 / 7920 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4732255006
 
-### Bangalore (74)
+### Bangalore (79)
 
 **Data Analyst- Finance | Paytm**
 - Location: Bangalore, Karnataka | Work mode: onsite
@@ -1225,6 +1225,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8364864 / See Opening ID | Status: open (ATS verified)
 - Apply: https://stripe.com/jobs/search?gh_jid=8364864
 
+**Senior Manager, Associate Relations | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Fit: no | multiple stakeholders 13+ years of Human Resources experience, with a focus | Score: 58
+- Experience: 13+ yrs | Qualification: Bachelor
+- Requirements: MBA or PGDM Full-time At least 12 years of client management experience At least 5 years of experience as a Human Resources Business Partner At least 1 year of experience leading project teams Preferred Qualifications Knowledge of employment law and practices 10+ years of experience working in a
+- ID: R1006893 / R1006893 | Status: open (ATS verified)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893
+
 **Content Editor, CS4 (Customer Service Stores Solutions) Content | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-03 (1 days ago) | New today: yes
@@ -1249,6 +1258,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8 yrs | Qualification: Bachelor
 - ID: 8432325 / REQ5255 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325
+
+**Senior Associate, Accounting | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-02 (2 days ago) | New today: yes
+- Fit: no | At least 2 years of experience as a Chartered Accountant Pref | Score: 55
+- Experience: 2 yrs | Qualification: Bachelor
+- Requirements: At least 2 years of experience as a Chartered Accountant Preferred Qualifications : Knowledge of Tally, Workday and Peoplesoft Excellent communication skills - Verbal, written and presentation At this time, Capital One will not sponsor a new applicant for employment authorization for this position.
+- ID: R247704 / R247704 | Status: open (ATS verified)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Associate--Accounting_R247704
 
 **QAE II - FTC, IES Shopping (Trust, Nav and Latency) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -1329,6 +1347,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 10+ yrs | Qualification: Bachelor
 - ID: 744000164950815 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164950815
+
+**Associate, Executive Assistant | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-01 (3 days ago) | New today: yes
+- Fit: unknown | Score: 52
+- ID: R1000342 | Status: unchecked (HTTP 429)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Associate--Executive-Assistant_R1000342
 
 **Founding Content Marketing Manager | Meltplan**
 - Location: Bangalore | Work mode: unspecified
@@ -1427,6 +1452,22 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 6+ yrs | Qualification: Bachelor
 - ID: 4759451005 / 15021 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759451005
+
+**Accounting, Audit and Tax Manager | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-01 (3 days ago) | New today: yes
+- Fit: no | Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Exce | Score: 47
+- Experience: 8+ yrs | Qualification: Bachelor
+- Requirements: Certified Chartered Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Excellent communication skills - verbal, written and presentation At this time, Capital One will not sponsor a new applicant for employment authorization for this position. No agencies please. Capital One
+- ID: R247703 / R247703 | Status: open (ATS verified)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703
+
+**Admin Assistant | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-01 (3 days ago) | New today: yes
+- Fit: unknown | Score: 47
+- ID: R246913 | Status: unchecked (HTTP 429)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Coordinator---Admin-Support-Assistant_R246913
 
 **i-Buy Hardware quality management | Bosch**
 - Location: bangalore, India | Work mode: unspecified

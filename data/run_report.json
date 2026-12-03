@@ -17,7 +17,7 @@
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 359
+  "listed": 360
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -25,7 +25,7 @@
  },
  "greenhouse:Zscaler": {
   "ok": true,
-  "listed": 381
+  "listed": 383
  },
  "greenhouse:PubMatic": {
   "ok": true,
@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 863
+  "listed": 864
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -65,7 +65,7 @@
  },
  "greenhouse:Datadog": {
   "ok": true,
-  "listed": 387
+  "listed": 386
  },
  "greenhouse:MongoDB": {
   "ok": true,
@@ -144,8 +144,8 @@
   "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
   "ok": false,
@@ -176,8 +176,8 @@
   "error": "HTTP 429"
  },
  "workday:Capital One": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 12
  },
  "workday:Intel": {
   "ok": false,

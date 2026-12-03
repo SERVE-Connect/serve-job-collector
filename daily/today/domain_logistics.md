@@ -1,4 +1,4 @@
-# SERVE ranked list: Logistics jobs (0-5 years, matched by keyword), collected 2026-12-03 20:35 UTC
+# SERVE ranked list: Logistics jobs (0-5 years, matched by keyword), collected 2026-12-03 21:12 UTC
 4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Warehouse EWM Key-user | Bosch**
