@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-04 10:49 UTC
-Window: last 7 days. Boards read OK: 38. Boards failed: 18. Jobs: 274 (IT: 115).
-Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-04 11:34 UTC
+Window: last 7 days. Boards read OK: 36. Boards failed: 20. Jobs: 252 (IT: 101).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Intel (HTTP 429); workday:Qualcomm (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -8,7 +8,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ## IT / Software (28)
 
-### Pune (2)
+### Pune (1)
 
 **Software Engineer, Backend | DoorDash India**
 - Location: Pune, India | Work mode: unspecified
@@ -17,13 +17,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 8430119 / P-111528 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8430119
-
-**Job Title Software Engineer II | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 63
-- ID: R-291718 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Job-Title-Software-Engineer-II_R-291718
 
 ### Delhi NCR / Haryana (1)
 
@@ -226,7 +219,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616709 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed
 
-### Other India (2)
+### Other India (3)
 
 **IN_Bosch Rexroth India_Engineer / Executive_Project Planning | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -235,6 +228,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 1-6 yrs | Qualification: Bachelor
 - ID: 744000164513385 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164513385
+
+**SAP SD and TM Functional consultant | Bosch**
+- Location: telangana, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | Experience : 4 - 5 years in SAP SD and exposure to SAP TM. Mandatory/ | Score: 63
+- Experience: 4-5 yrs
+- ID: 744000165217319 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165217319
 
 **IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -316,9 +317,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero
 
-## IT Support / Operations (4)
+## IT Support / Operations (3)
 
-### Remote (India) (2)
+### Remote (India) (1)
 
 **Technical Support Engineer 2 | Twilio**
 - Location: Remote - India | Work mode: remote
@@ -328,15 +329,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
 - ID: 8437972 / 51678 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
-
-**Personalized Support Engineer 2 | Twilio**
-- Location: Remote - India | Work mode: remote
-- Posted: 2026-11-27 (7 days ago) | New today: no | ALREADY SENT
-- Fit: yes | (both oral and written) 2+ years’ experience in a client-facing technical rol | Score: 80
-- Experience: 2+ yrs | Qualification: Diploma
-- Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
-- ID: 8406761 / 51618 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/twilio/jobs/8406761
 
 ### Bangalore (2)
 
@@ -356,31 +348,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617146 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617146/support-engineer-amazon-mgm-studios-tech
 
-## Senior IT roles (5+ yrs) (75)
+## Senior IT roles (5+ yrs) (62)
 
-### Pune (16)
-
-**Senior Software Engineer | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-04 (0 days ago) | New today: no
-- Fit: no | Score: 68
-- Qualification: Bachelor
-- ID: R-291731 / R-291731 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-291731
-
-**Principal Software Engineer - Applications Architect | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-04 (0 days ago) | New today: yes
-- Fit: no | Score: 61
-- ID: R-292945 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Principal-Software-Engineer---Applications-Architect_R-292945
-
-**Engineering Manager - Software Engineering | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-04 (0 days ago) | New today: yes
-- Fit: no | Score: 61
-- ID: R-293579 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Engineering-Manager---Software-Engineering_R-293579
+### Pune (1)
 
 **Lead Software Engineer in Test (8+ years) - 11982 | Coupa**
 - Location: Pune, India | Work mode: hybrid
@@ -389,91 +359,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8+ yrs | Qualification: Bachelor
 - ID: 896e39bc-6675-47d3-99cb-390ff9e53cd1 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/coupa/896e39bc-6675-47d3-99cb-390ff9e53cd1
-
-**Senior Software Engineer (Database Developer) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
-- Fit: no | Score: 58
-- ID: R-289596 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer--Database-Developer-_R-289596
-
-**Director Software Engineering | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: no
-- Fit: no | Score: 58
-- ID: R-293737-1 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Principal-Software-Engineer_R-293737-1
-
-**Lead Software Engineer - Java Spring Boot, Kafka and Event-Driven Architecture | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: no
-- Fit: no | Score: 58
-- ID: R-294147 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer---Java-Spring-Boot--Kafka-and-Event-Driven-Architecture_R-294147
-
-**Lead Software Engineer | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
-- Fit: no | Score: 58
-- ID: R-293570-1 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-293570-1
-
-**Lead Data Engineer | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: no | Required Experience • 10-12 years of experience delivering enterprise-scale Da | Score: 58
-- Experience: 10-12 yrs | Qualification: Master
-- ID: R-291934 / R-291934 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934
-
-**Lead Software Integration Engineer(Quality Engineer) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-01 (3 days ago) | New today: yes
-- Fit: no | Score: 52
-- ID: R-287847-1 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Integration-Engineer_R-287847-1
-
-**Lead Software Release Manager | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: R-289583 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Release-Manager_R-289583
-
-**Senior Data Engineer, Data Engineering | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: R-286436 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Data-Engineer--Data-Engineering_R-286436
-
-**Senior Platform Engineer | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: R-292176 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Platform-Engineer_R-292176
-
-**Lead Software Engineer (Connex) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: R-295709 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer--Connex-_R-295709
-
-**Senior Site Reliability Engineer | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-27 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-294727 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Site-Reliability-Engineer_R-294727
-
-**Lead Software Engineer (Java) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-27 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-289611 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer--Java-_R-289611
 
 ### Mumbai (6)
 
@@ -552,7 +437,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8332696 / 3273601787 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8332696
 
-### Bangalore (41)
+### Bangalore (43)
+
+**Senior Software Engineer - Systems Engineering | Rubrik**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: no | problems end-to-end 5-10 years of software development experience BS/MS/PhD | Score: 56
+- Experience: 5-10 yrs | Qualification: Bachelor
+- ID: 8405194 / INSW11868 | Status: open (ATS verified)
+- Apply: https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194
 
 **Senior Software Development Engineer in Test | Okta**
 - Location: Bengaluru | Work mode: unspecified
@@ -643,6 +536,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5+ yrs
 - ID: 10617966 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617966/sr-software-engineer
+
+**Business Intelligence Engineer, eCS Data Engineering and Analytics | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: no | - 5+ years of analyzing and interpreting data with Reds | Score: 52
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: 10620789 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics
 
 **Data Engineering Manager, Alexa Shopping | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -966,9 +867,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000163964568 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000163964568
 
-## Non-IT / Other (159)
+## Non-IT / Other (151)
 
-### Pune (13)
+### Pune (4)
 
 **Reliability Engineer _CV | Bosch**
 - Location: pune, India | Work mode: unspecified
@@ -994,28 +895,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8968057002 / Req-104371 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8968057002
 
-**Senior Technical Program Manager | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-04 (0 days ago) | New today: yes
-- Fit: no | Score: 61
-- ID: R-294273-1 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Technical-Program-Manager_R-294273-1
-
-**Senior Technical Program Manager, Data Science | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
-- Fit: no | Score: 58
-- ID: R-293844 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Technical-Program-Manager--Data-Science_R-293844
-
-**Senior Accountant-2 | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-27 (7 days ago) | New today: no
-- Fit: no | Score: 58
-- Qualification: Bachelor
-- ID: R-292056 / R-292056 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Accountant-2_R-292056
-
 **FP&A Systems & Transformation Lead | Zinnia**
 - Location: Pune, Maharashtra, India | Work mode: unspecified
 - Posted: 2026-11-27 (7 days ago) | New today: no
@@ -1024,48 +903,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: 15+ years of experience in FP&amp;A systems, financial transformation, enterprise performance management, or related functions. Strong hands-on experience with Oracle NetSuite Planning and Budgeting (NSPB) / Oracle EPM Planning. Proven experience implementing, optimizing, and managing enterprise
 - ID: 4732244006 / 7919 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4732244006
-
-**Lead Product Manager- Technical | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-02 (2 days ago) | New today: yes
-- Fit: no | Score: 55
-- ID: R-289419 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-289419
-
-**Senior Specialist, Product Operations - Customer Experience (Payments) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-02 (2 days ago) | New today: no
-- Fit: no | Score: 55
-- ID: R-294575 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Specialist--Product-Operations---Customer-Experience--Payments-_R-294575
-
-**Technical Program Manager II | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: no | Score: 54
-- ID: R-294375 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Technical-Program-Manager-II_R-294375
-
-**Manager, Accounting | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-01 (3 days ago) | New today: yes
-- Fit: no | Score: 52
-- ID: R-290805 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Accounting_R-290805
-
-**Senior Accountant-1 | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-27 (7 days ago) | New today: no
-- Fit: no | Score: 51
-- ID: R-292055 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Accountant-1_R-292055
-
-**Senior Specialist, HR Services | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-11-27 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-286197 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Specialist--HR-Services_R-286197
 
 ### Mumbai (17)
 
@@ -1399,7 +1236,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 4732255006 / 7920 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4732255006
 
-### Bangalore (74)
+### Bangalore (75)
 
 **Data Analyst- Finance | Paytm**
 - Location: Bangalore, Karnataka | Work mode: onsite
@@ -1637,6 +1474,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 10+ yrs | Qualification: Bachelor
 - ID: 744000164950815 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164950815
+
+**Team Lead | Amazon**
+- Location: Bangalore, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: no | - 1+ years of customer-facing environment, warehousing, | Score: 52
+- Experience: 1+ yrs | Qualification: Bachelor
+- ID: 10620804 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620804/team-lead
 
 **Program Manager, RoW ATS Tech | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified

@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-04 10:49 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 35. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-04 11:34 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 36. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (26)
+## IT / Software (27)
 
 ### Pune (1)
 
@@ -209,7 +209,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616709 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed
 
-### Other India (2)
+### Other India (3)
 
 **IN_Bosch Rexroth India_Engineer / Executive_Project Planning | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -218,6 +218,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 1-6 yrs | Qualification: Bachelor
 - ID: 744000164513385 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164513385
+
+**SAP SD and TM Functional consultant | Bosch**
+- Location: telangana, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | Experience : 4 - 5 years in SAP SD and exposure to SAP TM. Mandatory/ | Score: 63
+- Experience: 4-5 yrs
+- ID: 744000165217319 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165217319
 
 **IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified

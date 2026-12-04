@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-04 10:49 UTC
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-04 11:34 UTC
 4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer II, Amazon Business | Amazon**
