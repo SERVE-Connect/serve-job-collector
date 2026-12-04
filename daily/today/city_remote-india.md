@@ -1,16 +1,39 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-03 22:09 UTC
-4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-04 10:49 UTC
+5 jobs, best score first: 5 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Product Designer - Remote | Termgrid**
-   - India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 87
-   - Fit: yes | act on without a call. 2 to 4 years of product design experience, with at least
-   - Experience: 2-4 yrs | Qualification: Bachelor
-   - Requirements: used product analytics (Pendo, Mixpanel, Amplitude or similar) to find a problem or prove a result A portfolio of 2 to 3 case studies that show your reasoning, your own contribution, and what happened after launch (or how you would have measured it), not only final screens Strong Figma and Claude
-   - ID: 9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad | open (ATS verified)
-   - Apply: https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad
+1. **Technical Support Engineer 2 | Twilio**
+   - Remote - India | Work mode: remote | Section: IT Support / Operations
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 89
+   - Fit: yes | the table! *Required: 3+ years of experience in technical support, support
+   - Experience: 3+ yrs | Qualification: Diploma
+   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+   - ID: 8437972 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
 
-2. **Manager, Internal Audit, Risk Management & Investigations | Zscaler**
+2. **SPS Associate, SPS | Amazon**
+   - Mumbai - Virtual, India | Work mode: remote | Also hiring in: Kolkata - Virtual, India | Section: Non-IT / Other
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 74
+   - Fit: unknown
+   - ID: 10620798 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620798/sps-associate-sps
+
+3. **Transportation Representative, Transportation Representative | Amazon**
+   - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 69 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 10620780 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620780/transportation-representative-transportation-representative
+
+4. **Staff Technical Program Manager | AlphaSense**
+   - Remote - India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 66
+   - Fit: no | scientist by training. 10+ years of experience in technical program managemen
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: 8952100002 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8952100002
+
+5. **Manager, Internal Audit, Risk Management & Investigations | Zscaler**
    - Remote - India | Work mode: remote | Section: Non-IT / Other
    - Posted: 2026-12-03 (1 days ago) | fresh | Score 63
    - Fit: no | augment problem-solving 8–9 years of post-primary qualification experience in
@@ -18,18 +41,3 @@
    - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving 8–9 years of post-primary qualification experience in Internal Audit (operational audit, investigations,
    - ID: 5309269007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5309269007
-
-3. **Transportation Specialist, EU Fleet | Amazon**
-   - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-11-30 (4 days ago) | fallback | Score 57
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 10616350 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616350/transportation-specialist-eu-fleet
-
-4. **Investigation Specialist - AR (Remote), KYC | Amazon**
-   - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-11-30 (4 days ago) | fallback | Score 57 | second job
-   - Fit: unknown
-   - ID: 10613867 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10613867/investigation-specialist-ar-remote-kyc

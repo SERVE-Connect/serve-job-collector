@@ -1,59 +1,58 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-03 22:09 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-04 10:49 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Product Designer - Remote | Termgrid**
-   - India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 87
-   - Fit: yes | act on without a call. 2 to 4 years of product design experience, with at least
-   - Experience: 2-4 yrs | Qualification: Bachelor
-   - Requirements: used product analytics (Pendo, Mixpanel, Amplitude or similar) to find a problem or prove a result A portfolio of 2 to 3 case studies that show your reasoning, your own contribution, and what happened after launch (or how you would have measured it), not only final screens Strong Figma and Claude
-   - ID: 9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad | open (ATS verified)
-   - Apply: https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad
+1. **Technical Support Engineer 2 | Twilio**
+   - Remote - India | Work mode: remote | Section: IT Support / Operations
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 89
+   - Fit: yes | the table! *Required: 3+ years of experience in technical support, support
+   - Experience: 3+ yrs | Qualification: Diploma
+   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+   - ID: 8437972 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
 
-2. **Data Analyst- Finance | Paytm**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 83
-   - Fit: yes | Looking For Experience: 2-4 years as a Data Analyst in a Finance, Payments, or
-   - Experience: 2-4 yrs | Qualification: Bachelor
-   - Requirements: Experience: 2-4 years as a Data Analyst in a Finance, Payments, or FinTech environment. Technical Skills: Strong proficiency in SQL and Excel, plus experience with visualization or BI tools such as Tableau or Power BI. Finance Knowledge: Solid understanding of financial basics, including profit and
-   - ID: c6d3b167-4763-4710-921c-3c6c197742f8 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8
+2. **Data Engineer I, ISS Central Science and Analytics | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 81
+   - Fit: yes | - 1+ years of data engineering experience
+   - Experience: 1+ yrs
+   - ID: 10620761 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
 
-3. **Analyst, CS Ops | Razorpay**
-   - Gandhinagar | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 83
-   - Fit: yes | advantage. Experience: 2 -3 years of relevant experience in customer service o
-   - Experience: 2-3 yrs | Qualification: Bachelor
-   - ID: 4760316005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4760316005
+3. **Associate, Marketing Operations | Elastic**
+   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 79
+   - Fit: yes | automation experience (3+ yrs) Marketo Certified Professional or equivalen
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 8435432 | open (ATS verified)
+   - Apply: https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432
 
-4. **AI Data Engineer - BPM products (Celonis, Signavio, Soroco) | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+4. **Software Engineer - Enterprise Apps | Rubrik**
+   - Bangalore  | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-03 (1 days ago) | fresh | Score 77
-   - Fit: yes | B.Tech/MCA Experience : 2+ Years Mandatory/requires Skills : Java Script, Pyt
+   - Fit: yes | or related field 2+ years of relevant work experience,&nbsp; Proficien
    - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 744000164960269 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164960269
+   - ID: 8405589 | open (ATS verified)
+   - Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
 
-5. **Software Dev Engineer II, Amazon Commute Solutions, GREF Tech | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 73
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10619831 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10619831/software-dev-engineer-ii-amazon-commute-solutions-gref-tech
+5. **Reliability & Maintenance Engineer, RME | Amazon**
+   - Bangalore, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 76 | second job
+   - Fit: yes | - 1+ years of conveyors/automation/control systems main
+   - Experience: 1+ yrs | Qualification: Diploma
+   - ID: 10620697 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620697/reliability-maintenance-engineer-rme
 
-6. **Software Development Engineer II, AFT Flow, AFT OB&Flow | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 72 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10620123 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow
+6. **Sales Development Representative | Netskope**
+   - India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-03 (1 days ago) | fresh | Score 74
+   - Fit: yes | What we're looking for 1-2+ years of experience in software sales A documented
+   - Experience: 1-2 yrs | Qualification: Bachelor
+   - ID: 8413629 | open (ATS verified)
+   - Apply: https://www.netskope.com/company/careers/open-positions/?gh_jid=8413629
 
 7. **ADAS Function Developer | Bosch**
    - bangalore, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 71 | second job
+   - Posted: 2026-12-03 (1 days ago) | fresh | Score 71
    - Fit: yes | E&C / Computer Science· 3 to 5 years of experience with below skills.· Should hav
    - Experience: 3-5 yrs | Qualification: Bachelor
    - Requirements: B.E / B.Tech/ ME/ M.Tech in Electronics / E&C / Computer Science· 3 to 5 years of experience with below skills.· Should have motivation to build career in ADAS domain. Mandatory: - Hands-on C++11 coding.- Good Communication & Analytical skills .- Ability to work independently.- ADAS development

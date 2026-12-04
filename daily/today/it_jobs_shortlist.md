@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-03 22:09 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 29. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-04 10:49 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 35. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (20)
+## IT / Software (26)
 
 ### Pune (1)
 
@@ -27,11 +27,35 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616535 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech
 
-### Bangalore (10)
+### Bangalore (14)
+
+**Software Engineer - Enterprise Apps | Rubrik**
+- Location: Bangalore  | Work mode: unspecified
+- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Fit: yes | or related field 2+ years of relevant work experience,&nbsp; Proficien | Score: 77
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: 8405589 / INSW11870 | Status: open (ATS verified)
+- Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
+
+**Reliability & Maintenance Engineer, RME | Amazon**
+- Location: Bangalore, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | - 1+ years of conveyors/automation/control systems main | Score: 76
+- Experience: 1+ yrs | Qualification: Diploma
+- ID: 10620697 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620697/reliability-maintenance-engineer-rme
+
+**Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 75
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: 10620766 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions
 
 **Software Development Engineer II, AFT Flow, AFT OB&Flow | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Posted: 2026-12-03 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 72
 - Experience: 3+ yrs
 - ID: 10620123 | Status: open (listed in employer's live search)
@@ -39,7 +63,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Development Engineer II, Prime Benefits | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Posted: 2026-12-03 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 72
 - Experience: 3+ yrs
 - ID: 10615108 | Status: open (listed in employer's live search)
@@ -47,7 +71,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **ADAS Function Developer | Bosch**
 - Location: bangalore, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Posted: 2026-12-03 (1 days ago) | New today: no
 - Fit: yes | E&C / Computer Science· 3 to 5 years of experience with below skills.· Should hav | Score: 71
 - Experience: 3-5 yrs | Qualification: Bachelor
 - Requirements: B.E / B.Tech/ ME/ M.Tech in Electronics / E&C / Computer Science· 3 to 5 years of experience with below skills.· Should have motivation to build career in ADAS domain. Mandatory: - Hands-on C++11 coding.- Good Communication & Analytical skills .- Ability to work independently.- ADAS development
@@ -70,6 +94,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164776278 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164776278
 
+**Business Intel Engineer II,  IN Prime | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | - 4+ years of analyzing and interpreting data with Reds | Score: 67
+- Experience: 4+ yrs
+- ID: 10620691 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620691/business-intel-engineer-ii-in-prime
+
 **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-01 (3 days ago) | New today: no
@@ -80,7 +112,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **MS/EHS: Embedded Software Engineer [CCS]_2026 | Bosch**
 - Location: bangalore, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Posted: 2026-12-03 (1 days ago) | New today: no
 - Fit: yes | in ECE, EEE, E&I 3-5 years | Score: 65
 - Experience: 3-5 yrs | Qualification: Bachelor
 - ID: 744000164950539 | Status: open (ATS verified)
@@ -104,7 +136,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Embedded SW Developer | Bosch**
 - Location: bangalore, India | Work mode: unspecified
-- Posted: 2026-11-27 (7 days ago) | New today: yes
+- Posted: 2026-11-27 (7 days ago) | New today: no
 - Fit: unknown | Score: 42
 - Qualification: Bachelor
 - ID: 744000163963178 | Status: open (ATS verified)
@@ -120,11 +152,19 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10614382 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii
 
-### Hyderabad (6)
+### Hyderabad (7)
+
+**Software Development Engineer II, Amazon Business | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 76
+- Experience: 3+ yrs
+- ID: 10620731 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business
 
 **Software Dev Engineer II, Amazon Commute Solutions, GREF Tech | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Posted: 2026-12-03 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 73
 - Experience: 3+ yrs
 - ID: 10619831 | Status: open (listed in employer's live search)
@@ -169,7 +209,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616709 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed
 
-### Other India (1)
+### Other India (2)
 
 **IN_Bosch Rexroth India_Engineer / Executive_Project Planning | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -179,33 +219,41 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164513385 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164513385
 
+**IN_Bosch Rexroth India_Engineer / Executive_Project Purchasing | Bosch**
+- Location: Sanand, GJ, India | Work mode: unspecified
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | his/her actions Minimum 4 - 8 years’ experience with purchasing parts is preferr | Score: 63
+- Experience: 4-8 yrs | Qualification: Bachelor
+- ID: 744000165213464 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
+
 ## Data / Analytics / AI (6)
 
 ### Bangalore (5)
 
-**AI Data Engineer - BPM products (Celonis, Signavio, Soroco) | Bosch**
-- Location: bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
-- Fit: yes | B.Tech/MCA Experience : 2+ Years Mandatory/requires Skills : Java Script, Pyt | Score: 77
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 744000164960269 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164960269
-
-**Data Engineer II, Conversational Shopping Data Engineering | Amazon**
+**Data Engineer I, ISS Central Science and Analytics | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
-- Fit: yes | experience - 4+ years of SQL experience - Experience with data mod | Score: 64
-- Experience: 4+ yrs
-- ID: 10615110 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10615110/data-engineer-ii-conversational-shopping-data-engineering
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | - 1+ years of data engineering experience | Score: 81
+- Experience: 1+ yrs
+- ID: 10620761 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
 
 **Applied Scientist II, Advertising Trust | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Posted: 2026-12-03 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of building models for business application | Score: 61
 - Experience: 3+ yrs
 - ID: 10611891 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust
+
+**German AI Benchmarking Specialist, SP Support , International Seller Growth | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-03 (1 days ago) | New today: yes
+- Fit: unknown | Score: 56
+- Qualification: Bachelor
+- ID: 10620601 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth
 
 **Applied Scientist I, Print On Demand Science | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -231,19 +279,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617553 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services
 
-## QA / Testing (1)
+## IT Support / Operations (3)
 
-### Chennai (1)
+### Remote (India) (1)
 
-**Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility | Amazon**
-- Location: Chennai, India | Work mode: unspecified
-- Posted: 2026-11-30 (4 days ago) | New today: no
-- Fit: unknown | Score: 54
-- Qualification: Bachelor
-- ID: 10616638 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility
-
-## IT Support / Operations (2)
+**Technical Support Engineer 2 | Twilio**
+- Location: Remote - India | Work mode: remote
+- Posted: 2026-12-04 (0 days ago) | New today: yes
+- Fit: yes | the table! *Required: 3+ years of experience in technical support, support | Score: 89
+- Experience: 3+ yrs | Qualification: Diploma
+- Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+- ID: 8437972 / 51678 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
 
 ### Bangalore (2)
 
