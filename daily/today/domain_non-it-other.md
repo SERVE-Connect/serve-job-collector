@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-05 03:07 UTC
-10 jobs, best score first: 4 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-05 04:27 UTC
+10 jobs, best score first: 3 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Trainee - Recruitment Coordinator | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
@@ -73,9 +73,11 @@
    - ID: 7da888f0-9a71-4941-a0c9-db906eb89447 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447
 
-10. **Physical Design Automation Engineer | Intel**
-   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (1 days ago) | fresh | Score 53
-   - Fit: unknown
-   - ID: JR0288534 | unchecked (HTTP 429)
-   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Physical-Design-Automation-Engineer_JR0288534
+10. **Admin Assistant | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-01 (4 days ago) | fallback | Score 54
+   - Fit: yes | Post Graduation. 4+ year of meeting and event planning experience. At
+   - Experience: 4+ yrs | Qualification: Bachelor
+   - Requirements: Bachelor’s Degree. At least 2 years of experience as an Executive Assistant or Administrative Assistant. Preferred Qualifications: Post Graduation. 4+ year of meeting and event planning experience. At this time, Capital One will not sponsor a new applicant for employment authorization for this
+   - ID: R246913 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Coordinator---Admin-Support-Assistant_R246913

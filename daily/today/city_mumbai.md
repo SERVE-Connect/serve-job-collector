@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-05 03:07 UTC
-6 jobs, best score first: 5 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-05 04:27 UTC
+5 jobs, best score first: 4 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Senior Analyst - FP&A | Nium**
    - Mumbai | Work mode: hybrid | Section: Non-IT / Other
@@ -17,15 +17,7 @@
    - ID: 14994843-374e-4d23-83ef-109c2f52f532 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/14994843-374e-4d23-83ef-109c2f52f532
 
-3. **Senior Solutions Engineer | Databricks**
-   - Mumbai, India | Work mode: unspecified | Also hiring in: Bengaluru, India; Delhi, India | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-04 (1 days ago) | fresh | Score 66
-   - Fit: no | What We Look For 5+ years in data engineering, solutions architecture,
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 8972003002 | open (ATS verified)
-   - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002
-
-4. **Program Manager, Prime Video, Prime Video Marketplace (Subscriptions and Rentals) | Amazon**
+3. **Program Manager, Prime Video, Prime Video Marketplace (Subscriptions and Rentals) | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-04 (1 days ago) | fresh | Score 62
    - Fit: no | - 2+ years of program or project management experience
@@ -33,7 +25,7 @@
    - ID: 10620783 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10620783/program-manager-prime-video-prime-video-marketplace-subscriptions-and-rentals
 
-5. **Project Manager Construction, BOM | Amazon**
+4. **Project Manager Construction, BOM | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-04 (1 days ago) | fresh | Score 60 | second job
    - Fit: no
@@ -41,7 +33,7 @@
    - ID: 10612357 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10612357/project-manager-construction-bom
 
-6. **Cluster Head -Last Mile -Mumbai | Meesho**
+5. **Cluster Head -Last Mile -Mumbai | Meesho**
    - Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-01 (4 days ago) | fallback | Score 58
    - Fit: no | in any discipline 3-5 years of work experience in the e-commerce logisti

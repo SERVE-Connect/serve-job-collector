@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-05 03:07 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 36. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-05 04:27 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 31. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (26)
+## IT / Software (23)
 
 ### Pune (1)
 
@@ -27,15 +27,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10616535 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech
 
-### Bangalore (13)
-
-**Software Engineer - Enterprise Apps | Rubrik**
-- Location: Bangalore  | Work mode: unspecified
-- Posted: 2026-12-03 (2 days ago) | New today: no
-- Fit: yes | or related field 2+ years of relevant work experience,&nbsp; Proficien | Score: 74
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 8405589 / INSW11870 | Status: open (ATS verified)
-- Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
+### Bangalore (10)
 
 **Reliability & Maintenance Engineer, RME | Amazon**
 - Location: Bangalore, India | Work mode: unspecified
@@ -68,15 +60,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10615108 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits
-
-**ADAS Function Developer | Bosch**
-- Location: bangalore, India | Work mode: unspecified
-- Posted: 2026-12-03 (2 days ago) | New today: no
-- Fit: yes | E&C / Computer Science· 3 to 5 years of experience with below skills.· Should hav | Score: 68
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: B.E / B.Tech/ ME/ M.Tech in Electronics / E&C / Computer Science· 3 to 5 years of experience with below skills.· Should have motivation to build career in ADAS domain. Mandatory: - Hands-on C++11 coding.- Good Communication & Analytical skills .- Ability to work independently.- ADAS development
-- ID: 744000164987158 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164987158
 
 **Business Analyst, Global Solutions & Risk Compliance (GSRC) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -125,13 +108,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10600480 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out
-
-**Software Engineer | PayPal**
-- Location: Bangalore, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-04 (1 days ago) | New today: yes
-- Fit: unknown | Score: 53
-- ID: R0138639 | Status: unchecked (HTTP 429)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639
 
 ### Chennai (1)
 
@@ -226,26 +202,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (8)
+## Data / Analytics / AI (6)
 
-### Bangalore (7)
-
-**Data Engineer I, ISS Central Science and Analytics | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-04 (1 days ago) | New today: no
-- Fit: yes | - 1+ years of data engineering experience | Score: 78
-- Experience: 1+ yrs
-- ID: 10620761 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
-
-**AI Model Optimization Engineer | Intel**
-- Location: India, Bangalore | Work mode: unspecified
-- Posted: 2026-12-04 (1 days ago) | New today: yes
-- Fit: yes | discipline with 3+ years of hands-on experience in AI frameworks, alg | Score: 71
-- Experience: 3+ yrs | Qualification: Bachelor
-- Requirements: Qualifications: You must possess the below minimum qualifications to be initially considered for this position. Preferred qualifications are in addition to the minimum requirements and are considered a plus factor in identifying top candidates. Minimum Qualifications and Experience : Bachelor's
-- ID: JR0288104-1 / JR0288104 | Status: open (ATS verified)
-- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1
+### Bangalore (5)
 
 **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
