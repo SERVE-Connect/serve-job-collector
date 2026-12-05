@@ -1,4 +1,4 @@
-# SERVE jobs, collected 2026-12-05 02:30 UTC
+# SERVE jobs, collected 2026-12-05 03:07 UTC
 Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 36. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
@@ -36,14 +36,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 2+ yrs | Qualification: Bachelor
 - ID: 8405589 / INSW11870 | Status: open (ATS verified)
 - Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
-
-**Software Engineer | PayPal**
-- Location: Bangalore, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-03 (2 days ago) | New today: yes
-- Fit: yes | Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree | Score: 74
-- Experience: 1+ yrs | Qualification: Bachelor
-- ID: R0138639 / R0138639 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639
 
 **Reliability & Maintenance Engineer, RME | Amazon**
 - Location: Bangalore, India | Work mode: unspecified
@@ -133,6 +125,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10600480 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out
+
+**Software Engineer | PayPal**
+- Location: Bangalore, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-04 (1 days ago) | New today: yes
+- Fit: unknown | Score: 53
+- ID: R0138639 | Status: unchecked (HTTP 429)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639
 
 ### Chennai (1)
 
@@ -227,9 +226,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (7)
+## Data / Analytics / AI (8)
 
-### Bangalore (6)
+### Bangalore (7)
 
 **Data Engineer I, ISS Central Science and Analytics | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -238,6 +237,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 1+ yrs
 - ID: 10620761 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
+
+**AI Model Optimization Engineer | Intel**
+- Location: India, Bangalore | Work mode: unspecified
+- Posted: 2026-12-04 (1 days ago) | New today: yes
+- Fit: yes | discipline with 3+ years of hands-on experience in AI frameworks, alg | Score: 71
+- Experience: 3+ yrs | Qualification: Bachelor
+- Requirements: Qualifications: You must possess the below minimum qualifications to be initially considered for this position. Preferred qualifications are in addition to the minimum requirements and are considered a plus factor in identifying top candidates. Minimum Qualifications and Experience : Bachelor's
+- ID: JR0288104-1 / JR0288104 | Status: open (ATS verified)
+- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1
 
 **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -287,18 +295,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617553 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services
 
-## IT Support / Operations (3)
-
-### Pune (1)
-
-**Clover T3 Support Engineer | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-02 (3 days ago) | New today: yes
-- Fit: unknown | Score: 69
-- Qualification: Bachelor
-- Requirements: to have Strong technical aptitude with experience troubleshooting computer systems, networking, mobile devices, operating systems, and web-based interfaces. Strong analytical and hypothesis-driven problem-solving skills with the ability to conduct detailed investigations. Good verbal and written
-- ID: R-10406814 / R-10406814 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Clover-T3-Support-Engineer_R-10406814
+## IT Support / Operations (2)
 
 ### Remote (India) (1)
 

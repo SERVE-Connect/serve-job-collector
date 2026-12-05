@@ -1,4 +1,4 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-05 02:30 UTC
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-05 03:07 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Senior Solutions Engineer | Databricks**
@@ -57,10 +57,9 @@
    - ID: 10617966 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10617966/sr-software-engineer
 
-8. **Business Intelligence Engineer, eCS Data Engineering and Analytics | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-04 (1 days ago) | fresh | Score 49 | second job
-   - Fit: no | - 5+ years of analyzing and interpreting data with Reds
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 10620789 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics
+8. **Sr Data Scientist | PayPal**
+   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-04 (1 days ago) | fresh | Score 44
+   - Fit: no
+   - ID: R0139185-1 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139185-1

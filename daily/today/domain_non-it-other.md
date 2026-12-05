@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-05 02:30 UTC
-10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-05 03:07 UTC
+10 jobs, best score first: 4 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Trainee - Recruitment Coordinator | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
@@ -50,31 +50,32 @@
    - ID: 10621367 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10621367/software-development-engineer-ii-sales-technology-amazon-advertising
 
-7. **Supervisor | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-05 (0 days ago) | fresh | Score 70
-   - Fit: unknown
-   - ID: R-10407852 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Supervisor_R-10407852
-
-8. **Business Operations Analysis -Professional | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-05 (0 days ago) | fresh | Score 70 | second job
-   - Fit: unknown
-   - ID: R-10407851 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
-
-9. **Associate, Content Operations | DoorDash India**
+7. **Associate, Content Operations | DoorDash India**
    - Hyderabad, India  | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-03 (2 days ago) | fallback | Score 63
    - Fit: unknown
    - ID: 8443750 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8443750
 
-10. **Legal Entity Controller | Stripe**
+8. **Legal Entity Controller | Stripe**
    - Bangalore | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-11-30 (5 days ago) | fallback | Score 59
    - Fit: yes | and at least 3 years of progressive accounting experience, includ
    - Experience: 3 yrs | Qualification: Bachelor
    - ID: 8364864 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8364864
+
+9. **Talent Acquisition Intern | Paytm**
+   - Gurugram, Haryana | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-01 (4 days ago) | fallback | Score 55
+   - Fit: unknown
+   - Qualification: Bachelor | Salary: INR 5,000-5,000 per per-month-salary
+   - ID: 7da888f0-9a71-4941-a0c9-db906eb89447 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447
+
+10. **Physical Design Automation Engineer | Intel**
+   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-04 (1 days ago) | fresh | Score 53
+   - Fit: unknown
+   - ID: JR0288534 | unchecked (HTTP 429)
+   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Physical-Design-Automation-Engineer_JR0288534

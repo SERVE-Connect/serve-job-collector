@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-05 02:30 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 16. Jobs: 249 (IT: 97).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Qualcomm (HTTP 429); workday:Micron (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-05 03:07 UTC
+Window: last 7 days. Boards read OK: 39. Boards failed: 17. Jobs: 239 (IT: 95).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Salesforce (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Capital One (HTTP 429); workday:Micron (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -37,14 +37,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 2+ yrs | Qualification: Bachelor
 - ID: 8405589 / INSW11870 | Status: open (ATS verified)
 - Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
-
-**Software Engineer | PayPal**
-- Location: Bangalore, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-03 (2 days ago) | New today: yes
-- Fit: yes | Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree | Score: 74
-- Experience: 1+ yrs | Qualification: Bachelor
-- ID: R0138639 / R0138639 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639
 
 **Reliability & Maintenance Engineer, RME | Amazon**
 - Location: Bangalore, India | Work mode: unspecified
@@ -144,6 +136,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164214437 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164214437
 
+**Software Engineer | PayPal**
+- Location: Bangalore, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-04 (1 days ago) | New today: yes
+- Fit: unknown | Score: 53
+- ID: R0138639 | Status: unchecked (HTTP 429)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639
+
 ### Chennai (1)
 
 **Software Development Engineer II | Amazon**
@@ -237,9 +236,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (8)
+## Data / Analytics / AI (9)
 
-### Bangalore (7)
+### Bangalore (8)
 
 **Data Engineer I, ISS Central Science and Analytics | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -256,6 +255,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 2+ yrs | Qualification: Bachelor
 - ID: 744000164960269 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164960269
+
+**AI Model Optimization Engineer | Intel**
+- Location: India, Bangalore | Work mode: unspecified
+- Posted: 2026-12-04 (1 days ago) | New today: yes
+- Fit: yes | discipline with 3+ years of hands-on experience in AI frameworks, alg | Score: 71
+- Experience: 3+ yrs | Qualification: Bachelor
+- Requirements: Qualifications: You must possess the below minimum qualifications to be initially considered for this position. Preferred qualifications are in addition to the minimum requirements and are considered a plus factor in identifying top candidates. Minimum Qualifications and Experience : Bachelor's
+- ID: JR0288104-1 / JR0288104 | Status: open (ATS verified)
+- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1
 
 **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -317,18 +325,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero
 
-## IT Support / Operations (3)
-
-### Pune (1)
-
-**Clover T3 Support Engineer | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-02 (3 days ago) | New today: yes
-- Fit: unknown | Score: 69
-- Qualification: Bachelor
-- Requirements: to have Strong technical aptitude with experience troubleshooting computer systems, networking, mobile devices, operating systems, and web-based interfaces. Strong analytical and hypothesis-driven problem-solving skills with the ability to conduct detailed investigations. Good verbal and written
-- ID: R-10406814 / R-10406814 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Clover-T3-Support-Engineer_R-10406814
+## IT Support / Operations (2)
 
 ### Remote (India) (1)
 
@@ -351,7 +348,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617146 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617146/support-engineer-amazon-mgm-studios-tech
 
-## Senior IT roles (5+ yrs) (58)
+## Senior IT roles (5+ yrs) (56)
 
 ### Pune (1)
 
@@ -451,7 +448,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8332696 / 3273601787 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8332696
 
-### Bangalore (41)
+### Bangalore (39)
 
 **Senior Software Engineer - Systems Engineering | Rubrik**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -509,15 +506,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 9+ yrs | Qualification: Bachelor
 - ID: 8441021 / REQ5264 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021
-
-**Sr Data Scientist | PayPal**
-- Location: Bangalore, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-03 (2 days ago) | New today: yes
-- Fit: no | data sets 5 years or plus working experience in Fintech/Paymen | Score: 50
-- Experience: 5 yrs | Qualification: Bachelor
-- Requirements: 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications : Scope of Responsibility: Design, develop and maintain data driven solutions for fraud risk management. Makes sound decisions that
-- ID: R0139185-1 / R0139185 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139185-1
 
 **Senior Software Developer - PMT | Bosch**
 - Location: bangalore, India | Work mode: unspecified
@@ -583,15 +571,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8+ yrs | Qualification: Bachelor
 - ID: 8236496 / P25924_3564216 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496
-
-**Senior Software Engineer - Backend (Java)) | PayPal**
-- Location: Chennai, Tamil Nadu, India Bangalore, Karnataka, India India | Work mode: unspecified
-- Posted: 2026-12-02 (3 days ago) | New today: yes
-- Fit: no | do you need to bring 5 + years of backend development experience and a bach | Score: 47
-- Experience: 5+ yrs | Qualification: Bachelor
-- Requirements: Experience with large-scale, high-performance systems. Knowledge of the payment processing industry and relevant regulations. Experience with cloud platforms (AWS, GCP, Azure). Contributions to open-source projects Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for
-- ID: R0137278 / R0137278 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Senior-Software-Engineer---Backend--Java--_R0137278
 
 **Cost Engineering & Benchmarking | Bosch**
 - Location: bangalore, India | Work mode: unspecified
@@ -668,6 +647,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8432323 / REQ5248 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323
 
+**Sr Data Scientist | PayPal**
+- Location: Bangalore, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-04 (1 days ago) | New today: yes
+- Fit: no | Score: 44
+- ID: R0139185-1 | Status: unchecked (HTTP 429)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139185-1
+
 **Sr. Engineer - Project Management and Quality - PPO | Bosch**
 - Location: Bangalore, Karnataka, India | Work mode: unspecified
 - Posted: 2026-12-01 (4 days ago) | New today: no
@@ -732,14 +718,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs | Qualification: Bachelor
 - ID: 8418985 / 427053 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8418985
-
-**Senior Software Engineer - Android | PayPal**
-- Location: Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified
-- Posted: 2026-11-30 (5 days ago) | New today: no | ALREADY SENT
-- Fit: no | do you need to bring- 4 to 7 years of Android development experience, with a re | Score: 41
-- Experience: 4-7 yrs | Qualification: Bachelor
-- ID: R0139211-1 / R0139211 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Android_R0139211-1
 
 **Senior DevOps Engineer | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified
@@ -841,23 +819,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164246149 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164246149
 
-## Non-IT / Other (152)
+## Non-IT / Other (144)
 
-### Pune (6)
-
-**Supervisor | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-05 (0 days ago) | New today: yes
-- Fit: unknown | Score: 70
-- ID: R-10407852 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Supervisor_R-10407852
-
-**Business Operations Analysis -Professional | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-05 (0 days ago) | New today: yes
-- Fit: unknown | Score: 70
-- ID: R-10407851 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
+### Pune (3)
 
 **Reliability Engineer _CV | Bosch**
 - Location: pune, India | Work mode: unspecified
@@ -866,13 +830,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8-10 yrs | Qualification: Bachelor
 - ID: 744000165178238 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165178238
-
-**Client Support Tier 1-Sr Associate II | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-05 (0 days ago) | New today: yes
-- Fit: no | Score: 66
-- ID: R-10407849 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Client-Support-Tier-1-Sr-Associate-II_R-10407849
 
 **IN_RBIC_Sr. Executive / Assistant Manager – Training Academy & Trainee Engagement | Bosch**
 - Location: Pune, Maharashtra, India | Work mode: unspecified
@@ -1210,7 +1167,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: ac161324-8170-4270-ad5d-83658f7ac659 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/ac161324-8170-4270-ad5d-83658f7ac659
 
-### Bangalore (76)
+### Bangalore (71)
 
 **Data Analyst- Finance | Paytm**
 - Location: Bangalore, Karnataka | Work mode: onsite
@@ -1368,15 +1325,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620850 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops
 
-**Admin Assistant | Capital One**
-- Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-01 (4 days ago) | New today: no
-- Fit: yes | Post Graduation. 4+ year of meeting and event planning experience. At | Score: 54
-- Experience: 4+ yrs | Qualification: Bachelor
-- Requirements: Bachelor’s Degree. At least 2 years of experience as an Executive Assistant or Administrative Assistant. Preferred Qualifications: Post Graduation. 4+ year of meeting and event planning experience. At this time, Capital One will not sponsor a new applicant for employment authorization for this
-- ID: R246913 / R246913 | Status: open (ATS verified)
-- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Coordinator---Admin-Support-Assistant_R246913
-
 **Senior Partner Manager - Channels (Global/India GSI) | Datadog**
 - Location: Bangalore, India | Work mode: unspecified
 - Posted: 2026-12-04 (1 days ago) | New today: no
@@ -1384,6 +1332,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 7+ yrs | Qualification: Bachelor
 - ID: 8435670 / R22690 | Status: open (ATS verified)
 - Apply: https://careers.datadoghq.com/detail/8435670/?gh_jid=8435670
+
+**Physical Design Automation Engineer | Intel**
+- Location: India, Bangalore | Work mode: unspecified
+- Posted: 2026-12-04 (1 days ago) | New today: yes
+- Fit: unknown | Score: 53
+- ID: JR0288534 | Status: unchecked (HTTP 429)
+- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Physical-Design-Automation-Engineer_JR0288534
 
 **ASIC Verification EEJ 2026 | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -1409,13 +1364,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8 yrs | Qualification: Bachelor
 - ID: 8432325 / REQ5255 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325
-
-**Manager, Associate Services | Capital One**
-- Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-05 (0 days ago) | New today: yes
-- Fit: no | Score: 52
-- ID: R1006889 | Status: unchecked (HTTP 429)
-- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Manager--Associate-Services_R1006889
 
 **QAE II - FTC, IES Shopping (Trust, Nav and Latency) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -1497,22 +1445,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164950815 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164950815
 
-**Senior Manager, Associate Relations | Capital One**
-- Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-04 (1 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: R1006893 | Status: unchecked (HTTP 429)
-- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893
-
-**Associate, Executive Assistant | Capital One**
-- Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-01 (4 days ago) | New today: no
-- Fit: no | in Communications 12+ years of experience in managing the scheduling and | Score: 49
-- Experience: 12+ yrs | Qualification: Bachelor
-- Requirements: Masters Degree in Communications 12+ years of experience in managing the scheduling and organization of multiple managers, making travel arrangements, processing business expenses and working with partner groups such as Finance, Accounting and HR 12+ years of experience in coordinating with vendors
-- ID: R1000342 / R1000342 | Status: open (ATS verified)
-- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Associate--Executive-Assistant_R1000342
-
 **Team Lead | Amazon**
 - Location: Bangalore, India | Work mode: unspecified
 - Posted: 2026-12-04 (1 days ago) | New today: no
@@ -1586,13 +1518,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8420238 / REQ5240 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238
 
-**Senior Associate, Accounting | Capital One**
-- Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-03 (2 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R247704 | Status: unchecked (HTTP 429)
-- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Associate--Accounting_R247704
-
 **Consumer Operations Associate  | Stripe**
 - Location: Bengaluru | Work mode: unspecified
 - Posted: 2026-12-01 (4 days ago) | New today: no
@@ -1625,15 +1550,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 6+ yrs | Qualification: Bachelor
 - ID: 4759451005 / 15021 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759451005
-
-**Accounting, Audit and Tax Manager | Capital One**
-- Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-01 (4 days ago) | New today: no
-- Fit: no | Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Exce | Score: 44
-- Experience: 8+ yrs | Qualification: Bachelor
-- Requirements: Certified Chartered Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Excellent communication skills - verbal, written and presentation At this time, Capital One will not sponsor a new applicant for employment authorization for this position. No agencies please. Capital One
-- ID: R247703 / R247703 | Status: open (ATS verified)
-- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703
 
 **i-Buy Hardware quality management | Bosch**
 - Location: bangalore, India | Work mode: unspecified
