@@ -1,67 +1,67 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-02 18:18 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-04 11:34 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Technical Support Engineer 2 | Twilio**
    - Remote - India | Work mode: remote | Section: IT Support / Operations
-   - Posted: 2026-12-01 (1 days ago) | fresh | Score 92
-   - Fit: yes | to the table! Required 2+ years of Technical Support Experience or similar r
-   - Experience: 2+ yrs | Qualification: Diploma
-   - ID: 8414242 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8414242
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 89
+   - Fit: yes | the table! *Required: 3+ years of experience in technical support, support
+   - Experience: 3+ yrs | Qualification: Diploma
+   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+   - ID: 8437972 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
 
-2. **SO_Cloud_Devops_Engineer_SME_2026 | Bosch**
-   - pune, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-02 (0 days ago) | fresh | Score 88
-   - Fit: yes | languages are a plus. 3-5 years Experience in cloud infra and Devops
+2. **Data Engineer I, ISS Central Science and Analytics | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 81
+   - Fit: yes | - 1+ years of data engineering experience
+   - Experience: 1+ yrs
+   - ID: 10620761 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
+
+3. **Associate, Marketing Operations | Elastic**
+   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 79
+   - Fit: yes | automation experience (3+ yrs) Marketo Certified Professional or equivalen
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 8435432 | open (ATS verified)
+   - Apply: https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432
+
+4. **Software Engineer - Enterprise Apps | Rubrik**
+   - Bangalore  | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-03 (1 days ago) | fresh | Score 77
+   - Fit: yes | or related field 2+ years of relevant work experience,&nbsp; Proficien
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 8405589 | open (ATS verified)
+   - Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
+
+5. **Reliability & Maintenance Engineer, RME | Amazon**
+   - Bangalore, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-04 (0 days ago) | fresh | Score 76 | second job
+   - Fit: yes | - 1+ years of conveyors/automation/control systems main
+   - Experience: 1+ yrs | Qualification: Diploma
+   - ID: 10620697 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620697/reliability-maintenance-engineer-rme
+
+6. **Sales Development Representative | Netskope**
+   - India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-03 (1 days ago) | fresh | Score 74
+   - Fit: yes | What we're looking for 1-2+ years of experience in software sales A documented
+   - Experience: 1-2 yrs | Qualification: Bachelor
+   - ID: 8413629 | open (ATS verified)
+   - Apply: https://www.netskope.com/company/careers/open-positions/?gh_jid=8413629
+
+7. **ADAS Function Developer | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-03 (1 days ago) | fresh | Score 71
+   - Fit: yes | E&C / Computer Science· 3 to 5 years of experience with below skills.· Should hav
    - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 744000164718928 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164718928
+   - Requirements: B.E / B.Tech/ ME/ M.Tech in Electronics / E&C / Computer Science· 3 to 5 years of experience with below skills.· Should have motivation to build career in ADAS domain. Mandatory: - Hands-on C++11 coding.- Good Communication & Analytical skills .- Ability to work independently.- ADAS development
+   - ID: 744000164987158 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164987158
 
-3. **Trainee - Recruitment Coordinator | Meesho**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-02 (0 days ago) | fresh | Score 86
-   - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
-   - Experience: 0-1 yrs | Qualification: Bachelor
-   - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
-   - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
-
-4. **Data Center Engineering Operations Engineer, DCEO, BOM | Amazon**
-   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (1 days ago) | fresh | Score 86
-   - Fit: yes | - 2+ years of relevant work experience - Experience in
-   - Experience: 2+ yrs
-   - ID: 10617565 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10617565/data-center-engineering-operations-engineer-dceo-bom
-
-5. **Customer Support Associate I | Zscaler**
-   - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (0 days ago) | fresh | Score 85
-   - Fit: yes | At least 2 years of dedicated experience in a customer servic
-   - Experience: 2 yrs | Qualification: Bachelor
-   - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving At least 2 years of dedicated experience in a customer service or support environment Foundational
-   - ID: 5263575007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
-
-6. **Analyst, Business Operations | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (0 days ago) | fresh | Score 85
-   - Fit: yes | Qualifications &nbsp; 2–4 years of experience in operations, preferably in a
-   - Experience: 2-4 yrs | Qualification: Bachelor
-   - ID: 4759109005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759109005
-
-7. **Talent Acquisition Intern | Paytm**
-   - Gurugram, Haryana | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-01 (1 days ago) | fresh | Score 64
+8. **Associate, Content Operations | DoorDash India**
+   - Hyderabad, India  | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-03 (1 days ago) | fresh | Score 66
    - Fit: unknown
-   - Qualification: Bachelor | Salary: INR 5,000-5,000 per per-month-salary
-   - ID: 7da888f0-9a71-4941-a0c9-db906eb89447 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447
-
-8. **Consumer Operations Associate  | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (1 days ago) | fresh | Score 54
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 8420283 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8420283
+   - ID: 8443750 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8443750
