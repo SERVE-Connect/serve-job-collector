@@ -1,26 +1,18 @@
-# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-04 11:34 UTC
-3 jobs, best score first: 1 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-05 04:27 UTC
+2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Technical Support Engineer 2 | Twilio**
    - Remote - India | Work mode: remote | Section: IT Support / Operations
-   - Posted: 2026-12-04 (0 days ago) | fresh | Score 89
+   - Posted: 2026-12-04 (1 days ago) | fresh | Score 86
    - Fit: yes | the table! *Required: 3+ years of experience in technical support, support
    - Experience: 3+ yrs | Qualification: Diploma
    - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
    - ID: 8437972 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
 
-2. **Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | Amazon**
+2. **Support Engineer, Amazon MGM Studios Tech  | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-11-27 (7 days ago) | fallback | Score 61
-   - Fit: yes | - 1+ years of software development, or 1+ years of tech
-   - Experience: 1+ yrs
-   - ID: 10615636 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10615636/support-engineer-intelligent-document-processing-cors-rapid-solutions
-
-3. **Support Engineer, Amazon MGM Studios Tech  | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-12-02 (2 days ago) | fallback | Score 56 | second job
+   - Posted: 2026-12-02 (3 days ago) | fallback | Score 53
    - Fit: yes | - 4+ years of software development, or 4+ years of tech
    - Experience: 4+ yrs
    - ID: 10617146 | open (listed in employer's live search)

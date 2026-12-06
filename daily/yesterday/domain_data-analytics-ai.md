@@ -1,18 +1,18 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-04 11:34 UTC
-2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-05 04:27 UTC
+2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Data Engineer I, ISS Central Science and Analytics | Amazon**
+1. **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-04 (0 days ago) | fresh | Score 81
-   - Fit: yes | - 1+ years of data engineering experience
-   - Experience: 1+ yrs
-   - ID: 10620761 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
+   - Posted: 2026-12-04 (1 days ago) | fresh | Score 67
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 10621187 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra
 
-2. **Applied Scientist II, Advertising Trust | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-03 (1 days ago) | fresh | Score 61 | second job
-   - Fit: yes | - 3+ years of building models for business application
-   - Experience: 3+ yrs
-   - ID: 10611891 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust
+2. **Data Scientist II, International Seller Services | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-01 (4 days ago) | fallback | Score 64 | second job
+   - Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 10617553 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services

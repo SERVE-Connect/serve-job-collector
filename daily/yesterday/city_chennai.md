@@ -1,9 +1,9 @@
-# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2026-12-04 11:34 UTC
+# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2026-12-05 04:27 UTC
 2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **GSS ACES Process Specialist, Program Management & Implementation | Amazon**
    - Chennai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (0 days ago) | fresh | Score 72
+   - Posted: 2026-12-04 (1 days ago) | fresh | Score 69
    - Fit: yes | management experience - 3+ years of Computerized Maintenance Management Syste
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: 10620760 | open (listed in employer's live search)
@@ -11,7 +11,7 @@
 
 2. **Software Development Engineer II | Amazon**
    - Chennai, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-11-30 (4 days ago) | fallback | Score 65 | second job
+   - Posted: 2026-11-30 (5 days ago) | fallback | Score 62 | second job
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs
    - ID: 10614382 | open (listed in employer's live search)

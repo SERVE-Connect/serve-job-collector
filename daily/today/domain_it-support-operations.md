@@ -1,9 +1,9 @@
-# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-05 04:27 UTC
-2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-06 01:45 UTC
+2 jobs, best score first: 0 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Technical Support Engineer 2 | Twilio**
    - Remote - India | Work mode: remote | Section: IT Support / Operations
-   - Posted: 2026-12-04 (1 days ago) | fresh | Score 86
+   - Posted: 2026-12-04 (2 days ago) | fallback | Score 83
    - Fit: yes | the table! *Required: 3+ years of experience in technical support, support
    - Experience: 3+ yrs | Qualification: Diploma
    - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
@@ -12,7 +12,7 @@
 
 2. **Support Engineer, Amazon MGM Studios Tech  | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-12-02 (3 days ago) | fallback | Score 53
+   - Posted: 2026-12-02 (4 days ago) | fallback | Score 50
    - Fit: yes | - 4+ years of software development, or 4+ years of tech
    - Experience: 4+ yrs
    - ID: 10617146 | open (listed in employer's live search)

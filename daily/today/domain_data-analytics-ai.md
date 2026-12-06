@@ -1,9 +1,9 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-05 04:27 UTC
-2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-06 01:45 UTC
+2 jobs, best score first: 0 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-04 (1 days ago) | fresh | Score 67
+   - Posted: 2026-12-04 (2 days ago) | fallback | Score 64
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: 10621187 | open (listed in employer's live search)
@@ -11,7 +11,7 @@
 
 2. **Data Scientist II, International Seller Services | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-01 (4 days ago) | fallback | Score 64 | second job
+   - Posted: 2026-12-01 (5 days ago) | fallback | Score 61 | second job
    - Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: 10617553 | open (listed in employer's live search)
