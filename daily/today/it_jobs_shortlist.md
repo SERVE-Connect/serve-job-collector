@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-06 01:45 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 34. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-06 02:47 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 36. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -227,9 +227,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (6)
+## Data / Analytics / AI (8)
 
-### Bangalore (5)
+### Bangalore (6)
+
+**Risk Analytics Consultant - Product & Valuation Control Analyst | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-02 (4 days ago) | New today: yes
+- Fit: yes | Qualifications: 2+ years of Risk Analytics experience, or equivalent | Score: 73
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: R-565056 / R-565056 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Risk-Analytics-Consultant---Product---Valuation-Control-Analyst_R-565056
 
 **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -269,7 +277,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10618215 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science
 
-### Hyderabad (1)
+### Hyderabad (2)
+
+**Data Management Analyst | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-03 (3 days ago) | New today: yes
+- Fit: yes | Qualifications: 2+ years of data management, business analysis, analy | Score: 77
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: R-586129 / R-586129 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Data-Management-Analyst_R-586129
 
 **Data Scientist II, International Seller Services | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified

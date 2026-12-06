@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 847
+  "listed": 846
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 360
+  "listed": 359
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -140,12 +140,12 @@
   "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 13
  },
  "workday:BMC Software": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 0
  },
  "workday:Fiserv": {
   "ok": false,
@@ -160,12 +160,12 @@
   "error": "HTTP 429"
  },
  "workday:HP": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 83
  },
  "workday:Wells Fargo": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 87
  },
  "workday:Barclays": {
   "ok": false,
@@ -180,16 +180,16 @@
   "listed": 13
  },
  "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 83
  },
  "workday:Qualcomm": {
   "ok": true,
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
   "ok": false,

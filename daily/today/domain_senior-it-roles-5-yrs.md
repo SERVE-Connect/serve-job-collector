@@ -1,5 +1,5 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-06 01:45 UTC
-10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-06 02:47 UTC
+10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Manager/Senior Manager, Technical Consulting  (Salesforce Exp mandatory) | Salesforce**
    - India - Hyderabad India - Bangalore India - Pune India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -17,7 +17,15 @@
    - ID: 744000165377488 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165377488
 
-3. **Staff Software Engineer, Identity & AI Platform- India | JumpCloud**
+3. **DevOps Engineer | HP**
+   - Pune, Maharashtra, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-02 (4 days ago) | fallback | Score 58
+   - Fit: no | • Typically has 7-10 years of work experience, preferably in software d
+   - Experience: 7-10 yrs | Qualification: Bachelor
+   - ID: 3170549-1 | open (ATS verified)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Pune-Maharashtra-India/DevOps-Engineer_3170549-1
+
+4. **Staff Software Engineer, Identity & AI Platform- India | JumpCloud**
    - Bangalore, India - Remote | Work mode: remote | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-02 (4 days ago) | fallback | Score 54
    - Fit: no | and follow-through. 10+ years building backend systems, including several
@@ -26,7 +34,7 @@
    - ID: b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2 | open (ATS verified)
    - Apply: https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2
 
-4. **Distinguished Engineer - AI | Capital One**
+5. **Distinguished Engineer - AI | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-05 (1 days ago) | fresh | Score 53
    - Fit: no | Qualifications: 10+ years of experience deploying scalable and respons
@@ -35,7 +43,7 @@
    - ID: R1006954-1 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1
 
-5. **Salesforce User experience / Experience / UX Architect | Salesforce**
+6. **Salesforce User experience / Experience / UX Architect | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-05 (1 days ago) | fresh | Score 53 | second job
    - Fit: no | What We Are Looking For 14+ years of professional experience in digital produc
@@ -43,7 +51,7 @@
    - ID: JR367123 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Experience-Architect_JR367123
 
-6. **SPjM -Sub Project manager for Automotive Software Project | Bosch**
+7. **SPjM -Sub Project manager for Automotive Software Project | Bosch**
    - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-05 (1 days ago) | fresh | Score 53 | second job
    - Fit: no | and Communication) 5-10 Yrs experience
@@ -52,7 +60,7 @@
    - ID: 744000165377628 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165377628
 
-7. **Snr. Regional Enviro Engineer, AWS Environmental | Amazon**
+8. **Snr. Regional Enviro Engineer, AWS Environmental | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-02 (4 days ago) | fallback | Score 53
    - Fit: no | requirements - 7+ years of increasingly responsible roles in safety
@@ -60,26 +68,18 @@
    - ID: 10618514 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10618514/snr-regional-enviro-engineer-aws-environmental
 
-8. **Senior Software Engineer - Systems Engineering | Rubrik**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-04 (2 days ago) | fallback | Score 50
-   - Fit: no | problems end-to-end 5-10 years of software development experience BS/MS/PhD
-   - Experience: 5-10 yrs | Qualification: Bachelor
-   - ID: 8405194 | open (ATS verified)
-   - Apply: https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194
+9. **Staff Engineer , ESSD Validation | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-04 (2 days ago) | fallback | Score 51
+   - Fit: no | Required Experience 6-12 years of experience in Embedded Firmware, Storage
+   - Experience: 6-12 yrs | Qualification: Bachelor
+   - Requirements: Experience working directly with hyperscale, enterprise, or cloud storage customers. Experience applying AI/ML techniques to validation, quality engineering, or system analytics. Experience building data-driven dashboards, predictive quality models, or intelligent test orchestration systems. Active
+   - ID: JR110701 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer---ESSD-Validation_JR110701
 
-9. **Staff NetSuite Developer | Okta**
-   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-03 (3 days ago) | fallback | Score 47
-   - Fit: no | bring to the role 9+ years of NetSuite development experience ( SuiteSc
-   - Experience: 9+ yrs | Qualification: Bachelor
-   - ID: 8441021 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021
-
-10. **Solutions Architect | Databricks**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-01 (5 days ago) | fallback | Score 41
-   - Fit: no | What we look for: 8+ years in a data engineering, data science, technic
-   - Experience: 8+ yrs | Qualification: Bachelor
-   - ID: 8885069002 | open (ATS verified)
-   - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002
+10. **Lead Software Engineer_Sring boot, Angular, React, Gen AI | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-05 (1 days ago) | fresh | Score 45
+   - Fit: no
+   - ID: R-575951 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-575951

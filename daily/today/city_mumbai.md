@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-06 01:45 UTC
-7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-06 02:47 UTC
+8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Operations Executive, External Fulfillment | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
@@ -34,7 +34,15 @@
    - ID: JR326554-1 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR326554-1
 
-5. **Distinguished, Enterprise Architect | Salesforce**
+5. **Partner Business Specialist | HP**
+   - Mumbai, Maharashtra, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-03 (3 days ago) | fallback | Score 60
+   - Fit: no | experience. Typically 10+ years of experience in Channel sales , with strong
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: 3157745-1 | open (ATS verified)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-Maharashtra-India/Partner-Business-Specialist---Print_3157745-1
+
+6. **Distinguished, Enterprise Architect | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-03 (3 days ago) | fallback | Score 60 | second job
    - Fit: no | Qualifications 15–20 years of experience designing, building, and deplo
@@ -43,7 +51,7 @@
    - ID: JR369875 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875
 
-6. **Program Manager, Prime Video, Prime Video Marketplace (Subscriptions and Rentals) | Amazon**
+7. **Program Manager, Prime Video, Prime Video Marketplace (Subscriptions and Rentals) | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-04 (2 days ago) | fallback | Score 59 | second job
    - Fit: no | - 2+ years of program or project management experience
@@ -51,7 +59,7 @@
    - ID: 10620783 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10620783/program-manager-prime-video-prime-video-marketplace-subscriptions-and-rentals
 
-7. **Cluster Head -Last Mile -Mumbai | Meesho**
+8. **Cluster Head -Last Mile -Mumbai | Meesho**
    - Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-01 (5 days ago) | fallback | Score 55
    - Fit: no | in any discipline 3-5 years of work experience in the e-commerce logisti
