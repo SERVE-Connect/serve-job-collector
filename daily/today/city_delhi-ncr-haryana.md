@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-07 02:54 UTC
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-07 04:19 UTC
 7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer - Contractor, RoW SC Tech | Amazon**
@@ -26,7 +26,14 @@
    - ID: JR368339 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339
 
-4. **Manager – Financial Reporting & Related Party Governance | Paytm**
+4. **Account Executive | Salesforce**
+   - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-03 (4 days ago) | fallback | Score 47 | second job
+   - Fit: unknown
+   - ID: JR354799 | unchecked (HTTP 403)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799
+
+5. **Manager – Financial Reporting & Related Party Governance | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-02 (5 days ago) | fallback | Score 45 | second job
    - Fit: no | academic background. 5+ years of relevant experience in statutory audit, f
@@ -35,7 +42,7 @@
    - ID: bf11c2a2-bcb0-424d-a854-30cf9f3bdb3b | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/bf11c2a2-bcb0-424d-a854-30cf9f3bdb3b
 
-5. **HR Business Partner - Operations & Revenue Functions | Zinnia**
+6. **HR Business Partner - Operations & Revenue Functions | Zinnia**
    - Gurugram, Haryana, India; Noida, Uttar Pradesh, India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-02 (5 days ago) | fallback | Score 44
    - Fit: no | What you'll bring: 6+ years as an HRBP, People Partner or Generalist, ex
@@ -43,18 +50,10 @@
    - ID: 4732426006 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4732426006
 
-6. **Senior Relationship Account Manager | MongoDB**
+7. **Senior Relationship Account Manager | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-02 (5 days ago) | fallback | Score 44
    - Fit: no | candidate will have 8+ years of work experience, of which at least 4+ yea
    - Experience: 8+ yrs | Qualification: Bachelor
    - ID: 8392313 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8392313
-
-7. **Account Executive | Salesforce**
-   - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (5 days ago) | fallback | Score 44 | second job
-   - Fit: no | companies. 8-10 years of enterprise solution sales experience sell
-   - Experience: 8-10 yrs | Qualification: Bachelor
-   - ID: JR354799 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799

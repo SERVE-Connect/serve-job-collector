@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-07 02:54 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 34. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-07 04:19 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 33. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -271,18 +271,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617553 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services
 
-## IT Support / Operations (3)
-
-### Pune (1)
-
-**Clover T3 Support Engineer | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-02 (5 days ago) | New today: no
-- Fit: unknown | Score: 63
-- Qualification: Bachelor
-- Requirements: to have Strong technical aptitude with experience troubleshooting computer systems, networking, mobile devices, operating systems, and web-based interfaces. Strong analytical and hypothesis-driven problem-solving skills with the ability to conduct detailed investigations. Good verbal and written
-- ID: R-10406814 / R-10406814 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Clover-T3-Support-Engineer_R-10406814
+## IT Support / Operations (2)
 
 ### Remote (India) (1)
 

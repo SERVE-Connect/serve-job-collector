@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-07 02:54 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 16. Jobs: 270 (IT: 112).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-07 04:19 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 16. Jobs: 267 (IT: 110).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -342,18 +342,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero
 
-## IT Support / Operations (3)
-
-### Pune (1)
-
-**Clover T3 Support Engineer | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-02 (5 days ago) | New today: no
-- Fit: unknown | Score: 63
-- Qualification: Bachelor
-- Requirements: to have Strong technical aptitude with experience troubleshooting computer systems, networking, mobile devices, operating systems, and web-based interfaces. Strong analytical and hypothesis-driven problem-solving skills with the ability to conduct detailed investigations. Good verbal and written
-- ID: R-10406814 / R-10406814 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Clover-T3-Support-Engineer_R-10406814
+## IT Support / Operations (2)
 
 ### Remote (India) (1)
 
@@ -376,7 +365,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617146 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617146/support-engineer-amazon-mgm-studios-tech
 
-## Senior IT roles (5+ yrs) (70)
+## Senior IT roles (5+ yrs) (69)
 
 ### Pune (7)
 
@@ -888,7 +877,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10619847 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10619847/senior-applied-scientist-alexa-ads
 
-### Hyderabad (6)
+### Hyderabad (5)
 
 **Director, Enterprise Data Platform Reliability (Triage and Sev 0/1) | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -931,14 +920,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10619789 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10619789/software-development-engineer-iii
 
-**Infrastructure Delivery Manager, DC Operations, AWS Infra Operations | Amazon**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-11-30 (7 days ago) | New today: no
-- Fit: no | or a related field - 10+ years of data center engineering or operations, or | Score: 38
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: 10616265 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10616265/infrastructure-delivery-manager-dc-operations-aws-infra-operations
-
 ### Other India (3)
 
 **Senior Web Full Stack Developer | Bosch**
@@ -965,32 +946,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164246149 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164246149
 
-## Non-IT / Other (158)
+## Non-IT / Other (157)
 
-### Pune (7)
-
-**Business Operations Analysis -Professional | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-04 (3 days ago) | New today: no
-- Fit: yes | commitment to the field 3-5 years previous control related skills Proficiency | Score: 80
-- Experience: 3-5 yrs | Qualification: Bachelor
-- ID: R-10407851 / R-10407851 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
-
-**Client Support Tier 1-Sr Associate II | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-04 (3 days ago) | New today: no
-- Fit: no | resolution. At least 2 years of experience in production analysis or proc | Score: 67
-- Experience: 2 yrs | Qualification: Bachelor
-- ID: R-10407849 / R-10407849 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Client-Support-Tier-1-Sr-Associate-II_R-10407849
-
-**Supervisor | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-05 (2 days ago) | New today: no
-- Fit: unknown | Score: 64
-- ID: R-10407852 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Supervisor_R-10407852
+### Pune (4)
 
 **Reliability Engineer _CV | Bosch**
 - Location: pune, India | Work mode: unspecified
@@ -1024,7 +982,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8968057002 / Req-104371 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8968057002
 
-### Mumbai (18)
+### Mumbai (19)
 
 **Operations Executive, External Fulfillment | Amazon**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1057,6 +1015,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: bca0a557-4683-406f-a900-9f67a93d9590 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/nium/bca0a557-4683-406f-a900-9f67a93d9590
+
+**Regional Director/Sales Leader, West (India) | Rubrik**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2026-12-06 (1 days ago) | New today: yes
+- Fit: no | Score: 64
+- Qualification: Bachelor
+- ID: 8223472 / 11461 | Status: open (ATS verified)
+- Apply: https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472
 
 **Account Manager -Manager/ Senior Manager - Paytm Ads | Paytm**
 - Location: Bangalore, Karnataka, Gurugram, Haryana, Mumbai, Maharashtra, Noida, Uttar Pradesh [multi-city] | Work mode: onsite
@@ -1295,6 +1261,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR368339 / JR368339 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339
 
+**Account Executive | Salesforce**
+- Location: India - Gurgaon | Work mode: unspecified
+- Posted: 2026-12-03 (4 days ago) | New today: no
+- Fit: unknown | Score: 47
+- ID: JR354799 | Status: unchecked (HTTP 403)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799
+
 **GM- Legal Contracts | Paytm**
 - Location: Noida, Uttar Pradesh | Work mode: onsite
 - Posted: 2026-11-30 (7 days ago) | New today: no
@@ -1337,14 +1310,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8+ yrs | Qualification: Bachelor
 - ID: 8392313 / 4273622263 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8392313
-
-**Account Executive | Salesforce**
-- Location: India - Gurgaon | Work mode: unspecified
-- Posted: 2026-12-02 (5 days ago) | New today: no
-- Fit: no | companies. 8-10 years of enterprise solution sales experience sell | Score: 44
-- Experience: 8-10 yrs | Qualification: Bachelor
-- ID: JR354799 / JR354799 | Status: open (ATS verified)
-- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799
 
 **Creative Manager, Elevated Shopping (éshop) | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
@@ -2020,7 +1985,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620760 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620760/gss-aces-process-specialist-program-management-implementation
 
-### Hyderabad (18)
+### Hyderabad (19)
 
 **DCO Tech 3, HYD-Infinity - DCO | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2141,6 +2106,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5+ yrs | Qualification: Bachelor
 - ID: 10617528 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617528/data-center-engineering-operations-data-center-engineering-operations
+
+**Rack Lifecycle Cluster Manager, AWS Infra Operations | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-11-30 (7 days ago) | New today: no
+- Fit: no | or a related field - 10+ years of data center engineering or operations, or | Score: 38
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: 10616265 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10616265/rack-lifecycle-cluster-manager-aws-infra-operations
 
 **Customer Experience Specialist – Accounts Payable | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
