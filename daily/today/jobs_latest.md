@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-07 01:55 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 16. Jobs: 271 (IT: 115).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-07 02:54 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 16. Jobs: 270 (IT: 112).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (32)
+## IT / Software (30)
 
 ### Pune (2)
 
@@ -170,7 +170,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10614382 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii
 
-### Hyderabad (10)
+### Hyderabad (8)
 
 **Software Development Engineer II, Amazon Business | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -219,20 +219,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10617178 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617178/software-development-engineer-ii-fintech
-
-**Software Engineer – Platform Sustainment & Modernization | Broadcom**
-- Location: IND-Hyderabad 115 IT Park Area | Work mode: unspecified
-- Posted: 2026-12-07 (0 days ago) | New today: yes
-- Fit: unknown | Score: 57
-- ID: R028123 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Software-Engineer---Platform-Sustainment---Modernization_R028123
-
-**Software Engineer – Platform Sustainment & Modernization (ICB2) | Broadcom**
-- Location: IND-Hyderabad 115 IT Park Area | Work mode: unspecified
-- Posted: 2026-12-07 (0 days ago) | New today: yes
-- Fit: unknown | Score: 57
-- ID: R028048 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Software-Engineer---Platform-Sustainment---Modernization--ICB2-_R028048
 
 **Software Engineering PMTS (Apache, Kafka, Terraform) | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -356,7 +342,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero
 
-## IT Support / Operations (2)
+## IT Support / Operations (3)
+
+### Pune (1)
+
+**Clover T3 Support Engineer | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-02 (5 days ago) | New today: no
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: to have Strong technical aptitude with experience troubleshooting computer systems, networking, mobile devices, operating systems, and web-based interfaces. Strong analytical and hypothesis-driven problem-solving skills with the ability to conduct detailed investigations. Good verbal and written
+- ID: R-10406814 / R-10406814 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Clover-T3-Support-Engineer_R-10406814
 
 ### Remote (India) (1)
 
@@ -379,7 +376,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617146 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617146/support-engineer-amazon-mgm-studios-tech
 
-## Senior IT roles (5+ yrs) (72)
+## Senior IT roles (5+ yrs) (70)
 
 ### Pune (7)
 
@@ -891,23 +888,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10619847 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10619847/senior-applied-scientist-alexa-ads
 
-### Hyderabad (8)
-
-**Staff Software Engineer – Platform Architecture & Modernization | Broadcom**
-- Location: IND-Hyderabad 115 IT Park Area | Work mode: unspecified
-- Posted: 2026-12-06 (1 days ago) | New today: yes
-- Fit: no | or a related field with 10+ years of progressive engineering and architectural | Score: 54
-- Experience: 10+ yrs | Qualification: Bachelor
-- Requirements: Bachelor’s Degree in Computer Science, Software Engineering, or a related field with 10+ years of progressive engineering and architectural leadership experience, OR a Master’s Degree with 8+ years of relevant experience. Proven history operating as a technical authority, staff engineer, or lead
-- ID: R028127 / R028127 | Status: open (ATS verified)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Staff-Software-Engineer---Platform-Architecture---Modernization_R028127
-
-**Senior Software Engineer – Platform Sustainment & Modernization | Broadcom**
-- Location: IND-Hyderabad 115 IT Park Area | Work mode: unspecified
-- Posted: 2026-12-07 (0 days ago) | New today: yes
-- Fit: no | Score: 48
-- ID: R028124 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Senior-Software-Engineer---Platform-Sustainment---Modernization_R028124
+### Hyderabad (6)
 
 **Director, Enterprise Data Platform Reliability (Triage and Sev 0/1) | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -984,9 +965,32 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000164246149 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164246149
 
-## Non-IT / Other (156)
+## Non-IT / Other (158)
 
-### Pune (5)
+### Pune (7)
+
+**Business Operations Analysis -Professional | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-04 (3 days ago) | New today: no
+- Fit: yes | commitment to the field 3-5 years previous control related skills Proficiency | Score: 80
+- Experience: 3-5 yrs | Qualification: Bachelor
+- ID: R-10407851 / R-10407851 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
+
+**Client Support Tier 1-Sr Associate II | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-04 (3 days ago) | New today: no
+- Fit: no | resolution. At least 2 years of experience in production analysis or proc | Score: 67
+- Experience: 2 yrs | Qualification: Bachelor
+- ID: R-10407849 / R-10407849 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Client-Support-Tier-1-Sr-Associate-II_R-10407849
+
+**Supervisor | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-05 (2 days ago) | New today: no
+- Fit: unknown | Score: 64
+- ID: R-10407852 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Supervisor_R-10407852
 
 **Reliability Engineer _CV | Bosch**
 - Location: pune, India | Work mode: unspecified
@@ -1003,14 +1007,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5-10 yrs | Qualification: Bachelor
 - ID: 744000164357659 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164357659
-
-**DFT Senior Engineer | Broadcom**
-- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
-- Posted: 2026-12-02 (5 days ago) | New today: no | ALREADY SENT
-- Fit: no | Bachelor's degree with 5+ years of relevant experience or Master's degree wi | Score: 55
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: R028108-6 / R028108 | Status: open (ATS verified)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/DFT-Senior-Engineer_R028108-6
 
 **Technical Architect/Senior Technical Architect (Revenue/CPQ) | Salesforce**
 - Location: India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified

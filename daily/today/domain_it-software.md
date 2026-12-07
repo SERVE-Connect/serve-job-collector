@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-07 01:55 UTC
-7 jobs, best score first: 3 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-07 02:54 UTC
+6 jobs, best score first: 1 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Engineer, Backend | DoorDash India**
    - Pune, India | Work mode: unspecified | Section: IT / Software
@@ -25,21 +25,15 @@
    - ID: 10620697 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10620697/reliability-maintenance-engineer-rme
 
-4. **Software Engineer – Platform Sustainment & Modernization | Broadcom**
-   - IND-Hyderabad 115 IT Park Area | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-07 (0 days ago) | fresh | Score 57
-   - Fit: unknown
-   - ID: R028123 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Software-Engineer---Platform-Sustainment---Modernization_R028123
+4. **Software Development Engineer II, Amazon Business | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-04 (3 days ago) | fallback | Score 67 | second job
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs
+   - ID: 10620731 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business
 
-5. **Software Engineer – Platform Sustainment & Modernization (ICB2) | Broadcom**
-   - IND-Hyderabad 115 IT Park Area | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-07 (0 days ago) | fresh | Score 57 | second job
-   - Fit: unknown
-   - ID: R028048 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Software-Engineer---Platform-Sustainment---Modernization--ICB2-_R028048
-
-6. **Embedded SW Developer | Bosch**
+5. **Embedded SW Developer | Bosch**
    - bangalore, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-06 (1 days ago) | fresh | Score 54
    - Fit: unknown
@@ -47,7 +41,7 @@
    - ID: 744000165535449 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-7. **Software Engineering PMTS (Apache, Kafka, Terraform) | Salesforce**
+6. **Software Engineering PMTS (Apache, Kafka, Terraform) | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-02 (5 days ago) | fallback | Score 49
    - Fit: unknown

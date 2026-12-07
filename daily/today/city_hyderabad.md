@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-07 01:55 UTC
-6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-07 02:54 UTC
+5 jobs, best score first: 1 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **DCO Tech 3, HYD-Infinity - DCO | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
@@ -25,23 +25,17 @@
    - ID: JR366514 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
 
-4. **Software Engineer – Platform Sustainment & Modernization | Broadcom**
-   - IND-Hyderabad 115 IT Park Area | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-07 (0 days ago) | fresh | Score 57
-   - Fit: unknown
-   - ID: R028123 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Software-Engineer---Platform-Sustainment---Modernization_R028123
-
-5. **Software Engineer – Platform Sustainment & Modernization (ICB2) | Broadcom**
-   - IND-Hyderabad 115 IT Park Area | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-07 (0 days ago) | fresh | Score 57 | second job
-   - Fit: unknown
-   - ID: R028048 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Hyderabad-115-IT-Park-Area/Software-Engineer---Platform-Sustainment---Modernization--ICB2-_R028048
-
-6. **Associate, Content Operations | DoorDash India**
+4. **Associate, Content Operations | DoorDash India**
    - Hyderabad, India  | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-03 (4 days ago) | fallback | Score 57
    - Fit: unknown
    - ID: 8443750 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8443750
+
+5. **Director, Technical Consulting - Life Sciences | Salesforce**
+   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-05 (2 days ago) | fallback | Score 51 | second job
+   - Fit: no | You're Our Person If... 15+ years of experience leading Salesforce technical c
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - ID: JR370480 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480
