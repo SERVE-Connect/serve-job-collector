@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-08 04:25 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-08 06:46 UTC
+10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate, Performance Marketing | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
@@ -10,21 +10,21 @@
    - ID: 4759101005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005
 
-2. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
+2. **Global Support Contract Specialist | Salesforce**
+   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 81
+   - Fit: yes | You're Our Person If... 2+ years sales operations or order management experie
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: JR367849 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Contract-Sales-Operations-Associate-Analyst_JR367849
+
+3. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
    - Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India | Section: Non-IT / Other
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 78
    - Fit: yes | 24/7/365 environment - 2+ years of fraud identification and detection, inves
    - Experience: 2+ yrs
    - ID: 10621936 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention
-
-3. **Business Operations Analysis -Professional | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-04 (4 days ago) | fallback | Score 77
-   - Fit: yes | commitment to the field 3-5 years previous control related skills Proficiency
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: R-10407851 | open (ATS verified)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
 
 4. **Vendor Consultant, Arabic, Vendor Consultant Program | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -42,7 +42,15 @@
    - ID: 744000165674548 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674548
 
-6. **Payroll Executive Immediate Joiner  | Bosch**
+6. **Inventory Controller | NVIDIA**
+   - India, Pune | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-02 (6 days ago) | fallback | Score 73
+   - Fit: yes | equivalent experience. 3+ years of experience in inventory control, supply c
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: JR2030113 | open (ATS verified)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Inventory-Controller_JR2030113
+
+7. **Payroll Executive Immediate Joiner  | Bosch**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 71 | second job
    - Fit: yes | years experience : 3 to 5 years End to end knowledge of Payroll processing &
@@ -50,7 +58,7 @@
    - ID: 744000165672199 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165672199
 
-7. **Trainee - Recruitment Coordinator | Meesho**
+8. **Trainee - Recruitment Coordinator | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-02 (6 days ago) | fallback | Score 71
    - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
@@ -58,7 +66,7 @@
    - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
 
-8. **Customer Support Associate I | Zscaler**
+9. **Customer Support Associate I | Zscaler**
    - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-02 (6 days ago) | fallback | Score 70
    - Fit: yes | At least 2 years of dedicated experience in a customer servic
@@ -66,14 +74,6 @@
    - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving At least 2 years of dedicated experience in a customer service or support environment Foundational
    - ID: 5263575007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
-
-9. **Employee Relations Partner (Fixed Term Contract) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-06 (2 days ago) | fallback | Score 68
-   - Fit: yes | Degree preferred 3-5 years of Employee Relations/Human Resources or equ
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 8444693 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8444693
 
 10. **Content - Telco (Business Development) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other

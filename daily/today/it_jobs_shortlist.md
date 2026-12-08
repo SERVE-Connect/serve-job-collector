@@ -1,13 +1,21 @@
-# SERVE jobs, collected 2026-12-08 04:25 UTC
+# SERVE jobs, collected 2026-12-08 06:46 UTC
 Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 35. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (23)
+## IT / Software (25)
 
-### Pune (1)
+### Pune (2)
+
+**Performance Engineer (3-7 yrs)- 11987 | Coupa**
+- Location: Pune, India | Work mode: onsite
+- Posted: 2026-12-01 (7 days ago) | New today: yes
+- Fit: yes | impact. At least 3-7 years of experience in Performance Analysis and tr | Score: 74
+- Experience: 3-7 yrs | Qualification: Bachelor
+- ID: 78327656-0408-42e6-9394-2b1f03171c7b | Status: open (ATS verified)
+- Apply: https://jobs.lever.co/coupa/78327656-0408-42e6-9394-2b1f03171c7b
 
 **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
 - Location: Pune, India | Work mode: unspecified
@@ -17,7 +25,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (15)
+### Bangalore (16)
+
+**Software Development Engineer II, Prime Benefits | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-08 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 75
+- Experience: 3+ yrs
+- ID: 10615106 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits
 
 **SAP FSA (FSM) Consultant | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -51,13 +67,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165685478 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165685478
 
-**Reliability & Maintenance Engineer, RME | Amazon**
-- Location: Bangalore, India | Work mode: unspecified
-- Posted: 2026-12-04 (4 days ago) | New today: no
-- Fit: yes | - 1+ years of conveyors/automation/control systems main | Score: 64
-- Experience: 1+ yrs | Qualification: Diploma
-- ID: 10620697 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10620697/reliability-maintenance-engineer-rme
+**BGSW_2026_React & Python Stack | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-08 (0 days ago) | New today: yes
+- Fit: yes | Experience : Must have 4-7 years relevant expertise in Python and React frame | Score: 66
+- Experience: 4-7 yrs | Qualification: Bachelor
+- Requirements: 4-7 years relevant expertise in Python and React framework. Must include having knowledge of object-relational mapping (ORM). Must have SQL and GIT experience. Experience in Web technologies like HTML, CSS, JavaScript is an added advantage. Able to help team members with technical challenges and
+- ID: 744000165908939 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165908939
 
 **Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -67,6 +84,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620766 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions
 
+**Software Development Engineer, Device OS | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-08 (0 days ago) | New today: yes
+- Fit: yes | or related field - 4+ years of software development engineering experien | Score: 62
+- Experience: 4+ yrs | Qualification: Bachelor
+- ID: 10622919 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os
+
 **Software Development Engineer II, AFT Flow, AFT OB&Flow | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-03 (5 days ago) | New today: no
@@ -74,14 +99,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10620123 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow
-
-**Software Development Engineer II, Prime Benefits | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (5 days ago) | New today: no
-- Fit: yes | - 3+ years of non-internship professional software deve | Score: 60
-- Experience: 3+ yrs
-- ID: 10615108 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits
 
 **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -200,25 +217,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (6)
+## Data / Analytics / AI (4)
 
-### Bangalore (6)
-
-**Software Dev Engineer II, Ads AI Core Infra | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-07 (1 days ago) | New today: yes
-- Fit: yes | - 3+ years of non-internship professional software deve | Score: 72
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 10621188 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10621188/software-dev-engineer-ii-ads-ai-core-infra
-
-**Data Scientist II, Amazon Now | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-07 (1 days ago) | New today: yes
-- Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip | Score: 72
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 10621756 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10621756/data-scientist-ii-amazon-now
+### Bangalore (4)
 
 **Applied Scientist II, Advertising Trust | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified

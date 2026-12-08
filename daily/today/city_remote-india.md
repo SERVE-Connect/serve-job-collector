@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-08 04:25 UTC
-3 jobs, best score first: 2 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-08 06:46 UTC
+4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Technical Support Engineer 2 | Twilio**
    - Remote - India | Work mode: remote | Section: IT Support / Operations
@@ -24,3 +24,11 @@
    - Experience: 1+ yrs | Qualification: Bachelor
    - ID: 10620643 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10620643/risk-manager-i-the-risk-mitigation-escalations-reduction-and-quality-assurance-res-q-team
+
+4. **Safety Assessor | NVIDIA**
+   - India, Bengaluru India, Remote India, Pune India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-04 (4 days ago) | fallback | Score 54
+   - Fit: no | experience. At least 10 years of experience performing functional safety a
+   - Experience: 10 yrs | Qualification: Bachelor
+   - ID: JR2029176 | open (ATS verified)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Safety-Assessor_JR2029176

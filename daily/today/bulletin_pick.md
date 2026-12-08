@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-08 04:25 UTC
-6 jobs: 4 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-08 06:46 UTC
+7 jobs: 4 from today/yesterday, 3 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **IT Support Associate, IT Services Variable | Amazon**
    - Mumbai, India | Work mode: unspecified | Posted: 2026-12-07 (1 days ago) | fresh
@@ -37,7 +37,14 @@
    - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
 
-6. **Software Engineering PMTS (Apache, Kafka, Terraform) | Salesforce**
+6. **Performance Engineer (3-7 yrs)- 11987 | Coupa**
+   - Pune, India | Work mode: onsite | Posted: 2026-12-01 (7 days ago) | fallback (older than yesterday)
+   - Fit: yes | impact. At least 3-7 years of experience in Performance Analysis and tr | Score 74
+   - ID: 78327656-0408-42e6-9394-2b1f03171c7b | open (ATS verified)
+   - Experience: 3-7 yrs | Qualification: Bachelor
+   - Apply: https://jobs.lever.co/coupa/78327656-0408-42e6-9394-2b1f03171c7b
+
+7. **Software Engineering PMTS (Apache, Kafka, Terraform) | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Posted: 2026-12-02 (6 days ago) | fallback (older than yesterday)
    - Fit: unknown | Score 49
    - ID: JR359744 | open (ATS verified)
@@ -48,5 +55,5 @@
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-08 10622110 744000165674798 10622856 744000165902940 8437972 JR359744
+2026-12-08 10622110 744000165674798 10622856 744000165902940 8437972 78327656-0408-42e6-9394-2b1f03171c7b JR359744
 ```

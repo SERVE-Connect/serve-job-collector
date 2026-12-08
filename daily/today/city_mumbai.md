@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-08 04:25 UTC
-8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-08 06:46 UTC
+9 jobs, best score first: 5 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IT Support Associate, IT Services Variable | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: IT Support / Operations
@@ -25,7 +25,16 @@
    - ID: JR369704 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704
 
-4. **Regulatory Compliance - PML | Paytm**
+4. **Director, Solutions Builder (Builder Portfolio Leader) | Salesforce**
+   - India - Gurgaon India - Bangalore India - Mumbai India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 69 | second job
+   - Fit: no | Technical Depth: 15+years of Technical background with recent deep arc
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - Requirements: hands-on experience with enterprise software implementation, data modeling, API integration, and AI deployments. You Have Proven Leadership: 3+ years of direct people management or high-impact technical leadership steering cross-functional engineering or technical teams. You have a track record of
+   - ID: JR366109 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Director--Solutions-Builder--Builder-Portfolio-Leader-_JR366109
+
+5. **Regulatory Compliance - PML | Paytm**
    - Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 67
    - Fit: no | ● Experience: Minimum 15 years of relevant experience within the SEBI-regul
@@ -33,7 +42,7 @@
    - ID: 0110fe33-f00f-409b-bf8d-bd6486419077 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/0110fe33-f00f-409b-bf8d-bd6486419077
 
-5. **Senior Analyst - FP&A | Nium**
+6. **Senior Analyst - FP&A | Nium**
    - Mumbai | Work mode: hybrid | Section: Non-IT / Other
    - Posted: 2026-12-04 (4 days ago) | fallback | Score 63
    - Fit: no | for senior leadership. 3+ years of FP&A, business finance, investment bankin
@@ -41,21 +50,13 @@
    - ID: bca0a557-4683-406f-a900-9f67a93d9590 | open (ATS verified)
    - Apply: https://jobs.lever.co/nium/bca0a557-4683-406f-a900-9f67a93d9590
 
-6. **Regional Director/Sales Leader, West (India) | Rubrik**
+7. **Regional Director/Sales Leader, West (India) | Rubrik**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-06 (2 days ago) | fallback | Score 61
    - Fit: no
    - Qualification: Bachelor
    - ID: 8223472 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472
-
-7. **Account Manager -Manager/ Senior Manager - Paytm Ads | Paytm**
-   - Bangalore, Karnataka, Gurugram, Haryana, Mumbai, Maharashtra, Noida, Uttar Pradesh [multi-city] | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-04 (4 days ago) | fallback | Score 58 | second job
-   - Fit: no | goals Requirements • 3 to 7 years of experience in ad sales, account managemen
-   - Experience: 3-7 yrs
-   - ID: 14994843-374e-4d23-83ef-109c2f52f532 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/14994843-374e-4d23-83ef-109c2f52f532
 
 8. **Cluster Head -Last Mile -Mumbai | Meesho**
    - Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
@@ -64,3 +65,11 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: a546643a-d392-43f2-9b29-db7adbedc318 | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/a546643a-d392-43f2-9b29-db7adbedc318
+
+9. **Senior Solutions Architect, Engagement Management - NVIS | NVIDIA**
+   - India, Mumbai | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-01 (7 days ago) | fallback | Score 54
+   - Fit: no | equivalent experience. 10+ years of total experience in customer-facing coord
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: JR2030723 | open (ATS verified)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-Solutions-Architect--Engagement-Management---NVIS_JR2030723

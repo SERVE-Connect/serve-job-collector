@@ -1,4 +1,4 @@
-# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-08 04:25 UTC
+# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-08 06:46 UTC
 3 jobs, best score first: 1 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IT Support Associate, IT Services Variable | Amazon**

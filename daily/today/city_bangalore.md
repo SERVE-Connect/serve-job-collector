@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-08 04:25 UTC
-10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-08 06:46 UTC
+9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate, Performance Marketing | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
@@ -18,15 +18,7 @@
    - ID: 10622856 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo
 
-3. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 78 | second job
-   - Fit: yes | 24/7/365 environment - 2+ years of fraud identification and detection, inves
-   - Experience: 2+ yrs
-   - ID: 10621936 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention
-
-4. **SAP FSA (FSM) Consultant | Bosch**
+3. **SAP FSA (FSM) Consultant | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-08 (0 days ago) | fresh | Score 74
    - Fit: yes | Experience : • Minimum 3 years hands-on FSA implementation and support expe
@@ -34,40 +26,23 @@
    - ID: 744000165902940 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
 
-5. **Microsoft Fabric Platform Administrator | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 71 | second job
-   - Fit: yes | B.E/B.Tech Experience : 3-8 Yrs Mandatory/requires Skills : Microsoft Fabric
-   - Experience: 3-8 yrs | Qualification: Bachelor
-   - ID: 744000165700455 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165700455
+4. **Principal Associate, Risk Management | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 61
+   - Fit: no | degree At least 7 years of experience in Risk domain At least 5 year
+   - Experience: 7 yrs | Qualification: Bachelor
+   - ID: R1001986 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Associate--Risk-Management_R1001986
 
-6. **Trainee - Recruitment Coordinator | Meesho**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-02 (6 days ago) | fallback | Score 71
-   - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
-   - Experience: 0-1 yrs | Qualification: Bachelor
-   - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
-   - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
+5. **Technical Services Engineer | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 59
+   - Fit: no | bring You should have 5+ years of proven experience, we consider all candid
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 8461650 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8461650
 
-7. **Customer Support Associate I | Zscaler**
-   - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (6 days ago) | fallback | Score 70
-   - Fit: yes | At least 2 years of dedicated experience in a customer servic
-   - Experience: 2 yrs | Qualification: Bachelor
-   - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving At least 2 years of dedicated experience in a customer service or support environment Foundational
-   - ID: 5263575007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
-
-8. **Employee Relations Partner (Fixed Term Contract) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-06 (2 days ago) | fallback | Score 68
-   - Fit: yes | Degree preferred 3-5 years of Employee Relations/Human Resources or equ
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 8444693 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8444693
-
-9. **Senior Business Technology Analyst | Okta**
+6. **Senior Business Technology Analyst | Okta**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 58
    - Fit: no | Salesforce Mastery: 5+ years of hands-on experience as a Business Analyst
@@ -76,11 +51,24 @@
    - ID: 8450547 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547
 
-10. **LMTS - Lead AI/ML Engineer (LLM Post-Training) | Salesforce**
+7. **Software Engineering LMTS - Backend Distributed Systems | Salesforce**
    - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 53
-   - Fit: no | Minimum Requirements 10+ years of software engineering experience, includin
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 56
+   - Fit: no | You’re Our Person If... 10+ years of experience in software development and la
    - Experience: 10+ yrs | Qualification: Bachelor
-   - Requirements: trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference optimization, RL, distillation, or continued pre-training is strongly valued. API integration alone does not qualify. Hands-on ownership of training-data generation and curation. You
-   - ID: JR368314 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314
+   - ID: JR338174 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
+
+8. **Manager, Software Engineer | PayPal**
+   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 47
+   - Fit: no
+   - ID: R0138646 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Manager--Software-Engineer_R0138646
+
+9. **Senior Design Engineer - Memory Subsystem | NVIDIA**
+   - India, Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 47
+   - Fit: no
+   - ID: JR2020816 | unchecked (HTTP 429)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Design-Engineer---Memory-Subsystem_JR2020816
