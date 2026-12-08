@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-08 06:46 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 35. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-08 07:18 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 38. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (25)
+## IT / Software (26)
 
 ### Pune (2)
 
@@ -25,7 +25,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (16)
+### Bangalore (17)
 
 **Software Development Engineer II, Prime Benefits | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -156,6 +156,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
+**Software Development Engineer 3 | Adobe**
+- Location: Bangalore | Work mode: unspecified
+- Posted: 2026-12-01 (7 days ago) | New today: yes
+- Fit: unknown | Score: 41
+- ID: R173822 | Status: unchecked (HTTP 429)
+- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822
+
 ### Hyderabad (4)
 
 **Software Development Engineer II, AB ESI | Amazon**
@@ -217,7 +224,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (4)
+## Data / Analytics / AI (5)
 
 ### Bangalore (4)
 
@@ -250,6 +257,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 38
 - ID: 10618215 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science
+
+### Hyderabad (1)
+
+**Software Engineering MTS – Production Support & AI Automation | Salesforce**
+- Location: India - Hyderabad | Work mode: unspecified
+- Posted: 2026-12-08 (0 days ago) | New today: yes
+- Fit: yes | What You'll bring 3+ yrs of programming exp in at least one language, | Score: 75
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: JR365887 / JR365887 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS---Production-Support---AI-Automation_JR365887
 
 ## Cloud / DevOps / Infrastructure (1)
 
@@ -284,7 +301,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620765 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team
 
-## IT Support / Operations (3)
+## IT Support / Operations (4)
 
 ### Mumbai (1)
 
@@ -316,3 +333,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10617146 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617146/support-engineer-amazon-mgm-studios-tech
+
+### Hyderabad (1)
+
+**Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking) | Salesforce**
+- Location: India - Hyderabad | Work mode: unspecified
+- Posted: 2026-12-08 (0 days ago) | New today: yes
+- Fit: unknown | Score: 69
+- Qualification: Bachelor
+- ID: JR356515 / JR356515 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515

@@ -1,14 +1,13 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-08 06:46 UTC
-9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-08 07:18 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Associate, Performance Marketing | Razorpay**
+1. **Data Analyst, Business Finance | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 82
-   - Fit: yes | Must Have – Typically 1–3 years of relevant performance marketing experience
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - Requirements: Must Have – Typically 1–3 years of relevant performance marketing experience, with evidence of&nbsp;independently handling routine campaign tasks. Assess demonstrated execution ability alongside&nbsp;tenure. – Hands-on experience setting up and monitoring campaigns in Google Ads or Meta Ads,
-   - ID: 4759101005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 85
+   - Fit: yes | Requirements : ● 0-2 years of experience in reporting, analytics and AI
+   - Experience: 0-2 yrs | Qualification: Bachelor
+   - ID: 4761165005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761165005
 
 2. **Quality Assurance Engineer I, Amazon Leo | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
@@ -59,16 +58,9 @@
    - ID: JR338174 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
 
-8. **Manager, Software Engineer | PayPal**
-   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 47
-   - Fit: no
-   - ID: R0138646 | unchecked (HTTP 429)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Manager--Software-Engineer_R0138646
-
-9. **Senior Design Engineer - Memory Subsystem | NVIDIA**
-   - India, Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 47
-   - Fit: no
-   - ID: JR2020816 | unchecked (HTTP 429)
-   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Design-Engineer---Memory-Subsystem_JR2020816
+8. **Accountant 3 | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: R173919 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Accountant-3_R173919

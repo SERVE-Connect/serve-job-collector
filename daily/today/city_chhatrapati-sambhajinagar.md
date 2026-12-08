@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Chhatrapati Sambhajinagar (all domains, all experience levels), collected 2026-12-08 06:46 UTC
+# SERVE ranked list: Jobs in Chhatrapati Sambhajinagar (all domains, all experience levels), collected 2026-12-08 07:18 UTC
 1 jobs, best score first: 1 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Area Manager - Sales Workshop Concept & Service- Bosch Car Service | Bosch**

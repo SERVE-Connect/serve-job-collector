@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-08 06:46 UTC
-9 jobs, best score first: 5 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-08 07:18 UTC
+8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IT Support Associate, IT Services Variable | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: IT Support / Operations
@@ -65,11 +65,3 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: a546643a-d392-43f2-9b29-db7adbedc318 | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/a546643a-d392-43f2-9b29-db7adbedc318
-
-9. **Senior Solutions Architect, Engagement Management - NVIS | NVIDIA**
-   - India, Mumbai | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-01 (7 days ago) | fallback | Score 54
-   - Fit: no | equivalent experience. 10+ years of total experience in customer-facing coord
-   - Experience: 10+ yrs | Qualification: Bachelor
-   - ID: JR2030723 | open (ATS verified)
-   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-Solutions-Architect--Engagement-Management---NVIS_JR2030723
