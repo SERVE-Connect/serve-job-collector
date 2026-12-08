@@ -1,12 +1,11 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-08 07:18 UTC
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-08 08:17 UTC
 3 jobs, best score first: 1 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Engineering MTS – Production Support & AI Automation | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 75
-   - Fit: yes | What You'll bring 3+ yrs of programming exp in at least one language,
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: JR365887 | open (ATS verified)
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 57
+   - Fit: unknown
+   - ID: JR365887 | unchecked (HTTP 403)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS---Production-Support---AI-Automation_JR365887
 
 2. **Applied Scientist II, Advertising Trust | Amazon**

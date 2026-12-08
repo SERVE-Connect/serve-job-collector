@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-08 07:18 UTC
-8 jobs, best score first: 6 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-08 08:17 UTC
+7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **RE Contract Administrator, Real Estate  | Amazon**
    - Gurugram, India | Work mode: unspecified | Section: Non-IT / Other
@@ -34,15 +34,7 @@
    - ID: 2f6af73f-9690-4d03-acfc-5f301128712b | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/2f6af73f-9690-4d03-acfc-5f301128712b
 
-5. **Regional Manager-Licensing Advisory | Adobe**
-   - Noida Gurgaon India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 56
-   - Fit: no | You'll need relevant 10-15 years of experience in a similar license complianc
-   - Experience: 10-15 yrs | Qualification: Bachelor
-   - ID: R173877 | open (ATS verified)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Regional-Manager-Licensing-Advisory_R173877
-
-6. **Senior Engineering Manager, Atlas Agent Engine | MongoDB**
+5. **Senior Engineering Manager, Atlas Agent Engine | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 56 | second job
    - Fit: no | projects Qualifications 10+ years of experience of building distributed system
@@ -50,7 +42,7 @@
    - ID: 8168865 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8168865
 
-7. **Named Account Executive - Public Sector | Salesforce**
+6. **Named Account Executive - Public Sector | Salesforce**
    - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-03 (5 days ago) | fallback | Score 44
    - Fit: no | Requirements At least 10 years of software and applications sales, preferab
@@ -59,7 +51,7 @@
    - ID: JR368339 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339
 
-8. **HR Business Partner - Operations & Revenue Functions | Zinnia**
+7. **HR Business Partner - Operations & Revenue Functions | Zinnia**
    - Gurugram, Haryana, India; Noida, Uttar Pradesh, India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-02 (6 days ago) | fallback | Score 44
    - Fit: no | What you'll bring: 6+ years as an HRBP, People Partner or Generalist, ex

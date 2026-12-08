@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-08 07:18 UTC
-7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-08 08:17 UTC
+6 jobs, best score first: 4 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer II, Prime Benefits | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
@@ -49,10 +49,3 @@
    - Requirements: hands-on experience with open-source tools like Kafka, Flink, and Apache Druid. You are a kind and helpful mentor to other engineers. You are a great "service owner," meaning you care deeply about keeping systems online and running smoothly. Even Better If… You have worked on an Observability stack
    - ID: JR359744 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744
-
-7. **Software Development Engineer 3 | Adobe**
-   - Bangalore | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-01 (7 days ago) | fallback | Score 41
-   - Fit: unknown
-   - ID: R173822 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822

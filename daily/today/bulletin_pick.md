@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-08 07:18 UTC
-8 jobs: 5 from today/yesterday, 3 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-08 08:17 UTC
+7 jobs: 5 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **IT Support Associate, IT Services Variable | Amazon**
    - Mumbai, India | Work mode: unspecified | Posted: 2026-12-07 (1 days ago) | fresh
@@ -8,19 +8,19 @@
    - Experience: 3+ yrs
    - Apply: https://www.amazon.jobs/en/jobs/10622110/it-support-associate-it-services-variable
 
-2. **Software Engineering MTS – Production Support & AI Automation | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Posted: 2026-12-08 (0 days ago) | fresh
-   - Fit: yes | What You'll bring 3+ yrs of programming exp in at least one language, | Score 75
-   - ID: JR365887 | open (ATS verified)
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS---Production-Support---AI-Automation_JR365887
-
-3. **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
+2. **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
    - Pune, India | Work mode: unspecified | Posted: 2026-12-07 (1 days ago) | fresh
    - Fit: unknown | Score 74
    - ID: 744000165674798 | open (ATS verified)
    - Qualification: Bachelor
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
+
+3. **Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking) | Salesforce**
+   - India - Hyderabad | Work mode: unspecified | Posted: 2026-12-08 (0 days ago) | fresh
+   - Fit: unknown | Score 69
+   - ID: JR356515 | open (ATS verified)
+   - Qualification: Bachelor
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515
 
 4. **Quality Assurance Engineer I, Amazon Leo | Amazon**
    - Bengaluru, India | Work mode: unspecified | Posted: 2026-12-08 (0 days ago) | fresh
@@ -51,14 +51,8 @@
    - Experience: 3-7 yrs | Qualification: Bachelor
    - Apply: https://jobs.lever.co/coupa/78327656-0408-42e6-9394-2b1f03171c7b
 
-8. **Software Development Engineer 3 | Adobe**
-   - Bangalore | Work mode: unspecified | Posted: 2026-12-01 (7 days ago) | fallback (older than yesterday)
-   - Fit: unknown | Score 41
-   - ID: R173822 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822
-
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-08 10622110 JR365887 744000165674798 10622856 744000165902940 8437972 78327656-0408-42e6-9394-2b1f03171c7b R173822
+2026-12-08 10622110 744000165674798 JR356515 10622856 744000165902940 8437972 78327656-0408-42e6-9394-2b1f03171c7b
 ```

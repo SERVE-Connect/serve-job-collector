@@ -1,24 +1,16 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-08 07:18 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-08 08:17 UTC
+10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Data Analyst, Business Finance | Razorpay**
+1. **Associate, Performance Marketing | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 85
-   - Fit: yes | Requirements : ● 0-2 years of experience in reporting, analytics and AI
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 4761165005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761165005
-
-2. **Associate, Performance Marketing | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 82 | second job
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 82
    - Fit: yes | Must Have – Typically 1–3 years of relevant performance marketing experience
    - Experience: 1-3 yrs | Qualification: Bachelor
    - Requirements: Must Have – Typically 1–3 years of relevant performance marketing experience, with evidence of&nbsp;independently handling routine campaign tasks. Assess demonstrated execution ability alongside&nbsp;tenure. – Hands-on experience setting up and monitoring campaigns in Google Ads or Meta Ads,
    - ID: 4759101005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005
 
-3. **Global Support Contract Specialist | Salesforce**
+2. **Global Support Contract Specialist | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-08 (0 days ago) | fresh | Score 81
    - Fit: yes | You're Our Person If... 2+ years sales operations or order management experie
@@ -26,13 +18,21 @@
    - ID: JR367849 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Contract-Sales-Operations-Associate-Analyst_JR367849
 
-4. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
+3. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
    - Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India | Section: Non-IT / Other
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 78
    - Fit: yes | 24/7/365 environment - 2+ years of fraud identification and detection, inves
    - Experience: 2+ yrs
    - ID: 10621936 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention
+
+4. **Business Operations Analysis -Professional | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-04 (4 days ago) | fallback | Score 77
+   - Fit: yes | commitment to the field 3-5 years previous control related skills Proficiency
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: R-10407851 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
 
 5. **Vendor Consultant, Arabic, Vendor Consultant Program | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -50,14 +50,32 @@
    - ID: 744000165674548 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674548
 
-7. **Inside Sales Representative 2 - Own Quota | Adobe**
-   - Remote India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 71
-   - Fit: unknown
-   - ID: R173749 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Inside-Sales-Representative-2---Own-Quota_R173749
+7. **Payroll Executive Immediate Joiner  | Bosch**
+   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 71 | second job
+   - Fit: yes | years experience : 3 to 5 years End to end knowledge of Payroll processing &
+   - Experience: 3-5 yrs | Qualification: Master
+   - ID: 744000165672199 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165672199
 
-8. **Content - Telco (Business Development) | Paytm**
+8. **Trainee - Recruitment Coordinator | Meesho**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-02 (6 days ago) | fallback | Score 71
+   - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
+   - Experience: 0-1 yrs | Qualification: Bachelor
+   - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
+   - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
+
+9. **Customer Support Associate I | Zscaler**
+   - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-02 (6 days ago) | fallback | Score 70
+   - Fit: yes | At least 2 years of dedicated experience in a customer servic
+   - Experience: 2 yrs | Qualification: Bachelor
+   - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving At least 2 years of dedicated experience in a customer service or support environment Foundational
+   - ID: 5263575007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
+
+10. **Content - Telco (Business Development) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-07 (1 days ago) | fresh | Score 64
    - Fit: unknown

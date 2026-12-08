@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-08 07:18 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 38. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-08 08:17 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 37. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (26)
+## IT / Software (25)
 
 ### Pune (2)
 
@@ -25,7 +25,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (17)
+### Bangalore (16)
 
 **Software Development Engineer II, Prime Benefits | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -156,13 +156,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-**Software Development Engineer 3 | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-01 (7 days ago) | New today: yes
-- Fit: unknown | Score: 41
-- ID: R173822 | Status: unchecked (HTTP 429)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822
-
 ### Hyderabad (4)
 
 **Software Development Engineer II, AB ESI | Amazon**
@@ -263,9 +256,8 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 **Software Engineering MTS – Production Support & AI Automation | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
 - Posted: 2026-12-08 (0 days ago) | New today: yes
-- Fit: yes | What You'll bring 3+ yrs of programming exp in at least one language, | Score: 75
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: JR365887 / JR365887 | Status: open (ATS verified)
+- Fit: unknown | Score: 57
+- ID: JR365887 | Status: unchecked (HTTP 403)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS---Production-Support---AI-Automation_JR365887
 
 ## Cloud / DevOps / Infrastructure (1)
