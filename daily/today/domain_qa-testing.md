@@ -1,4 +1,18 @@
-# SERVE ranked list: QA / Testing jobs (0-5 years), collected 2026-12-07 04:19 UTC
-0 jobs, best score first: 0 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: QA / Testing jobs (0-5 years), collected 2026-12-08 04:25 UTC
+2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-No qualifying jobs in this list today.
+1. **Quality Assurance Engineer I, Amazon Leo | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 81
+   - Fit: yes | - 2+ years of quality assurance engineering experience
+   - Experience: 2+ yrs
+   - ID: 10622856 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo
+
+2. **AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: QA / Testing
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 74 | second job
+   - Fit: yes | - 1+ years of experience in audit, quality assurance, i
+   - Experience: 1+ yrs | Qualification: Bachelor
+   - ID: 10620765 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team

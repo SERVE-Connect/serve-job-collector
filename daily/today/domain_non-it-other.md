@@ -1,83 +1,84 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-07 04:19 UTC
-10 jobs, best score first: 1 from today/yesterday, 9 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-08 04:25 UTC
+10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **DCO Tech 3, HYD-Infinity - DCO | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (0 days ago) | fresh | Score 77
-   - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
-   - Experience: 2+ yrs | Qualification: Diploma
-   - ID: 10621689 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621689/dco-tech-3-hyd-infinity-dco
+1. **Associate, Performance Marketing | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 82
+   - Fit: yes | Must Have – Typically 1–3 years of relevant performance marketing experience
+   - Experience: 1-3 yrs | Qualification: Bachelor
+   - Requirements: Must Have – Typically 1–3 years of relevant performance marketing experience, with evidence of&nbsp;independently handling routine campaign tasks. Assess demonstrated execution ability alongside&nbsp;tenure. – Hands-on experience setting up and monitoring campaigns in Google Ads or Meta Ads,
+   - ID: 4759101005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005
 
-2. **Trainee - Recruitment Coordinator | Meesho**
+2. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 78
+   - Fit: yes | 24/7/365 environment - 2+ years of fraud identification and detection, inves
+   - Experience: 2+ yrs
+   - ID: 10621936 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention
+
+3. **Business Operations Analysis -Professional | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-04 (4 days ago) | fallback | Score 77
+   - Fit: yes | commitment to the field 3-5 years previous control related skills Proficiency
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: R-10407851 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
+
+4. **Vendor Consultant, Arabic, Vendor Consultant Program | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 76 | second job
+   - Fit: yes | Arabic (B2 and above) - 2+ years of experience in Vendor Management, Sales, A
+   - Experience: 2+ yrs
+   - ID: 10622873 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10622873/vendor-consultant-arabic-vendor-consultant-program
+
+5. **VM Brakes Diagnostic Communication SW  [Indian OEM]] | Bosch**
+   - Pune, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 74
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 744000165674548 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674548
+
+6. **Payroll Executive Immediate Joiner  | Bosch**
+   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 71 | second job
+   - Fit: yes | years experience : 3 to 5 years End to end knowledge of Payroll processing &
+   - Experience: 3-5 yrs | Qualification: Master
+   - ID: 744000165672199 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165672199
+
+7. **Trainee - Recruitment Coordinator | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-02 (5 days ago) | fallback | Score 71
+   - Posted: 2026-12-02 (6 days ago) | fallback | Score 71
    - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
    - Experience: 0-1 yrs | Qualification: Bachelor
    - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
 
-3. **Associate, Marketing Operations | Elastic**
-   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (3 days ago) | fallback | Score 70
-   - Fit: yes | automation experience (3+ yrs) Marketo Certified Professional or equivalen
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 8435432 | open (ATS verified)
-   - Apply: https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432
-
-4. **Customer Support Associate I | Zscaler**
+8. **Customer Support Associate I | Zscaler**
    - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (5 days ago) | fallback | Score 70
+   - Posted: 2026-12-02 (6 days ago) | fallback | Score 70
    - Fit: yes | At least 2 years of dedicated experience in a customer servic
    - Experience: 2 yrs | Qualification: Bachelor
    - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving At least 2 years of dedicated experience in a customer service or support environment Foundational
    - ID: 5263575007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
 
-5. **Process Associate | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (5 days ago) | fallback | Score 70
-   - Fit: yes | competency or a Minimum 1year experience in any customer service domain wi
-   - Experience: 1 yrs | Qualification: Bachelor
-   - ID: 744000164722249 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000164722249
+9. **Employee Relations Partner (Fixed Term Contract) | Stripe**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-06 (2 days ago) | fallback | Score 68
+   - Fit: yes | Degree preferred 3-5 years of Employee Relations/Human Resources or equ
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: 8444693 | open (ATS verified)
+   - Apply: https://stripe.com/jobs/search?gh_jid=8444693
 
-6. **Business Development Representative | Salesforce**
-   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-05 (2 days ago) | fallback | Score 68
-   - Fit: yes | Even Better If... 3-6 years of Experience in business development, sales
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: JR370485 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485
-
-7. **Legal Entity Controller | Stripe**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-30 (7 days ago) | fallback | Score 59
-   - Fit: yes | and at least 3 years of progressive accounting experience, includ
-   - Experience: 3 yrs | Qualification: Bachelor
-   - ID: 8364864 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8364864
-
-8. **Associate, Content Operations | DoorDash India**
-   - Hyderabad, India  | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-03 (4 days ago) | fallback | Score 57
+10. **Content - Telco (Business Development) | Paytm**
+   - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 64
    - Fit: unknown
-   - ID: 8443750 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8443750
-
-9. **Talent Acquisition Intern | Paytm**
-   - Gurugram, Haryana | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-01 (6 days ago) | fallback | Score 52
-   - Fit: unknown
-   - Qualification: Bachelor | Salary: INR 5,000-5,000 per per-month-salary
-   - ID: 7da888f0-9a71-4941-a0c9-db906eb89447 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447
-
-10. **Admin Assistant | Capital One**
-   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-01 (6 days ago) | fallback | Score 51
-   - Fit: yes | Post Graduation. 4+ year of meeting and event planning experience. At
-   - Experience: 4+ yrs | Qualification: Bachelor
-   - Requirements: Bachelor’s Degree. At least 2 years of experience as an Executive Assistant or Administrative Assistant. Preferred Qualifications: Post Graduation. 4+ year of meeting and event planning experience. At this time, Capital One will not sponsor a new applicant for employment authorization for this
-   - ID: R246913 | open (ATS verified)
-   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Coordinator---Admin-Support-Assistant_R246913
+   - Qualification: Bachelor
+   - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
