@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-09 06:11 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 45. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-09 07:43 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 44. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -180,15 +180,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-### Chennai (1)
-
-**Quality Engineer 3 | HP**
-- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
-- Posted: 2026-12-03 (6 days ago) | New today: no
-- Fit: unknown | Score: 43
-- ID: 3165344-2 | Status: unchecked (HTTP 429)
-- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Chennai-Tamil-Nadu-India/Quality-Engineer---Surface-Mount-Technology_3165344-2
-
 ### Hyderabad (3)
 
 **Software Development Engineer | Amazon**
@@ -216,7 +207,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR359744 / JR359744 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744
 
-### Other India (3)
+### Other India (4)
 
 **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -225,6 +216,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3-5 yrs | Qualification: Bachelor
 - ID: 744000166121769 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
+
+**Product Engineering | Bosch**
+- Location: coimbatore, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 60
+- Qualification: Bachelor
+- ID: 744000166137368 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166137368
 
 **SAP SD and TM Functional consultant | Bosch**
 - Location: telangana, India | Work mode: unspecified
@@ -242,18 +241,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (10)
+## Data / Analytics / AI (8)
 
-### Pune (1)
+### Remote (India) (1)
 
-**Data Engineer II | Mastercard**
-- Location: Pune, India | Work mode: unspecified
+**Associate II, ML Data Operations, GO-AI Operations | Amazon**
+- Location: Hyderabad - Virtual, India | Work mode: remote
 - Posted: 2026-12-09 (0 days ago) | New today: yes
-- Fit: unknown | Score: 75
-- ID: R-278643 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Data-Engineer-II_R-278643
+- Fit: unknown | Score: 63
+- ID: 10624198 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10624198/associate-ii-ml-data-operations-go-ai-operations
 
-### Bangalore (6)
+### Bangalore (4)
 
 **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -271,13 +270,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10621955 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10621955/applied-scientist-ii-risk-and-compliance-solutions-rcs
 
-**AI and Automation Developer | HP**
-- Location: Bengaluru, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-09 (0 days ago) | New today: yes
-- Fit: unknown | Score: 56
-- ID: 3170449-1 | Status: unchecked (HTTP 429)
-- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI-and-Automation-Developer_3170449-1
-
 **Applied Scientist II, Advertising Trust | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-03 (6 days ago) | New today: no
@@ -285,13 +277,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10611891 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust
-
-**Risk Analytics Consultant - Product & Valuation Control Analyst | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-03 (6 days ago) | New today: no
-- Fit: unknown | Score: 46
-- ID: R-565056 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Risk-Analytics-Consultant---Product---Valuation-Control-Analyst_R-565056
 
 **German AI Benchmarking Specialist, SP Support , International Seller Growth | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -311,13 +296,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624113 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624113/business-analyst-i-roc-analytics
 
-**Software Engineering MTS – Production Support & AI Automation | Salesforce**
-- Location: India - Hyderabad | Work mode: unspecified
-- Posted: 2026-12-09 (0 days ago) | New today: no
-- Fit: yes | What You'll bring 3+ yrs of programming exp in at least one language, | Score: 75
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: JR365887 / JR365887 | Status: open (ATS verified)
-- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS---Production-Support---AI-Automation_JR365887
+**Data Engineer I, Translation Services Data and Analytics | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: yes | - 1+ years of data engineering experience - Experience | Score: 82
+- Experience: 1+ yrs
+- ID: 10624190 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics
 
 **Software Development Engineer, Seller and AM GenAI Tools | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -326,6 +311,19 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10622890 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
+
+## Cybersecurity (1)
+
+### Bangalore (1)
+
+**Threat Researcher | Zscaler**
+- Location: Bangalore, IND | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an | Score: 80
+- Experience: 1-3 yrs | Qualification: Bachelor
+- Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
+- ID: 5266827007 / 261008_B32756 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
 
 ## Cloud / DevOps / Infrastructure (2)
 

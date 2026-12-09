@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-09 06:11 UTC
-8 jobs, best score first: 3 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-09 07:43 UTC
+7 jobs, best score first: 2 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IT Support Associate, IT Services Variable | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: IT Support / Operations
@@ -57,10 +57,3 @@
    - Qualification: Bachelor
    - ID: 8223472 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472
-
-8. **Partner Business Manager | HP**
-   - Mumbai, Maharashtra, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 57
-   - Fit: no
-   - ID: 3170099-1 | unchecked (HTTP 429)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-Maharashtra-India/Partner-Business-Manager_3170099-1
