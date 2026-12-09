@@ -1,9 +1,9 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-08 08:17 UTC
-7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 03:45 UTC
+8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **RE Contract Administrator, Real Estate  | Amazon**
    - Gurugram, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 76
+   - Posted: 2026-12-07 (2 days ago) | fallback | Score 73 | second job
    - Fit: yes | - 1+ years of customer service or back-office roles in
    - Experience: 1+ yrs | Qualification: Bachelor
    - ID: 10621740 | open (listed in employer's live search)
@@ -11,49 +11,56 @@
 
 2. **Content - Telco (Business Development) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 64
+   - Posted: 2026-12-07 (2 days ago) | fallback | Score 61
    - Fit: unknown
    - Qualification: Bachelor
    - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
 
-3. **Technical Services Engineer | MongoDB**
-   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 59
-   - Fit: no | bring You should have 5+ years of proven experience, we consider all candid
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 8461650 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8461650
-
-4. **Product Management - Lending Product (CIR) | Experience : 5 -12 yrs | Paytm**
-   - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 57 | second job
-   - Fit: no | Looking For Experience 6–10 years of overall experience. 4+ years of core Prod
-   - Experience: 6-10 yrs | Qualification: Bachelor
-   - Requirements: Experience 6–10 years of overall experience. 4+ years of core Product Management experience. Experience building large-scale consumer internet, fintech, lending, credit, banking, or platform products. Proven track record of owning and scaling products with measurable business impact. Product Skills
-   - ID: 2f6af73f-9690-4d03-acfc-5f301128712b | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/2f6af73f-9690-4d03-acfc-5f301128712b
-
-5. **Senior Engineering Manager, Atlas Agent Engine | MongoDB**
+3. **Senior Software Engineer | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 56 | second job
-   - Fit: no | projects Qualifications 10+ years of experience of building distributed system
-   - Experience: 10+ yrs | Qualification: Bachelor
-   - ID: 8168865 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8168865
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
+   - Fit: no | who Has at least 6 years of professional software development experie
+   - Experience: 6 yrs | Qualification: Bachelor
+   - ID: 8415246 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415246
 
-6. **Named Account Executive - Public Sector | Salesforce**
+4. **Solutions Architect | MongoDB**
+   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56 | second job
+   - Fit: no | experience, ideally 5-7 years of experience in a customer facing role Mini
+   - Experience: 5-7 yrs | Qualification: Bachelor
+   - ID: 8443331 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8443331
+
+5. **regional collection manager (Delhi) - flows | CRED**
+   - delhi | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 55
+   - Fit: no
+   - Qualification: Bachelor
+   - ID: 35183d20-b929-4d86-a7d5-0ae283171da4 | open (ATS verified)
+   - Apply: https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4
+
+6. **Technical Program Manager, AI Ops Integration  | Amazon**
+   - Gurugram, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 52
+   - Fit: no | - 3+ years of technical product or program management e
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 10622999 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10622999/technical-program-manager-ai-ops-integration
+
+7. **Named Account Executive - Public Sector | Salesforce**
    - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-03 (5 days ago) | fallback | Score 44
+   - Posted: 2026-12-03 (6 days ago) | fallback | Score 44
    - Fit: no | Requirements At least 10 years of software and applications sales, preferab
    - Experience: 10 yrs | Qualification: Bachelor
    - Requirements: SaaS (Software as a Service), PaaS (Platform as a service), IaaS (Infrastructure as a Service) Software & applications sales experience for a CRM (Customer Relationship Management) Strong relationships across State/Central Government IT, Customer/Citizen & Business teams Degree or equivalent
    - ID: JR368339 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339
 
-7. **HR Business Partner - Operations & Revenue Functions | Zinnia**
+8. **HR Business Partner - Operations & Revenue Functions | Zinnia**
    - Gurugram, Haryana, India; Noida, Uttar Pradesh, India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (6 days ago) | fallback | Score 44
+   - Posted: 2026-12-02 (7 days ago) | fallback | Score 44
    - Fit: no | What you'll bring: 6+ years as an HRBP, People Partner or Generalist, ex
    - Experience: 6+ yrs | Qualification: Bachelor
    - ID: 4732426006 | open (ATS verified)

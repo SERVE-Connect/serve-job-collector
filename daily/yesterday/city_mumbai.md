@@ -1,66 +1,66 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-07 04:19 UTC
-8 jobs, best score first: 2 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-08 08:17 UTC
+8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Operations Executive, External Fulfillment | Amazon**
-   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-11-30 (7 days ago) | fallback | Score 74
-   - Fit: yes | - 1+ years of customer-facing environment, warehousing,
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10616345 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10616345/operations-executive-external-fulfillment
+1. **IT Support Associate, IT Services Variable | Amazon**
+   - Mumbai, India | Work mode: unspecified | Section: IT Support / Operations
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 85
+   - Fit: yes | - 3+ years of corporate setting Windows, Mac or Linux O
+   - Experience: 3+ yrs
+   - ID: 10622110 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10622110/it-support-associate-it-services-variable
 
-2. **Solution Builder (Technical Builder) | Salesforce**
-   - India - Bangalore India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (0 days ago) | fresh | Score 69
-   - Fit: no | Total experience of 8-12years and with latest 5+ years of software enginee
-   - Experience: 8-12 yrs | Qualification: Bachelor
-   - ID: JR370375 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Solution-Builder--Technical-Builder-_JR370375
+2. **SPS Associate, SPS | Amazon**
+   - Bangalore - Virtual, India | Work mode: remote | Also hiring in: Kolkata - Virtual, India; Mumbai - Virtual, India | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 71 | second job
+   - Fit: unknown
+   - ID: 10621807 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10621807/sps-associate-sps
 
-3. **Senior Analyst - FP&A | Nium**
+3. **Senior Technical Architect (Salesforce Industry Clouds) | Salesforce**
+   - India - Gurgaon India - Mumbai India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 69
+   - Fit: no | experience required. 14+ years of overall experience with a minimum of 8 ye
+   - Experience: 14+ yrs | Qualification: Bachelor
+   - Requirements: a good mix of technical and enterprise skills when it comes to architecting a solution. The solutions you design are built for the long-term and will scale with the customer's growth plans seamlessly. You have proven experience integrating systems via API’s as well as a strong development
+   - ID: JR369704 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704
+
+4. **Director, Solutions Builder (Builder Portfolio Leader) | Salesforce**
+   - India - Gurgaon India - Bangalore India - Mumbai India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (0 days ago) | fresh | Score 69 | second job
+   - Fit: no | Technical Depth: 15+years of Technical background with recent deep arc
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - Requirements: hands-on experience with enterprise software implementation, data modeling, API integration, and AI deployments. You Have Proven Leadership: 3+ years of direct people management or high-impact technical leadership steering cross-functional engineering or technical teams. You have a track record of
+   - ID: JR366109 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Director--Solutions-Builder--Builder-Portfolio-Leader-_JR366109
+
+5. **Regulatory Compliance - PML | Paytm**
+   - Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-07 (1 days ago) | fresh | Score 67
+   - Fit: no | ● Experience: Minimum 15 years of relevant experience within the SEBI-regul
+   - Experience: 15 yrs | Qualification: Bachelor
+   - ID: 0110fe33-f00f-409b-bf8d-bd6486419077 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/0110fe33-f00f-409b-bf8d-bd6486419077
+
+6. **Senior Analyst - FP&A | Nium**
    - Mumbai | Work mode: hybrid | Section: Non-IT / Other
-   - Posted: 2026-12-04 (3 days ago) | fallback | Score 66
+   - Posted: 2026-12-04 (4 days ago) | fallback | Score 63
    - Fit: no | for senior leadership. 3+ years of FP&A, business finance, investment bankin
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: bca0a557-4683-406f-a900-9f67a93d9590 | open (ATS verified)
    - Apply: https://jobs.lever.co/nium/bca0a557-4683-406f-a900-9f67a93d9590
 
-4. **Regional Director/Sales Leader, West (India) | Rubrik**
+7. **Regional Director/Sales Leader, West (India) | Rubrik**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-06 (1 days ago) | fresh | Score 64
+   - Posted: 2026-12-06 (2 days ago) | fallback | Score 61
    - Fit: no
    - Qualification: Bachelor
    - ID: 8223472 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472
 
-5. **Account Manager -Manager/ Senior Manager - Paytm Ads | Paytm**
-   - Bangalore, Karnataka, Gurugram, Haryana, Mumbai, Maharashtra, Noida, Uttar Pradesh [multi-city] | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-04 (3 days ago) | fallback | Score 61
-   - Fit: no | goals Requirements • 3 to 7 years of experience in ad sales, account managemen
-   - Experience: 3-7 yrs
-   - ID: 14994843-374e-4d23-83ef-109c2f52f532 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/14994843-374e-4d23-83ef-109c2f52f532
-
-6. **Salesforce Technical Architect | Salesforce**
-   - India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Also hiring in: India - Mumbai India - Gurgaon India | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-03 (4 days ago) | fallback | Score 58 | second job
-   - Fit: no | work experience, etc.) 9-14 years CRM experience with a minimum of 6 years on
-   - Experience: 9-14 yrs | Qualification: Bachelor
-   - Requirements: a good mix of technical and enterprise skills when it comes to architecting a solution, including knowing how to leverage AI development tools like Claude and GitHub Copilot to optimize code quality and accelerate design cycles. The solutions you design are built for the long-term and will scale
-   - ID: JR326554-1 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR326554-1
-
-7. **Program Manager, Prime Video, Prime Video Marketplace (Subscriptions and Rentals) | Amazon**
-   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (3 days ago) | fallback | Score 56 | second job
-   - Fit: no | - 2+ years of program or project management experience
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10620783 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10620783/program-manager-prime-video-prime-video-marketplace-subscriptions-and-rentals
-
 8. **Cluster Head -Last Mile -Mumbai | Meesho**
    - Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-01 (6 days ago) | fallback | Score 55
+   - Posted: 2026-12-01 (7 days ago) | fallback | Score 55
    - Fit: no | in any discipline 3-5 years of work experience in the e-commerce logisti
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: a546643a-d392-43f2-9b29-db7adbedc318 | open (ATS verified)
