@@ -1,4 +1,4 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-09 04:52 UTC
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-09 06:11 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Social Experience Analyst | Salesforce**
@@ -33,15 +33,7 @@
    - ID: 10624034 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10624034/sde-2-ww-returns-and-recommerce
 
-5. **Vendor Consultant, Arabic, Vendor Consultant Program | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 73 | second job
-   - Fit: yes | Arabic (B2 and above) - 2+ years of experience in Vendor Management, Sales, A
-   - Experience: 2+ yrs
-   - ID: 10622873 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10622873/vendor-consultant-arabic-vendor-consultant-program
-
-6. **Vehicle Diagnostic Content Author | Bosch**
+5. **Vehicle Diagnostic Content Author | Bosch**
    - hosur road bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 71
    - Fit: yes | Additional information 3 to 7 Yrs B.E/B. Tech EE or ME, M.E/M. Tech EE or ME,
@@ -50,17 +42,23 @@
    - ID: 744000165966813 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165966813
 
-7. **Specialist, Implementation | Mastercard**
+6. **Specialist, Implementation | Mastercard**
    - Pune, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-09 (0 days ago) | fresh | Score 70
    - Fit: unknown
    - ID: R-292073 | unchecked (HTTP 429)
    - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Specialist--Implementation_R-292073
 
-8. **Content Design Associate | Wells Fargo**
+7. **Trade Services Associate | Wells Fargo**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 62
    - Fit: unknown
-   - Qualification: Bachelor
-   - ID: R-588485-1 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Content-Design-Associate_R-588485-1
+   - ID: R-562397 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Trade-Services-Associate_R-562397
+
+8. **Service Operations Analyst & Quote Representative | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
+   - Fit: unknown
+   - ID: 3170913-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Service-Operations-Analyst---Quote-Representative_3170913-1

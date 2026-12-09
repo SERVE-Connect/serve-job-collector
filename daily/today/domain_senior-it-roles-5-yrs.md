@@ -1,4 +1,4 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-09 04:52 UTC
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-09 06:11 UTC
 9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Senior Software Engineer - Java Full Stack React/Angular | Mastercard**
@@ -9,7 +9,16 @@
    - ID: R-294357 | open (ATS verified)
    - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357
 
-2. **Senior Technical Architect (Salesforce Industry Clouds) | Salesforce**
+2. **Tech Lead, Network Operations | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
+   - Fit: no
+   - Qualification: Bachelor
+   - Requirements: to have: A successful Network Professional Engineer will possess the following key skills/behaviors: Thorough understanding of LAN/WAN technology and protocols including but not limited to BGP, EIGRP, HTTP, FTP, TCP, and Spanning Tree. Experience in troubleshooting SDWAN technologies Experience
+   - ID: R-10407556 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
+
+3. **Senior Technical Architect (Salesforce Industry Clouds) | Salesforce**
    - India - Gurgaon India - Mumbai India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
    - Fit: no | experience required. 14+ years of overall experience with a minimum of 8 ye
@@ -18,28 +27,20 @@
    - ID: JR369704 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704
 
-3. **Tech Lead, Network Operations | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
-   - Fit: no
-   - ID: R-10407556 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
-
-4. **Lead Quantitative Analytics Specialist - Gen AI, Machine Learning Model Building, Python | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 56
-   - Fit: no | Qualifications: 5+ years of Quantitative Analytics experience, or equ
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: R-575562-1 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Quantitative-Analytics-Specialist---Python--SQL--Machine-Learning-Model-Building--Gen-AI_R-575562-1
-
-5. **Director, Analytics | MongoDB**
+4. **Director, Analytics | MongoDB**
    - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
    - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
    - Experience: 12+ yrs
    - ID: 8466524 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524
+
+5. **Head of EFT Platform I&P | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 53
+   - Fit: no
+   - ID: R-575928 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Head-of-EFT-Platform-I-P_R-575928
 
 6. **Senior Front End Developer - React and AI Augmentation | Bosch**
    - coimbatore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)

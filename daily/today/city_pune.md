@@ -1,28 +1,28 @@
-# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-09 04:52 UTC
-7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-09 06:11 UTC
+7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
-   - Pune, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-07 (2 days ago) | fallback | Score 71 | second job
+1. **Data Engineer II | Mastercard**
+   - Pune, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 75
    - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 744000165674798 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
+   - ID: R-278643 | unchecked (HTTP 429)
+   - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Data-Engineer-II_R-278643
 
 2. **Specialist, Implementation | Mastercard**
    - Pune, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 70
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 70 | second job
    - Fit: unknown
    - ID: R-292073 | unchecked (HTTP 429)
    - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Specialist--Implementation_R-292073
 
-3. **Senior Software Engineer - Java Full Stack React/Angular | Mastercard**
-   - Pune, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 67 | second job
-   - Fit: no | domain are must haves . 6-10 years of overall career experience into Software D
-   - Experience: 6-10 yrs | Qualification: Bachelor
-   - ID: R-294357 | open (ATS verified)
-   - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357
+3. **Tech Lead, Network Operations | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
+   - Fit: no
+   - Qualification: Bachelor
+   - Requirements: to have: A successful Network Professional Engineer will possess the following key skills/behaviors: Thorough understanding of LAN/WAN technology and protocols including but not limited to BGP, EIGRP, HTTP, FTP, TCP, and Spanning Tree. Experience in troubleshooting SDWAN technologies Experience
+   - ID: R-10407556 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
 
 4. **In_RBIC_Assistant manager - FLM Electrical | Bosch**
    - Pune, Maharastra, India | Work mode: unspecified | Section: Non-IT / Other
@@ -50,9 +50,9 @@
    - ID: 4734364006 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734364006
 
-7. **Tech Lead, Network Operations | Fiserv**
+7. **Tech Lead, Quality Assurance Engineering | Fiserv**
    - Pune - Trion Business Park, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61 | second job
    - Fit: no
-   - ID: R-10407556 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
+   - ID: R-10407555-1 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Quality-Assurance-Engineering_R-10407555-1

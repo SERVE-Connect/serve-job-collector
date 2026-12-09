@@ -1,13 +1,13 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 04:52 UTC
-8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 06:11 UTC
+8 jobs, best score first: 6 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Content - Telco (Business Development) | Paytm**
+1. **PPSL - Product Management - P4B (Experience : 6-9 yrs) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-07 (2 days ago) | fallback | Score 61
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 57
+   - Fit: no | Required Qualifications 6+ years of product management experience, preferably
+   - Experience: 6+ yrs
+   - ID: 82d0e251-cf63-42dc-afd8-5bc26be330c7 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7
 
 2. **Director, Analytics | MongoDB**
    - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)

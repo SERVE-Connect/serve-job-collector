@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-09 04:52 UTC
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-09 06:11 UTC
 2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **VRMO Seller Onboard Asc - PT,  In-Person Verification - VAR | Amazon**

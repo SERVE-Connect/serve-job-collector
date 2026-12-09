@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-09 04:52 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 40. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-09 06:11 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 45. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (25)
+## IT / Software (28)
 
 ### Pune (1)
 
@@ -17,7 +17,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (19)
+### Bangalore (20)
 
 **Software Development Engineer II, Account Compliance Tech | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -50,6 +50,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3 yrs | Qualification: Bachelor
 - ID: 744000165902940 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
+
+**Associate Business Analyst | Razorpay**
+- Location: Bengaluru | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 68
+- Qualification: Bachelor
+- ID: 4761648005 / 15049 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005
 
 **Microsoft Fabric Platform Administrator | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -172,7 +180,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-### Hyderabad (2)
+### Chennai (1)
+
+**Quality Engineer 3 | HP**
+- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
+- Posted: 2026-12-03 (6 days ago) | New today: no
+- Fit: unknown | Score: 43
+- ID: 3165344-2 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Chennai-Tamil-Nadu-India/Quality-Engineer---Surface-Mount-Technology_3165344-2
+
+### Hyderabad (3)
+
+**Software Development Engineer | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 71
+- Experience: 3+ yrs
+- ID: 10624127 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
 
 **Software Dev Engineer II, Amazon Commute Solutions, GREF Tech | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -217,9 +242,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (8)
+## Data / Analytics / AI (10)
 
-### Bangalore (5)
+### Pune (1)
+
+**Data Engineer II | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 75
+- ID: R-278643 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Data-Engineer-II_R-278643
+
+### Bangalore (6)
 
 **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -236,6 +270,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10621955 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10621955/applied-scientist-ii-risk-and-compliance-solutions-rcs
+
+**AI and Automation Developer | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 56
+- ID: 3170449-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI-and-Automation-Developer_3170449-1
 
 **Applied Scientist II, Advertising Trust | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified

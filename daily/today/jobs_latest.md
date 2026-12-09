@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-09 04:52 UTC
-Window: last 7 days. Boards read OK: 44. Boards failed: 12. Jobs: 309 (IT: 135).
-Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
+# SERVE jobs, collected 2026-12-09 06:11 UTC
+Window: last 7 days. Boards read OK: 44. Boards failed: 12. Jobs: 326 (IT: 141).
+Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Adobe (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); remote:Laravel Jobs (HTTP 404)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (28)
+## IT / Software (31)
 
 ### Pune (1)
 
@@ -18,7 +18,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (21)
+### Bangalore (22)
 
 **Software Development Engineer II, Account Compliance Tech | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -51,6 +51,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3 yrs | Qualification: Bachelor
 - ID: 744000165902940 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
+
+**Associate Business Analyst | Razorpay**
+- Location: Bengaluru | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 68
+- Qualification: Bachelor
+- ID: 4761648005 / 15049 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005
 
 **Microsoft Fabric Platform Administrator | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -190,7 +198,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-### Hyderabad (3)
+### Chennai (1)
+
+**Quality Engineer 3 | HP**
+- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
+- Posted: 2026-12-03 (6 days ago) | New today: no
+- Fit: unknown | Score: 43
+- ID: 3165344-2 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Chennai-Tamil-Nadu-India/Quality-Engineer---Surface-Mount-Technology_3165344-2
+
+### Hyderabad (4)
+
+**Software Development Engineer | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 71
+- Experience: 3+ yrs
+- ID: 10624127 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
 
 **Software Development Engineer II, Amazon Business | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -243,9 +268,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165213464 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165213464
 
-## Data / Analytics / AI (14)
+## Data / Analytics / AI (16)
 
-### Bangalore (10)
+### Pune (1)
+
+**Data Engineer II | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 75
+- ID: R-278643 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Data-Engineer-II_R-278643
+
+### Bangalore (11)
 
 **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -295,6 +329,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10621955 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10621955/applied-scientist-ii-risk-and-compliance-solutions-rcs
 
+**AI and Automation Developer | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 56
+- ID: 3170449-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI-and-Automation-Developer_3170449-1
+
 **Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-04 (5 days ago) | New today: no | ALREADY SENT
@@ -328,14 +369,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ### Hyderabad (4)
 
-**Data Management Analyst | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: no | ALREADY SENT
-- Fit: yes | Qualifications: 2+ years of data management, business analysis, analy | Score: 83
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-586129 / R-586129 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Data-Management-Analyst_R-586129
-
 **Business Analyst I, ROC Analytics | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
@@ -359,6 +392,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10622890 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
+
+**Data Management Analyst | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: no | ALREADY SENT
+- Fit: unknown | Score: 62
+- ID: R-586129 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Data-Management-Analyst_R-586129
 
 ## Cloud / DevOps / Infrastructure (2)
 
@@ -443,9 +483,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR356515 / JR356515 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515
 
-## Senior IT roles (5+ yrs) (85)
+## Senior IT roles (5+ yrs) (86)
 
-### Pune (18)
+### Pune (19)
 
 **Senior Software Engineer - Java Full Stack React/Angular | Mastercard**
 - Location: Pune, India | Work mode: unspecified
@@ -455,13 +495,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-294357 / R-294357 | Status: open (ATS verified)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357
 
-**Manager, Software Engineering | Mastercard**
-- Location: Pune, India | Work mode: unspecified
+**Tech Lead, Network Operations | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
 - Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: no | Score: 65
+- Fit: no | Score: 66
 - Qualification: Bachelor
-- ID: R-289610-1 / R-289610 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering_R-289610-1
+- Requirements: to have: A successful Network Professional Engineer will possess the following key skills/behaviors: Thorough understanding of LAN/WAN technology and protocols including but not limited to BGP, EIGRP, HTTP, FTP, TCP, and Spanning Tree. Experience in troubleshooting SDWAN technologies Experience
+- ID: R-10407556 / R-10407556 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
 
 **Director, Salesforce Program Leader | Salesforce**
 - Location: India - Hyderabad India - Bangalore India - Pune India - Mumbai India [multi-city] | Work mode: unspecified
@@ -497,14 +538,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR354366 / JR354366 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Project-Manager_JR354366
 
-**Senior Software Integration Engineer(Quality Engineer) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-07 (2 days ago) | New today: no
-- Fit: no | Score: 62
-- Qualification: Bachelor
-- ID: R-287852 / R-287852 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Integration-Engineer-Quality-Engineer-_R-287852
-
 **Senior Software Engineer | Mastercard**
 - Location: Pune, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
@@ -512,19 +545,33 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-291731 | Status: unchecked (HTTP 429)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-291731
 
-**Tech Lead, Network Operations | Fiserv**
+**Manager, Software Engineering | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Score: 61
+- ID: R-289610-1 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering_R-289610-1
+
+**Tech Lead, Quality Assurance Engineering | Fiserv**
 - Location: Pune - Trion Business Park, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
 - Fit: no | Score: 61
-- ID: R-10407556 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
+- ID: R-10407555-1 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Quality-Assurance-Engineering_R-10407555-1
 
 **Lead Software Engineer | Mastercard**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: yes
+- Posted: 2026-12-08 (1 days ago) | New today: no
 - Fit: no | Score: 58
-- ID: R-291285 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-291285
+- ID: R-281852 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-281852
+
+**Senior Software Integration Engineer(Quality Engineer) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-08 (1 days ago) | New today: no
+- Fit: no | Score: 58
+- ID: R-287852 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Integration-Engineer-Quality-Engineer-_R-287852
 
 **Senior AI Product Ops | Mastercard**
 - Location: Pune, India | Work mode: unspecified
@@ -549,14 +596,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165377488 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165377488
 
-**Senior Software Engineer (Database Developer) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-03 (6 days ago) | New today: no
-- Fit: no | requirements include: • 5 years of Oracle database development experience • | Score: 55
-- Experience: 5 yrs | Qualification: Bachelor
-- ID: R-289596 / R-289596 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer--Database-Developer-_R-289596
-
 **Salesforce Technical Architect | Salesforce**
 - Location: India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified
 - Posted: 2026-12-03 (6 days ago) | New today: no | ALREADY SENT
@@ -576,9 +615,10 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Principal Software Engineer - Applications Architect | Mastercard**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-05 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: R-292945 | Status: unchecked (HTTP 429)
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: no | Score: 53
+- Qualification: Bachelor
+- ID: R-292945 / R-292945 | Status: open (ATS verified)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Principal-Software-Engineer---Applications-Architect_R-292945
 
 **Engineering Manager - Software Engineering | Mastercard**
@@ -587,6 +627,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: no | Score: 49
 - ID: R-293579 | Status: unchecked (HTTP 429)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Engineering-Manager---Software-Engineering_R-293579
+
+**Senior Software Engineer (Database Developer) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-289596 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer--Database-Developer-_R-289596
 
 ### Mumbai (3)
 
@@ -686,13 +733,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ### Bangalore (40)
 
-**Lead Quantitative Analytics Specialist - Gen AI, Machine Learning Model Building, Python | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-09 (0 days ago) | New today: yes
-- Fit: no | Qualifications: 5+ years of Quantitative Analytics experience, or equ | Score: 56
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: R-575562-1 / R-575562 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Quantitative-Analytics-Specialist---Python--SQL--Machine-Learning-Model-Building--Gen-AI_R-575562-1
+**Software Engineering LMTS - Backend Distributed Systems | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: no
+- Fit: no | You’re Our Person If... 10+ years of experience in software development and la | Score: 56
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: JR338174 / JR338174 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
 
 **Staff Software Engineer | Okta**
 - Location: Bengaluru | Work mode: unspecified | Also hiring in: Bengaluru, India
@@ -734,14 +781,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165995918 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165995918
 
-**IN_RBIN_2WP_Senior System Engineer - Cross domain and Innovation | Bosch**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: no
-- Fit: no | and approaches 8+ years of experience in system engineering, systems | Score: 53
-- Experience: 8+ yrs | Qualification: Bachelor
-- ID: 744000165907305 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165907305
-
 **LMTS - Lead AI/ML Engineer (LLM Post-Training) | Salesforce**
 - Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
 - Posted: 2026-12-07 (2 days ago) | New today: no
@@ -775,12 +814,27 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622912 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622912/solutions-architect-aws-industries-india-s-t
 
+**Senior Data Quality Engineer | HP**
+- Location: Chennai, Tamil Nadu, India Bengaluru, Karnataka, India India | Work mode: unspecified
+- Posted: 2026-12-06 (3 days ago) | New today: yes
+- Fit: no | LEVEL Experience: 10–14 years Role Type: Hands-on individu8al contributor | Score: 47
+- Experience: 10-14 yrs | Qualification: Bachelor
+- ID: 3165936-1 / 3165936 | Status: open (ATS verified)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Chennai-Tamil-Nadu-India/Senior-Data-Quality-Engineer_3165936-1
+
 **Principal Engineer - AVI load balancer, F5 Big-IP | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
 - Fit: no | Score: 47
 - ID: R-573782 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Principal-Engineer_R-573782
+
+**Lead Quantitative Analytics Specialist - Gen AI, Machine Learning Model Building, Python | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Score: 47
+- ID: R-575562-1 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Quantitative-Analytics-Specialist---Python--SQL--Machine-Learning-Model-Building--Gen-AI_R-575562-1
 
 **Director, Growth Multiplier (Salesforce Practice) | Salesforce**
 - Location: India - Hyderabad India - Bangalore India | Work mode: unspecified
@@ -847,30 +901,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8 yrs | Qualification: Bachelor
 - ID: JR330045-1 / JR330045 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Success-Architect--Agentforce-_JR330045-1
-
-**Senior Business Intelligence Consultant | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-04 (5 days ago) | New today: no
-- Fit: no | Qualifications: 4+ years of business intelligence and data visualizat | Score: 41
-- Experience: 4+ yrs | Qualification: Bachelor
-- ID: R-536227 / R-536227 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Intelligence-Consultant_R-536227
-
-**Software Senior Engineering Manager | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-04 (5 days ago) | New today: no
-- Fit: no | Qualifications: 7+ years of Software Engineering experience, or equiv | Score: 41
-- Experience: 7+ yrs | Qualification: Bachelor
-- ID: R-544124 / R-544124 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Software-Senior-Engineering-Manager_R-544124
-
-**Lead Specialty Software Engineer - SRE, DevOps, Agentic AI, Python | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-04 (5 days ago) | New today: no
-- Fit: no | experience, education. 10+ years of technology experience with substantial ha | Score: 41
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: R-588758 / R-588758 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758
 
 **Test Manager - ADAS | Bosch**
 - Location: bangalore, India | Work mode: unspecified
@@ -987,6 +1017,20 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620789 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics
 
+**Senior Business Intelligence Consultant | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-05 (4 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: R-536227 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Intelligence-Consultant_R-536227
+
+**Software Senior Engineering Manager | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-05 (4 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: R-544124 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Software-Senior-Engineering-Manager_R-544124
+
 **Senior Software Engineer - Java Developer - Spark | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-05 (4 days ago) | New today: no
@@ -1066,14 +1110,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-573775 / R-573775 | Status: open (ATS verified)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer--Observability--Python--MongoDB--AI-Framework-_R-573775
 
-**Lead Software Engineer - Observability, Python, MongoDB, AI Framework | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-03 (6 days ago) | New today: no
-- Fit: no | Qualifications: 5+ years of Software Engineering experience, or equiv | Score: 42
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: R-588466 / R-588466 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466
-
 **Lead Software Engineer (Java Full Stack, Camunda BPM, GenAI) | Wells Fargo**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-05 (4 days ago) | New today: no
@@ -1094,6 +1130,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: no | Score: 33
 - ID: R-585255 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Java-with-React-JS_R-585255
+
+**Lead Software Engineer - Observability, Python, MongoDB, AI Framework | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: no | Score: 33
+- ID: R-588466 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466
 
 **Senior Software Engineer - Senior AI Engineer | Wells Fargo**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -1136,9 +1179,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165682264 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165682264
 
-## Non-IT / Other (174)
+## Non-IT / Other (185)
 
-### Pune (17)
+### Pune (15)
+
+**Business Operations Analysis -Professional | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: yes | commitment to the field 3-5 years previous control related skills Proficiency | Score: 74
+- Experience: 3-5 yrs | Qualification: Bachelor
+- ID: R-10407851 / R-10407851 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
 
 **VM Brakes Diagnostic Communication SW  [Indian OEM]] | Bosch**
 - Location: Pune, India | Work mode: unspecified
@@ -1154,14 +1205,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 70
 - ID: R-292073 | Status: unchecked (HTTP 429)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Specialist--Implementation_R-292073
-
-**Director, Product Management | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: no
-- Fit: no | required with min 5-7 years of experience. MBA preferred Corporate Secur | Score: 67
-- Experience: 5-7 yrs | Qualification: Bachelor
-- ID: R-296398 / R-296398 | Status: open (ATS verified)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296398
 
 **Senior Technical Program Manager | Mastercard**
 - Location: Pune, India | Work mode: unspecified
@@ -1220,19 +1263,19 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-277330 / R-277330 | Status: open (ATS verified)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Accounting---PM_R-277330
 
+**Director, Product Management | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: no
+- Fit: no | Score: 61
+- ID: R-296398 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296398
+
 **Lead Product Manager- Technical | Mastercard**
 - Location: Pune, India | Work mode: unspecified
 - Posted: 2026-12-08 (1 days ago) | New today: no
 - Fit: no | Score: 58
 - ID: R-291502 | Status: unchecked (HTTP 429)
 - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-291502
-
-**Business Operations Analysis -Professional | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-05 (4 days ago) | New today: no
-- Fit: unknown | Score: 58
-- ID: R-10407851 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis--Professional_R-10407851
 
 **Reliability Engineer _CV | Bosch**
 - Location: pune, India | Work mode: unspecified
@@ -1257,21 +1300,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8968057002 / Req-104371 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8968057002
 
-**Manager, Accounting | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-02 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-290805 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Accounting_R-290805
-
-**DFT Senior Engineer | Broadcom**
-- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
-- Posted: 2026-12-03 (6 days ago) | New today: no | ALREADY SENT
-- Fit: no | Score: 46
-- ID: R028108-6 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/DFT-Senior-Engineer_R028108-6
-
-### Mumbai (11)
+### Mumbai (12)
 
 **Director, Solutions Builder (Builder Portfolio Leader) | Salesforce**
 - Location: India - Gurgaon India - Bangalore India - Mumbai India [multi-city] | Work mode: unspecified
@@ -1314,6 +1343,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 8223472 / 11461 | Status: open (ATS verified)
 - Apply: https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472
+
+**Partner Business Manager | HP**
+- Location: Mumbai, Maharashtra, India | Work mode: unspecified
+- Posted: 2026-12-08 (1 days ago) | New today: yes
+- Fit: no | Score: 57
+- ID: 3170099-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-Maharashtra-India/Partner-Business-Manager_3170099-1
 
 **Account Manager -Manager/ Senior Manager - Paytm Ads | Paytm**
 - Location: Bangalore, Karnataka, Gurugram, Haryana, Mumbai, Maharashtra, Noida, Uttar Pradesh [multi-city] | Work mode: onsite
@@ -1453,7 +1489,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5309269007 / 260916_B38365 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5309269007
 
-### Delhi NCR / Haryana (13)
+### Delhi NCR / Haryana (14)
 
 **RE Contract Administrator, Real Estate  | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
@@ -1470,6 +1506,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
+
+**PPSL - Product Management - P4B (Experience : 6-9 yrs) | Paytm**
+- Location: Noida, Uttar Pradesh | Work mode: onsite
+- Posted: 2026-12-08 (1 days ago) | New today: yes
+- Fit: no | Required Qualifications 6+ years of product management experience, preferably | Score: 57
+- Experience: 6+ yrs
+- ID: 82d0e251-cf63-42dc-afd8-5bc26be330c7 | Status: open (ATS verified)
+- Apply: https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7
 
 **Manager, Enterprise Partnership | Razorpay**
 - Location: Gurugram | Work mode: unspecified
@@ -1563,7 +1607,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10619795 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10619795/senior-applied-scientist-amazon-supply-chain-services
 
-### Bangalore (87)
+### Bangalore (98)
 
 **Executive, Group Compliance | Razorpay**
 - Location: Bengaluru | Work mode: unspecified
@@ -1632,6 +1676,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5263575007 / 260610_B25336 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
 
+**Contra Financial Analyst EMEA (m/f) | HP**
+- Location: Wroclaw, Lower Silesian, Poland Bengaluru, Karnataka, India Poland | Work mode: unspecified
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: yes | Typically has 2-4 years of work experience as financial analyst, pre | Score: 70
+- Experience: 2-4 yrs | Qualification: Bachelor
+- ID: 3168323-1 / 3168323 | Status: open (ATS verified)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Wroclaw-Lower-Silesian-Poland/Contra-Financial-Analyst-EMEA--m-f-_3168323-1
+
 **Payroll Executive Immediate Joiner  | Bosch**
 - Location: Bangalore, India | Work mode: unspecified
 - Posted: 2026-12-07 (2 days ago) | New today: no
@@ -1648,6 +1700,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8444693 / See Opening ID | Status: open (ATS verified)
 - Apply: https://stripe.com/jobs/search?gh_jid=8444693
 
+**HR Service Delivery Representative (APAC/EMEA) | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-03 (6 days ago) | New today: no
+- Fit: yes | Qualifications: 2+ years of Human Resources operations support experi | Score: 65
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: R-583864 / R-583864 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/HR-Service-Delivery-Representative--APAC-EMEA-_R-583864
+
 **Associate, Marketing Operations | Elastic**
 - Location: Bangalore, India | Work mode: unspecified
 - Posted: 2026-12-04 (5 days ago) | New today: no
@@ -1655,6 +1715,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 8435432 / R12819 | Status: open (ATS verified)
 - Apply: https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432
+
+**Service Operations Analyst & Quote Representative | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: no
+- Fit: unknown | Score: 61
+- ID: 3170913-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Service-Operations-Analyst---Quote-Representative_3170913-1
 
 **CIB Lending Operations Administration Associate-P1 | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -1718,12 +1785,28 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-578149 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-578149
 
+**Trade and Transaction Reporting Specialist | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 56
+- ID: R-558880-1 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Trade-and-Transaction-Reporting-Specialist_R-558880-1
+
 **Customer resolution Representative | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
 - Fit: unknown | Score: 56
 - ID: R-586397 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Customer-resolution-Representative_R-586397
+
+**Senior Director, Project Management | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Degree At least 15 years of Project, Process, or Program Management e | Score: 56
+- Experience: 15 yrs | Qualification: Bachelor
+- Requirements: Bachelor’s Degree At least 15 years of Project, Process, or Program Management experience At least 10 years of people management experience Preferred Qualifications: Master’s Degree or MBA from a top-tier institution 18+ years of Project, Process, or Program Management experience 13+ years of
+- ID: R1006161 / R1006161 | Status: open (ATS verified)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Director--Project-Management_R1006161
 
 **Senior Business Technology Analyst | Okta**
 - Location: Bengaluru | Work mode: unspecified
@@ -1757,30 +1840,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8+ yrs | Qualification: Bachelor
 - ID: 4761656005 / 15051 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005
-
-**Lead Product Manager | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India
-- Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: no | Qualifications: 5+ years of Product Management, product development, | Score: 53
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: R-571003 / R-571003 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Product-Manager_R-571003
-
-**System Operations Manager-Middleware & Messaging Operations- Kafka & Solace | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: no | Qualifications: 5+ years of Systems Engineering, and Technology Archi | Score: 53
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: R-582393 / R-582393 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/System-Operations-Manager-Middleware---Messaging-Operations--Kafka---Solace_R-582393
-
-**Technology Director - Finance Technology | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: no | Qualifications: 10+ years of technology strategic leadership experienc | Score: 53
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: R-587191 / R-587191 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Technology-Director---Controllers-Tech_R-587191
 
 **Accounting, Audit and Tax Manager | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
@@ -1952,6 +2011,20 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165377483 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165377483
 
+**Technology Lead | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Score: 47
+- ID: 3170884 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Technology-Lead_3170884
+
+**Lead Product Manager | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Score: 47
+- ID: R-571003 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Product-Manager_R-571003
+
 **Lead Commercial Loan Servicing Representative | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
@@ -1966,12 +2039,26 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-577545 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Third-Party-Vendor-Risk-Consultant---Senior-Business-Execution-Consultant_R-577545
 
+**System Operations Manager-Middleware & Messaging Operations- Kafka & Solace | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Score: 47
+- ID: R-582393 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/System-Operations-Manager-Middleware---Messaging-Operations--Kafka---Solace_R-582393
+
 **Senior Business Execution Consultant | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
 - Fit: no | Score: 47
 - ID: R-584413-1 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Execution-Consultant_R-584413-1
+
+**Technology Director - Finance Technology | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: no | Score: 47
+- ID: R-587191 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Technology-Director---Controllers-Tech_R-587191
 
 **Technology Director | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -1995,6 +2082,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 8 yrs | Qualification: Bachelor
 - ID: 8432325 / REQ5255 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325
+
+**Controllership-Financial Analyst | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: unknown | Score: 46
+- ID: 3170395-2 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Controllership-Financial-Analyst_3170395-2
 
 **Manager III, Applied Science, Alexa Sensitive Content Intelligence (ASCI) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2092,12 +2186,35 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8435670 / R22690 | Status: open (ATS verified)
 - Apply: https://careers.datadoghq.com/detail/8435670/?gh_jid=8435670
 
-**HR Service Delivery Representative (APAC/EMEA) | Wells Fargo**
+**Business Operations Associate | HP**
+- Location: Bengaluru, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified
+- Posted: 2026-12-06 (3 days ago) | New today: yes
+- Fit: no | • Typically has 8+ years of related work experience, preferably in su | Score: 41
+- Experience: 8+ yrs | Qualification: Diploma
+- ID: 3170396-1 / 3170396 | Status: open (ATS verified)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Business-Operations-Associate_3170396-1
+
+**PC Technical Trainer | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-02 (7 days ago) | New today: no
+- Fit: unknown | Score: 41
+- ID: 3171089-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/PC-Technical-Trainer_3171089-1
+
+**Customer Solution Center Representative-Technical | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-02 (7 days ago) | New today: no
+- Fit: unknown | Score: 41
+- ID: 3167974-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Customer-Solution-Center-Rep-5---Technical_3167974-1
+
+**Senior Commercial Loan Closing Representative | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-04 (5 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: R-583864 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/HR-Service-Delivery-Representative--APAC-EMEA-_R-583864
+- Fit: no | Qualifications: 2+ years of Commercial Loan Closing support experienc | Score: 41
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: R-564504 / R-564504 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Commercial-Loan-Closing-Representative_R-564504
 
 **Data Product Management Consultant | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2105,6 +2222,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 41
 - ID: R-589447 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447
+
+**Lead Communications Consultant | Wells Fargo**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-03 (6 days ago) | New today: no
+- Fit: no | Required Qualifications 5+ years of public relations or internal communicatio | Score: 41
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: R-589643 / R-589643 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Communications-Consultant_R-589643
 
 **ASIC Verification EEJ 2026 | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -2187,6 +2312,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 4532140009 / 42 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/meltplan/jobs/4532140009
 
+**Finance Costing COE Data & Transformation Lead | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-04 (5 days ago) | New today: yes
+- Fit: no | Score: 39
+- Qualification: Bachelor
+- ID: 3171596-1 / 3171596 | Status: open (ATS verified)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Finance-Costing-COE-Data---Transformation-Lead_3171596-1
+
 **Team Lead | Amazon**
 - Location: Bangalore, India | Work mode: unspecified
 - Posted: 2026-12-04 (5 days ago) | New today: no
@@ -2219,13 +2352,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10613805 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10613805/sr-product-manager-tech-basket-building
 
-**Senior Commercial Loan Closing Representative | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-05 (4 days ago) | New today: no
-- Fit: no | Score: 35
-- ID: R-564504 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Commercial-Loan-Closing-Representative_R-564504
-
 **i-Buy Hardware quality management | Bosch**
 - Location: bangalore, India | Work mode: unspecified
 - Posted: 2026-12-03 (6 days ago) | New today: no
@@ -2234,19 +2360,19 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165010920 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165010920
 
+**Senior Technical Trainer - Poly | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-03 (6 days ago) | New today: no
+- Fit: no | Score: 32
+- ID: 3167394-2 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Senior-Technical-Trainer---Poly_3167394-2
+
 **Lead Data Product Management Consultant | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-04 (5 days ago) | New today: no
 - Fit: no | Score: 32
 - ID: R-589634 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634
-
-**Lead Communications Consultant | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-04 (5 days ago) | New today: no
-- Fit: no | Score: 32
-- ID: R-589643 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Communications-Consultant_R-589643
 
 **Senior Data Product Management Consultant | Wells Fargo**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2307,14 +2433,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10617800 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10617800/technical-care-associate-amz-leo-global-business-ops
 
-**Content Design Associate | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: unknown | Score: 66
-- Qualification: Bachelor
-- ID: R-588485-1 / R-588485 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Content-Design-Associate_R-588485-1
-
 **Sales Compensation Associate Analyst | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
 - Posted: 2026-12-02 (7 days ago) | New today: no
@@ -2338,6 +2456,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: R-562397 | Status: unchecked (HTTP 429)
 - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Trade-Services-Associate_R-562397
 
+**Content Design Associate | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 62
+- ID: R-588485-1 | Status: unchecked (HTTP 429)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Content-Design-Associate_R-588485-1
+
 **CIB Lending Operations Administration Representative | Wells Fargo**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-09 (0 days ago) | New today: yes
@@ -2359,6 +2484,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8443750 / P-114603 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8443750
 
+**Lead Trade Services Processor | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-08 (1 days ago) | New today: no
+- Fit: no | Qualifications: 4+ years of Trade Services support experience, or equ | Score: 54
+- Experience: 4+ yrs | Qualification: Bachelor
+- ID: R-561071 / R-561071 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Trade-Services-Processor_R-561071
+
 **Transportation Specialist, Relay Ops | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-07 (2 days ago) | New today: no
@@ -2366,6 +2499,22 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 10621754 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10621754/transportation-specialist-relay-ops
+
+**Systems Operations Manager - CI/CD Platform | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-07 (2 days ago) | New today: yes
+- Fit: no | Qualifications: 5+ years of Systems Engineering, and Technology Archi | Score: 51
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: R-584607 / R-584607 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Systems-Operations-Manager---CI-CD-Platform_R-584607
+
+**Senior Trade Services Specialist | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-07 (2 days ago) | New today: yes
+- Fit: no | Qualifications: 4+ years of Trade Services experience, or equivalent | Score: 51
+- Experience: 4+ yrs | Qualification: Bachelor
+- ID: R-576086 / R-576086 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Trade-Services-Specialist_R-576086
 
 **Sr Tech Infra Program Manager, DCPD | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2383,13 +2532,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622981 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622981/team-lead-team-lead
 
-**Lead Trade Services Processor | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-09 (0 days ago) | New today: no
-- Fit: no | Score: 48
-- ID: R-561071 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Trade-Services-Processor_R-561071
-
 **Commercial Real Estate Portfolio Associate | Wells Fargo**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-02 (7 days ago) | New today: no
@@ -2404,20 +2546,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 15+ yrs | Qualification: Bachelor
 - ID: JR370480 / JR370480 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480
-
-**Systems Operations Manager - CI/CD Platform | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: no | Score: 45
-- ID: R-584607 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Systems-Operations-Manager---CI-CD-Platform_R-584607
-
-**Senior Trade Services Specialist | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-08 (1 days ago) | New today: yes
-- Fit: no | Score: 45
-- ID: R-576086 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Trade-Services-Specialist_R-576086
 
 **Senior Operations Processor | Wells Fargo**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2458,6 +2586,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10618856 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10618856/senior-program-manager-analytics-aop-analytics-operations-and-programs
 
+**Institutional Investment Operations Associate Manager | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-04 (5 days ago) | New today: no
+- Fit: no | Qualifications: 4+ years of Institutional Investment Operations exper | Score: 36
+- Experience: 4+ yrs | Qualification: Bachelor
+- ID: R-589032 / R-589032 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Institutional-Investment-Operations-Associate-Manager_R-589032
+
 **Sr. Administrator, BXT (German), Benefits, Service Excellence | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-02 (7 days ago) | New today: no
@@ -2465,13 +2601,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 10618756 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10618756/sr-administrator-bxt-german-benefits-service-excellence
-
-**Institutional Investment Operations Associate Manager | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-05 (4 days ago) | New today: no
-- Fit: no | Score: 30
-- ID: R-589032 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Institutional-Investment-Operations-Associate-Manager_R-589032
 
 ### Other India (7)
 
