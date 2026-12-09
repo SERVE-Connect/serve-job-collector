@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-09 07:43 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-09 11:46 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Product Design Intern - Growth & Communication | Paytm**
@@ -33,13 +33,13 @@
    - ID: 10624190 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics
 
-5. **Renewal Sales Specialist | Adobe**
-   - Remote India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 81
-   - Fit: yes | You Need to Succeed 3-5 years of relevant experience in renewals, sales, a
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: R173883 | open (ATS verified)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Renewal-Sales-Specialist_R173883
+5. **lending partnerships | CRED**
+   - bengaluru | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 81
+   - Fit: yes | business grows bring 1-3 years of relevant experience across growth, busine
+   - Experience: 1-3 yrs | Qualification: Bachelor
+   - ID: 8a9aaa64-fddd-4369-80f5-44f9bfd463ed | open (ATS verified)
+   - Apply: https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed
 
 6. **Threat Researcher | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Cybersecurity

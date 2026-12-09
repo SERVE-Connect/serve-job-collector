@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-09 07:43 UTC
+# SERVE bulletin picks, 2026-12-09 11:46 UTC
 7 jobs: 7 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Analyst I, ROC Analytics | Amazon**

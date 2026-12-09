@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 07:43 UTC
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 11:46 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Product Design Intern - Growth & Communication | Paytm**
@@ -9,7 +9,23 @@
    - ID: c8082bf7-3201-492a-ac9e-dee0d1af7ed7 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7
 
-2. **PPSL - Product Management - P4B (Experience : 6-9 yrs) | Paytm**
+2. **Engineering Manager | MongoDB**
+   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 59
+   - Fit: no | who Has at least 6 years of professional software development experie
+   - Experience: 6 yrs | Qualification: Bachelor
+   - ID: 8415234 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415234
+
+3. **Director, Technical Consulting - FSC Cloud and  Financial Services | Salesforce**
+   - India - Bangalore India - Hyderabad India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 59
+   - Fit: no | Minimum Requirements: 15+ years of experience leading Salesforce technical c
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - ID: JR371259 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259
+
+4. **PPSL - Product Management - P4B (Experience : 6-9 yrs) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 57 | second job
    - Fit: no | Required Qualifications 6+ years of product management experience, preferably
@@ -17,15 +33,7 @@
    - ID: 82d0e251-cf63-42dc-afd8-5bc26be330c7 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7
 
-3. **Director, Analytics | MongoDB**
-   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
-   - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
-   - Experience: 12+ yrs
-   - ID: 8466524 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524
-
-4. **Manager, Enterprise Partnership | Razorpay**
+5. **Manager, Enterprise Partnership | Razorpay**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
    - Fit: no | What We’re Looking For 5–8 years of experience in agency sales, digital adver
@@ -34,21 +42,13 @@
    - ID: 4756464005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005
 
-5. **Senior Technical Consultant | Adobe**
-   - Noida | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
-   - Fit: no | to succeed Must have 6+ years of overall experience in web / digital analy
-   - Experience: 6+ yrs | Qualification: Bachelor
-   - ID: R173703 | open (ATS verified)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Technical-Consultant--Adobe-Analytics-CJA-_R173703
-
-6. **Senior Software Engineer | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+6. **Director, Analytics | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 56 | second job
-   - Fit: no | who Has at least 6 years of professional software development experie
-   - Experience: 6 yrs | Qualification: Bachelor
-   - ID: 8415246 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415246
+   - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
+   - Experience: 12+ yrs
+   - ID: 8466524 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524
 
 7. **regional collection manager (Delhi) - flows | CRED**
    - delhi | Work mode: onsite | Section: Non-IT / Other

@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-09 07:43 UTC
-6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-09 11:46 UTC
+5 jobs, best score first: 1 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
    - Pune, India | Work mode: unspecified | Section: IT / Software
@@ -35,16 +35,10 @@
    - ID: 4734369006 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734369006
 
-5. **Tech Lead, Quality Assurance Engineering | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
-   - Fit: no
-   - ID: R-10407555-1 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Quality-Assurance-Engineering_R-10407555-1
-
-6. **Tech Lead, Network Operations | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61 | second job
-   - Fit: no
-   - ID: R-10407556 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
+5. **Salesforce DevOps - Technical Architect | Salesforce**
+   - India - Bangalore India - Hyderabad India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-07 (2 days ago) | fallback | Score 64 | second job
+   - Fit: no | You're Our Person If... 10+ years of CRM experience, with at least 8 years on
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: JR353962 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-DevOps---Technical-Architect_JR353962

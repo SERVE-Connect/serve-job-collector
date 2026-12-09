@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-09 07:43 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 44. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-09 11:46 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 47. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (28)
+## IT / Software (31)
 
 ### Pune (1)
 
@@ -17,7 +17,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (20)
+### Bangalore (22)
+
+**Software Development Engineer II | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of non-internship professional software deve | Score: 75
+- Experience: 3+ yrs
+- ID: 10609445 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii
 
 **Software Development Engineer II, Account Compliance Tech | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -98,6 +106,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10623362 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon
+
+**Software Engineering AMTS | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- ID: JR307116 / JR307116 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
 
 **BGSW_2026_React & Python Stack | Bosch**
 - Location: bangalore, India | Work mode: unspecified
@@ -180,7 +196,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-### Hyderabad (3)
+### Hyderabad (4)
 
 **Software Development Engineer | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -189,6 +205,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10624127 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
+
+**Software Engineering, MTS (Backend) | Salesforce**
+- Location: India - Hyderabad | Work mode: unspecified
+- Posted: 2026-12-09 (0 days ago) | New today: yes
+- Fit: unknown | Score: 64
+- Qualification: Bachelor
+- ID: JR350272 / JR350272 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272
 
 **Software Dev Engineer II, Amazon Commute Solutions, GREF Tech | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
