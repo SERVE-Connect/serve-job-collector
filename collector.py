@@ -45,8 +45,8 @@ NOW = datetime.now(timezone.utc)
 TODAY = (NOW + timedelta(hours=5, minutes=30)).date()  # India date; a run at 18:30-24:00 UTC is already the next day in IST
 PAUSE = 0.25  # seconds between calls, be polite
 WD_PAUSE = 1.0   # Workday throttles by IP, so go slower: seconds between its calls
-WD_GAP = 4.0     # seconds between two Workday companies
-WD_RETRY = 20.0  # wait before retrying a Workday company that failed
+WD_GAP = 6.0     # seconds between two Workday companies
+WD_RETRY = 45.0  # wait before retrying a Workday company that failed (doubles each attempt)
 WINDOW = 7
 
 
@@ -726,7 +726,7 @@ def run(cfg):
     report, pool = {}, []
     for src, b in board_list(cfg):
         key = "%s:%s" % (src, b.get("name"))
-        for attempt in (1, 2):
+        for attempt in (1, 2, 3):
             try:
                 found = ADAPTERS[src][0](b)
                 report[key] = {"ok": True, "listed": len(found)}
@@ -734,9 +734,9 @@ def run(cfg):
                 break
             except Exception as e:
                 report[key] = {"ok": False, "error": str(e)[:200]}
-                if src != "workday" or attempt == 2:
+                if src != "workday" or attempt == 3:
                     break
-                time.sleep(WD_RETRY)  # Workday often recovers after a short wait
+                time.sleep(WD_RETRY * attempt)  # Workday 429s clear after a longer wait: 45s, then 90s
         time.sleep(WD_GAP if src == "workday" else PAUSE)
 
     # cheap filters first, so we only verify what could be published

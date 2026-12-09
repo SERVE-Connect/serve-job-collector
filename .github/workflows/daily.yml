@@ -15,6 +15,12 @@ on:
 permissions:
   contents: write
 
+# One collector run at a time. A second run waits instead of racing the first
+# to push (that race caused "rejected (fetch first)").
+concurrency:
+  group: daily-job-collector
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -76,7 +82,16 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data daily
           git diff --staged --quiet || git commit -m "Daily job data $(date -u +%F)"
-          git push
+          # If the repo moved on while we collected, put our fresh data on top of it
+          # (-X theirs = keep this run's files) and push again.
+          for i in 1 2 3 4; do
+            git push && exit 0
+            echo "Push rejected (attempt $i), syncing with the remote and retrying"
+            git pull --rebase -X theirs origin main || { git rebase --abort || true; }
+            sleep $((i * 5))
+          done
+          echo "Could not push after 4 attempts" >&2
+          exit 1
 
       - name: Start the SERVE Jobs sync
         if: steps.chk.outputs.skip != 'true'
