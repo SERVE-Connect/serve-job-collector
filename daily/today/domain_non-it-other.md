@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-09 03:45 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-09 04:52 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Social Experience Analyst | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
@@ -50,35 +50,17 @@
    - ID: 744000165966813 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165966813
 
-7. **Trainee - Recruitment Coordinator | Meesho**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-02 (7 days ago) | fallback | Score 71
-   - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
-   - Experience: 0-1 yrs | Qualification: Bachelor
-   - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
-   - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
+7. **Specialist, Implementation | Mastercard**
+   - Pune, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 70
+   - Fit: unknown
+   - ID: R-292073 | unchecked (HTTP 429)
+   - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Specialist--Implementation_R-292073
 
-8. **Customer Support Associate I | Zscaler**
-   - Bangalore, IND; Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-02 (7 days ago) | fallback | Score 70
-   - Fit: yes | At least 2 years of dedicated experience in a customer servic
-   - Experience: 2 yrs | Qualification: Bachelor
-   - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving At least 2 years of dedicated experience in a customer service or support environment Foundational
-   - ID: 5263575007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5263575007
-
-9. **Employee Relations Partner (Fixed Term Contract) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-06 (3 days ago) | fallback | Score 65
-   - Fit: yes | Degree preferred 3-5 years of Employee Relations/Human Resources or equ
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 8444693 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8444693
-
-10. **Associate, Marketing Operations | Elastic**
-   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (5 days ago) | fallback | Score 64
-   - Fit: yes | automation experience (3+ yrs) Marketo Certified Professional or equivalen
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 8435432 | open (ATS verified)
-   - Apply: https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432
+8. **Content Design Associate | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: R-588485-1 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Content-Design-Associate_R-588485-1

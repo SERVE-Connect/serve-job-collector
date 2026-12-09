@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-09 03:45 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-09 04:52 UTC
 9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Quality Assurance Engineer I, Amazon Leo | Amazon**
@@ -33,7 +33,14 @@
    - ID: JR370485 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485
 
-5. **Principal Associate, Risk Management | Capital One**
+5. **CIB Lending Operations Administration Associate-P1 | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
+   - Fit: unknown
+   - ID: R-585747 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/CIB-Lending-Operations-Administration-Associate-P1_R-585747
+
+6. **Principal Associate, Risk Management | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 58
    - Fit: no | degree At least 7 years of experience in Risk domain At least 5 year
@@ -41,15 +48,15 @@
    - ID: R1001986 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Associate--Risk-Management_R1001986
 
-6. **Technical Services Engineer | MongoDB**
+7. **Director, Analytics | MongoDB**
    - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
-   - Fit: no | bring You should have 5+ years of proven experience, we consider all candid
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 8461650 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8461650
+   - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
+   - Experience: 12+ yrs
+   - ID: 8466524 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524
 
-7. **Senior Manager - FnE | Meesho**
+8. **Senior Manager - FnE | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 54
    - Fit: no | a premier institution. 5-8 years across generalist strategy, Supply Chain Pla
@@ -57,19 +64,10 @@
    - ID: af4d728a-83c1-4354-8e51-c03329e975ee | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/af4d728a-83c1-4354-8e51-c03329e975ee
 
-8. **Staff Software Engineer | Okta**
+9. **Staff Software Engineer | Okta**
    - Bengaluru | Work mode: unspecified | Also hiring in: Bengaluru, India | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 53
    - Fit: no | with at least 8 years of experience designing and building enterpr
    - Experience: 8 yrs | Qualification: Bachelor
    - ID: 8450545 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/opportunity/8450545?gh_jid=8450545
-
-9. **Security Engineer, System Architecture | Micron**
-   - Bengaluru, India Hyderabad - Phoenix Aquila, India India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 53
-   - Fit: no | Qualifications · 7+ years of experience with storage devices, SSDs, st
-   - Experience: 7+ yrs | Qualification: Bachelor
-   - Requirements: and Experience: · Bachelor’s or master’s degree or equivalent experience in Computer Engineering, Electronics Engineering, Electrical Engineering, Computer Science, or a related technical field. · 5+ years of relevant proven experience in product security, embedded systems security, or system
-   - ID: JR118337 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Security-Engineer--System-Architecture_JR118337

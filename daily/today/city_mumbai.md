@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-09 03:45 UTC
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-09 04:52 UTC
 7 jobs, best score first: 2 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IT Support Associate, IT Services Variable | Amazon**

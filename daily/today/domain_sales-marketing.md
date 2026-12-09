@@ -1,5 +1,5 @@
-# SERVE ranked list: Sales & Marketing jobs (0-5 years, matched by keyword), collected 2026-12-09 03:45 UTC
-6 jobs, best score first: 1 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Sales & Marketing jobs (0-5 years, matched by keyword), collected 2026-12-09 04:52 UTC
+5 jobs, best score first: 1 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Development Representative | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
@@ -33,17 +33,9 @@
    - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
 
-5. **Software Development Engineer - II, Sales Technology, Amazon Advertising | Amazon**
+5. **Data Engineer, DIGI - Ads Marketing Finance | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (5 days ago) | fallback | Score 60
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10621367 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621367/software-development-engineer-ii-sales-technology-amazon-advertising
-
-6. **Data Engineer, DIGI - Ads Marketing Finance | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (5 days ago) | fallback | Score 55 | second job
+   - Posted: 2026-12-04 (5 days ago) | fallback | Score 55
    - Fit: yes | - 3+ years of data engineering experience - Experience
    - Experience: 3+ yrs
    - ID: 10620674 | open (listed in employer's live search)

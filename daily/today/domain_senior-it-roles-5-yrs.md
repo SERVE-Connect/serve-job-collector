@@ -1,7 +1,15 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-09 03:45 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-09 04:52 UTC
+9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Senior Technical Architect (Salesforce Industry Clouds) | Salesforce**
+1. **Senior Software Engineer - Java Full Stack React/Angular | Mastercard**
+   - Pune, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 67
+   - Fit: no | domain are must haves . 6-10 years of overall career experience into Software D
+   - Experience: 6-10 yrs | Qualification: Bachelor
+   - ID: R-294357 | open (ATS verified)
+   - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357
+
+2. **Senior Technical Architect (Salesforce Industry Clouds) | Salesforce**
    - India - Gurgaon India - Mumbai India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
    - Fit: no | experience required. 14+ years of overall experience with a minimum of 8 ye
@@ -10,23 +18,38 @@
    - ID: JR369704 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704
 
-2. **Senior Software Engineer | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+3. **Tech Lead, Network Operations | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
+   - Fit: no
+   - ID: R-10407556 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Network-Operations_R-10407556
+
+4. **Lead Quantitative Analytics Specialist - Gen AI, Machine Learning Model Building, Python | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 56
+   - Fit: no | Qualifications: 5+ years of Quantitative Analytics experience, or equ
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: R-575562-1 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Quantitative-Analytics-Specialist---Python--SQL--Machine-Learning-Model-Building--Gen-AI_R-575562-1
+
+5. **Director, Analytics | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
-   - Fit: no | who Has at least 6 years of professional software development experie
-   - Experience: 6 yrs | Qualification: Bachelor
-   - ID: 8415246 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415246
+   - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
+   - Experience: 12+ yrs
+   - ID: 8466524 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524
 
-3. **Solutions Architect | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56 | second job
-   - Fit: no | experience, ideally 5-7 years of experience in a customer facing role Mini
-   - Experience: 5-7 yrs | Qualification: Bachelor
-   - ID: 8443331 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8443331
+6. **Senior Front End Developer - React and AI Augmentation | Bosch**
+   - coimbatore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 53
+   - Fit: no | Required Experience • 8+ years of professional experience in frontend devel
+   - Experience: 8+ yrs | Qualification: Bachelor
+   - ID: 744000166122818 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166122818
 
-4. **Staff Software Engineer | Okta**
+7. **Staff Software Engineer | Okta**
    - Bengaluru | Work mode: unspecified | Also hiring in: Bengaluru, India | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 53
    - Fit: no | with at least 8 years of experience designing and building enterpr
@@ -34,24 +57,7 @@
    - ID: 8450545 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/opportunity/8450545?gh_jid=8450545
 
-5. **Security Engineer, System Architecture | Micron**
-   - Bengaluru, India Hyderabad - Phoenix Aquila, India India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 53
-   - Fit: no | Qualifications · 7+ years of experience with storage devices, SSDs, st
-   - Experience: 7+ yrs | Qualification: Bachelor
-   - Requirements: and Experience: · Bachelor’s or master’s degree or equivalent experience in Computer Engineering, Electronics Engineering, Electrical Engineering, Computer Science, or a related technical field. · 5+ years of relevant proven experience in product security, embedded systems security, or system
-   - ID: JR118337 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Security-Engineer--System-Architecture_JR118337
-
-6. **Security Expert | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 53
-   - Fit: no | Video) Experience: 12 to 14 years in embedded software development. Programmin
-   - Experience: 12-14 yrs | Qualification: Bachelor
-   - ID: 744000165995918 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165995918
-
-7. **Software Engineer, Platform Infrastructure | Elastic**
+8. **Software Engineer, Platform Infrastructure | Elastic**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 50
    - Fit: no | What You Bring 5+ years building production services, including real
@@ -59,7 +65,7 @@
    - ID: 8462274 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274
 
-8. **Solutions Architect, AWS Industries India - S&T | Amazon**
+9. **Solutions Architect, AWS Industries India - S&T | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 49
    - Fit: no | experience - 10+ years of IT development or implementation/consulti

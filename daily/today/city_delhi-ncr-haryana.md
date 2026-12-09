@@ -1,15 +1,7 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 03:45 UTC
-8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-09 04:52 UTC
+8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **RE Contract Administrator, Real Estate  | Amazon**
-   - Gurugram, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (2 days ago) | fallback | Score 73 | second job
-   - Fit: yes | - 1+ years of customer service or back-office roles in
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10621740 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621740/re-contract-administrator-real-estate
-
-2. **Content - Telco (Business Development) | Paytm**
+1. **Content - Telco (Business Development) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-07 (2 days ago) | fallback | Score 61
    - Fit: unknown
@@ -17,21 +9,30 @@
    - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
 
-3. **Senior Software Engineer | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+2. **Director, Analytics | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
+   - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
+   - Experience: 12+ yrs
+   - ID: 8466524 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524
+
+3. **Manager, Enterprise Partnership | Razorpay**
+   - Gurugram | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
+   - Fit: no | What We’re Looking For 5–8 years of experience in agency sales, digital adver
+   - Experience: 5-8 yrs | Qualification: Bachelor
+   - Requirements: 5–8 years of experience in agency sales, digital advertising, media sales, adtech, commerce media, publisher sales or related businesses. Strong existing relationships across media agencies, digital agencies and/or performance agencies in India. Demonstrated experience selling digital advertising
+   - ID: 4756464005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005
+
+4. **Senior Software Engineer | MongoDB**
+   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56 | second job
    - Fit: no | who Has at least 6 years of professional software development experie
    - Experience: 6 yrs | Qualification: Bachelor
    - ID: 8415246 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415246
-
-4. **Solutions Architect | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56 | second job
-   - Fit: no | experience, ideally 5-7 years of experience in a customer facing role Mini
-   - Experience: 5-7 yrs | Qualification: Bachelor
-   - ID: 8443331 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8443331
 
 5. **regional collection manager (Delhi) - flows | CRED**
    - delhi | Work mode: onsite | Section: Non-IT / Other

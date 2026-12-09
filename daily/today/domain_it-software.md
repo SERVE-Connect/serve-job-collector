@@ -1,4 +1,4 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-09 03:45 UTC
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-09 04:52 UTC
 5 jobs, best score first: 4 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer II, Account Compliance Tech | Amazon**
@@ -17,22 +17,21 @@
    - ID: 10621648 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10621648/software-dev-engineer-ii-3p-pricing
 
-3. **SAP FSA (FSM) Consultant | Bosch**
+3. **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
+   - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 71
+   - Fit: yes | reputed institutions 3 to 5 years of Industry Experience Preferred Knowledge :
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: 744000166121769 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
+
+4. **SAP FSA (FSM) Consultant | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 71
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 71 | second job
    - Fit: yes | Experience : • Minimum 3 years hands-on FSA implementation and support expe
    - Experience: 3 yrs | Qualification: Bachelor
    - ID: 744000165902940 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
-
-4. **BGSW_2026_React & Python Stack | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 63 | second job
-   - Fit: yes | Experience : Must have 4-7 years relevant expertise in Python and React frame
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - Requirements: 4-7 years relevant expertise in Python and React framework. Must include having knowledge of object-relational mapping (ORM). Must have SQL and GIT experience. Experience in Web technologies like HTML, CSS, JavaScript is an added advantage. Able to help team members with technical challenges and
-   - ID: 744000165908939 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165908939
 
 5. **Software Engineering PMTS (Apache, Kafka, Terraform) | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: IT / Software
