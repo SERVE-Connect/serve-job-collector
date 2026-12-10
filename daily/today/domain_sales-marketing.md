@@ -1,9 +1,9 @@
-# SERVE ranked list: Sales & Marketing jobs (0-5 years, matched by keyword), collected 2026-12-09 11:46 UTC
-5 jobs, best score first: 2 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Sales & Marketing jobs (0-5 years, matched by keyword), collected 2026-12-10 02:56 UTC
+5 jobs, best score first: 1 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Sales Compensation Associate Analyst | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-09 (0 days ago) | fresh | Score 80
+   - Posted: 2026-12-09 (1 days ago) | fresh | Score 77
    - Fit: yes | practical experience. 3+ years of relevant experience in sales compensation
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: JR366514 | open (ATS verified)
@@ -11,7 +11,7 @@
 
 2. **Business Development Representative | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 71 | second job
+   - Posted: 2026-12-08 (2 days ago) | fallback | Score 68 | second job
    - Fit: yes | Even Better If... 3-6 years of Experience in business development, sales
    - Experience: 3-6 yrs | Qualification: Bachelor
    - ID: JR370485 | open (ATS verified)
@@ -19,7 +19,7 @@
 
 3. **Associate, Marketing Operations | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (5 days ago) | fallback | Score 64
+   - Posted: 2026-12-04 (6 days ago) | fallback | Score 64
    - Fit: yes | automation experience (3+ yrs) Marketo Certified Professional or equivalen
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: 8435432 | open (ATS verified)
@@ -27,7 +27,7 @@
 
 4. **Content - Telco (Business Development) | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-07 (2 days ago) | fallback | Score 61
+   - Posted: 2026-12-07 (3 days ago) | fallback | Score 58
    - Fit: unknown
    - Qualification: Bachelor
    - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | open (ATS verified)
@@ -35,7 +35,7 @@
 
 5. **Data Engineer, DIGI - Ads Marketing Finance | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-04 (5 days ago) | fallback | Score 55
+   - Posted: 2026-12-04 (6 days ago) | fallback | Score 55
    - Fit: yes | - 3+ years of data engineering experience - Experience
    - Experience: 3+ yrs
    - ID: 10620674 | open (listed in employer's live search)

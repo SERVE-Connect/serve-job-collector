@@ -1,68 +1,83 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-08 08:17 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-09 11:46 UTC
+10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Associate, Performance Marketing | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 82
-   - Fit: yes | Must Have – Typically 1–3 years of relevant performance marketing experience
+1. **lending partnerships | CRED**
+   - bengaluru | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 81
+   - Fit: yes | business grows bring 1-3 years of relevant experience across growth, busine
    - Experience: 1-3 yrs | Qualification: Bachelor
-   - Requirements: Must Have – Typically 1–3 years of relevant performance marketing experience, with evidence of&nbsp;independently handling routine campaign tasks. Assess demonstrated execution ability alongside&nbsp;tenure. – Hands-on experience setting up and monitoring campaigns in Google Ads or Meta Ads,
-   - ID: 4759101005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005
+   - ID: 8a9aaa64-fddd-4369-80f5-44f9bfd463ed | open (ATS verified)
+   - Apply: https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed
 
-2. **Quality Assurance Engineer I, Amazon Leo | Amazon**
+2. **Threat Researcher | Zscaler**
+   - Bangalore, IND | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 80
+   - Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an
+   - Experience: 1-3 yrs | Qualification: Bachelor
+   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
+   - ID: 5266827007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
+
+3. **Quality Assurance Engineer I, Amazon Leo | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 81
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 78
    - Fit: yes | - 2+ years of quality assurance engineering experience
    - Experience: 2+ yrs
    - ID: 10622856 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10622856/quality-assurance-engineer-i-amazon-leo
 
-3. **Risk Specialist I, AWS Payments and Fraud Prevention | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 78 | second job
-   - Fit: yes | 24/7/365 environment - 2+ years of fraud identification and detection, inves
-   - Experience: 2+ yrs
-   - ID: 10621936 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621936/risk-specialist-i-aws-payments-and-fraud-prevention
+4. **Executive, Group Compliance | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 77
+   - Fit: yes | Secretary with up to 2 years of relevant PQE Flexible and able to priorit
+   - Experience: 2 yrs | Qualification: Bachelor
+   - ID: 4761661005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
 
-4. **SAP FSA (FSM) Consultant | Bosch**
+5. **SAP FSA (FSM) Consultant | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 74
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 71
    - Fit: yes | Experience : • Minimum 3 years hands-on FSA implementation and support expe
    - Experience: 3 yrs | Qualification: Bachelor
    - ID: 744000165902940 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
 
-5. **Principal Associate, Risk Management | Capital One**
+6. **Business Development Representative | Salesforce**
+   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 71
+   - Fit: yes | Even Better If... 3-6 years of Experience in business development, sales
+   - Experience: 3-6 yrs | Qualification: Bachelor
+   - ID: JR370485 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485
+
+7. **Principal Associate, L&D | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 61
-   - Fit: no | degree At least 7 years of experience in Risk domain At least 5 year
-   - Experience: 7 yrs | Qualification: Bachelor
-   - ID: R1001986 | open (ATS verified)
-   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Associate--Risk-Management_R1001986
-
-6. **Technical Services Engineer | MongoDB**
-   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 59
-   - Fit: no | bring You should have 5+ years of proven experience, we consider all candid
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 61
+   - Fit: no | Qualifications : 5+ years of experience in training needs assessment a
    - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 8461650 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8461650
+   - ID: R999830 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Principal-Associate--L-D_R999830
 
-7. **Senior Business Technology Analyst | Okta**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 58
-   - Fit: no | Salesforce Mastery: 5+ years of hands-on experience as a Business Analyst
-   - Experience: 5+ yrs | Qualification: Master
-   - Requirements: &amp; Requirements Technical Expertise Salesforce Mastery: 5+ years of hands-on experience as a Business Analyst orImplementation Consultant specializing in Salesforce Sales &amp; Service Cloud System Architecture: Proven experience with Salesforce integrations, specifically connecting CRM
-   - ID: 8450547 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547
+8. **Deputy Manager - Treasury | Meesho**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 57
+   - Fit: no | Chartered Accountant, 3–6 years post-qualification in corporate treasury, a
+   - Experience: 3-6 yrs | Qualification: Bachelor
+   - ID: 6344c11f-a316-4532-8bba-6241e9532962 | open (ATS verified)
+   - Apply: https://jobs.lever.co/meesho/6344c11f-a316-4532-8bba-6241e9532962
 
-8. **Software Engineering LMTS - Backend Distributed Systems | Salesforce**
-   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-08 (0 days ago) | fresh | Score 56
-   - Fit: no | You’re Our Person If... 10+ years of experience in software development and la
-   - Experience: 10+ yrs | Qualification: Bachelor
-   - ID: JR338174 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
+9. **Sr Manager, Engineering | Okta**
+   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (0 days ago) | fresh | Score 56
+   - Fit: no | Bring To The Role 15+ years in quality or test engineering, or software
+   - Experience: 15+ yrs | Qualification: Bachelor
+   - ID: 8450555 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/opportunity/8450555?gh_jid=8450555
+
+10. **Director, Analytics | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 56
+   - Fit: no | global teams Skillsets 12+ years of analytics, data science, or business inte
+   - Experience: 12+ yrs
+   - ID: 8466524 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8466524

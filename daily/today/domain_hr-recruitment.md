@@ -1,17 +1,18 @@
-# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-09 11:46 UTC
+# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-10 02:56 UTC
 2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Trainee - Recruitment Coordinator | Meesho**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-02 (7 days ago) | fallback | Score 71
-   - Fit: yes | as and when needed. 0-1 years of similar experience(s) are preferred; Fres
-   - Experience: 0-1 yrs | Qualification: Bachelor
-   - ID: 4699e2bb-8067-46dd-8be7-e8f94e5b476c | open (ATS verified)
-   - Apply: https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c
+1. **Talent Acquisition Partner | AlphaSense**
+   - Remote - India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-09 (1 days ago) | fresh | Score 87
+   - Fit: yes | What We're Looking For 2-5 years of experience in talent acquisition, recruit
+   - Experience: 2-5 yrs
+   - Requirements: 2-5 years of experience in talent acquisition, recruitment, or a related field (in-house or agency). Proven experience handling end-to-end recruitment for multiple roles at once. Strong sourcing skills, including Boolean search and LinkedIn Recruiter. Good stakeholder management skills, with the
+   - ID: 8958819002 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8958819002
 
 2. **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (1 days ago) | fresh | Score 61
+   - Posted: 2026-12-08 (2 days ago) | fallback | Score 58
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10623018 | open (listed in employer's live search)

@@ -1,26 +1,24 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-08 08:17 UTC
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-09 11:46 UTC
 3 jobs, best score first: 2 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Technical Support Engineer 2 | Twilio**
-   - Remote - India | Work mode: remote | Section: IT Support / Operations
-   - Posted: 2026-12-04 (4 days ago) | fallback | Score 77
-   - Fit: yes | the table! *Required: 3+ years of experience in technical support, support
-   - Experience: 3+ yrs | Qualification: Diploma
-   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
-   - ID: 8437972 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8437972
-
-2. **SPS Associate, SPS | Amazon**
-   - Bangalore - Virtual, India | Work mode: remote | Also hiring in: Kolkata - Virtual, India; Mumbai - Virtual, India | Section: Non-IT / Other
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 71
+1. **VRMO Seller Onboard Asc - PT,  In-Person Verification - VAR | Amazon**
+   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 66
    - Fit: unknown
-   - ID: 10621807 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621807/sps-associate-sps
+   - ID: 10623110 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10623110/vrmo-seller-onboard-asc-pt-in-person-verification-var
 
-3. **Risk Manager I, The Risk Mitigation, Escalations Reduction and Quality Assurance (REs-Q) team | Amazon**
-   - Bangalore - Virtual, India | Work mode: remote | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-07 (1 days ago) | fresh | Score 64 | second job
-   - Fit: no | degree or above - 1+ years of work in relevant industries such as law,
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10620643 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10620643/risk-manager-i-the-risk-mitigation-escalations-reduction-and-quality-assurance-res-q-team
+2. **VRMO Seller Onboard Asc - CN,  In-Person Verification - VAR | Amazon**
+   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-08 (1 days ago) | fresh | Score 66 | second job
+   - Fit: unknown
+   - ID: 10623109 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10623109/vrmo-seller-onboard-asc-cn-in-person-verification-var
+
+3. **Senior ML Engineer (Remote, Full-Time) [HR231] | Smart Working Solutions**
+   - Bangalore, Chandigarh, Hyderabad, India, Indore, New Delhi, Pune [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-07 (2 days ago) | fallback | Score 60
+   - Fit: no | token usage and latency 5+ years of hands-on experience using Python for prod
+   - Experience: 5+ yrs
+   - ID: 177dde91-3aac-4146-a90b-e401d99c88c9 | open (ATS verified)
+   - Apply: https://jobs.lever.co/smart-working-solutions/177dde91-3aac-4146-a90b-e401d99c88c9
