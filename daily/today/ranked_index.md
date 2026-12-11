@@ -1,11 +1,11 @@
-# SERVE ranked lists, collected 2026-12-11 10:22 UTC
+# SERVE ranked lists, collected 2026-12-11 11:13 UTC
 Each file below is a ready top-10 list. Commands read one file only.
 
 | File | List | Jobs |
 |---|---|---|
 | top_10.md | Top jobs, all cities and domains (0-5 years) | 8 |
 | city_pune.md | Jobs in Pune (all domains, all experience levels) | 8 |
-| city_mumbai.md | Jobs in Mumbai (all domains, all experience levels) | 8 |
+| city_mumbai.md | Jobs in Mumbai (all domains, all experience levels) | 9 |
 | city_chhatrapati-sambhajinagar.md | Jobs in Chhatrapati Sambhajinagar (all domains, all experience levels) | 0 |
 | city_remote-india.md | Jobs in Remote (India) (all domains, all experience levels) | 4 |
 | city_delhi-ncr-haryana.md | Jobs in Delhi NCR / Haryana (all domains, all experience levels) | 6 |

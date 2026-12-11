@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-11 10:22 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 259 (IT: 119).
+# SERVE jobs, collected 2026-12-11 11:13 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 261 (IT: 121).
 Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
@@ -446,7 +446,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166473698 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166473698
 
-## Senior IT roles (5+ yrs) (70)
+## Senior IT roles (5+ yrs) (72)
 
 ### Pune (7)
 
@@ -506,7 +506,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165377488 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165377488
 
-### Mumbai (3)
+### Mumbai (5)
+
+**Manager, Solutions Architecture | MongoDB**
+- Location: Mumbai | Work mode: unspecified
+- Posted: 2026-12-11 (0 days ago) | New today: yes
+- Fit: no | Candidate Profile 6+ years of pre-sales experience, with strong commerc | Score: 69
+- Experience: 6+ yrs | Qualification: Bachelor
+- ID: 8467596 / 4273669653 | Status: open (ATS verified)
+- Apply: https://www.mongodb.com/careers/job/?gh_jid=8467596
+
+**Engagement Delivery Director (Salesforce & BFSI Exp. Mandatory) | Salesforce**
+- Location: India - Mumbai India - Gurgaon India | Work mode: unspecified
+- Posted: 2026-12-11 (0 days ago) | New today: yes
+- Fit: no | and domain: You have 15+ years in consulting or strategic advisory roles, m | Score: 69
+- Experience: 15+ yrs | Qualification: Bachelor
+- Requirements: an India Financial Services background. You have delivered projects for banks, NBFCs, insurers and other FS clients, and you understand the domain and its regulatory context. You are the strategic advisor and the point of accountability. You will drive platform adoption, demonstrate ROI, mitigate
+- ID: JR366419 / JR366419 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Director--Engagement-Delivery--Salesforce---BFSI-Exp-Mandatory-_JR366419
 
 **Senior Technical Consultant (Salesforce Core/Industry Clouds) | Salesforce**
 - Location: India - Mumbai India - Gurgaon India | Work mode: unspecified
@@ -1091,7 +1108,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR327156 / JR327156 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Pune/Mulesoft-Technical-Manager_JR327156
 
-### Mumbai (17)
+### Mumbai (16)
 
 **Solution Builder (Technical Builder) | Salesforce**
 - Location: India - Bangalore India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Also hiring in: India - Gurgaon
@@ -1224,14 +1241,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8223472 / 11461 | Status: open (ATS verified)
 - Apply: https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472
 
-**Program Manager, Prime Video, Prime Video Marketplace (Subscriptions and Rentals) | Amazon**
-- Location: Mumbai, India | Work mode: unspecified
-- Posted: 2026-12-04 (7 days ago) | New today: no
-- Fit: no | - 2+ years of program or project management experience | Score: 50
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 10620783 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10620783/program-manager-prime-video-prime-video-marketplace-subscriptions-and-rentals
-
 ### Remote (India) (10)
 
 **Talent Acquisition Partner | AlphaSense**
@@ -1328,7 +1337,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 21b116ee-3e3b-4abe-a104-31f2a456ca4d | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d
 
-**Growth Management- User Growth I Exp- 4- 6 Years | Paytm**
+**Growth Management - UPI I Exp- 4- 6 Years | Paytm**
 - Location: Bangalore, Karnataka, Noida, Uttar Pradesh | Work mode: onsite
 - Posted: 2026-12-08 (3 days ago) | New today: yes
 - Fit: yes | succeed in this role: - 4 – 6 years of experience in growth, product growth, mon | Score: 66
@@ -2026,15 +2035,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620804 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620804/team-lead
 
-**Program Manager, RoW ATS Tech | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-04 (7 days ago) | New today: no
-- Fit: no | - 3+ years of program or project management experience | Score: 37
-- Experience: 3+ yrs
-- ID: 10620775 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10620775/program-manager-row-ats-tech
-
-### Hyderabad (11)
+### Hyderabad (13)
 
 **Sales Compensation Associate Analyst | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -2051,6 +2052,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 1-3 yrs | Qualification: Bachelor
 - ID: JR367933 / JR367933 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Social-Experience-Analyst_JR367933
+
+**Loss Prevention Specialist, NOC | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-11 (0 days ago) | New today: yes
+- Fit: yes | or law enforcement, or 3+ years of fraud identification and detection, inves | Score: 71
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: 10626728 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10626728/loss-prevention-specialist-noc
 
 **SDE-2, WW Returns and ReCommerce | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2090,6 +2099,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 54
 - ID: 10624350 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624350/trainer-l-d
+
+**Cluster Operations Manager, AMZL | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-11 (0 days ago) | New today: yes
+- Fit: no | - 3+ years of employee and performance management exper | Score: 53
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: 10626734 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10626734/cluster-operations-manager-amzl
 
 **Investigation Specialist-ES, PSME ABBO Verification Operations-Variable | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
