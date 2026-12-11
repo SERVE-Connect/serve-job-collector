@@ -13,11 +13,11 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 234
+  "listed": 233
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 339
+  "listed": 338
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -53,7 +53,7 @@
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 727
+  "listed": 726
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -69,7 +69,7 @@
  },
  "greenhouse:MongoDB": {
   "ok": true,
-  "listed": 444
+  "listed": 446
  },
  "greenhouse:Netskope": {
   "ok": true,
@@ -177,7 +177,7 @@
  },
  "workday:Capital One": {
   "ok": true,
-  "listed": 20
+  "listed": 21
  },
  "workday:Intel": {
   "ok": false,

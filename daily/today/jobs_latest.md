@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-11 11:13 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 261 (IT: 121).
+# SERVE jobs, collected 2026-12-11 12:06 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 263 (IT: 122).
 Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
@@ -446,7 +446,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166473698 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166473698
 
-## Senior IT roles (5+ yrs) (72)
+## Senior IT roles (5+ yrs) (73)
 
 ### Pune (7)
 
@@ -642,7 +642,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8168865 / 3273535215 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8168865
 
-### Bangalore (39)
+### Bangalore (40)
 
 **Staff Data Platform Engineer | Okta**
 - Location: Bengaluru | Work mode: unspecified
@@ -667,6 +667,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 10+ yrs | Qualification: Bachelor
 - ID: JR338174 / JR338174 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
+
+**Lead Software Engineer | Capital One**
+- Location: Bangalore, In | Work mode: unspecified
+- Posted: 2026-12-11 (0 days ago) | New today: yes
+- Fit: no | degree At least 10 years of experience in software engineering At lea | Score: 56
+- Experience: 10 yrs | Qualification: Bachelor
+- Requirements: Bachelor’s degree At least 10 years of experience in software engineering At least 8 years of experience building back-end services (Including but not limited to: Java, JavaScript, Python, Go, Node, Scala, TypeScript) At least 6 years of experience with a database technology (Including but not
+- ID: R1007479 / R1007479 | Status: open (ATS verified)
+- Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Lead-Software-Engineer_R1007479
 
 **Product Data & Change Management specialist (Power tools) | Bosch**
 - Location: Bangalore, India | Work mode: unspecified
@@ -1047,7 +1056,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165682264 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165682264
 
-## Non-IT / Other (140)
+## Non-IT / Other (141)
 
 ### Pune (7)
 
@@ -1097,8 +1106,8 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: no | high school diploma and 5+ years of experience in financial services, life in | Score: 58
 - Experience: 5+ yrs | Qualification: Diploma
 - Requirements: Bachelor’s degree required or high school diploma and 5+ years of experience in financial services, life insurance, annuity and mutual funds. Demonstrated skills and experience in research and related documentation. Quality focus and high attention to detail. Ability to ascertain and effectively
-- ID: 4734364006 / 7841 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734364006
+- ID: 4734369006 / 7842 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734369006
 
 **Mulesoft Technical Manager | Salesforce**
 - Location: India - Pune India - Mumbai India - Hyderabad India [multi-city] | Work mode: unspecified
@@ -1319,7 +1328,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8952100002 / Req-104311 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8952100002
 
-### Delhi NCR / Haryana (11)
+### Delhi NCR / Haryana (12)
+
+**Recruiter, Contract | MongoDB**
+- Location: Bengaluru; Gurugram | Work mode: unspecified
+- Posted: 2026-12-11 (0 days ago) | New today: yes
+- Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr | Score: 83
+- Experience: 2+ yrs | Qualification: Bachelor
+- Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
+- ID: 8473189 / 427073 | Status: open (ATS verified)
+- Apply: https://www.mongodb.com/careers/job/?gh_jid=8473189
 
 **Product Design Intern - Growth & Communication | Paytm**
 - Location: Noida, Uttar Pradesh | Work mode: onsite
@@ -2035,7 +2053,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620804 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620804/team-lead
 
-### Hyderabad (13)
+**Program Manager, RoW ATS Tech | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-04 (7 days ago) | New today: no
+- Fit: no | - 3+ years of program or project management experience | Score: 37
+- Experience: 3+ yrs
+- ID: 10620775 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10620775/program-manager-row-ats-tech
+
+### Hyderabad (12)
 
 **Sales Compensation Associate Analyst | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -2099,14 +2125,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 54
 - ID: 10624350 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624350/trainer-l-d
-
-**Cluster Operations Manager, AMZL | Amazon**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-11 (0 days ago) | New today: yes
-- Fit: no | - 3+ years of employee and performance management exper | Score: 53
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 10626734 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10626734/cluster-operations-manager-amzl
 
 **Investigation Specialist-ES, PSME ABBO Verification Operations-Variable | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified

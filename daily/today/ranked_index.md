@@ -1,4 +1,4 @@
-# SERVE ranked lists, collected 2026-12-11 11:13 UTC
+# SERVE ranked lists, collected 2026-12-11 12:06 UTC
 Each file below is a ready top-10 list. Commands read one file only.
 
 | File | List | Jobs |
@@ -21,15 +21,15 @@ Each file below is a ready top-10 list. Commands read one file only.
 | domain_cloud-devops-infrastructure.md | Cloud / DevOps / Infrastructure jobs (0-5 years) | 2 |
 | domain_qa-testing.md | QA / Testing jobs (0-5 years) | 2 |
 | domain_it-support-operations.md | IT Support / Operations jobs (0-5 years) | 3 |
-| domain_senior-it-roles-5-yrs.md | Senior IT roles (5+ yrs) jobs | 8 |
+| domain_senior-it-roles-5-yrs.md | Senior IT roles (5+ yrs) jobs | 9 |
 | domain_clinical-research.md | Clinical / Research jobs (0-5 years) | 0 |
-| domain_non-it-other.md | Non-IT / Other jobs (0-5 years) | 10 |
+| domain_non-it-other.md | Non-IT / Other jobs (0-5 years) | 8 |
 | domain_pharma.md | Pharma jobs (0-5 years, matched by keyword) | 0 |
 | domain_logistics.md | Logistics jobs (0-5 years, matched by keyword) | 2 |
 | domain_hospitality.md | Hospitality jobs (0-5 years, matched by keyword) | 0 |
 | domain_healthcare.md | Healthcare jobs (0-5 years, matched by keyword) | 0 |
 | domain_banking-finance.md | Banking & Finance jobs (0-5 years, matched by keyword) | 2 |
 | domain_customer-support.md | Customer Support jobs (0-5 years, matched by keyword) | 2 |
-| domain_hr-recruitment.md | HR & Recruitment jobs (0-5 years, matched by keyword) | 3 |
+| domain_hr-recruitment.md | HR & Recruitment jobs (0-5 years, matched by keyword) | 4 |
 | domain_sales-marketing.md | Sales & Marketing jobs (0-5 years, matched by keyword) | 6 |
 | internship.md | Internships, apprenticeships and trainee roles (all domains, matched by title) | 1 |

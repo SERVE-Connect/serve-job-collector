@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-11 11:13 UTC
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-11 12:06 UTC
 4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Engineer (L2), Applied Search | Twilio**

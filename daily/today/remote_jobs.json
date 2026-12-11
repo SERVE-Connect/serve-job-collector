@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11 11:13",
+ "generated_utc": "2026-12-11 12:06",
  "window_days": 7,
  "job_count": 70,
  "jobs": [
@@ -344,6 +344,23 @@
    "status": "listed on the board's feed, not checked on an employer page"
   },
   {
+   "title": "Senior Amazon Connect Developer",
+   "company": "Miratech",
+   "location": "USA Only",
+   "posted": "2026-12-11",
+   "age_days": 0,
+   "exp_label": "8+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "8+ years of hands-on experience with AWS. 4+ years of experience with Amazon Connect, including contact flows, routing, queues, and integrations. Strong proficiency in Python, including development of AWS Lambda functions. Experience with AWS services including Lambda, API Gateway, S3, IAM,",
+   "apply_url": "https://weworkremotely.com/remote-jobs/miratech-senior-amazon-connect-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "id": "https://weworkremotely.com/remote-jobs/miratech-senior-amazon-connect-developer",
+   "board": "We Work Remotely",
+   "board_key": "wwr",
+   "source": "remote-board",
+   "status": "listed on the board's feed, not checked on an employer page"
+  },
+  {
    "title": "Managing Director (North America)",
    "company": "Valsoft Corporation",
    "location": "Canada Only",
@@ -508,23 +525,6 @@
    "requirements": "",
    "apply_url": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "id": "https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering",
-   "board": "We Work Remotely",
-   "board_key": "wwr",
-   "source": "remote-board",
-   "status": "listed on the board's feed, not checked on an employer page"
-  },
-  {
-   "title": "Associate General Counsel, Tech Transactions",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "posted": "2026-12-10",
-   "age_days": 1,
-   "exp_label": "10+ yrs",
-   "qualification": "Bachelor",
-   "salary": "",
-   "requirements": "10+ years of legal experience with a substantial focus on technology and IP transactions, gained at a law firm and in-house. Experience as lead deal counsel on complex transactions. You’ve personally drafted bespoke templates for new offerings, then negotiated those deals to signature. Strong",
-   "apply_url": "https://weworkremotely.com/remote-jobs/reddit-associate-general-counsel-tech-transactions?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "id": "https://weworkremotely.com/remote-jobs/reddit-associate-general-counsel-tech-transactions",
    "board": "We Work Remotely",
    "board_key": "wwr",
    "source": "remote-board",

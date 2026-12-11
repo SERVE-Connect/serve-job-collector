@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-11 11:13 UTC
+# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-11 12:06 UTC
 8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
@@ -62,5 +62,5 @@
    - Fit: no | high school diploma and 5+ years of experience in financial services, life in
    - Experience: 5+ yrs | Qualification: Diploma
    - Requirements: Bachelor’s degree required or high school diploma and 5+ years of experience in financial services, life insurance, annuity and mutual funds. Demonstrated skills and experience in research and related documentation. Quality focus and high attention to detail. Ability to ascertain and effectively
-   - ID: 4734364006 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734364006
+   - ID: 4734369006 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734369006

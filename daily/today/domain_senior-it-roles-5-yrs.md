@@ -1,5 +1,5 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-11 11:13 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-11 12:06 UTC
+9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Manager, Solutions Architecture | MongoDB**
    - Mumbai | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -49,7 +49,16 @@
    - ID: 8468186 | open (ATS verified)
    - Apply: https://www.netskope.com/company/careers/open-positions/?gh_jid=8468186
 
-7. **Product Data & Change Management specialist (Power tools) | Bosch**
+7. **Lead Software Engineer | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-11 (0 days ago) | fresh | Score 56
+   - Fit: no | degree At least 10 years of experience in software engineering At lea
+   - Experience: 10 yrs | Qualification: Bachelor
+   - Requirements: Bachelor’s degree At least 10 years of experience in software engineering At least 8 years of experience building back-end services (Including but not limited to: Java, JavaScript, Python, Go, Node, Scala, TypeScript) At least 6 years of experience with a database technology (Including but not
+   - ID: R1007479 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Lead-Software-Engineer_R1007479
+
+8. **Product Data & Change Management specialist (Power tools) | Bosch**
    - Bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-11 (0 days ago) | fresh | Score 56
    - Fit: no | Mechanical Engineer 7-12 Years
@@ -57,7 +66,7 @@
    - ID: 744000166595459 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166595459
 
-8. **Business Analyst II, SPTO Tools, Systems and Automation | Amazon**
+9. **Business Analyst II, SPTO Tools, Systems and Automation | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-10 (1 days ago) | fresh | Score 55
    - Fit: no | field experience - 5+ years of Excel (including VBA, pivot tables, array

@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-11 11:13 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-11 12:06 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
@@ -18,7 +18,16 @@
    - ID: 8003041 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8003041
 
-3. **People Support Associate (Recruitment Coordination) | Stripe**
+3. **Recruiter, Contract | MongoDB**
+   - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (0 days ago) | fresh | Score 83
+   - Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
+   - ID: 8473189 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8473189
+
+4. **People Support Associate (Recruitment Coordination) | Stripe**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-10 (1 days ago) | fresh | Score 82
    - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
@@ -26,7 +35,7 @@
    - ID: 8447243 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
-4. **Business Analyst | Bangalore | Paytm Money | Paytm**
+5. **Business Analyst | Bangalore | Paytm Money | Paytm**
    - Bangalore, Karnataka | Work mode: onsite | Section: IT / Software
    - Posted: 2026-12-10 (1 days ago) | fresh | Score 77
    - Fit: yes | Requirements: ● Minimum 3-4 years of Business Analyst, with Stock Broking Indu
@@ -34,7 +43,7 @@
    - ID: f860267a-efbe-4b99-917c-68131e65b562 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/f860267a-efbe-4b99-917c-68131e65b562
 
-5. **Sales Compensation Associate Analyst | Salesforce**
+6. **Sales Compensation Associate Analyst | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-10 (1 days ago) | fresh | Score 77
    - Fit: yes | work experience, etc.) 3+ years of relevant work experience in a customer-fa
@@ -42,7 +51,7 @@
    - ID: JR366514 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
 
-6. **ITS_Associate_IT Support | Bosch**
+7. **ITS_Associate_IT Support | Bosch**
    - bangalore, India | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-10 (1 days ago) | fresh | Score 71
    - Fit: yes | advantage. Experience : 3-5 years of experience in a technical support or help
@@ -51,18 +60,10 @@
    - ID: 744000166473698 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166473698
 
-7. **Mid Market Account Executive | Elastic**
+8. **Mid Market Account Executive | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-11 (0 days ago) | fresh | Score 63
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 8472881 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881
-
-8. **Application engineer | MongoDB**
-   - Bengaluru | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 63
-   - Fit: yes | Key Qualifications 4–7 years of experience in software development, with
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - ID: 8333589 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589

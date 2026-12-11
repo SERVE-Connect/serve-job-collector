@@ -1,5 +1,5 @@
-# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-11 11:13 UTC
-3 jobs, best score first: 1 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-11 12:06 UTC
+4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Talent Acquisition Partner | AlphaSense**
    - Remote - India | Work mode: remote | Section: Non-IT / Other
@@ -10,7 +10,16 @@
    - ID: 8958819002 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8958819002
 
-2. **People Support Associate (Recruitment Coordination) | Stripe**
+2. **Recruiter, Contract | MongoDB**
+   - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (0 days ago) | fresh | Score 83
+   - Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
+   - ID: 8473189 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8473189
+
+3. **People Support Associate (Recruitment Coordination) | Stripe**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-10 (1 days ago) | fresh | Score 82
    - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
@@ -18,7 +27,7 @@
    - ID: 8447243 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
-3. **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
+4. **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-08 (3 days ago) | fallback | Score 55
    - Fit: unknown
