@@ -1,18 +1,16 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-11 12:06 UTC
-8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-12 10:35 UTC
+8 jobs, best score first: 3 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Software Engineer (L2), Applied Search | Twilio**
-   - Remote - India | Work mode: remote | Section: IT / Software
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 87
-   - Fit: yes | practical experience. 2+ years of professional or internship software devel
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
-   - ID: 8003041 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8003041
+1. **Workday Integration Developer, People Systems | AlphaSense**
+   - Pune | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 74
+   - Fit: unknown
+   - ID: 8970264002 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002
 
 2. **Business Analyst | Bangalore | Paytm Money | Paytm**
    - Bangalore, Karnataka | Work mode: onsite | Section: IT / Software
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 77
+   - Posted: 2026-12-10 (2 days ago) | fallback | Score 74
    - Fit: yes | Requirements: ● Minimum 3-4 years of Business Analyst, with Stock Broking Indu
    - Experience: 3-4 yrs | Qualification: Bachelor
    - ID: f860267a-efbe-4b99-917c-68131e65b562 | open (ATS verified)
@@ -20,48 +18,47 @@
 
 3. **Software Development Engineer II, EU INTech PGX | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-11 (0 days ago) | fresh | Score 75
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 72
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs
    - ID: 10626645 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
 
-4. **Software Engineer 3 | MongoDB**
+4. **Software Development Engineering - Advisor II | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-10 (2 days ago) | fallback | Score 69
+   - Fit: unknown
+   - ID: R-10408077 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-II_R-10408077
+
+5. **Software Engineer 3 | MongoDB**
    - Gurugram | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-09 (2 days ago) | fallback | Score 71 | second job
+   - Posted: 2026-12-09 (3 days ago) | fallback | Score 68
    - Fit: yes | who Has at least 3 years of professional software development experie
    - Experience: 3 yrs | Qualification: Bachelor
    - ID: 8415284 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415284
 
-5. **Software Development Engineer II | Amazon**
+6. **Software Development Engineer II | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-09 (2 days ago) | fallback | Score 69 | second job
+   - Posted: 2026-12-09 (3 days ago) | fallback | Score 66 | second job
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs
    - ID: 10609445 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii
 
-6. **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
+7. **Software Engineering AMTS | Salesforce**
+   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Also hiring in: India - Bangalore India - Hyderabad India | Section: IT / Software
+   - Posted: 2026-12-12 (0 days ago) | fresh | Score 63
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: JR356580 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580
+
+8. **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-09 (2 days ago) | fallback | Score 65
+   - Posted: 2026-12-09 (3 days ago) | fallback | Score 62
    - Fit: yes | reputed institutions 3 to 5 years of Industry Experience Preferred Knowledge :
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000166121769 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
-
-7. **Software Engineering, MTS (Backend) | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-11 (0 days ago) | fresh | Score 64
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: JR350272 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272
-
-8. **Application engineer | MongoDB**
-   - Bengaluru | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 63
-   - Fit: yes | Key Qualifications 4–7 years of experience in software development, with
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - ID: 8333589 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589

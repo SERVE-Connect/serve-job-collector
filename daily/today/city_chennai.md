@@ -1,10 +1,18 @@
-# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2026-12-11 12:06 UTC
-1 jobs, best score first: 1 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2026-12-12 10:35 UTC
+2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility, Accessibility | Amazon**
    - Chennai, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 63
+   - Posted: 2026-12-10 (2 days ago) | fallback | Score 60 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10625256 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10625256/testing-associate-accessibility-trust-privacy-accessibility-accessibility-accessibility
+
+2. **Software Development Manager, Device Cloud Services - India | Amazon**
+   - Chennai, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 51
+   - Fit: no | management experience - 8+ years of leading the definition and development of
+   - Experience: 8+ yrs
+   - ID: 10626851 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10626851/software-development-manager-device-cloud-services-india

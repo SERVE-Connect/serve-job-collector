@@ -1,41 +1,35 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-10 02:56 UTC
-5 jobs, best score first: 2 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-11 12:06 UTC
+4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Talent Acquisition Partner | AlphaSense**
+1. **Software Engineer (L2), Applied Search | Twilio**
+   - Remote - India | Work mode: remote | Section: IT / Software
+   - Posted: 2026-12-10 (1 days ago) | fresh | Score 87
+   - Fit: yes | practical experience. 2+ years of professional or internship software devel
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+   - ID: 8003041 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8003041
+
+2. **Talent Acquisition Partner | AlphaSense**
    - Remote - India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-09 (1 days ago) | fresh | Score 87
+   - Posted: 2026-12-09 (2 days ago) | fallback | Score 84
    - Fit: yes | What We're Looking For 2-5 years of experience in talent acquisition, recruit
    - Experience: 2-5 yrs
    - Requirements: 2-5 years of experience in talent acquisition, recruitment, or a related field (in-house or agency). Proven experience handling end-to-end recruitment for multiple roles at once. Strong sourcing skills, including Boolean search and LinkedIn Recruiter. Good stakeholder management skills, with the
    - ID: 8958819002 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8958819002
 
-2. **SPS Associate, SPS | Amazon**
-   - Bangalore - Virtual, India | Work mode: remote | Also hiring in: Kolkata - Virtual, India; Mumbai - Virtual, India | Section: Non-IT / Other
-   - Posted: 2026-12-07 (3 days ago) | fallback | Score 65 | second job
+3. **Investigation Specialist, TORX Ops - VAR | Amazon**
+   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-10 (1 days ago) | fresh | Score 83
+   - Fit: yes | fluently in English - 1+ years of customer service experience - Experience
+   - Experience: 1+ yrs | Qualification: Diploma
+   - ID: 10624381 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10624381/investigation-specialist-torx-ops-var
+
+4. **VRMO Seller Onboard Asc - Chinese,  In-Person Verification - VAR | Amazon**
+   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-10 (1 days ago) | fresh | Score 66 | second job
    - Fit: unknown
-   - ID: 10621807 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10621807/sps-associate-sps
-
-3. **Associate II, ML Data Operations, GO-AI Operations | Amazon**
-   - Hyderabad - Virtual, India | Work mode: remote | Section: Data / Analytics / AI
-   - Posted: 2026-12-09 (1 days ago) | fresh | Score 60
-   - Fit: unknown
-   - ID: 10624198 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10624198/associate-ii-ml-data-operations-go-ai-operations
-
-4. **Senior ML Engineer (Remote, Full-Time) [HR231] | Smart Working Solutions**
-   - Bangalore, Chandigarh, Hyderabad, India, Indore, New Delhi, Pune [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-07 (3 days ago) | fallback | Score 57
-   - Fit: no | token usage and latency 5+ years of hands-on experience using Python for prod
-   - Experience: 5+ yrs
-   - ID: 177dde91-3aac-4146-a90b-e401d99c88c9 | open (ATS verified)
-   - Apply: https://jobs.lever.co/smart-working-solutions/177dde91-3aac-4146-a90b-e401d99c88c9
-
-5. **Senior Platform Engineer, Network Infrastructure | NVIDIA**
-   - India, Hyderabad India, Bengaluru India, Remote India, Pune India [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-07 (3 days ago) | fallback | Score 57
-   - Fit: no | equivalent experience. 8+ years of experience building or operating producti
-   - Experience: 8+ yrs | Qualification: Bachelor
-   - ID: JR2021500 | open (ATS verified)
-   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/Senior-Platform-Engineer--Network-Infrastructure_JR2021500
+   - ID: 10626387 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10626387/vrmo-seller-onboard-asc-chinese-in-person-verification-var

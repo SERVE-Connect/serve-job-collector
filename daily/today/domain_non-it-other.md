@@ -1,67 +1,83 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-11 12:06 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-12 10:35 UTC
+10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
-   - Pune, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 92
-   - Fit: yes | - 2+ years of building financial and operational report
-   - Experience: 2+ yrs
-   - ID: 10626330 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10626330/functional-app-analyst-affs-accounting-onboarding
+1. **Talent Acquisition Partner | AlphaSense**
+   - Remote - India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-09 (3 days ago) | fallback | Score 81
+   - Fit: yes | What We're Looking For 2-5 years of experience in talent acquisition, recruit
+   - Experience: 2-5 yrs
+   - Requirements: 2-5 years of experience in talent acquisition, recruitment, or a related field (in-house or agency). Proven experience handling end-to-end recruitment for multiple roles at once. Strong sourcing skills, including Boolean search and LinkedIn Recruiter. Good stakeholder management skills, with the
+   - ID: 8958819002 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8958819002
 
 2. **Recruiter, Contract | MongoDB**
    - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (0 days ago) | fresh | Score 83
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 80
    - Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr
    - Experience: 2+ yrs | Qualification: Bachelor
    - Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
    - ID: 8473189 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8473189
 
-3. **Investigation Specialist, TORX Ops - VAR | Amazon**
-   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 83 | second job
-   - Fit: yes | fluently in English - 1+ years of customer service experience - Experience
-   - Experience: 1+ yrs | Qualification: Diploma
-   - ID: 10624381 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10624381/investigation-specialist-torx-ops-var
-
-4. **People Support Associate (Recruitment Coordination) | Stripe**
+3. **People Support Associate (Recruitment Coordination) | Stripe**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 82
+   - Posted: 2026-12-10 (2 days ago) | fallback | Score 79
    - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
    - Experience: 0-2 yrs | Qualification: Bachelor
    - ID: 8447243 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
-5. **People Support Associate (Talent Mobility) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 82 | second job
-   - Fit: yes | Minimum requirements 1-2 years of operations experience with processing hig
-   - Experience: 1-2 yrs | Qualification: Bachelor
-   - ID: 8447237 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8447237
+4. **Product Design Intern - Growth & Communication | Paytm**
+   - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-09 (3 days ago) | fallback | Score 75
+   - Fit: yes | design graduates (0–1 yr). Why join us 1.⁠ ⁠A collaborative, output-d
+   - Experience: 0-1 yrs | Qualification: Bachelor
+   - ID: c8082bf7-3201-492a-ac9e-dee0d1af7ed7 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7
 
-6. **Sales Compensation Associate Analyst | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 77
-   - Fit: yes | work experience, etc.) 3+ years of relevant work experience in a customer-fa
+5. **Business Development Representative | Salesforce**
+   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 71
+   - Fit: yes | in English language 3-6 years of Experience in business development, sales
+   - Experience: 3-6 yrs | Qualification: Bachelor
+   - ID: JR368325 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR368325
+
+6. **Loss Prevention Specialist, NOC | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 68
+   - Fit: yes | or law enforcement, or 3+ years of fraud identification and detection, inves
    - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: JR366514 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
+   - ID: 10626728 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10626728/loss-prevention-specialist-noc
 
-7. **Mid Market Account Executive | Elastic**
+7. **Executive, Group Compliance | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (4 days ago) | fallback | Score 68
+   - Fit: yes | Secretary with up to 2 years of relevant PQE Flexible and able to priorit
+   - Experience: 2 yrs | Qualification: Bachelor
+   - ID: 4761661005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
+
+8. **Advisor, Technical Project Management | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 67
+   - Fit: unknown
+   - ID: R-10408633-1 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Technical-Project-Management_R-10408633-1
+
+9. **Central Operations Support Executive, IN External Fulfillment | Amazon**
+   - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 66 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 10620747 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10620747/central-operations-support-executive-in-external-fulfillment
+
+10. **Mid Market Account Executive | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (0 days ago) | fresh | Score 63
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 8472881 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881
-
-8. **IN_Bosch Rexroth India_Executive/Assistant Manager_Manufacturing | Bosch**
-   - Sanand, GJ, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (1 days ago) | fresh | Score 60
-   - Fit: yes | of experience required. 4-8 Years Additional information Should be flexible to
-   - Experience: 4-8 yrs | Qualification: Bachelor
-   - ID: 744000166424169 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166424169
