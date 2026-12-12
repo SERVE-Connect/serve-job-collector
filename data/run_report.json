@@ -128,8 +128,8 @@
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:Autodesk": {
   "ok": false,
@@ -180,16 +180,16 @@
   "listed": 21
  },
  "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 84
  },
  "workday:Qualcomm": {
   "ok": true,
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
   "ok": false,

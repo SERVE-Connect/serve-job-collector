@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-12 11:31 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 243 (IT: 112).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-12 12:21 UTC
+Window: last 7 days. Boards read OK: 44. Boards failed: 11. Jobs: 306 (IT: 146).
+Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (22)
+## IT / Software (32)
 
 ### Pune (2)
 
@@ -174,7 +174,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-### Hyderabad (1)
+### Hyderabad (2)
 
 **Software Development Engineer | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -184,7 +184,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624127 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
 
-### Other India (1)
+**ENGINEER, PDPE | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 55
+- Qualification: Bachelor
+- Requirements: Bachelor’s, Master’s, or M.Tech degree in Engineering — preferably in Electronics, Electrical Engineering, Device Physics, or Applied Physics Strong foundation in device physics and engineering statistics Hands-on experience in electrical data analysis and modeling (experience with JMP) Programming
+- ID: JR112198 / JR112198 | Status: open (ATS verified)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ENGINEER--PDPE_JR112198
+
+### Other India (9)
 
 **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -194,7 +203,72 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166121769 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
 
-## Data / Analytics / AI (9)
+**Automation Engineer | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: unknown | Score: 50
+- ID: JR120414 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Engineer_JR120414
+
+**ENGINEER, ASSY EQUIPMENT & PROCESS | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: unknown | Score: 50
+- ID: JR119014 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/ENGINEER--ASSY-EQUIPMENT---PROCESS_JR119014
+
+**Automation Intern | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-10 (2 days ago) | New today: yes
+- Fit: unknown | Score: 47
+- ID: JR107398 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398
+
+**Engineer, ELV Commissioning | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118470-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--ELV-Commissioning_JR118470-1
+
+**Engineer, Material Handling | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118536-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Handling_JR118536-1
+
+**Engineer, Material Preservation | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118538-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Preservation_JR118538-1
+
+**Facilities UPW & WWTP Project Engineer | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118620-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Facilities-UPW---WWTP-Project-Engineer_JR118620-1
+
+**Engineer,Quality & Reliability Assurance | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR108394 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Senior-Quality---Reliability-Assurance-Engineer_JR108394
+
+## Data / Analytics / AI (11)
+
+### Pune (1)
+
+**Data Engineer II | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 66
+- ID: R-278643 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Data-Engineer-II_R-278643
 
 ### Remote (India) (1)
 
@@ -273,6 +347,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10622890 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
+
+### Other India (1)
+
+**SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused) | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-10 (2 days ago) | New today: yes
+- Fit: unknown | Score: 47
+- ID: JR115158 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158
 
 ## Cybersecurity (1)
 
@@ -413,9 +496,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR369932 / JR369932 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
 
-## Senior IT roles (5+ yrs) (67)
+## Senior IT roles (5+ yrs) (89)
 
-### Pune (8)
+### Pune (16)
 
 **Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | Salesforce**
 - Location: India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified
@@ -447,6 +530,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: no | Score: 62
 - ID: 8790051002 / Req-103905 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8790051002
+
+**Lead Software Engineer (Architect) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | Score: 58
+- ID: R-292058 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer--Architect-_R-292058
 
 **Salesforce DevOps - Technical Architect | Salesforce**
 - Location: India - Bangalore India - Hyderabad India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified
@@ -480,6 +570,56 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 6-8 yrs | Qualification: Bachelor
 - ID: 744000165377488 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165377488
+
+**Senior AI Product Ops | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 53
+- Qualification: Bachelor
+- ID: R-291924-1 / R-291924 | Status: open (ATS verified)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-AI-Product-Ops_R-291924-1
+
+**Vice President, Site Reliability Engineer | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: yes
+- Fit: no | Score: 52
+- ID: R-293568 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Site-Reliability-Engineer_R-293568
+
+**Senior Software Engineer | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: yes
+- Fit: no | Score: 52
+- ID: R-292040 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-292040
+
+**Manager, Software Engineering | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 49
+- ID: R-289610-1 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering_R-289610-1
+
+**Senior Software Engineer - Java Full Stack React/Angular | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 49
+- ID: R-294357 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357
+
+**Lead Software Engineer | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-281852 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-281852
+
+**Senior Software Integration Engineer(Quality Engineer) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-287852 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Integration-Engineer-Quality-Engineer-_R-287852
 
 ### Mumbai (4)
 
@@ -892,7 +1032,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10626851 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10626851/software-development-manager-device-cloud-services-india
 
-### Hyderabad (6)
+### Hyderabad (11)
+
+**Staff  Core Engineer Design | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | + 2 to 6 years or BS + 6 to 10 years of experience in semiconductor industry. Dee | Score: 54
+- Experience: 2-6 yrs | Qualification: Bachelor
+- Requirements: MS/PhD + 2 to 6 years or BS + 6 to 10 years of experience in semiconductor industry. Deep knowledge and understanding of digital, analog and mixed signal circuits. Deep knowledge of CMOS device physics. Deep knowledge of FLASH array and reliability mechanism. Deep Knowledge of analog and digital
+- ID: JR100294 / JR100294 | Status: open (ATS verified)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer-Design_JR100294
 
 **Business Analyst II, SPTO Tools, Systems and Automation | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -926,6 +1075,34 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10625716 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10625716/software-development-manager
 
+**Senior/Staff/Principal Product Engineer | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | Score: 45
+- ID: JR120273 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Staff-Principal-Product-Engineer_JR120273
+
+**Staff Core Engineer Design | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | Score: 45
+- ID: JR113360-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer-Design_JR113360-1
+
+**Sr. Firmware Engineer, Design | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | Score: 39
+- ID: JR112610 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Sr-Engineer--Design_JR112610
+
+**Principal Engineer - Advanced Patterning and DTCO | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 39
+- ID: JR119399-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-Engineer---Advanced-Patterning-and-DTCO_JR119399-1
+
 **Sr SAP OTC and Logistics Architect, AWS FinTech | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-07 (5 days ago) | New today: no
@@ -942,7 +1119,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624851 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624851/senior-applied-scientist-ab-data-analytics-and-insights
 
-### Other India (4)
+### Other India (13)
 
 **Logistics Material Planner - Sr. Engineer | Bosch**
 - Location: Mudichur, TN, India | Work mode: unspecified
@@ -968,6 +1145,20 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166122818 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166122818
 
+**Staff Engineer, Planning | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-10 (2 days ago) | New today: no
+- Fit: no | Score: 38
+- ID: JR118619-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Staff-Engineer--Planning_JR118619-1
+
+**Sr. Environmental Engineer | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-10 (2 days ago) | New today: no
+- Fit: no | Score: 38
+- ID: JR119123-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Sr-Environmental-Engineer_JR119123-1
+
 **IN_RBIN_Senior Manager/Deputy General Manager_Operations and engineering MOEx_NaP/MFC1 | Bosch**
 - Location: Nashik, Maharashtra, India | Work mode: unspecified
 - Posted: 2026-12-07 (5 days ago) | New today: no
@@ -976,9 +1167,58 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165682264 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165682264
 
-## Non-IT / Other (131)
+**Senior Engineer, Structural | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118526-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior-Engineer--Structural_JR118526-1
 
-### Pune (9)
+**Senior Engineer, Fire Systems | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118527 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior-Engineer--Fire-Systems_JR118527
+
+**Senior Engineer, Water | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no | ALREADY SENT
+- Fit: no | Score: 35
+- ID: JR118528-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior-Engineer--Water_JR118528-1
+
+**Staff Engineer, Cleanroom Validation | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118532-2 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Staff-Engineer--Cleanroom-Validation_JR118532-2
+
+**Senior Engineer, Construction Logistics | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118535-2 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior-Engineer--Construction-Logistics_JR118535-2
+
+**Senior Engineer, Construction Offsite Logistics | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118537-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior-Engineer--Construction-Offsite-Logistics_JR118537-1
+
+**Sr Facilities MEP Engineer | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118624-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Sr-Facilities-MEP-Engineer_JR118624-1
+
+## Non-IT / Other (160)
+
+### Pune (17)
 
 **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -996,12 +1236,35 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624370 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding
 
+**Analyst, Legal Compliance – Sanctions Monitoring | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: unknown | Score: 72
+- ID: R-295601-1 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Analyst--Legal-Compliance---Sanctions-Monitoring_R-295601-1
+
 **Senior Workday Systems Analyst | AlphaSense**
 - Location: Pune | Work mode: unspecified
 - Posted: 2026-12-11 (1 days ago) | New today: yes
 - Fit: no | Score: 70
 - ID: 8970267002 / Req-104383 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8970267002
+
+**Director, Technical Project Management | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | you'll need to have: 15+ years of experience in project management, program | Score: 68
+- Experience: 15+ yrs | Qualification: Bachelor
+- ID: R-10408632-1 / R-10408632 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Director--Technical-Project-Management_R-10408632-1
+
+**Advisor, Technical Project Management | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | you'll need to have: 8+ years of overall experience , with strong experien | Score: 68
+- Experience: 8+ yrs | Qualification: Bachelor
+- ID: R-10408633-1 / R-10408633 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Technical-Project-Management_R-10408633-1
 
 **Sr. Collections Associate - 11905 | Coupa**
 - Location: Pune, India | Work mode: hybrid
@@ -1027,6 +1290,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674548 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674548
 
+**Specialist, Implementation | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: unknown | Score: 58
+- ID: R-292073 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Specialist--Implementation_R-292073
+
 **In_RBIC_Assistant manager - FLM Electrical | Bosch**
 - Location: Pune, Maharastra, India | Work mode: unspecified
 - Posted: 2026-12-08 (4 days ago) | New today: no
@@ -1051,6 +1321,35 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 12+ yrs | Qualification: Bachelor
 - ID: JR327156 / JR327156 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Pune/Mulesoft-Technical-Manager_JR327156
+
+**Lead Product Manager- Technical | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 53
+- Qualification: Bachelor
+- ID: R-291502 / R-291502 | Status: open (ATS verified)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-291502
+
+**Director, Product Management | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 49
+- ID: R-296398 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296398
+
+**Senior Technical Program Manager | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 49
+- ID: R-294273-1 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Technical-Program-Manager_R-294273-1
+
+**Manager, Accounting - PM | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-277330 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Accounting---PM_R-277330
 
 ### Mumbai (14)
 
@@ -1331,7 +1630,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622999 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622999/technical-program-manager-ai-ops-integration
 
-### Bangalore (72)
+### Bangalore (73)
 
 **People Support Associate (Recruitment Coordination) | Stripe**
 - Location: Bengaluru | Work mode: unspecified
@@ -1901,6 +2200,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10619997 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10619997/data-engineer-ww-ops-finance-s-a
 
+**Staff Engineer - HBM RTL Design | Micron**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 38
+- ID: JR119799-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Staff-Engineer---HBM-RTL-Design_JR119799-1
+
 **Manager III, Applied Science, Alexa Sensitive Content Intelligence (ASCI) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-07 (5 days ago) | New today: no
@@ -1925,7 +2231,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10621738 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10621738/senior-program-manager-external-fulfillment-ef-operations
 
-### Hyderabad (11)
+### Hyderabad (20)
 
 **Sales Compensation Associate Analyst | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -1976,6 +2282,28 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR352053 / JR352053 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Technical-Writer--Critical-Incident-Communications_JR352053
 
+**ASIC Device Technology & Silicon Yield Engineering | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | rigor Experience 12+ years of semiconductor industry experience. Strong | Score: 54
+- Experience: 12+ yrs | Qualification: Bachelor
+- ID: JR120283 / JR120283 | Status: open (ATS verified)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ASIC-Device-Technology---Silicon-Yield-Engineering_JR120283
+
+**ASIC Reliability Analysis Engineer | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: unknown | Score: 54
+- ID: JR120282 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ASIC-Reliability-Analysis-Engineer_JR120282
+
+**ASIC Product Engineering Technician | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: unknown | Score: 54
+- ID: JR120297-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ASIC-Product-Engineering-Technician_JR120297-1
+
 **Sr. U.S. Payroll Analyst, WFM Payroll | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-10 (2 days ago) | New today: no
@@ -1999,6 +2327,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624350 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624350/trainer-l-d
 
+**STAFF NAND PRODUCT DEVELOPMENT ENGINEER | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-11 (1 days ago) | New today: yes
+- Fit: no | Score: 45
+- ID: JR120279 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/STAFF-NAND-PRODUCT-DEVELOPMENT-ENGINEER_JR120279
+
 **Director, Technical Consulting - Life Sciences | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
 - Posted: 2026-12-05 (7 days ago) | New today: no
@@ -2006,6 +2341,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 15+ yrs | Qualification: Bachelor
 - ID: JR370480 / JR370480 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480
+
+**Director, Talent Acquisition - India | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-10 (2 days ago) | New today: no
+- Fit: no | Score: 42
+- ID: JR119771 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Director--Talent-Acquisition---India_JR119771
 
 **Sr Tech Infra Program Manager, DCPD | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2015,7 +2357,35 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622995 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622995/sr-tech-infra-program-manager-dcpd
 
-### Other India (5)
+**Senior layout Engineer – DPG Layout | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 36
+- ID: JR108373-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-layout-Engineer---DPG-Layout_JR108373-1
+
+**Staff Engineer, ASIC Physical Design | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 36
+- ID: JR115911 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer--ASIC-Physical-Design_JR115911
+
+**Principal Engineer ASIC Physical Design | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 36
+- ID: JR118625-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-Engineer-ASIC-Physical-Design_JR118625-1
+
+**Senior Engineer, CAD Layout Automation | Micron**
+- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
+- Posted: 2026-12-08 (4 days ago) | New today: no
+- Fit: no | Score: 36
+- ID: JR117699 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--CAD-Layout-Automation_JR117699
+
+### Other India (16)
 
 **IN_Bosch Rexroth India_Executive/Assistant Manager_Manufacturing | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -2041,6 +2411,48 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166423489 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166423489
 
+**Facilities,  Electrical Project Engineer | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118461-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Facilities---Electrical-Project-Engineer_JR118461-1
+
+**Engineer, Projects Mechanical | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118465-2 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Projects-Mechanical_JR118465-2
+
+**Engineer, Project Gas & Chemical | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118469-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Project-Gas---Chemical_JR118469-1
+
+**FG Shipment Planner | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR119634 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/FG-Shipment-Planner_JR119634
+
+**Material Specialist | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: unknown | Score: 44
+- ID: JR118334 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Material-Specialist_JR118334
+
+**PRINCIPAL ENGINEER GFAC SASIA - ELECTRICAL | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-10 (2 days ago) | New today: yes
+- Fit: no | Score: 38
+- ID: JR116609 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/PRINCIPAL-ENGINEER-GFAC-SASIA---ELECTRICAL_JR116609
+
 **IN_Bosch Rexroth India_Engineer / Executive_Global Procurement  | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
 - Posted: 2026-12-07 (5 days ago) | New today: no
@@ -2048,6 +2460,27 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5-7 yrs | Qualification: Bachelor
 - ID: 744000165679185 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165679185
+
+**Senior  Engineer, Projects Mechanical | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118467-2 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior--Engineer--Projects-Mechanical_JR118467-2
+
+**Senior Engineer, Mechanical Projects | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118529-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Senior-Engineer--Mechanical-Projects_JR118529-1
+
+**Sr. Facilities Mechanical Project Engineer | Micron**
+- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
+- Posted: 2026-12-09 (3 days ago) | New today: no
+- Fit: no | Score: 35
+- ID: JR118622-1 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Sr-Facilities-Mechanical-Project-Engineer_JR118622-1
 
 **Senior Hardware Design Engineer – Braking Systems | Bosch**
 - Location: coimbatore, India | Work mode: unspecified
@@ -2057,3 +2490,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Strong hands-on expertise in Analog, Digital and Power Electronics design.Experience in circuit simulation and hardware validation.Strong debugging, troubleshooting and failure-analysis skills.Good understanding of automotive ECU hardware architectures.Knowledge of EMC/EMI, power supply design and
 - ID: 744000165900418 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165900418
+
+**Project/Program Manager - MSI Strategic Programs | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 29
+- ID: JR119774 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Project-Program-Manager---MSI-Strategic-Programs_JR119774
+
+**Manager Warehouse | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-07 (5 days ago) | New today: no
+- Fit: no | Score: 29
+- ID: JR103171 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Manager-Warehouse_JR103171

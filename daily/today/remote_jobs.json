@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12 11:31",
+ "generated_utc": "2026-12-12 12:21",
  "window_days": 7,
  "job_count": 68,
  "jobs": [
@@ -276,6 +276,23 @@
    "status": "listed on the board's feed, not checked on an employer page"
   },
   {
+   "title": "Healthcare Migration Engineer",
+   "company": "DeepHealth",
+   "location": "USA Only",
+   "posted": "2026-12-12",
+   "age_days": 0,
+   "exp_label": "5+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "Qualifications, Education and Experience 5+ years of relevant hands-on development, plus data and file manipulation experience. Strong hands-on experience with Microsoft SQL Server and advanced T-SQL development. Proficiency with MS SQL Server Management Studio (SSMS), T/SQL, stored procedures,",
+   "apply_url": "https://weworkremotely.com/remote-jobs/deephealth-healthcare-migration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "id": "https://weworkremotely.com/remote-jobs/deephealth-healthcare-migration-engineer",
+   "board": "We Work Remotely",
+   "board_key": "wwr",
+   "source": "remote-board",
+   "status": "listed on the board's feed, not checked on an employer page"
+  },
+  {
    "title": "Senior Solution Engineer (Pre-Sales)",
    "company": "Zip",
    "location": "Europe Only",
@@ -389,23 +406,6 @@
    "requirements": "",
    "apply_url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
    "id": "https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager",
-   "board": "We Work Remotely",
-   "board_key": "wwr",
-   "source": "remote-board",
-   "status": "listed on the board's feed, not checked on an employer page"
-  },
-  {
-   "title": "Encompass Project Administrator",
-   "company": "Heritage Bank NA",
-   "location": "USA Only",
-   "posted": "2026-12-12",
-   "age_days": 0,
-   "exp_label": "",
-   "qualification": "Bachelor",
-   "salary": "",
-   "requirements": "Qualifications Demonstrated experience configuring and developing solutions within Encompass Loan Origination System. Strong working knowledge of Encompass custom input forms, business rules, field configurations, personas, and workflow automation. Experience translating mortgage business",
-   "apply_url": "https://weworkremotely.com/remote-jobs/heritage-bank-na-encompass-project-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "id": "https://weworkremotely.com/remote-jobs/heritage-bank-na-encompass-project-administrator",
    "board": "We Work Remotely",
    "board_key": "wwr",
    "source": "remote-board",

@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-12 11:31 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-12 12:21 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Recruiter, Contract | MongoDB**
@@ -33,13 +33,12 @@
    - ID: 10626645 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
 
-5. **Software Development Engineer in Test II, Amazon Prime Core Services | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-11 (1 days ago) | fresh | Score 72 | second job
-   - Fit: yes | testing experience - 3+ years of test automation frameworks and tools buil
-   - Experience: 3+ yrs
-   - ID: 10626644 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services
+5. **Analyst, Legal Compliance – Sanctions Monitoring | Mastercard**
+   - Pune, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 72
+   - Fit: unknown
+   - ID: R-295601-1 | unchecked (HTTP 429)
+   - Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Analyst--Legal-Compliance---Sanctions-Monitoring_R-295601-1
 
 6. **Business Development Representative | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
@@ -49,18 +48,17 @@
    - ID: JR368325 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR368325
 
-7. **Software Engineering AMTS | Salesforce**
-   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Also hiring in: India - Bangalore India - Hyderabad India | Section: IT / Software
-   - Posted: 2026-12-12 (0 days ago) | fresh | Score 63 | second job
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: JR356580 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580
-
-8. **Mid Market Account Executive | Elastic**
+7. **Mid Market Account Executive | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-11 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 8472881 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881
+
+8. **ASIC Reliability Analysis Engineer | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 54
+   - Fit: unknown
+   - ID: JR120282 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ASIC-Reliability-Analysis-Engineer_JR120282

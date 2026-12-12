@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-12 11:31 UTC
-8 jobs, best score first: 3 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-12 12:21 UTC
+9 jobs, best score first: 5 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Workday Integration Developer, People Systems | AlphaSense**
    - Pune | Work mode: unspecified | Section: IT / Software
@@ -32,14 +32,6 @@
    - ID: 8415284 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415284
 
-5. **Software Development Engineer II | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-09 (3 days ago) | fallback | Score 66 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10609445 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii
-
 6. **Software Engineering AMTS | Salesforce**
    - India - Hyderabad India - Bangalore India | Work mode: unspecified | Also hiring in: India - Bangalore India - Hyderabad India | Section: IT / Software
    - Posted: 2026-12-12 (0 days ago) | fresh | Score 63
@@ -56,10 +48,16 @@
    - ID: 744000166121769 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
 
-8. **SAP FSA (FSM) Consultant | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-08 (4 days ago) | fallback | Score 62 | second job
-   - Fit: yes | Experience : • Minimum 3 years hands-on FSA implementation and support expe
-   - Experience: 3 yrs | Qualification: Bachelor
-   - ID: 744000165902940 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
+8. **Automation Engineer | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 50
+   - Fit: unknown
+   - ID: JR120414 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Engineer_JR120414
+
+9. **ENGINEER, ASSY EQUIPMENT & PROCESS | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-11 (1 days ago) | fresh | Score 50 | second job
+   - Fit: unknown
+   - ID: JR119014 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/ENGINEER--ASSY-EQUIPMENT---PROCESS_JR119014
