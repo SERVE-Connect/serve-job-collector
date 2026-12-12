@@ -1,13 +1,13 @@
-# SERVE jobs, collected 2026-12-12 10:35 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 43. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-12 11:31 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 42. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (23)
+## IT / Software (22)
 
-### Pune (3)
+### Pune (2)
 
 **Workday Integration Developer, People Systems | AlphaSense**
 - Location: Pune | Work mode: unspecified
@@ -15,13 +15,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 74
 - ID: 8970264002 / Req-104382 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002
-
-**Software Development Engineering - Advisor II | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-10 (2 days ago) | New today: yes
-- Fit: unknown | Score: 69
-- ID: R-10408077 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-II_R-10408077
 
 **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
 - Location: Pune, India | Work mode: unspecified

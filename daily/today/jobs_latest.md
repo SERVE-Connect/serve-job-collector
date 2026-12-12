@@ -1,14 +1,14 @@
-# SERVE jobs, collected 2026-12-12 10:35 UTC
-Window: last 7 days. Boards read OK: 41. Boards failed: 14. Jobs: 246 (IT: 113).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-12 11:31 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 243 (IT: 112).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (23)
+## IT / Software (22)
 
-### Pune (3)
+### Pune (2)
 
 **Workday Integration Developer, People Systems | AlphaSense**
 - Location: Pune | Work mode: unspecified
@@ -16,13 +16,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 74
 - ID: 8970264002 / Req-104382 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002
-
-**Software Development Engineering - Advisor II | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-10 (2 days ago) | New today: yes
-- Fit: unknown | Score: 69
-- ID: R-10408077 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-II_R-10408077
 
 **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
 - Location: Pune, India | Work mode: unspecified
@@ -983,9 +976,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165682264 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165682264
 
-## Non-IT / Other (133)
+## Non-IT / Other (131)
 
-### Pune (11)
+### Pune (9)
 
 **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -1018,13 +1011,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 595fef53-d205-4608-a6f8-33487630b378 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/coupa/595fef53-d205-4608-a6f8-33487630b378
 
-**Advisor, Technical Project Management | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-11 (1 days ago) | New today: yes
-- Fit: unknown | Score: 67
-- ID: R-10408633-1 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Technical-Project-Management_R-10408633-1
-
 **Senior Manager, Technical Consulting - Consumer goods | Salesforce**
 - Location: India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified
 - Posted: 2026-12-11 (1 days ago) | New today: yes
@@ -1040,13 +1026,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 744000165674548 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674548
-
-**Director, Technical Project Management | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-11 (1 days ago) | New today: yes
-- Fit: no | Score: 58
-- ID: R-10408632-1 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Director--Technical-Project-Management_R-10408632-1
 
 **In_RBIC_Assistant manager - FLM Electrical | Bosch**
 - Location: Pune, Maharastra, India | Work mode: unspecified
@@ -1448,7 +1427,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Senior Manager, Associate Relations | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-10 (2 days ago) | New today: no
+- Posted: 2026-12-10 (2 days ago) | New today: yes
 - Fit: no | multiple stakeholders 13+ years of Human Resources experience, with a focus | Score: 55
 - Experience: 13+ yrs | Qualification: Bachelor
 - Requirements: MBA or PGDM Full-time At least 12 years of client management experience At least 5 years of experience as a Human Resources Business Partner At least 1 year of experience leading project teams Preferred Qualifications Knowledge of employment law and practices 10+ years of experience working in a
@@ -1515,7 +1494,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Senior Associate, Accounting | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-09 (3 days ago) | New today: no
+- Posted: 2026-12-09 (3 days ago) | New today: yes
 - Fit: no | At least 2 years of experience as a Chartered Accountant Pref | Score: 52
 - Experience: 2 yrs | Qualification: Bachelor
 - Requirements: At least 2 years of experience as a Chartered Accountant Preferred Qualifications : Knowledge of Tally, Workday and Peoplesoft Excellent communication skills - Verbal, written and presentation At this time, Capital One will not sponsor a new applicant for employment authorization for this position.
@@ -1548,7 +1527,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Accounting, Audit and Tax Manager | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
-- Posted: 2026-12-10 (2 days ago) | New today: no
+- Posted: 2026-12-10 (2 days ago) | New today: yes
 - Fit: no | Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Exce | Score: 50
 - Experience: 8+ yrs | Qualification: Bachelor
 - Requirements: Certified Chartered Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Excellent communication skills - verbal, written and presentation At this time, Capital One will not sponsor a new applicant for employment authorization for this position. No agencies please. Capital One

@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-12 10:35 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-12 11:31 UTC
+10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Talent Acquisition Partner | AlphaSense**
    - Remote - India | Work mode: remote | Section: Non-IT / Other
@@ -59,20 +59,22 @@
    - ID: 4761661005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
 
-8. **Advisor, Technical Project Management | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (1 days ago) | fresh | Score 67
-   - Fit: unknown
-   - ID: R-10408633-1 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Technical-Project-Management_R-10408633-1
-
-9. **Central Operations Support Executive, IN External Fulfillment | Amazon**
+8. **Central Operations Support Executive, IN External Fulfillment | Amazon**
    - Virtual, India | Work mode: remote | Section: Non-IT / Other
    - Posted: 2026-12-11 (1 days ago) | fresh | Score 66 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10620747 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10620747/central-operations-support-executive-in-external-fulfillment
+
+9. **Vehicle Diagnostic Content Author | Bosch**
+   - hosur road bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (4 days ago) | fallback | Score 62
+   - Fit: yes | Additional information 3 to 7 Yrs B.E/B. Tech EE or ME, M.E/M. Tech EE or ME,
+   - Experience: 3-7 yrs | Qualification: Bachelor
+   - Requirements: B.E/B. Tech EE or ME, M.E/M. Tech EE or ME, Vehicle technology or comparable qualification (Engineer, Technician) Additional information 3 to 7 Yrs B.E/B. Tech EE or ME, M.E/M. Tech EE or ME, Vehicle technology or comparable qualification (Engineer, Technician) 3-6 yrs
+   - ID: 744000165966813 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165966813
 
 10. **Mid Market Account Executive | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other

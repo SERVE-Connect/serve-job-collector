@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-12 10:35 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-12 11:31 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Recruiter, Contract | MongoDB**
@@ -49,12 +49,13 @@
    - ID: JR368325 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR368325
 
-7. **Advisor, Technical Project Management | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (1 days ago) | fresh | Score 67
+7. **Software Engineering AMTS | Salesforce**
+   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Also hiring in: India - Bangalore India - Hyderabad India | Section: IT / Software
+   - Posted: 2026-12-12 (0 days ago) | fresh | Score 63 | second job
    - Fit: unknown
-   - ID: R-10408633-1 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Technical-Project-Management_R-10408633-1
+   - Qualification: Bachelor
+   - ID: JR356580 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580
 
 8. **Mid Market Account Executive | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other

@@ -1,4 +1,4 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-12 10:35 UTC
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-12 11:31 UTC
 8 jobs, best score first: 3 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Workday Integration Developer, People Systems | AlphaSense**
@@ -24,14 +24,7 @@
    - ID: 10626645 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
 
-4. **Software Development Engineering - Advisor II | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-10 (2 days ago) | fallback | Score 69
-   - Fit: unknown
-   - ID: R-10408077 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-II_R-10408077
-
-5. **Software Engineer 3 | MongoDB**
+4. **Software Engineer 3 | MongoDB**
    - Gurugram | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-09 (3 days ago) | fallback | Score 68
    - Fit: yes | who Has at least 3 years of professional software development experie
@@ -39,7 +32,7 @@
    - ID: 8415284 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415284
 
-6. **Software Development Engineer II | Amazon**
+5. **Software Development Engineer II | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-09 (3 days ago) | fallback | Score 66 | second job
    - Fit: yes | - 3+ years of non-internship professional software deve
@@ -47,7 +40,7 @@
    - ID: 10609445 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii
 
-7. **Software Engineering AMTS | Salesforce**
+6. **Software Engineering AMTS | Salesforce**
    - India - Hyderabad India - Bangalore India | Work mode: unspecified | Also hiring in: India - Bangalore India - Hyderabad India | Section: IT / Software
    - Posted: 2026-12-12 (0 days ago) | fresh | Score 63
    - Fit: unknown
@@ -55,10 +48,18 @@
    - ID: JR356580 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580
 
-8. **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
+7. **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-09 (3 days ago) | fallback | Score 62
    - Fit: yes | reputed institutions 3 to 5 years of Industry Experience Preferred Knowledge :
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000166121769 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
+
+8. **SAP FSA (FSM) Consultant | Bosch**
+   - bengaluru, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-08 (4 days ago) | fallback | Score 62 | second job
+   - Fit: yes | Experience : • Minimum 3 years hands-on FSA implementation and support expe
+   - Experience: 3 yrs | Qualification: Bachelor
+   - ID: 744000165902940 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165902940
