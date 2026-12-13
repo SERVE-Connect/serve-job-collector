@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-13 08:42 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-13 09:39 UTC
 10 jobs, best score first: 2 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **ICQA Research Analyst, ICQA | Amazon**
@@ -43,15 +43,7 @@
    - ID: 8447243 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
-6. **Wealth Underwriting Assistant-CRE, Spreading, pre underwriting | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 75
-   - Fit: yes | Qualifications: 1+ years of Wealth Underwriting support experience, o
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R-588269 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Wealth-Underwriting-Assistant-CRE--Spreading--pre-underwriting_R-588269
-
-7. **Product Design Intern - Growth & Communication | Paytm**
+6. **Product Design Intern - Growth & Communication | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-09 (4 days ago) | fallback | Score 72
    - Fit: yes | design graduates (0–1 yr). Why join us 1.⁠ ⁠A collaborative, output-d
@@ -59,16 +51,7 @@
    - ID: c8082bf7-3201-492a-ac9e-dee0d1af7ed7 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7
 
-8. **Automation Engineer | Micron**
-   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 71
-   - Fit: yes | candidates who have 2-8 years of experience in automation engineering. You
-   - Experience: 2-8 yrs | Qualification: Bachelor
-   - Requirements: To excel in this role, you should possess: Proficiency in PLC programming will be added advantage Experience in machine maintenance. Expertise in teaching/programming robots/cobots. Familiarity with material handling systems and conveyor upkeep. Demonstrated background in the automotive and/or
-   - ID: JR120414 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Engineer_JR120414
-
-9. **Content Artist (3D), Testing & Technical Deployment Consultant | Bosch**
+7. **Content Artist (3D), Testing & Technical Deployment Consultant | Bosch**
    - telengana, India | Work mode: unspecified | Section: QA / Testing
    - Posted: 2026-12-11 (2 days ago) | fallback | Score 71
    - Fit: yes | Required Skills 2+ years of experience in 3D modeling using Blender o
@@ -76,10 +59,27 @@
    - ID: 744000166652518 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166652518
 
-10. **Sales Compensation Associate Analyst | Salesforce**
+8. **Sales Compensation Associate Analyst | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-10 (3 days ago) | fallback | Score 71
    - Fit: yes | work experience, etc.) 3+ years of relevant work experience in a customer-fa
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: JR366514 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
+
+9. **Threat Researcher | Zscaler**
+   - Bangalore, IND | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-09 (4 days ago) | fallback | Score 68
+   - Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an
+   - Experience: 1-3 yrs | Qualification: Bachelor
+   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
+   - ID: 5266827007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
+
+10. **Executive, Group Compliance | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (5 days ago) | fallback | Score 65
+   - Fit: yes | Secretary with up to 2 years of relevant PQE Flexible and able to priorit
+   - Experience: 2 yrs | Qualification: Bachelor
+   - ID: 4761661005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005

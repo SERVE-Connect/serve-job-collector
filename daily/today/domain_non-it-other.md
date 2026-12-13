@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-13 08:42 UTC
-10 jobs, best score first: 1 from today/yesterday, 9 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-13 09:39 UTC
+9 jobs, best score first: 1 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **ICQA Research Analyst, ICQA | Amazon**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
@@ -35,15 +35,7 @@
    - ID: 8447243 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
-5. **Wealth Underwriting Assistant-CRE, Spreading, pre underwriting | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 75
-   - Fit: yes | Qualifications: 1+ years of Wealth Underwriting support experience, o
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R-588269 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Wealth-Underwriting-Assistant-CRE--Spreading--pre-underwriting_R-588269
-
-6. **Product Design Intern - Growth & Communication | Paytm**
+5. **Product Design Intern - Growth & Communication | Paytm**
    - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-09 (4 days ago) | fallback | Score 72
    - Fit: yes | design graduates (0–1 yr). Why join us 1.⁠ ⁠A collaborative, output-d
@@ -51,7 +43,7 @@
    - ID: c8082bf7-3201-492a-ac9e-dee0d1af7ed7 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7
 
-7. **Sales Compensation Associate Analyst | Salesforce**
+6. **Sales Compensation Associate Analyst | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-10 (3 days ago) | fallback | Score 71
    - Fit: yes | work experience, etc.) 3+ years of relevant work experience in a customer-fa
@@ -59,15 +51,7 @@
    - ID: JR366514 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
 
-8. **Inside Sales Representative 2 - Own Quota | Adobe**
-   - Remote India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-07 (6 days ago) | fallback | Score 66
-   - Fit: yes | a large customer set. 4 + Years’ experience in a similar role, with experien
-   - Experience: 4+ yrs | Qualification: Bachelor
-   - ID: R173749 | open (ATS verified)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Inside-Sales-Representative-2---Own-Quota_R173749
-
-9. **Executive, Group Compliance | Razorpay**
+7. **Executive, Group Compliance | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-08 (5 days ago) | fallback | Score 65
    - Fit: yes | Secretary with up to 2 years of relevant PQE Flexible and able to priorit
@@ -75,10 +59,18 @@
    - ID: 4761661005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
 
-10. **VM Brakes Diagnostic Communication SW  [Indian OEM]] | Bosch**
+8. **VM Brakes Diagnostic Communication SW  [Indian OEM]] | Bosch**
    - Pune, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-07 (6 days ago) | fallback | Score 62
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 744000165674548 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674548
+
+9. **Mid Market Account Executive | Elastic**
+   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (2 days ago) | fallback | Score 57
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 8472881 | open (ATS verified)
+   - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881

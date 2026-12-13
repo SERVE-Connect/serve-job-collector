@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-13 08:42 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 55. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-13 09:39 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 43. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (32)
+## IT / Software (23)
 
 ### Pune (2)
 
@@ -165,7 +165,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165535449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165535449
 
-### Hyderabad (4)
+### Hyderabad (3)
 
 **Software Development Engineer II, Timehub Experience | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -191,14 +191,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624127 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
 
-**ENGINEER, PDPE | Micron**
-- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
-- Posted: 2026-12-09 (4 days ago) | New today: no
-- Fit: unknown | Score: 45
-- ID: JR112198 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ENGINEER--PDPE_JR112198
-
-### Other India (9)
+### Other India (1)
 
 **Automation Engineer | Micron**
 - Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
@@ -225,50 +218,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166121769 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
 
-**ENGINEER, ASSY EQUIPMENT & PROCESS | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-11 (2 days ago) | New today: no
-- Fit: unknown | Score: 54
-- Qualification: Bachelor
-- ID: JR119014 / JR119014 | Status: open (ATS verified)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/ENGINEER--ASSY-EQUIPMENT---PROCESS_JR119014
-
-**Automation Intern | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-10 (3 days ago) | New today: no
-- Fit: unknown | Score: 44
-- ID: JR107398 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398
-
-**Engineer, Material Handling | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-09 (4 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: JR118536-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Handling_JR118536-1
-
-**Engineer, Material Preservation | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-09 (4 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: JR118538-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Preservation_JR118538-1
-
-**Facilities UPW & WWTP Project Engineer | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-09 (4 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: JR118620-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Facilities-UPW---WWTP-Project-Engineer_JR118620-1
-
-**Engineer,Quality & Reliability Assurance | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-09 (4 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: JR108394 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Senior-Quality---Reliability-Assurance-Engineer_JR108394
-
-## Data / Analytics / AI (8)
+## Data / Analytics / AI (6)
 
 ### Remote (India) (1)
 
@@ -333,15 +283,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10622890 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
-
-### Other India (1)
-
-**SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused) | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-10 (3 days ago) | New today: no
-- Fit: unknown | Score: 44
-- ID: JR115158 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158
 
 ## Cybersecurity (1)
 

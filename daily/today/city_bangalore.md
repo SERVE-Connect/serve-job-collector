@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-13 08:42 UTC
-10 jobs, best score first: 3 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-13 09:39 UTC
+10 jobs, best score first: 2 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **ICQA Research Analyst, ICQA | Amazon**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
@@ -67,18 +67,18 @@
    - ID: 4761661005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
 
-9. **Lead Valuation Control Analyst | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-12 (1 days ago) | fresh | Score 58
-   - Fit: no | Qualifications: 5+ years of product and valuation control experience,
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: R-592202 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Valuation-Control-Analyst_R-592202
-
-10. **Mid Market Account Executive | Elastic**
+9. **Mid Market Account Executive | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-11 (2 days ago) | fallback | Score 57
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 8472881 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881
+
+10. **Application engineer | MongoDB**
+   - Bengaluru | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-10 (3 days ago) | fallback | Score 57
+   - Fit: yes | Key Qualifications 4–7 years of experience in software development, with
+   - Experience: 4-7 yrs | Qualification: Bachelor
+   - ID: 8333589 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589

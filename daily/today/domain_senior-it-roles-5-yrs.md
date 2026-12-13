@@ -1,5 +1,5 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-13 08:42 UTC
-10 jobs, best score first: 2 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-13 09:39 UTC
+9 jobs, best score first: 1 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Salesforce  Technical Architect (FINS Domain) | Salesforce**
    - India - Mumbai India - Gurgaon India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -33,23 +33,6 @@
    - ID: 8790051002 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8790051002
 
-5. **Lead Software Engineer - Observability, Python, MongoDB, AI Framework | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-13 (0 days ago) | fresh | Score 57
-   - Fit: no | Qualifications: 5+ years of Software Engineering experience, or equiv
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: R-588466 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466
-
-6. **Staff Core Engineer Design | Micron**
-   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 51
-   - Fit: no | 2–6 years or BS with 6–10 years of relevant semiconductor experience. Strong
-   - Experience: 2-6 yrs | Qualification: Bachelor
-   - Requirements: MS/PhD with 2–6 years or BS with 6–10 years of relevant semiconductor experience. Strong knowledge of analog, digital, and mixed-signal circuit design, CMOS device physics, Flash/NAND architecture, and reliability . Experience with custom circuit design and simulation tools such as HSPICE,
-   - ID: JR113360-1 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer-Design_JR113360-1
-
 7. **Staff Data Platform Engineer | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-11 (2 days ago) | fallback | Score 50
@@ -82,3 +65,11 @@
    - Experience: 7-12 yrs | Qualification: Master
    - ID: 744000166595459 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166595459
+
+9. **Business Analyst II, SPTO Tools, Systems and Automation | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-10 (3 days ago) | fallback | Score 49
+   - Fit: no | field experience - 5+ years of Excel (including VBA, pivot tables, array
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 10604238 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10604238/business-analyst-ii-spto-tools-systems-and-automation

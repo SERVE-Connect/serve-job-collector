@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-13 08:42 UTC
-10 jobs: 2 from today/yesterday, 8 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-13 09:39 UTC
+8 jobs: 2 from today/yesterday, 6 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Analyst Support, IES Titan | Amazon**
    - Bengaluru, India | Work mode: unspecified | Posted: 2026-12-12 (1 days ago) | fresh
@@ -28,29 +28,14 @@
    - Experience: 3-4 yrs | Qualification: Bachelor
    - Apply: https://jobs.lever.co/paytm/f860267a-efbe-4b99-917c-68131e65b562
 
-5. **Automation Engineer | Micron**
-   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Posted: 2026-12-11 (2 days ago) | fallback (older than yesterday)
-   - Fit: yes | candidates who have 2-8 years of experience in automation engineering. You | Score 71
-   - ID: JR120414 | open (ATS verified)
-   - Experience: 2-8 yrs | Qualification: Bachelor
-   - Requirements: To excel in this role, you should possess: Proficiency in PLC programming will be added advantage Experience in machine maintenance. Expertise in teaching/programming robots/cobots. Familiarity with material handling systems and conveyor upkeep. Demonstrated background in the automotive and/or
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Engineer_JR120414
-
-6. **Content Artist (3D), Testing & Technical Deployment Consultant | Bosch**
+5. **Content Artist (3D), Testing & Technical Deployment Consultant | Bosch**
    - telengana, India | Work mode: unspecified | Posted: 2026-12-11 (2 days ago) | fallback (older than yesterday)
    - Fit: yes | Required Skills 2+ years of experience in 3D modeling using Blender o | Score 71
    - ID: 744000166652518 | open (ATS verified)
    - Experience: 2+ yrs | Qualification: Bachelor
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166652518
 
-7. **Computer Scientist 1 | Adobe**
-   - Noida | Work mode: unspecified | Posted: 2026-12-11 (2 days ago) | fallback (older than yesterday)
-   - Fit: yes | you need to succeed 4–7 years in software/platform engineering with strong | Score 68
-   - ID: R172249 | open (ATS verified)
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist-2_R172249
-
-8. **Threat Researcher | Zscaler**
+6. **Threat Researcher | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Posted: 2026-12-09 (4 days ago) | fallback (older than yesterday)
    - Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an | Score 68
    - ID: 5266827007 | open (ATS verified)
@@ -58,14 +43,14 @@
    - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
 
-9. **Software Engineer 3 | MongoDB**
+7. **Software Engineer 3 | MongoDB**
    - Gurugram | Work mode: unspecified | Posted: 2026-12-09 (4 days ago) | fallback (older than yesterday)
    - Fit: yes | who Has at least 3 years of professional software development experie | Score 65
    - ID: 8415284 | open (ATS verified)
    - Experience: 3 yrs | Qualification: Bachelor
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415284
 
-10. **Data Insights Specialist | Stripe**
+8. **Data Insights Specialist | Stripe**
    - Bangalore  | Work mode: unspecified | Posted: 2026-12-10 (3 days ago) | fallback (older than yesterday)
    - Fit: yes | Minimum requirements 3-8+ years experience in Data Analysis, BIE, or Technic | Score 65
    - ID: 8352145 | open (ATS verified)
@@ -76,5 +61,5 @@
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-13 10626666 10627464 8970264002 f860267a-efbe-4b99-917c-68131e65b562 JR120414 744000166652518 R172249 5266827007 8415284 8352145
+2026-12-13 10626666 10627464 8970264002 f860267a-efbe-4b99-917c-68131e65b562 744000166652518 5266827007 8415284 8352145
 ```
