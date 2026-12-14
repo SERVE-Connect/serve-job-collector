@@ -1,27 +1,13 @@
-# SERVE jobs, collected 2026-12-14 03:44 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 47. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-14 08:59 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 36. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (25)
+## IT / Software (23)
 
-### Pune (3)
-
-**Workday Integration Developer, People Systems | AlphaSense**
-- Location: Pune | Work mode: unspecified
-- Posted: 2026-12-11 (3 days ago) | New today: no
-- Fit: unknown | Score: 68
-- ID: 8970264002 / Req-104382 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002
-
-**Software Development Engineering - Advisor II | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-11 (3 days ago) | New today: no
-- Fit: unknown | Score: 66
-- ID: R-10408077 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-II_R-10408077
+### Pune (1)
 
 **VM Brakes BSW CAN Developer [Indian OEM] | Bosch**
 - Location: Pune, India | Work mode: unspecified
@@ -30,16 +16,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
-
-### Delhi NCR / Haryana (1)
-
-**Software Engineer 3 | MongoDB**
-- Location: Gurugram | Work mode: unspecified
-- Posted: 2026-12-09 (5 days ago) | New today: no
-- Fit: yes | who Has at least 3 years of professional software development experie | Score: 62
-- Experience: 3 yrs | Qualification: Bachelor
-- ID: 8415284 / 4273631652 | Status: open (ATS verified)
-- Apply: https://www.mongodb.com/careers/job/?gh_jid=8415284
 
 ### Bangalore (17)
 
@@ -206,7 +182,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624127 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
 
-### Other India (1)
+### Other India (2)
+
+**IN_RBIC_Senior Engineer_FLM_ChkP/MFO2.1 | Bosch**
+- Location: Kurli, MH, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | Industrial Production) 1+ year in Auto Component /auto ancillary manufactur | Score: 82
+- Experience: 1+ yrs | Qualification: Bachelor
+- ID: 744000166875770 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166875770
 
 **IN_Bosch Rexroth India_Engineer / Executive_Design | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -216,7 +200,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166121769 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
 
-## Data / Analytics / AI (7)
+## Data / Analytics / AI (3)
 
 ### Remote (India) (1)
 
@@ -227,40 +211,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624198 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624198/associate-ii-ml-data-operations-go-ai-operations
 
-### Bangalore (5)
-
-**Machine Learning Engineer | Bosch**
-- Location: bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-13 (1 days ago) | New today: yes
-- Fit: yes | Learning Engineer with 3–4 years of experience in computer vision, video anal | Score: 71
-- Experience: 3-4 yrs | Qualification: Bachelor
-- ID: 744000166828438 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166828438
-
-**Data Engineer I, Data Engineer I | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-10 (4 days ago) | New today: no
-- Fit: yes | - 3+ years of data engineering experience - Experience | Score: 63
-- Experience: 3+ yrs
-- ID: 10625261 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i
-
-**Data Insights Specialist | Stripe**
-- Location: Bangalore  | Work mode: unspecified
-- Posted: 2026-12-10 (4 days ago) | New today: no
-- Fit: yes | Minimum requirements 3-8+ years experience in Data Analysis, BIE, or Technic | Score: 62
-- Experience: 3-8 yrs | Qualification: Bachelor
-- Requirements: Proficiency in SQL (advanced), Python and git (intermediate)&nbsp; Data viz, dashboard building, modeling, and reporting automation
-- ID: 8352145 / See Opening ID | Status: open (ATS verified)
-- Apply: https://stripe.com/jobs/search?gh_jid=8352145
-
-**Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-08 (6 days ago) | New today: no
-- Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip | Score: 60
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 10621957 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs
+### Bangalore (1)
 
 **Applied Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -280,20 +231,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622890 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
 
-## Cybersecurity (1)
-
-### Bangalore (1)
-
-**Threat Researcher | Zscaler**
-- Location: Bangalore, IND | Work mode: unspecified
-- Posted: 2026-12-09 (5 days ago) | New today: no
-- Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an | Score: 65
-- Experience: 1-3 yrs | Qualification: Bachelor
-- Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
-- ID: 5266827007 / 261008_B32756 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
-
-## Cloud / DevOps / Infrastructure (3)
+## Cloud / DevOps / Infrastructure (5)
 
 ### Bangalore (1)
 
@@ -304,7 +242,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624106 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624106/system-development-engineer
 
-### Hyderabad (2)
+### Hyderabad (4)
+
+**Systems Development Engineer I, FO Support, FO Support | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | with Linux/Unix - 1+ years of contributing to automation for new and cu | Score: 82
+- Experience: 1+ yrs
+- ID: 10627762 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support
 
 **System Development Engineer, AFT Support | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -314,6 +260,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624548 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support
 
+**System Development Engineer, Salesforce & AWS Developer, Amazon Shipping | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: unknown | Score: 60
+- ID: 10627636 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping
+
 **System Development Engineer, SNOW | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-07 (7 days ago) | New today: no
@@ -321,17 +274,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622196 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622196/system-development-engineer-snow
 
-## QA / Testing (7)
+## QA / Testing (3)
 
-### Bangalore (2)
-
-**Software Development Engineer in Test II, Amazon Prime Core Services | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-11 (3 days ago) | New today: no
-- Fit: yes | testing experience - 3+ years of test automation frameworks and tools buil | Score: 66
-- Experience: 3+ yrs
-- ID: 10626644 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services
+### Bangalore (1)
 
 **Quality Assurance Engineer I, Amazon Leo | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -351,15 +296,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10625256 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10625256/testing-associate-accessibility-trust-privacy-accessibility-accessibility-accessibility
 
-### Hyderabad (2)
-
-**Quality Assurance Engineer I, Alexa Subscriptions and Monetization | Amazon**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-10 (4 days ago) | New today: no
-- Fit: yes | - 1+ years of quality assurance engineering experience | Score: 70
-- Experience: 1+ yrs
-- ID: 10624591 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization
+### Hyderabad (1)
 
 **AIT Quality Assurance SME, Audits and Insights Team, Audit and Insights Team | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -369,59 +306,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620765 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team
 
-### Other India (2)
+## IT Support / Operations (2)
 
-**System test Engineer Electrification | Bosch**
-- Location: coimbatore, India | Work mode: unspecified
-- Posted: 2026-12-13 (1 days ago) | New today: yes
-- Fit: yes | standards. EEE 1-5 years | Score: 74
-- Experience: 1-5 yrs
-- ID: 744000166828218 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166828218
-
-**Content Artist (3D), Testing & Technical Deployment Consultant | Bosch**
-- Location: telengana, India | Work mode: unspecified
-- Posted: 2026-12-11 (3 days ago) | New today: no
-- Fit: yes | Required Skills 2+ years of experience in 3D modeling using Blender o | Score: 68
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 744000166652518 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166652518
-
-## IT Support / Operations (4)
-
-### Mumbai (1)
-
-**IT Support Associate, IT Services Variable | Amazon**
-- Location: Mumbai, India | Work mode: unspecified
-- Posted: 2026-12-07 (7 days ago) | New today: no
-- Fit: yes | - 3+ years of corporate setting Windows, Mac or Linux O | Score: 73
-- Experience: 3+ yrs
-- ID: 10622110 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10622110/it-support-associate-it-services-variable
-
-### Bangalore (3)
-
-**Business Analyst Support, IES Titan | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-12 (2 days ago) | New today: no
-- Fit: yes | - 1+ years of data analytics or automation experience - | Score: 75
-- Experience: 1+ yrs | Qualification: Bachelor
-- ID: 10626666 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan
+### Bangalore (1)
 
 **Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-10 (4 days ago) | New today: no
-- Fit: yes | - 1+ years of software development, or 1+ years of tech | Score: 64
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | - 1+ years of software development, or 1+ years of tech | Score: 76
 - Experience: 1+ yrs
-- ID: 10624251 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10624251/support-engineer-intelligent-document-processing-cors-rapid-solutions
+- ID: 10627648 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions
 
-**ITS_Associate_IT Support | Bosch**
-- Location: bangalore, India | Work mode: unspecified
-- Posted: 2026-12-10 (4 days ago) | New today: no
-- Fit: yes | advantage. Experience : 3-5 years of experience in a technical support or help | Score: 62
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: User Support and Troubleshooting: Serve as the first point of contact for technical support, handling inbound requests email, or ticketing system. Provide basic troubleshooting for Windows-based systems, including desktops, laptops, and peripherals. Assist with common issues related to software
-- ID: 744000166473698 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166473698
+### Hyderabad (1)
+
+**Business Accountability Specialist – Audit Support | Wells Fargo**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | Qualifications: 2+ years of risk management, business controls, quali | Score: 81
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: R-577962 / R-577962 | Status: open (ATS verified)
+- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Business-Accountability-Specialist---Audit-Support_R-577962

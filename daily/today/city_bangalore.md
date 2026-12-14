@@ -1,21 +1,21 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 03:44 UTC
-10 jobs, best score first: 4 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 08:59 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **ICQA Research Analyst, ICQA | Amazon**
+1. **Commercial Loan Closing representative | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 80
+   - Fit: yes | Qualifications: 1+ year of Commercial Loan Closing support experienc
+   - Experience: 1+ yrs | Qualification: Bachelor
+   - ID: R-536347 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Commercial-Loan-Closing-representative_R-536347
+
+2. **ICQA Research Analyst, ICQA | Amazon**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-13 (1 days ago) | fresh | Score 78
    - Fit: yes | - 1+ years of customer-facing environment, warehousing,
    - Experience: 1+ yrs | Qualification: Bachelor
    - ID: 10627519 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa
-
-2. **People Support Associate (Recruitment Coordination) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (4 days ago) | fallback | Score 73
-   - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 8447243 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
 3. **Backend Developer (FastAPI, Python, AWS, MongoDB) | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: IT / Software
@@ -25,59 +25,44 @@
    - ID: 744000166828398 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166828398
 
-4. **Machine Learning Engineer | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-13 (1 days ago) | fresh | Score 71 | second job
-   - Fit: yes | Learning Engineer with 3–4 years of experience in computer vision, video anal
-   - Experience: 3-4 yrs | Qualification: Bachelor
-   - ID: 744000166828438 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166828438
+4. **Senior Manager, Associate Relations | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 61
+   - Fit: no | multiple stakeholders 13+ years of Human Resources experience, with a focus
+   - Experience: 13+ yrs | Qualification: Bachelor
+   - Requirements: MBA or PGDM Full-time At least 12 years of client management experience At least 5 years of experience as a Human Resources Business Partner At least 1 year of experience leading project teams Preferred Qualifications Knowledge of employment law and practices 10+ years of experience working in a
+   - ID: R1006893 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893
 
-5. **Business Analyst | Bangalore | Paytm Money | Paytm**
-   - Bangalore, Karnataka | Work mode: onsite | Section: IT / Software
-   - Posted: 2026-12-10 (4 days ago) | fallback | Score 68
-   - Fit: yes | Requirements: ● Minimum 3-4 years of Business Analyst, with Stock Broking Indu
-   - Experience: 3-4 yrs | Qualification: Bachelor
-   - ID: f860267a-efbe-4b99-917c-68131e65b562 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/f860267a-efbe-4b99-917c-68131e65b562
+5. **Manager / Senior Manager : HRBP | Meesho**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 57
+   - Fit: no | works across the team. 5+ years of experience in a similar role, preferably
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 0770ebb0-71ea-41a4-bbb4-863524e11255 | open (ATS verified)
+   - Apply: https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255
 
-6. **Threat Researcher | Zscaler**
-   - Bangalore, IND | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-09 (5 days ago) | fallback | Score 65
-   - Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
-   - ID: 5266827007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
+6. **Lead Software Development Engineer | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
+   - Fit: no | we are looking for: 5+ years of experience in professional software techn
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 4762060005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
 
-7. **Executive, Group Compliance | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (6 days ago) | fallback | Score 65
-   - Fit: yes | Secretary with up to 2 years of relevant PQE Flexible and able to priorit
-   - Experience: 2 yrs | Qualification: Bachelor
-   - ID: 4761661005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
+7. **Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm) | Salesforce**
+   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
+   - Fit: no | equivalent field with 6+ years of software development experience Experienc
+   - Experience: 6+ yrs | Qualification: Bachelor
+   - ID: JR338172-1 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1
 
-8. **Mid Market Account Executive | Elastic**
-   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (3 days ago) | fallback | Score 54
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 8472881 | open (ATS verified)
-   - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881
-
-9. **Application engineer | MongoDB**
-   - Bengaluru | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-10 (4 days ago) | fallback | Score 54
-   - Fit: yes | Key Qualifications 4–7 years of experience in software development, with
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - ID: 8333589 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589
-
-10. **Sr Software Engineer, Amazon Now  | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-13 (1 days ago) | fresh | Score 49 | second job
-   - Fit: no | - 8+ years of non-internship professional software deve
+8. **Sr. Staff Software Development Engineer - Go + Microservices | Zscaler**
+   - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-13 (1 days ago) | fresh | Score 53
+   - Fit: no | or similar AI tooling) 8+ years of professional software engineering experie
    - Experience: 8+ yrs | Qualification: Bachelor
-   - ID: 10627524 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10627524/sr-software-engineer-amazon-now
+   - Requirements: (Minimum Qualifications) Hands-on experience leveraging AI-assisted development workflows (e.g., Claude Code, GitHub Copilot, or similar AI tooling) 8+ years of professional software engineering experience designing and building large-scale backend solutions using Go (Golang) and Python Proven
+   - ID: 5312770007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5312770007
