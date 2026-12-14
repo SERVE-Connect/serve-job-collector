@@ -1,9 +1,9 @@
-# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-13 09:39 UTC
+# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-14 03:44 UTC
 4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Talent Acquisition Partner | AlphaSense**
    - Remote - India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-09 (4 days ago) | fallback | Score 78
+   - Posted: 2026-12-09 (5 days ago) | fallback | Score 75
    - Fit: yes | What We're Looking For 2-5 years of experience in talent acquisition, recruit
    - Experience: 2-5 yrs
    - Requirements: 2-5 years of experience in talent acquisition, recruitment, or a related field (in-house or agency). Proven experience handling end-to-end recruitment for multiple roles at once. Strong sourcing skills, including Boolean search and LinkedIn Recruiter. Good stakeholder management skills, with the
@@ -12,7 +12,7 @@
 
 2. **Recruiter, Contract | MongoDB**
    - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 77
+   - Posted: 2026-12-11 (3 days ago) | fallback | Score 74
    - Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr
    - Experience: 2+ yrs | Qualification: Bachelor
    - Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
@@ -21,7 +21,7 @@
 
 3. **People Support Associate (Recruitment Coordination) | Stripe**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (3 days ago) | fallback | Score 76
+   - Posted: 2026-12-10 (4 days ago) | fallback | Score 73
    - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
    - Experience: 0-2 yrs | Qualification: Bachelor
    - ID: 8447243 | open (ATS verified)
@@ -29,7 +29,7 @@
 
 4. **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (5 days ago) | fallback | Score 49
+   - Posted: 2026-12-08 (6 days ago) | fallback | Score 49
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10623018 | open (listed in employer's live search)

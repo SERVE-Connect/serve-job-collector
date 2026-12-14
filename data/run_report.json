@@ -13,11 +13,11 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 230
+  "listed": 229
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 347
+  "listed": 341
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -25,7 +25,7 @@
  },
  "greenhouse:Zscaler": {
   "ok": true,
-  "listed": 348
+  "listed": 346
  },
  "greenhouse:PubMatic": {
   "ok": true,
@@ -45,15 +45,15 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 802
+  "listed": 801
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 551
+  "listed": 553
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 732
+  "listed": 730
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 342
+  "listed": 340
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -69,7 +69,7 @@
  },
  "greenhouse:MongoDB": {
   "ok": true,
-  "listed": 450
+  "listed": 448
  },
  "greenhouse:Netskope": {
   "ok": true,
@@ -97,7 +97,7 @@
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 190
+  "listed": 191
  },
  "lever:Coupa": {
   "ok": true,
@@ -135,41 +135,37 @@
   "ok": false,
   "error": "HTTP 429"
  },
- "workday:Autodesk": {
-  "ok": true,
-  "listed": 1
- },
  "workday:NVIDIA": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": true,
-  "listed": 13
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:BMC Software": {
   "ok": true,
   "listed": 0
  },
  "workday:Fiserv": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 12
  },
  "workday:Salesforce": {
   "ok": true,
   "listed": 114
  },
  "workday:Adobe": {
-  "ok": true,
-  "listed": 66
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:HP": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:Wells Fargo": {
-  "ok": true,
-  "listed": 81
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Barclays": {
   "ok": false,
@@ -181,7 +177,7 @@
  },
  "workday:Capital One": {
   "ok": true,
-  "listed": 19
+  "listed": 17
  },
  "workday:Intel": {
   "ok": false,
@@ -213,7 +209,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 317
+  "listed": 318
  },
  "remote:We Work Remotely": {
   "ok": true,
