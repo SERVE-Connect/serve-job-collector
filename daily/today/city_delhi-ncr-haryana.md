@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-14 09:55 UTC
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-14 10:50 UTC
 7 jobs, best score first: 3 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Recruiter, Contract | MongoDB**
@@ -51,15 +51,7 @@
    - ID: 8468330 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8468330
 
-7. **Commercial Account Manager | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (3 days ago) | fallback | Score 50 | second job
-   - Fit: no | What you'll bring 1-2 years of experience in B2B SaaS or another recurri
-   - Experience: 1-2 yrs | Qualification: Bachelor
-   - ID: 8468330 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8468330
-
-8. **Applied Scientist I, Amazon Supply Chain Services | Amazon**
+7. **Applied Scientist I, Amazon Supply Chain Services | Amazon**
    - Gurugram, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-10 (4 days ago) | fallback | Score 44
    - Fit: unknown

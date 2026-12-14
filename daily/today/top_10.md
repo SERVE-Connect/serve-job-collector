@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-14 09:55 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-14 10:50 UTC
 10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **SDE II, AFFS, Amazon | Amazon**
@@ -74,10 +74,10 @@
    - ID: 4761661005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
 
-10. **Software Engineering AMTS | Salesforce**
+10. **Summer 2027 Intern - Software Engineer | Salesforce**
    - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 63
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: JR307116 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
+   - ID: JR337715 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715

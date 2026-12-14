@@ -1,4 +1,4 @@
-# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-14 09:55 UTC
+# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-14 10:50 UTC
 3 jobs, best score first: 0 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
@@ -9,15 +9,7 @@
    - ID: 10626330 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10626330/functional-app-analyst-affs-accounting-onboarding
 
-2. **Commercial Loan Closing representative | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-14 (0 days ago) | fresh | Score 80
-   - Fit: yes | Qualifications: 1+ year of Commercial Loan Closing support experienc
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R-536347 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Commercial-Loan-Closing-representative_R-536347
-
-3. **BI Financial Analyst, AFFS Accounting Onboarding  | Amazon**
+2. **BI Financial Analyst, AFFS Accounting Onboarding  | Amazon**
    - Pune, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-09 (5 days ago) | fallback | Score 80 | second job
    - Fit: yes | - 1+ years of finance experience - 1+ years of Accounts

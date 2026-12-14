@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-14 09:55 UTC
-8 jobs, best score first: 3 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-14 10:50 UTC
+8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **SDE II, AFFS, Amazon | Amazon**
    - Pune, India | Work mode: unspecified | Section: Non-IT / Other
@@ -9,15 +9,7 @@
    - ID: 10626634 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10626634/sde-ii-affs-amazon
 
-2. **Functional App Analyst, AFFS Accounting Onboarding  | Amazon**
-   - Pune, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (4 days ago) | fallback | Score 83 | second job
-   - Fit: yes | - 2+ years of building financial and operational report
-   - Experience: 2+ yrs
-   - ID: 10626330 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10626330/functional-app-analyst-affs-accounting-onboarding
-
-3. **Salesforce Technical Architect(Education cloud ) | Salesforce**
+2. **Salesforce Technical Architect(Education cloud ) | Salesforce**
    - India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 70
    - Fit: no | work experience, etc.) 9-14 years CRM experience with a minimum of 6 years on
@@ -26,13 +18,21 @@
    - ID: JR369742 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742
 
-4. **Director, Finance | Druva**
+3. **Director, Finance | Druva**
    - Pune, Maharashtra, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 70
    - Fit: no | What you bring Required 12+ years of progressive experience in FP&amp;A, busin
    - Experience: 12+ yrs | Qualification: Master
    - ID: 8970144002 | open (ATS verified)
    - Apply: https://www.druva.com/why-druva/explore/careers/jobs/8970144002/?gh_jid=8970144002
+
+4. **Director, Technical Consulting (Salesforce Data & Marketing Cloud) | Salesforce**
+   - India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 68 | second job
+   - Fit: no
+   - Qualification: Bachelor
+   - ID: JR340414 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting_JR340414
 
 5. **Senior Workday Systems Analyst | AlphaSense**
    - Pune | Work mode: unspecified | Section: Non-IT / Other
@@ -63,5 +63,5 @@
    - Fit: no | high school diploma and 5+ years of experience in financial services, life in
    - Experience: 5+ yrs | Qualification: Diploma
    - Requirements: Bachelor’s degree required or high school diploma and 5+ years of experience in financial services, life insurance, annuity and mutual funds. Demonstrated skills and experience in research and related documentation. Quality focus and high attention to detail. Ability to ascertain and effectively
-   - ID: 4734364006 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734364006
+   - ID: 4734369006 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734369006

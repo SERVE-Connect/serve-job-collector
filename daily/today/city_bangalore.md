@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 09:55 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 10:50 UTC
+9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Network Engineer | Bosch**
    - bangalore, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
@@ -17,21 +17,21 @@
    - ID: 10627519 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa
 
-3. **Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-12-14 (0 days ago) | fresh | Score 76 | second job
-   - Fit: yes | - 1+ years of software development, or 1+ years of tech
-   - Experience: 1+ yrs
-   - ID: 10627648 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions
+3. **Senior Solutions Architect | MongoDB**
+   - Mumbai | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 69
+   - Fit: no | you will have: Ideally 8+ years of related experience in a customer facing r
+   - Experience: 8+ yrs | Qualification: Bachelor
+   - ID: 8476006 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8476006
 
-4. **Software Engineering AMTS | Salesforce**
+4. **Summer 2027 Intern - Software Engineer | Salesforce**
    - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 63
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: JR307116 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
+   - ID: JR337715 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
 
 5. **Senior Manager, Associate Relations | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
@@ -58,7 +58,15 @@
    - ID: 4762060005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
 
-8. **Sr. Staff Software Development Engineer - Go + Microservices | Zscaler**
+8. **Staff Software Engineer, Apple | Okta**
+   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
+   - Fit: no | Minimum Requirements 7+ years of progressive software development experien
+   - Experience: 7+ yrs | Qualification: Bachelor
+   - ID: 8484371 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8484371
+
+9. **Sr. Staff Software Development Engineer - Go + Microservices | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-13 (1 days ago) | fresh | Score 53
    - Fit: no | or similar AI tooling) 8+ years of professional software engineering experie

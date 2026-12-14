@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-14 09:55 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 39. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-14 10:50 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 41. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (23)
+## IT / Software (27)
 
 ### Pune (1)
 
@@ -17,7 +17,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (19)
+### Bangalore (21)
+
+**Business Intel Engineer, Center of Excellence, MEATR 3P | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | t-test, Chi-squared) - 2+ years of analyzing and interpreting data with Reds | Score: 76
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: 10624234 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10624234/business-intel-engineer-center-of-excellence-meatr-3p
 
 **Software Engineer_Full_Stack | Bosch**
 - Location: bangalore, India | Work mode: unspecified
@@ -50,6 +58,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10626645 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
+
+**Summer 2027 Intern - Software Engineer | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- ID: JR337715 / JR337715 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
 
 **Software Engineering AMTS | Salesforce**
 - Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
