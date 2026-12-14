@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-14 08:59 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 36. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-14 09:55 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 39. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -17,7 +17,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165674798 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165674798
 
-### Bangalore (17)
+### Bangalore (19)
+
+**Software Engineer_Full_Stack | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | field. Experience : • 3-5 years of proven experience as a Full Stack Develop | Score: 74
+- Experience: 3-5 yrs | Qualification: Bachelor
+- ID: 744000166910799 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166910799
 
 **Backend Developer (FastAPI, Python, AWS, MongoDB) | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -42,6 +50,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10626645 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
+
+**Software Engineering AMTS | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: no
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- ID: JR307116 / JR307116 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
 
 **EAD2-JD003 Drive Software Developer | Bosch**
 - Location: hosur road bangalore, India | Work mode: unspecified
@@ -231,9 +247,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622890 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
 
-## Cloud / DevOps / Infrastructure (5)
+## Cloud / DevOps / Infrastructure (7)
 
-### Bangalore (1)
+### Bangalore (2)
+
+**Network Engineer | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | is appreciated. 2 years+ working experience on network design for a | Score: 80
+- Experience: 2 yrs | Qualification: Bachelor
+- ID: 744000166913364 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166913364
 
 **System Development Engineer | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -242,7 +266,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624106 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624106/system-development-engineer
 
-### Hyderabad (4)
+### Hyderabad (5)
 
 **Systems Development Engineer I, FO Support, FO Support | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -266,6 +290,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 60
 - ID: 10627636 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping
+
+**System Development Engineer, Amazon Global Logistics | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: unknown | Score: 60
+- ID: 10627824 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics
 
 **System Development Engineer, SNOW | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -306,7 +337,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620765 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620765/ait-quality-assurance-sme-audits-and-insights-team-audit-and-insights-team
 
-## IT Support / Operations (2)
+## IT Support / Operations (1)
 
 ### Bangalore (1)
 
@@ -317,13 +348,3 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 1+ yrs
 - ID: 10627648 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions
-
-### Hyderabad (1)
-
-**Business Accountability Specialist – Audit Support | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: yes | Qualifications: 2+ years of risk management, business controls, quali | Score: 81
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-577962 / R-577962 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Business-Accountability-Specialist---Audit-Support_R-577962

@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-14 08:59 UTC
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-14 09:55 UTC
 6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Solution Builder (Strategic Builder)_MUM | Salesforce**

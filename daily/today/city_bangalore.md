@@ -1,13 +1,13 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 08:59 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 09:55 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Commercial Loan Closing representative | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+1. **Network Engineer | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 80
-   - Fit: yes | Qualifications: 1+ year of Commercial Loan Closing support experienc
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R-536347 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Commercial-Loan-Closing-representative_R-536347
+   - Fit: yes | is appreciated. 2 years+ working experience on network design for a
+   - Experience: 2 yrs | Qualification: Bachelor
+   - ID: 744000166913364 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166913364
 
 2. **ICQA Research Analyst, ICQA | Amazon**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
@@ -17,15 +17,23 @@
    - ID: 10627519 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa
 
-3. **Backend Developer (FastAPI, Python, AWS, MongoDB) | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-13 (1 days ago) | fresh | Score 71
-   - Fit: yes | science or equivalent 3-6 Years
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: 744000166828398 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166828398
+3. **Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 76 | second job
+   - Fit: yes | - 1+ years of software development, or 1+ years of tech
+   - Experience: 1+ yrs
+   - ID: 10627648 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions
 
-4. **Senior Manager, Associate Relations | Capital One**
+4. **Software Engineering AMTS | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 63
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: JR307116 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
+
+5. **Senior Manager, Associate Relations | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 61
    - Fit: no | multiple stakeholders 13+ years of Human Resources experience, with a focus
@@ -34,7 +42,7 @@
    - ID: R1006893 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893
 
-5. **Manager / Senior Manager : HRBP | Meesho**
+6. **Manager / Senior Manager : HRBP | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 57
    - Fit: no | works across the team. 5+ years of experience in a similar role, preferably
@@ -42,21 +50,13 @@
    - ID: 0770ebb0-71ea-41a4-bbb4-863524e11255 | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255
 
-6. **Lead Software Development Engineer | Razorpay**
+7. **Lead Software Development Engineer | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
    - Fit: no | we are looking for: 5+ years of experience in professional software techn
    - Experience: 5+ yrs | Qualification: Bachelor
    - ID: 4762060005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
-
-7. **Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm) | Salesforce**
-   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
-   - Fit: no | equivalent field with 6+ years of software development experience Experienc
-   - Experience: 6+ yrs | Qualification: Bachelor
-   - ID: JR338172-1 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1
 
 8. **Sr. Staff Software Development Engineer - Go + Microservices | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)

@@ -1,5 +1,5 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-14 08:59 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-14 09:55 UTC
+10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Salesforce Technical Architect(Education cloud ) | Salesforce**
    - India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -26,21 +26,21 @@
    - ID: 10627651 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627651/manager-i-support-engineering-cors-rapid-solutions
 
-4. **Member of Technical Staff, Software Engineering | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (0 days ago) | fresh | Score 57 | second job
-   - Fit: no | We are looking for a 4-6 years experience developer with strong hands-on ex
-   - Experience: 4-6 yrs | Qualification: Bachelor
-   - ID: JR356805 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Member-of-Technical-Staff--Software-Engineering_JR356805
-
-5. **Lead Software Development Engineer | Razorpay**
+4. **Lead Software Development Engineer | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
    - Fit: no | we are looking for: 5+ years of experience in professional software techn
    - Experience: 5+ yrs | Qualification: Bachelor
    - ID: 4762060005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
+
+5. **Salesforce Technical Architect - Consumer Goods | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56 | second job
+   - Fit: no | You're Our Person If... 10+ years of experience in developing technology solut
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: JR372181 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Technical-Architect---Consumer-Goods_JR372181
 
 6. **Sr. Staff Software Development Engineer - Go + Microservices | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -59,9 +59,26 @@
    - ID: 744000166829858 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166829858
 
-8. **Lead Software Engineer - Java with React JS | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-13 (1 days ago) | fresh | Score 45
-   - Fit: no
-   - ID: R-585255 | unchecked (HTTP 429)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Java-with-React-JS_R-585255
+8. **Senior Workato Engineer | MongoDB**
+   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-10 (4 days ago) | fallback | Score 47
+   - Fit: no | or related field with 5+ years of enterprise integration experience At leas
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 8462604 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8462604
+
+9. **Principal Data Platform Engineer | Okta**
+   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (5 days ago) | fallback | Score 41
+   - Fit: no | You Bring Experience: 12+ years of experience in data platform or software e
+   - Experience: 12+ yrs | Qualification: Bachelor
+   - ID: 8469682 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8469682
+
+10. **Senior Director - Machine Learning Engineering | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-09 (5 days ago) | fallback | Score 41
+   - Fit: no | experience At least 10 years of experience programming with Python, Java,
+   - Experience: 10 yrs | Qualification: Bachelor
+   - ID: R1004320 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Director---Machine-Learning-Engineering_R1004320

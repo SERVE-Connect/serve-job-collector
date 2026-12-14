@@ -5,7 +5,7 @@
  },
  "greenhouse:Zinnia": {
   "ok": true,
-  "listed": 25
+  "listed": 22
  },
  "greenhouse:Meltplan": {
   "ok": true,
@@ -25,7 +25,7 @@
  },
  "greenhouse:Zscaler": {
   "ok": true,
-  "listed": 348
+  "listed": 347
  },
  "greenhouse:PubMatic": {
   "ok": true,
@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 801
+  "listed": 800
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -53,7 +53,7 @@
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 730
+  "listed": 731
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -140,12 +140,12 @@
   "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 13
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
   "ok": false,
@@ -180,8 +180,8 @@
   "listed": 18
  },
  "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 84
  },
  "workday:Qualcomm": {
   "ok": true,

@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-14 08:59 UTC
-8 jobs, best score first: 3 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-14 09:55 UTC
+7 jobs, best score first: 3 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Recruiter, Contract | MongoDB**
    - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
@@ -43,13 +43,13 @@
    - ID: 2252f8ff-16b1-426e-be9b-3cb8c395fb1c | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/2252f8ff-16b1-426e-be9b-3cb8c395fb1c
 
-6. **HR Business Partner - Operations Functions | Zinnia**
-   - Noida, Uttar Pradesh, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (3 days ago) | fallback | Score 50
-   - Fit: no | What you'll bring: 6+ years as an HRBP, People Partner or Generalist, ex
-   - Experience: 6+ yrs | Qualification: Bachelor
-   - ID: 4735755006 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4735755006
+6. **Commercial Account Manager | MongoDB**
+   - Gurugram | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (3 days ago) | fallback | Score 50 | second job
+   - Fit: no | What you'll bring 1-2 years of experience in B2B SaaS or another recurri
+   - Experience: 1-2 yrs | Qualification: Bachelor
+   - ID: 8468330 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8468330
 
 7. **Commercial Account Manager | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other

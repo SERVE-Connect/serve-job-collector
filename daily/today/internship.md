@@ -1,4 +1,10 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-14 08:59 UTC
-0 jobs, best score first: 0 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-14 09:55 UTC
+1 jobs, best score first: 1 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-No qualifying jobs in this list today.
+1. **SDE I Intern, Amazon University Talent Acquisition | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 64
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 10627794 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition

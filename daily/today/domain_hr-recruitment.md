@@ -1,5 +1,5 @@
-# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-14 08:59 UTC
-3 jobs, best score first: 0 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-14 09:55 UTC
+4 jobs, best score first: 1 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Recruiter, Contract | MongoDB**
    - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
@@ -18,9 +18,17 @@
    - ID: 8447243 | open (ATS verified)
    - Apply: https://stripe.com/jobs/search?gh_jid=8447243
 
-3. **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
+3. **SDE I Intern, Amazon University Talent Acquisition | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (6 days ago) | fallback | Score 49
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 64
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 10627794 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition
+
+4. **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-08 (6 days ago) | fallback | Score 49 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10623018 | open (listed in employer's live search)

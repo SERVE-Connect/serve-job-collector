@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-14 08:59 UTC
-Window: last 7 days. Boards read OK: 41. Boards failed: 14. Jobs: 302 (IT: 133).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-14 09:55 UTC
+Window: last 7 days. Boards read OK: 41. Boards failed: 14. Jobs: 276 (IT: 129).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (24)
+## IT / Software (26)
 
 ### Pune (1)
 
@@ -28,7 +28,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8415284 / 4273631652 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8415284
 
-### Bangalore (17)
+### Bangalore (19)
+
+**Software Engineer_Full_Stack | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | field. Experience : • 3-5 years of proven experience as a Full Stack Develop | Score: 74
+- Experience: 3-5 yrs | Qualification: Bachelor
+- ID: 744000166910799 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166910799
 
 **Backend Developer (FastAPI, Python, AWS, MongoDB) | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -53,6 +61,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10626645 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
+
+**Software Engineering AMTS | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: no
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- ID: JR307116 / JR307116 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
 
 **EAD2-JD003 Drive Software Developer | Bosch**
 - Location: hosur road bangalore, India | Work mode: unspecified
@@ -312,9 +328,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5266827007 / 261008_B32756 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
 
-## Cloud / DevOps / Infrastructure (5)
+## Cloud / DevOps / Infrastructure (7)
 
-### Bangalore (1)
+### Bangalore (2)
+
+**Network Engineer | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: yes | is appreciated. 2 years+ working experience on network design for a | Score: 80
+- Experience: 2 yrs | Qualification: Bachelor
+- ID: 744000166913364 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166913364
 
 **System Development Engineer | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -323,7 +347,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624106 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624106/system-development-engineer
 
-### Hyderabad (4)
+### Hyderabad (5)
 
 **Systems Development Engineer I, FO Support, FO Support | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -347,6 +371,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 60
 - ID: 10627636 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping
+
+**System Development Engineer, Amazon Global Logistics | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: unknown | Score: 60
+- ID: 10627824 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics
 
 **System Development Engineer, SNOW | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -460,17 +491,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166473698 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166473698
 
-### Hyderabad (1)
-
-**Business Accountability Specialist – Audit Support | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: yes | Qualifications: 2+ years of risk management, business controls, quali | Score: 81
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-577962 / R-577962 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Business-Accountability-Specialist---Audit-Support_R-577962
-
-## Senior IT roles (5+ yrs) (81)
+## Senior IT roles (5+ yrs) (74)
 
 ### Pune (7)
 
@@ -642,7 +663,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR371259 / JR371259 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259
 
-### Bangalore (44)
+### Bangalore (41)
 
 **Manager I, Support Engineering, CORS - Rapid Solutions | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -659,6 +680,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5+ yrs | Qualification: Bachelor
 - ID: 4762060005 / 15063 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
+
+**Salesforce Technical Architect - Consumer Goods | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: no | You're Our Person If... 10+ years of experience in developing technology solut | Score: 56
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: JR372181 / JR372181 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Technical-Architect---Consumer-Goods_JR372181
 
 **Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm) | Salesforce**
 - Location: India - Hyderabad India - Bangalore India | Work mode: unspecified
@@ -774,13 +803,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166595459 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166595459
 
-**Senior Software Engineer - Full Stack (Java/.NET) + AI/GenAI/Agentic AI | Wells Fargo**
+**Senior Applied Scientist, Alexa Ads | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-10 (4 days ago) | New today: no
-- Fit: no | Qualifications: 4+ years of software engineering experience, or equiv | Score: 44
-- Experience: 4+ yrs | Qualification: Bachelor
-- ID: R-589928 / R-589928 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Full-Stack--Java-NET----AI-GenAI-Agentic-AI_R-589928
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: no | - 8+ years of building machine learning models for busi | Score: 46
+- Experience: 8+ yrs | Qualification: Bachelor
+- ID: 10627615 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627615/senior-applied-scientist-alexa-ads
 
 **GenAI/Agentic AI specialists | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -814,14 +843,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10626652 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10626652/sr-pmt-ai-tools-international-seller-services
 
-**Senior SDE- Kernel Engineer, SSG | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-11 (3 days ago) | New today: no
-- Fit: no | - 10+ years of non-internship professional software deve | Score: 43
-- Experience: 10+ yrs
-- ID: 10627158 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10627158/senior-sde-kernel-engineer-ssg
-
 **Principal Data Platform Engineer | Okta**
 - Location: Bengaluru | Work mode: unspecified
 - Posted: 2026-12-09 (5 days ago) | New today: no
@@ -841,10 +862,10 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 **Staff Software Engineer | Okta**
 - Location: Bengaluru | Work mode: unspecified
 - Posted: 2026-12-08 (6 days ago) | New today: no
-- Fit: no | with at least 8 years of experience designing and building enterpr | Score: 41
-- Experience: 8 yrs | Qualification: Bachelor
-- ID: 8450545 / REQ5311 | Status: open (ATS verified)
-- Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8450545
+- Fit: no | a cloud infrastructure 8+ years of Software Development in Java, preferably | Score: 41
+- Experience: 8+ yrs | Qualification: PhD
+- ID: 8450541 / REQ5316 | Status: open (ATS verified)
+- Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8450541
 
 **Staff Software Engineer - Authentication | Okta**
 - Location: Bengaluru | Work mode: unspecified
@@ -1009,15 +1030,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10626851 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10626851/software-development-manager-device-cloud-services-india
 
-### Hyderabad (12)
-
-**Member of Technical Staff, Software Engineering | Salesforce**
-- Location: India - Hyderabad | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: no | We are looking for a 4-6 years experience developer with strong hands-on ex | Score: 57
-- Experience: 4-6 yrs | Qualification: Bachelor
-- ID: JR356805 / JR356805 | Status: open (ATS verified)
-- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Member-of-Technical-Staff--Software-Engineering_JR356805
+### Hyderabad (8)
 
 **Network Infrastructure Deployment Manager, Infra Networking | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -1026,6 +1039,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 7+ yrs
 - ID: 10627653 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10627653/network-infrastructure-deployment-manager-infra-networking
+
+**Sys Dev Engineering Manager, Amazon Global Logistics | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: no | teams experience - 7+ years of relevant hands-on systems engineering and | Score: 53
+- Experience: 7+ yrs | Qualification: Bachelor
+- ID: 10627827 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627827/sys-dev-engineering-manager-amazon-global-logistics
 
 **Business Analyst II, SPTO Tools, Systems and Automation | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -1137,19 +1158,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000165682264 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000165682264
 
-## Clinical / Research (1)
-
-### Hyderabad (1)
-
-**Securities Research Associate Manager (Investment Banking - Capital Markets) | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: no | Approximately 8–10 years of relevant experience in Debt Capital Marke | Score: 62
-- Experience: 8-10 yrs | Qualification: Bachelor
-- ID: R-591009 / R-591009 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Securities-Research-Associate-Manager--Investment-Banking---Capital-Markets-_R-591009
-
-## Non-IT / Other (168)
+## Non-IT / Other (147)
 
 ### Pune (11)
 
@@ -1222,8 +1231,8 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: no | high school diploma and 5+ years of experience in financial services, life in | Score: 55
 - Experience: 5+ yrs | Qualification: Diploma
 - Requirements: Bachelor’s degree required or high school diploma and 5+ years of experience in financial services, life insurance, annuity and mutual funds. Demonstrated skills and experience in research and related documentation. Quality focus and high attention to detail. Ability to ascertain and effectively
-- ID: 4734364006 / 7841 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734364006
+- ID: 4734369006 / 7842 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/zinnia/jobs/4734369006
 
 **Mulesoft Technical Manager | Salesforce**
 - Location: India - Pune India - Mumbai India - Hyderabad India [multi-city] | Work mode: unspecified
@@ -1367,7 +1376,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10620379 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10620379/slp-expert-intl-inslp
 
-### Remote (India) (8)
+### Remote (India) (7)
 
 **Talent Acquisition Partner | AlphaSense**
 - Location: Remote - India | Work mode: remote
@@ -1422,15 +1431,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10623109 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10623109/vrmo-seller-onboard-asc-cn-in-person-verification-var
 
-**Risk Manager II, TSI, SCI and REs-Q | Amazon**
-- Location: Bangalore - Virtual, India | Work mode: remote
-- Posted: 2026-12-08 (6 days ago) | New today: no
-- Fit: no | Score: 50
-- Qualification: Bachelor
-- ID: 10622655 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10622655/risk-manager-ii-tsi-sci-and-res-q
-
-### Delhi NCR / Haryana (16)
+### Delhi NCR / Haryana (15)
 
 **Recruiter, Contract | MongoDB**
 - Location: Bengaluru; Gurugram | Work mode: unspecified
@@ -1489,14 +1490,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: c42f8700-4d2f-4278-9046-328c1a5ae923 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923
-
-**HR Business Partner - Operations Functions | Zinnia**
-- Location: Noida, Uttar Pradesh, India | Work mode: unspecified
-- Posted: 2026-12-11 (3 days ago) | New today: no
-- Fit: no | What you'll bring: 6+ years as an HRBP, People Partner or Generalist, ex | Score: 50
-- Experience: 6+ yrs | Qualification: Bachelor
-- ID: 4735755006 / 7923 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/zinnia/jobs/4735755006
 
 **Commercial Account Manager | MongoDB**
 - Location: Gurugram | Work mode: unspecified
@@ -1562,23 +1555,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10622999 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10622999/technical-program-manager-ai-ops-integration
 
-### Bangalore (91)
-
-**Commercial Loan Closing representative | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: no
-- Fit: yes | Qualifications: 1+ year of Commercial Loan Closing support experienc | Score: 80
-- Experience: 1+ yrs | Qualification: Bachelor
-- ID: R-536347 / R-536347 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Commercial-Loan-Closing-representative_R-536347
-
-**Business Execution Consultant (Prompt Design / LLM Document Extraction Specialist) | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: no
-- Fit: yes | Qualifications: 2+ years of Business Execution, Implementation, or St | Score: 80
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-578149 / R-578149 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-578149
+### Bangalore (80)
 
 **ICQA Research Analyst, ICQA | Amazon**
 - Location: Bangalore, India | Work mode: unspecified
@@ -1653,13 +1630,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 4761661005 / 15054 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
 
-**Data Product Management Consultant | Wells Fargo**
+**SDE I Intern, Amazon University Talent Acquisition | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-08 (6 days ago) | New today: no
-- Fit: yes | Qualifications: 2+ years of data product or data management experienc | Score: 65
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-590496 / R-590496 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: unknown | Score: 64
+- Qualification: Bachelor
+- ID: 10627794 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition
 
 **Senior Manager, Associate Relations | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
@@ -1695,29 +1672,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR371417 / JR371417 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Solution-Builder--Technical-Builder----BLR_JR371417
 
-**Wealth Underwriting Assistant | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: unknown | Score: 56
-- ID: R-584418 | Status: unchecked (HTTP 429)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Wealth-Underwriting-Assistant_R-584418
-
-**Senior Securities Research Specialist - Investment Banking Corporate Finance | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: no | Desired Qualifications: 5–8 years of relevant investment banking / corporate f | Score: 56
-- Experience: 5-8 yrs | Qualification: Bachelor
-- ID: R-591004 / R-591004 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Securities-Research-Specialist---Investment-Banking-Corporate-Finance_R-591004
-
-**CIB Portfolio Manager | Wells Fargo**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: no | Qualifications : 2+ years of CIB Portfolio Management experience, or e | Score: 56
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-591390-1 / R-591390 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/CIB-Portfolio-Manager_R-591390-1
-
 **Senior Director, Project Management | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
 - Posted: 2026-12-14 (0 days ago) | New today: no
@@ -1726,6 +1680,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelor’s Degree At least 15 years of Project, Process, or Program Management experience At least 10 years of people management experience Preferred Qualifications: Master’s Degree or MBA from a top-tier institution 18+ years of Project, Process, or Program Management experience 13+ years of
 - ID: R1006161 / R1006161 | Status: open (ATS verified)
 - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Director--Project-Management_R1006161
+
+**Senior Business Accountant- Cash and Bank | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: no | Qualified Experience : 10 to 15 Years of Work Experience in related activities Man | Score: 56
+- Experience: 10-15 yrs
+- ID: 744000166916945 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166916945
 
 **Mid Market Account Executive | Elastic**
 - Location: Bangalore, India | Work mode: unspecified
@@ -1799,6 +1761,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Overall experience of 4+ yrs with at least 3+ yrs in product management in a tech-led company (consumer internet space is preferred). Exceptional problem-solving skills based on first principles of thinking. Good understanding of technology, and comfort with product management processes such as A/B
 - ID: b7a70580-e63c-4ea2-a6eb-d3a7053a86a6 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6
+
+**Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops | Amazon**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2026-12-14 (0 days ago) | New today: yes
+- Fit: no | Score: 50
+- Qualification: Bachelor
+- ID: 10624132 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10624132/sr-product-manager-tech-trustworthy-shopping-experience-ops
 
 **Software Dev Engineer I, Amazon University Talent Acquisition | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2253,14 +2223,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10621737 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10621737/sr-manager-business-development-now-amazon-now
 
-**Senior Program Manager, External Fulfillment (EF) Operations | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-07 (7 days ago) | New today: no
-- Fit: no | - 5+ years of program or project management experience | Score: 37
-- Experience: 5+ yrs
-- ID: 10621738 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10621738/senior-program-manager-external-fulfillment-ef-operations
-
 **Finance Manager | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-09 (5 days ago) | New today: no
@@ -2310,15 +2272,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10627598 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10627598/ef-operation-executive-vendor-flex
 
-### Hyderabad (19)
+### Kolkata (1)
 
-**Corporate Banking Analyst | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
+**CTL-EDSP, AMZL | Amazon**
+- Location: Kolkata, India | Work mode: unspecified
 - Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: yes | Qualifications: 4+ years of Securities Research experience, or equiva | Score: 72
-- Experience: 4+ yrs | Qualification: Bachelor
-- ID: R-584056-1 / R-584056 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Corporate-Banking-Analyst_R-584056-1
+- Fit: unknown | Score: 60
+- Qualification: Bachelor
+- ID: 10627803 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10627803/ctl-edsp-amzl
+
+### Hyderabad (10)
 
 **Social Experience Analyst | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
@@ -2367,22 +2331,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Hands-on time as an SRE, operations engineer, or NOC or IT operations leader, or as a product leader at an observability, AIOps or incident-management company. Experience shipping agentic or LLM-based products into production for technical users. Experience building a prototype-first team:
 - ID: JR369576 / JR369576 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576
-
-**Senior Commercial Lending Servicing Representative | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-14 (0 days ago) | New today: yes
-- Fit: no | Qualifications: 2+ years of Commercial Loan Servicing support experie | Score: 57
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: R-586290 / R-586290 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Commercial-Lending-Servicing-Representative_R-586290
-
-**Trade Services Associate | Wells Fargo**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-08 (6 days ago) | New today: no
-- Fit: unknown | Score: 54
-- Qualification: Bachelor
-- ID: R-562397 / R-562397 | Status: open (ATS verified)
-- Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Trade-Services-Associate_R-562397
 
 **Sr. ESM (M-GFS), SI - GFS | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
