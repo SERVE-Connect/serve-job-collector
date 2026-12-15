@@ -1,84 +1,76 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-13 09:39 UTC
-10 jobs, best score first: 2 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-14 10:50 UTC
+9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **ICQA Research Analyst, ICQA | Amazon**
+1. **Network Engineer | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 80
+   - Fit: yes | is appreciated. 2 years+ working experience on network design for a
+   - Experience: 2 yrs | Qualification: Bachelor
+   - ID: 744000166913364 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166913364
+
+2. **ICQA Research Analyst, ICQA | Amazon**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-13 (0 days ago) | fresh | Score 81
+   - Posted: 2026-12-13 (1 days ago) | fresh | Score 78
    - Fit: yes | - 1+ years of customer-facing environment, warehousing,
    - Experience: 1+ yrs | Qualification: Bachelor
    - ID: 10627519 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa
 
-2. **Business Analyst Support, IES Titan | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-12-12 (1 days ago) | fresh | Score 78 | second job
-   - Fit: yes | - 1+ years of data analytics or automation experience -
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10626666 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan
+3. **Senior Solutions Architect | MongoDB**
+   - Mumbai | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 69
+   - Fit: no | you will have: Ideally 8+ years of related experience in a customer facing r
+   - Experience: 8+ yrs | Qualification: Bachelor
+   - ID: 8476006 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8476006
 
-3. **People Support Associate (Recruitment Coordination) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (3 days ago) | fallback | Score 76
-   - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 8447243 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8447243
-
-4. **Business Analyst | Bangalore | Paytm Money | Paytm**
-   - Bangalore, Karnataka | Work mode: onsite | Section: IT / Software
-   - Posted: 2026-12-10 (3 days ago) | fallback | Score 71
-   - Fit: yes | Requirements: ● Minimum 3-4 years of Business Analyst, with Stock Broking Indu
-   - Experience: 3-4 yrs | Qualification: Bachelor
-   - ID: f860267a-efbe-4b99-917c-68131e65b562 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/f860267a-efbe-4b99-917c-68131e65b562
-
-5. **Business Development Representative | Salesforce**
-   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 68
-   - Fit: yes | in English language 3-6 years of Experience in business development, sales
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: JR368325 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR368325
-
-6. **Threat Researcher | Zscaler**
-   - Bangalore, IND | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-09 (4 days ago) | fallback | Score 68
-   - Fit: yes | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
-   - ID: 5266827007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5266827007
-
-7. **ITS_Associate_IT Support | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-12-10 (3 days ago) | fallback | Score 65
-   - Fit: yes | advantage. Experience : 3-5 years of experience in a technical support or help
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - Requirements: User Support and Troubleshooting: Serve as the first point of contact for technical support, handling inbound requests email, or ticketing system. Provide basic troubleshooting for Windows-based systems, including desktops, laptops, and peripherals. Assist with common issues related to software
-   - ID: 744000166473698 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166473698
-
-8. **Executive, Group Compliance | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-08 (5 days ago) | fallback | Score 65
-   - Fit: yes | Secretary with up to 2 years of relevant PQE Flexible and able to priorit
-   - Experience: 2 yrs | Qualification: Bachelor
-   - ID: 4761661005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005
-
-9. **Mid Market Account Executive | Elastic**
-   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (2 days ago) | fallback | Score 57
+4. **Summer 2027 Intern - Software Engineer | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 63
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: 8472881 | open (ATS verified)
-   - Apply: https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881
+   - ID: JR337715 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
 
-10. **Application engineer | MongoDB**
-   - Bengaluru | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-10 (3 days ago) | fallback | Score 57
-   - Fit: yes | Key Qualifications 4–7 years of experience in software development, with
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - ID: 8333589 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589
+5. **Senior Manager, Associate Relations | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 61
+   - Fit: no | multiple stakeholders 13+ years of Human Resources experience, with a focus
+   - Experience: 13+ yrs | Qualification: Bachelor
+   - Requirements: MBA or PGDM Full-time At least 12 years of client management experience At least 5 years of experience as a Human Resources Business Partner At least 1 year of experience leading project teams Preferred Qualifications Knowledge of employment law and practices 10+ years of experience working in a
+   - ID: R1006893 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893
+
+6. **Manager / Senior Manager : HRBP | Meesho**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 57
+   - Fit: no | works across the team. 5+ years of experience in a similar role, preferably
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 0770ebb0-71ea-41a4-bbb4-863524e11255 | open (ATS verified)
+   - Apply: https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255
+
+7. **Lead Software Development Engineer | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
+   - Fit: no | we are looking for: 5+ years of experience in professional software techn
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 4762060005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
+
+8. **Staff Software Engineer, Apple | Okta**
+   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-14 (0 days ago) | fresh | Score 56
+   - Fit: no | Minimum Requirements 7+ years of progressive software development experien
+   - Experience: 7+ yrs | Qualification: Bachelor
+   - ID: 8484371 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8484371
+
+9. **Sr. Staff Software Development Engineer - Go + Microservices | Zscaler**
+   - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-13 (1 days ago) | fresh | Score 53
+   - Fit: no | or similar AI tooling) 8+ years of professional software engineering experie
+   - Experience: 8+ yrs | Qualification: Bachelor
+   - Requirements: (Minimum Qualifications) Hands-on experience leveraging AI-assisted development workflows (e.g., Claude Code, GitHub Copilot, or similar AI tooling) 8+ years of professional software engineering experience designing and building large-scale backend solutions using Go (Golang) and Python Proven
+   - ID: 5312770007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5312770007
