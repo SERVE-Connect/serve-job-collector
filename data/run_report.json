@@ -13,7 +13,7 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 231
+  "listed": 232
  },
  "greenhouse:Elastic": {
   "ok": true,
@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 781
+  "listed": 780
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -53,7 +53,7 @@
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 735
+  "listed": 734
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -97,7 +97,7 @@
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 193
+  "listed": 188
  },
  "lever:Coupa": {
   "ok": true,
@@ -180,8 +180,8 @@
   "listed": 9
  },
  "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 86
  },
  "workday:Qualcomm": {
   "ok": true,
@@ -196,8 +196,8 @@
   "error": "HTTP 429"
  },
  "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 25
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -209,7 +209,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 313
+  "listed": 314
  },
  "remote:We Work Remotely": {
   "ok": true,

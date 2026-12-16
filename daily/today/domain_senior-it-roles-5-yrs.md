@@ -1,7 +1,16 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-16 09:13 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-16 10:07 UTC
+10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Director, Technical Consulting (Data & AI) | Salesforce**
+1. **Sr Associate Technical Support Engineer | Workday**
+   - IND.Pune | Work mode: onsite | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 76
+   - Fit: no | Experience: Minimum 3 years of experience in technical support engineeri
+   - Experience: 3 yrs | Qualification: Bachelor
+   - Requirements: Basic Qualifications (Required) Work Experience: Minimum 3 years of experience in technical support engineering, platform operations, or escalation management for enterprise SaaS platforms. Advanced AI & LLM Systems: Minimum 2 years of hands-on experience reviewing, analyzing, or troubleshooting
+   - ID: JR-0111967 | open (ATS verified)
+   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/Sr-Associate-Technical-Support-Engineer_JR-0111967
+
+2. **Director, Technical Consulting (Data & AI) | Salesforce**
    - India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-16 (0 days ago) | fresh | Score 70
    - Fit: no | Qualifications: 15+ years of experience in technology strategy, innova
@@ -10,7 +19,7 @@
    - ID: JR372173 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173
 
-2. **Senior Data Engineer (Remote, Full-Time) [AS359] | Smart Working Solutions**
+3. **Senior Data Engineer (Remote, Full-Time) [AS359] | Smart Working Solutions**
    - India, Pakistan | Work mode: remote | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-15 (1 days ago) | fresh | Score 63
    - Fit: no | for ticket management. 4+ years of relevant professional experience in softw
@@ -18,7 +27,15 @@
    - ID: 5e442496-35bf-4133-a419-6f3859ea54e3 | open (ATS verified)
    - Apply: https://jobs.lever.co/smart-working-solutions/5e442496-35bf-4133-a419-6f3859ea54e3
 
-3. **Staff Software Engineer - Infra & Database | Okta**
+4. **SENIOR ENGINEER , SSD VALIDATION | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 57
+   - Fit: no | Execution Lead with 7+ years of experience in the SSD validation domain t
+   - Experience: 7+ yrs | Qualification: Bachelor
+   - ID: JR119120 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/SENIOR-ENGINEER---SSD-VALIDATION_JR119120
+
+5. **Staff Software Engineer - Infra & Database | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-16 (0 days ago) | fresh | Score 56
    - Fit: no | a good fit if you: Have 7+ years of platform / infrastructure engineering exp
@@ -26,7 +43,7 @@
    - ID: 8022950 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8022950
 
-4. **iOS Developer_EPT | Bosch**
+6. **iOS Developer_EPT | Bosch**
    - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-16 (0 days ago) | fresh | Score 56
    - Fit: no | Mandatory Skills: 6+ years of experience in iOS development. Also Exper
@@ -34,7 +51,7 @@
    - ID: 744000167360549 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167360549
 
-5. **Sr. Staff Software Development Engineer (C/C++/Linux/Networking) | Zscaler**
+7. **Sr. Staff Software Development Engineer (C/C++/Linux/Networking) | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-15 (1 days ago) | fresh | Score 53
    - Fit: no | your functional domain 7+ years of software development experience with deep
@@ -43,7 +60,7 @@
    - ID: 5324364007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324364007
 
-6. **Lead Software Development Engineer | Razorpay**
+8. **Lead Software Development Engineer | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-15 (1 days ago) | fresh | Score 53
    - Fit: no | we are looking for: 5+ years of experience in professional software techn
@@ -51,7 +68,7 @@
    - ID: 4764674005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005
 
-7. **Solutions Architect | MongoDB**
+9. **Solutions Architect | MongoDB**
    - Bengaluru | Work mode: unspecified | Also hiring in: Hyderabad | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-15 (1 days ago) | fresh | Score 53
    - Fit: no | you will have: 6 to 10 years of related industry experience, ideally 4-6
@@ -59,7 +76,7 @@
    - ID: 8484523 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8484523
 
-8. **Software Development Engineer III, FireTV | Amazon**
+10. **Software Development Engineer III, FireTV | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-16 (0 days ago) | fresh | Score 52
    - Fit: no | - 5+ years of leading design or architecture (design pa

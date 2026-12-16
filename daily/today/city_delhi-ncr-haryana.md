@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-16 09:13 UTC
-7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-16 10:07 UTC
+7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate - Contact Center | Zinnia**
    - Gurugram, Haryana, India | Work mode: unspecified | Section: Non-IT / Other
@@ -36,7 +36,16 @@
    - ID: 3b8bca27-382f-4750-8dee-fa79f1d0a9c6 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/3b8bca27-382f-4750-8dee-fa79f1d0a9c6
 
-5. **Staff Analyst, Business Operations | Zscaler**
+5. **Named Account Executive - TTH, Aviation | Salesforce**
+   - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 59
+   - Fit: no | Required Qualifications 10–15 years of enterprise software or technology sales e
+   - Experience: 10-15 yrs | Qualification: Bachelor
+   - Requirements: Background in SaaS, CRM, CX, data or AI solutions sales. Existing relationships with Aviation or TTH decision-makers in India. Familiarity with the Salesforce ecosystem and the competitive landscape. Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our
+   - ID: JR371843 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Named-Account-Executive---TTH--Aviation_JR371843
+
+6. **Staff Analyst, Business Operations | Zscaler**
    - Gurugram, IND | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-14 (2 days ago) | fallback | Score 58
    - Fit: no | or a related field 6-8 years of experience in strategy, management consul
@@ -45,18 +54,10 @@
    - ID: 5324078007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324078007
 
-6. **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
+7. **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
    - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 56
+   - Posted: 2026-12-15 (1 days ago) | fresh | Score 56 | second job
    - Fit: no | You're Our Person If... 6+ years of enterprise solution sales experience sell
    - Experience: 6+ yrs | Qualification: Bachelor
    - ID: JR371844 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844
-
-7. **Assistant Manager-Sales Operations-Ads Sales | Paytm**
-   - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-14 (2 days ago) | fallback | Score 52 | second job
-   - Fit: no
-   - Qualification: Bachelor | Salary: rs,21
-   - ID: 2252f8ff-16b1-426e-be9b-3cb8c395fb1c | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/2252f8ff-16b1-426e-be9b-3cb8c395fb1c

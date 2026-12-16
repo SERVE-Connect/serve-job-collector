@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-16 09:13 UTC
-10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-16 10:07 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -33,8 +33,8 @@
    - Posted: 2026-12-16 (0 days ago) | fresh | Score 82
    - Fit: yes | - Bachelor's degree - 2+ years of customer service experience
    - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10629492 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10629492/technical-care-associate-amz-leo-global-business-ops
+   - ID: 10623120 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10623120/technical-care-associate-amz-leo-global-business-ops
 
 5. **Associate _ Project Management Associate | Bosch**
    - coimbatore, India | Work mode: unspecified | Section: Non-IT / Other
@@ -52,35 +52,17 @@
    - ID: d35908c1-4a6f-409b-9312-75acb103d83d | open (ATS verified)
    - Apply: https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d
 
-7. **Software Development Engineer II, Tax Services | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 73 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 10629931 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10629931/software-development-engineer-ii-tax-services
+7. **Engineer, Projects Mechanical | Micron**
+   - Sanand - 303C - Facilities/Construction, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 71
+   - Fit: yes | • Experience: 3-5 years of experience in execution of HVAC and Proce
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: JR118465-2 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Projects-Mechanical_JR118465-2
 
-8. **People Support Associate (Recruitment Coordination) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (6 days ago) | fallback | Score 70
-   - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 8447243 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8447243
-
-9. **Recruiter, Contract | MongoDB**
-   - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (5 days ago) | fallback | Score 68
-   - Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
-   - ID: 8473189 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8473189
-
-10. **Sales Compensation Associate Analyst | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (6 days ago) | fallback | Score 65
-   - Fit: yes | work experience, etc.) 3+ years of relevant work experience in a customer-fa
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: JR366514 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
+8. **SOC Design Engineer – RTL/Logic | Intel**
+   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-15 (1 days ago) | fresh | Score 53
+   - Fit: unknown
+   - ID: JR0288402 | unchecked (HTTP 429)
+   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/SOC-Design-Engineer---RTL-Logic_JR0288402

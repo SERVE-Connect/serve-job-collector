@@ -1,4 +1,4 @@
-# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-16 09:13 UTC
+# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-16 10:07 UTC
 3 jobs, best score first: 2 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **ITS_Associate_IT Support | Bosch**
