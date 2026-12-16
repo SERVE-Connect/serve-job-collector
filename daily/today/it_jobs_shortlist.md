@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-16 10:07 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 51. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-16 11:02 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 42. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (30)
+## IT / Software (21)
 
 ### Bangalore (13)
 
@@ -113,7 +113,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8333589 / 3273602211 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589
 
-### Hyderabad (7)
+### Chennai (1)
+
+**Application Engineer II | Amazon**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: yes | - 2+ years of software development, or 2+ years of tech | Score: 83
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: 10630681 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii
+
+### Hyderabad (6)
 
 **Software Development Engineer II, FAI Asset Creation Technology (FACT) | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -208,49 +218,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166121769 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
 
-**Engineering Technician - GEL | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-16 (0 days ago) | New today: yes
-- Fit: unknown | Score: 53
-- ID: JR93921 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Equipment-maintenance-technician---GEL_JR93921
-
-**Engineer, ELV Commissioning | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: no
-- Fit: unknown | Score: 50
-- ID: JR118470-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--ELV-Commissioning_JR118470-1
-
-**Engineer, Material Handling | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: no
-- Fit: unknown | Score: 50
-- ID: JR118536-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Handling_JR118536-1
-
-**Automation Engineer | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-11 (5 days ago) | New today: no
-- Fit: unknown | Score: 38
-- ID: JR120414 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Engineer_JR120414
-
-**ENGINEER, ASSY EQUIPMENT & PROCESS | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-11 (5 days ago) | New today: no
-- Fit: unknown | Score: 38
-- ID: JR119014 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/ENGINEER--ASSY-EQUIPMENT---PROCESS_JR119014
-
-**Automation Intern | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-10 (6 days ago) | New today: no
-- Fit: unknown | Score: 38
-- ID: JR107398 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398
-
-## Data / Analytics / AI (4)
+## Data / Analytics / AI (3)
 
 ### Remote (India) (1)
 
@@ -271,24 +239,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10630090 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics
 
-### Chennai (1)
-
-**Data Science Intern | PayPal**
-- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: yes
-- Fit: yes | and A/B Testing. 3 to 4 years analytics/Internship experience is a plus. E | Score: 73
-- Experience: 3-4 yrs | Qualification: Bachelor
-- ID: R0139639 / R0139639 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
-
 ### Hyderabad (1)
 
-**ESI AI Data Engineer | Micron**
-- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: no
-- Fit: unknown | Score: 54
-- ID: JR119806 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ESI-AI-Data-Engineer_JR119806
+**Applied Scientist II, International Seller Services | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of building models for business application | Score: 65
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: 10630642 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services
 
 ## Cybersecurity (1)
 
@@ -419,7 +378,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000167191448 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167191448
 
-## IT Support / Operations (3)
+## IT Support / Operations (4)
+
+### Remote (India) (1)
+
+**Technical Support Engineer 2 | Twilio**
+- Location: Remote - India | Work mode: remote
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: unknown | Score: 78
+- Qualification: Diploma
+- Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+- ID: 8486142 / 51668 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
 
 ### Bangalore (3)
 

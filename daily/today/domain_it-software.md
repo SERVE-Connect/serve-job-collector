@@ -1,13 +1,13 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-16 10:07 UTC
-9 jobs, best score first: 7 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-16 11:02 UTC
+7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Software Engineer, iOS | PayPal**
-   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 77
-   - Fit: yes | Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R0139494-1 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1
+1. **Application Engineer II | Amazon**
+   - Chennai, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 83
+   - Fit: yes | - 2+ years of software development, or 2+ years of tech
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10630681 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii
 
 2. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
    - bangalore, India | Work mode: unspecified | Section: IT / Software
@@ -19,29 +19,13 @@
 
 3. **Software Development Engineer II, FAI Asset Creation Technology (FACT) | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 73
+   - Posted: 2026-12-15 (1 days ago) | fresh | Score 73 | second job
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: 10630097 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact
 
-4. **Software Development Engineer II, Amazon Business | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 73 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10624848 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10624848/software-development-engineer-ii-amazon-business
-
-5. **Engineer, Material Preservation | Micron**
-   - Sanand - 303C - Facilities/Construction, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 68
-   - Fit: yes | recognized institution. 3–5 years of relevant experience in equipment preserva
-   - Experience: 3-5 yrs | Qualification: Diploma
-   - ID: JR118538-1 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Preservation_JR118538-1
-
-6. **Business Analyst | Bangalore | Paytm Money | Paytm**
+4. **Business Analyst | Bangalore | Paytm Money | Paytm**
    - Bangalore, Karnataka | Work mode: onsite | Section: IT / Software
    - Posted: 2026-12-10 (6 days ago) | fallback | Score 65
    - Fit: yes | Requirements: ● Minimum 3-4 years of Business Analyst, with Stock Broking Indu

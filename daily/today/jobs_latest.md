@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-16 10:07 UTC
-Window: last 7 days. Boards read OK: 44. Boards failed: 11. Jobs: 375 (IT: 194).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429)
+# SERVE jobs, collected 2026-12-16 11:02 UTC
+Window: last 7 days. Boards read OK: 39. Boards failed: 16. Jobs: 299 (IT: 153).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (32)
+## IT / Software (23)
 
 ### Delhi NCR / Haryana (1)
 
@@ -124,7 +124,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8333589 / 3273602211 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589
 
-### Hyderabad (7)
+### Chennai (1)
+
+**Application Engineer II | Amazon**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: yes | - 2+ years of software development, or 2+ years of tech | Score: 83
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: 10630681 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii
+
+### Hyderabad (6)
 
 **Software Development Engineer II, FAI Asset Creation Technology (FACT) | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -227,49 +237,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000166121769 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166121769
 
-**Engineering Technician - GEL | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-16 (0 days ago) | New today: yes
-- Fit: unknown | Score: 53
-- ID: JR93921 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Equipment-maintenance-technician---GEL_JR93921
-
-**Engineer, ELV Commissioning | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: no
-- Fit: unknown | Score: 50
-- ID: JR118470-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--ELV-Commissioning_JR118470-1
-
-**Engineer, Material Handling | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: no
-- Fit: unknown | Score: 50
-- ID: JR118536-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Handling_JR118536-1
-
-**Automation Engineer | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-11 (5 days ago) | New today: no
-- Fit: unknown | Score: 38
-- ID: JR120414 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Engineer_JR120414
-
-**ENGINEER, ASSY EQUIPMENT & PROCESS | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-11 (5 days ago) | New today: no
-- Fit: unknown | Score: 38
-- ID: JR119014 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/ENGINEER--ASSY-EQUIPMENT---PROCESS_JR119014
-
-**Automation Intern | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-10 (6 days ago) | New today: no
-- Fit: unknown | Score: 38
-- ID: JR107398 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398
-
-## Data / Analytics / AI (10)
+## Data / Analytics / AI (8)
 
 ### Remote (India) (1)
 
@@ -315,16 +283,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8878948002 / P-1621 | Status: open (ATS verified)
 - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002
 
-### Chennai (1)
-
-**Data Science Intern | PayPal**
-- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: yes
-- Fit: yes | and A/B Testing. 3 to 4 years analytics/Internship experience is a plus. E | Score: 73
-- Experience: 3-4 yrs | Qualification: Bachelor
-- ID: R0139639 / R0139639 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
-
 ### Hyderabad (3)
 
 **Business Analyst I, ROC Analytics | Amazon**
@@ -343,22 +301,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10624190 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics
 
-**ESI AI Data Engineer | Micron**
-- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
-- Posted: 2026-12-15 (1 days ago) | New today: no
-- Fit: unknown | Score: 54
-- ID: JR119806 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ESI-AI-Data-Engineer_JR119806
-
-### Bangalore (2)
-
-**SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused) | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-10 (6 days ago) | New today: no | ALREADY SENT
-- Fit: yes | technical field. 3 years of experience in microelectronic packaging, | Score: 56
-- Experience: 3 yrs | Qualification: Bachelor
-- ID: JR115158 / JR115158 | Status: open (ATS verified)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158
+**Applied Scientist II, International Seller Services | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: yes | - 3+ years of building models for business application | Score: 65
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: 10630642 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services
 
 ## Cybersecurity (2)
 
@@ -538,11 +487,12 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Technical Support Engineer 2 | Twilio**
 - Location: Remote - India | Work mode: remote
-- Posted: 2026-12-14 (2 days ago) | New today: no | ALREADY SENT
-- Fit: yes | to the table! Required 2+ years of Technical Support Experience or similar r | Score: 89
-- Experience: 2+ yrs | Qualification: Diploma
-- ID: 8473209 / 51709 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/twilio/jobs/8473209
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: unknown | Score: 78
+- Qualification: Diploma
+- Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
+- ID: 8486142 / 51668 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
 
 ### Bangalore (4)
 
@@ -687,7 +637,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 ### Remote (India) (5)
 
 **Senior Data Engineer (Remote, Full-Time) [AS359] | Smart Working Solutions**
-- Location: India, Pakistan | Work mode: remote
+- Location: Bangalore, Chandigarh, Delhi, Hyderabad, India, Mumbai, Pune [multi-city] | Work mode: remote
 - Posted: 2026-12-15 (1 days ago) | New today: yes
 - Fit: no | for ticket management. 4+ years of relevant professional experience in softw | Score: 63
 - Experience: 4+ yrs | Qualification: PhD
@@ -1636,7 +1586,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR372189 / JR372189 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director---AI-and-Innovation-Lab_JR372189
 
-## Non-IT / Other (180)
+## Non-IT / Other (145)
 
 ### Pune (11)
 
@@ -2038,15 +1988,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR371416 / JR371416 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416
 
-### Bangalore (82)
+### Bangalore (77)
 
-**growth and traffic - CRED store | CRED**
+**CRED store- growth and traffic | CRED**
 - Location: bengaluru | Work mode: onsite
 - Posted: 2026-12-15 (1 days ago) | New today: yes
 - Fit: yes | of the curve. have 2 - 5 years relevant experience in growth, strategy, pro | Score: 78
 - Experience: 2-5 yrs
 - ID: d35908c1-4a6f-409b-9312-75acb103d83d | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d
+
+**Global People Operations, Compliance & Mobility Specialist | Okta**
+- Location: Bengaluru | Work mode: unspecified
+- Posted: 2026-12-16 (0 days ago) | New today: yes
+- Fit: yes | &amp; Experience 3 to 5 years of experience in People Operations, Global M | Score: 74
+- Experience: 3-5 yrs
+- Requirements: We’re looking for someone who sees the bigger picture, thinks proactively and takes ownership beyond individual tasks.&nbsp;You combine deep regional employment knowledge with practical global mobility expertise, enabling you to anticipate risks, advise stakeholders and connect the right teams to
+- ID: 8354832 / P25158_3611004 | Status: open (ATS verified)
+- Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
 
 **ICQA Research Analyst, ICQA | Amazon**
 - Location: Bangalore, India | Work mode: unspecified

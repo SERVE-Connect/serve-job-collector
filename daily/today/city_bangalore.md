@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-16 10:07 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-16 11:02 UTC
 10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. ** Client Assurance Analyst (Security Questionnaires) | AlphaSense**
@@ -9,7 +9,7 @@
    - ID: 8988028002 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8988028002
 
-2. **growth and traffic - CRED store | CRED**
+2. **CRED store- growth and traffic | CRED**
    - bengaluru | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-15 (1 days ago) | fresh | Score 78
    - Fit: yes | of the curve. have 2 - 5 years relevant experience in growth, strategy, pro
@@ -32,6 +32,15 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000167359359 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167359359
+
+4. **Global People Operations, Compliance & Mobility Specialist | Okta**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 74
+   - Fit: yes | &amp; Experience 3 to 5 years of experience in People Operations, Global M
+   - Experience: 3-5 yrs
+   - Requirements: We’re looking for someone who sees the bigger picture, thinks proactively and takes ownership beyond individual tasks.&nbsp;You combine deep regional employment knowledge with practical global mobility expertise, enabling you to anticipate risks, advise stakeholders and connect the right teams to
+   - ID: 8354832 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
 
 5. **Data Scientist II, eCommerce Services Data engineering and Analytics | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
@@ -66,15 +75,7 @@
    - ID: 2309faa6-a554-4a20-8cf2-174bafaddc8f | open (ATS verified)
    - Apply: https://jobs.lever.co/nium/2309faa6-a554-4a20-8cf2-174bafaddc8f
 
-9. **Staff Software Engineer - Infra & Database | Okta**
-   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-16 (0 days ago) | fresh | Score 56
-   - Fit: no | a good fit if you: Have 7+ years of platform / infrastructure engineering exp
-   - Experience: 7+ yrs | Qualification: Bachelor
-   - ID: 8022950 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8022950
-
-10. **Senior Engagement Manager | MongoDB**
+9. **Senior Engagement Manager | MongoDB**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (0 days ago) | fresh | Score 56
    - Fit: no | experience A minimum of 5 years experience in the sale of Professional Servi

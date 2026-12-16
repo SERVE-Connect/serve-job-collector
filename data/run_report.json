@@ -17,11 +17,11 @@
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 302
+  "listed": 304
  },
  "greenhouse:Druva": {
   "ok": true,
-  "listed": 19
+  "listed": 20
  },
  "greenhouse:Zscaler": {
   "ok": true,
@@ -29,7 +29,7 @@
  },
  "greenhouse:PubMatic": {
   "ok": true,
-  "listed": 81
+  "listed": 79
  },
  "greenhouse:DoorDash India": {
   "ok": true,
@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 780
+  "listed": 779
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -57,7 +57,7 @@
  },
  "greenhouse:Twilio": {
   "ok": true,
-  "listed": 102
+  "listed": 103
  },
  "greenhouse:Okta": {
   "ok": true,
@@ -65,11 +65,11 @@
  },
  "greenhouse:Datadog": {
   "ok": true,
-  "listed": 403
+  "listed": 401
  },
  "greenhouse:MongoDB": {
   "ok": true,
-  "listed": 452
+  "listed": 451
  },
  "greenhouse:Netskope": {
   "ok": true,
@@ -101,7 +101,7 @@
  },
  "lever:Coupa": {
   "ok": true,
-  "listed": 35
+  "listed": 34
  },
  "lever:Saviynt": {
   "ok": true,
@@ -209,7 +209,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 314
+  "listed": 315
  },
  "remote:We Work Remotely": {
   "ok": true,

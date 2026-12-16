@@ -1,5 +1,5 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-16 10:07 UTC
-10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-16 11:02 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Sr Associate Technical Support Engineer | Workday**
    - IND.Pune | Work mode: onsite | Section: Senior IT roles (5+ yrs)
@@ -19,8 +19,8 @@
    - ID: JR372173 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173
 
-3. **Senior Data Engineer (Remote, Full-Time) [AS359] | Smart Working Solutions**
-   - India, Pakistan | Work mode: remote | Section: Senior IT roles (5+ yrs)
+2. **Senior Data Engineer (Remote, Full-Time) [AS359] | Smart Working Solutions**
+   - Bangalore, Chandigarh, Delhi, Hyderabad, India, Mumbai, Pune [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-15 (1 days ago) | fresh | Score 63
    - Fit: no | for ticket management. 4+ years of relevant professional experience in softw
    - Experience: 4+ yrs | Qualification: PhD
