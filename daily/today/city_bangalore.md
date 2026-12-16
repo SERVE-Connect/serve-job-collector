@@ -1,82 +1,84 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-15 04:08 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-16 09:13 UTC
 10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Financial Analyst 1 | HP**
-   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 82
-   - Fit: yes | • Typically has 0-2 years of work experience, preferably in financial
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 3172093 | open (ATS verified)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Financial-Analyst-1_3172093
+1. ** Client Assurance Analyst (Security Questionnaires) | AlphaSense**
+   - Bengaluru | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 85
+   - Fit: yes | Who You Are: 1 to 2 years of hands-on experience completing DDQs and c
+   - Experience: 1-2 yrs | Qualification: Bachelor
+   - ID: 8988028002 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8988028002
 
-2. **Quality Assurance Engineer I, Alexa Connectivity Devices | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 78
-   - Fit: yes | - 1+ years of quality assurance engineering experience
-   - Experience: 1+ yrs
-   - ID: 10628059 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices
+2. **growth and traffic - CRED store | CRED**
+   - bengaluru | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-15 (1 days ago) | fresh | Score 78
+   - Fit: yes | of the curve. have 2 - 5 years relevant experience in growth, strategy, pro
+   - Experience: 2-5 yrs
+   - ID: d35908c1-4a6f-409b-9312-75acb103d83d | open (ATS verified)
+   - Apply: https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d
 
-3. **Software Engineer - Back End | PayPal**
-   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 77
-   - Fit: yes | Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R0139457-1 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Back-End_R0139457-1
+3. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 74
+   - Fit: yes | QualificationsRequired3–5 years of experience in software development with a
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: 744000167359359 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167359359
 
-4. **MES Application Engineer-ECF2 | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 77
-   - Fit: yes | EE or any equivalent 2 - 6 years
-   - Experience: 2-6 yrs | Qualification: Bachelor
-   - ID: 744000166937879 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166937879
+4. **Data Scientist II, eCommerce Services Data engineering and Analytics | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-15 (1 days ago) | fresh | Score 72
+   - Fit: yes | - 3+ years of data scientist experience - 3+ years of d
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 10630090 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics
 
-5. **CAD Engineer | NVIDIA**
-   - India, Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 77
-   - Fit: yes | equivalent experience 2+ years of relevant work experience Strong problem-s
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: JR2014480-1 | open (ATS verified)
-   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1
-
-6. **Business Execution Consultant | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Also hiring in: Hyderabad, India | Section: Non-IT / Other
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 77
-   - Fit: yes | Qualifications: 2+ years of Business Execution, Implementation, or St
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: R-586132-1 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-586132-1
-
-7. **Senior Solutions Architect | MongoDB**
-   - Mumbai | Work mode: unspecified | Also hiring in: Bengaluru | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 66
-   - Fit: no | you will have: Ideally 8+ years of related experience in a customer facing r
-   - Experience: 8+ yrs | Qualification: Bachelor
-   - ID: 8476006 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8476006
-
-8. **Senior Analyst - Compliance Analytics | Nium**
-   - Bangalore | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 57
-   - Fit: no
+5. **Software Engineering AMTS | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 63
+   - Fit: unknown
    - Qualification: Bachelor
-   - ID: fd524f85-0a73-4b68-b151-59c4b04fe49d | open (ATS verified)
-   - Apply: https://jobs.lever.co/nium/fd524f85-0a73-4b68-b151-59c4b04fe49d
+   - ID: JR307116 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
 
-9. **Manager / Senior Manager : HRBP | Meesho**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 54
-   - Fit: no | works across the team. 5+ years of experience in a similar role, preferably
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 0770ebb0-71ea-41a4-bbb4-863524e11255 | open (ATS verified)
-   - Apply: https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255
+6. **Product Manager II  | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 61
+   - Fit: no | exist yet. Must-haves 2–4 years of product management experience. Strong tec
+   - Experience: 2-4 yrs | Qualification: Bachelor
+   - Requirements: s 2–4 years of product management experience. Strong technical aptitude — comfortable with APIs, system design, data models, webhooks and reading architecture. For a platform role this is a hard requirement, not a nice-to-have. Track record of owning a technically complex product end to end,
+   - ID: 4759465005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005
 
-10. **Lead Software Development Engineer | Razorpay**
+7. **Senior Manager – Financial Crime Strategy | Nium**
+   - Bangalore | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 57
+   - Fit: no | and detection quality. 10+ years in AML / financial crime compliance at a ban
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: 2309faa6-a554-4a20-8cf2-174bafaddc8f | open (ATS verified)
+   - Apply: https://jobs.lever.co/nium/2309faa6-a554-4a20-8cf2-174bafaddc8f
+
+8. **Staff Software Engineer - Infra & Database | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (1 days ago) | fresh | Score 53
-   - Fit: no | we are looking for: 5+ years of experience in professional software techn
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 4762060005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 56
+   - Fit: no | a good fit if you: Have 7+ years of platform / infrastructure engineering exp
+   - Experience: 7+ yrs | Qualification: Bachelor
+   - ID: 8022950 | open (ATS verified)
+   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8022950
+
+9. **Senior Engagement Manager | MongoDB**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (0 days ago) | fresh | Score 56
+   - Fit: no | experience A minimum of 5 years experience in the sale of Professional Servi
+   - Experience: 5 yrs | Qualification: Bachelor
+   - ID: 8491171 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8491171
+
+10. **Sr. Staff Software Development Engineer (C/C++/Linux/Networking) | Zscaler**
+   - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-15 (1 days ago) | fresh | Score 53
+   - Fit: no | your functional domain 7+ years of software development experience with deep
+   - Experience: 7+ yrs | Qualification: Bachelor
+   - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 7+ years of software development experience with deep systems expertise in modern C/C++, Linux (user
+   - ID: 5324364007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324364007
