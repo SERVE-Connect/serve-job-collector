@@ -1,5 +1,5 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-17 02:21 UTC
-10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-17 03:21 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -52,15 +52,7 @@
    - ID: 744000167360219 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167360219
 
-7. **ENGINEER, HIG HBM ARCHITECTURE​ | Micron**
-   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 78
-   - Fit: yes | ​ • 2 to 5 years' experience in analog/custom layout design i
-   - Experience: 2-5 yrs | Qualification: Diploma
-   - ID: JR119469 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ENGINEER--HIG-HBM-ARCHITECTURE-_JR119469
-
-8. **Technical Support Engineer 2 | Twilio**
+6. **Technical Support Engineer 2 | Twilio**
    - Remote - India | Work mode: remote | Section: IT Support / Operations
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 75
    - Fit: unknown
@@ -69,7 +61,7 @@
    - ID: 8486142 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
 
-9. **Global People Operations, Compliance & Mobility Specialist | Okta**
+7. **Global People Operations, Compliance & Mobility Specialist | Okta**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 71
    - Fit: yes | &amp; Experience 3 to 5 years of experience in People Operations, Global M
@@ -78,9 +70,9 @@
    - ID: 8354832 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
 
-10. **PCIe Verification Engineer | Broadcom**
-   - IND-Pune EON Kharadi Infrastructure | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-17 (0 days ago) | fresh | Score 70
+8. **Summer 2027 Intern - Software Engineer | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - ID: R028204-2 | unchecked (HTTP 429)
    - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2

@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-17 02:21 UTC
-10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-17 03:21 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. ** Client Assurance Analyst (Security Questionnaires) | AlphaSense**
    - Bengaluru | Work mode: unspecified | Section: Cybersecurity
@@ -49,7 +49,7 @@
    - ID: JR337715 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
 
-7. **Product Manager II  | Razorpay**
+6. **Product Manager II  | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 58
    - Fit: no | exist yet. Must-haves 2–4 years of product management experience. Strong tec
@@ -58,7 +58,7 @@
    - ID: 4759465005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005
 
-8. **Senior Manager – Financial Crime Strategy | Nium**
+7. **Senior Manager – Financial Crime Strategy | Nium**
    - Bangalore | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 54
    - Fit: no | and detection quality. 10+ years in AML / financial crime compliance at a ban
@@ -66,7 +66,7 @@
    - ID: 2309faa6-a554-4a20-8cf2-174bafaddc8f | open (ATS verified)
    - Apply: https://jobs.lever.co/nium/2309faa6-a554-4a20-8cf2-174bafaddc8f
 
-9. **Senior Engagement Manager | MongoDB**
+8. **Senior Engagement Manager | MongoDB**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 53
    - Fit: no | experience A minimum of 5 years experience in the sale of Professional Servi
