@@ -45,11 +45,11 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 779
+  "listed": 778
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 558
+  "listed": 559
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -57,7 +57,7 @@
  },
  "greenhouse:Twilio": {
   "ok": true,
-  "listed": 104
+  "listed": 105
  },
  "greenhouse:Okta": {
   "ok": true,
@@ -140,8 +140,8 @@
   "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 13
  },
  "workday:BMC Software": {
   "ok": true,
@@ -188,16 +188,16 @@
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
   "ok": true,
-  "listed": 42
+  "listed": 41
  },
  "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 24
  },
  "smartrecruiters:Bosch": {
   "ok": true,

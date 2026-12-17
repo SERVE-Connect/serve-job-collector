@@ -1,4 +1,4 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-17 01:27 UTC
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-17 02:21 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
@@ -19,7 +19,16 @@
    - ID: 8495558 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8495558
 
-3. **Technical Care Associate, AMZ Leo Global Business OPs | Amazon**
+3. **Technology Analyst Trainee (Apprentice) | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 80
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: to Have: • Recent graduate with a Bachelor’s degree in STEM (Computer Science, IT, etc.). • 8.0+ CGPA (No Backlogs) equivalent academic excellence. • Strong analytical and problem-solving skills. • Proficiency in Excel and PowerPoint for reporting and presentations. • Foundational exposure to AI/ML
+   - ID: R-10406911 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Technology-Analyst-Trainee--Apprentice-_R-10406911
+
+4. **Technical Care Associate, AMZ Leo Global Business OPs | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 79
    - Fit: yes | - Bachelor's degree - 2+ years of customer service experience
@@ -27,19 +36,13 @@
    - ID: 10623120 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10623120/technical-care-associate-amz-leo-global-business-ops
 
-4. **Technology Analyst Trainee (Apprentice) | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (0 days ago) | fresh | Score 75
-   - Fit: unknown
-   - ID: R-10406911 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Technology-Analyst-Trainee--Apprentice-_R-10406911
-
-5. **Business Operations Analyst – Interchange Reconciliation Support | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 72 | second job
-   - Fit: unknown
-   - ID: R-10407717 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analyst---Interchange-Reconciliation-Support_R-10407717
+5. **ENGINEER, HIG HBM ARCHITECTURE​ | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 78
+   - Fit: yes | ​ • 2 to 5 years' experience in analog/custom layout design i
+   - Experience: 2-5 yrs | Qualification: Diploma
+   - ID: JR119469 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ENGINEER--HIG-HBM-ARCHITECTURE-_JR119469
 
 6. **Global People Operations, Compliance & Mobility Specialist | Okta**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
@@ -50,18 +53,18 @@
    - ID: 8354832 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
 
-7. **IN_RBIC_Sr. Engr/ Asst. Manager_ChkP/LOP1.1 | Bosch**
+7. **Engineer, Projects Mechanical | Micron**
+   - Sanand - 303C - Facilities/Construction, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 68 | second job
+   - Fit: yes | • Experience: 3-5 years of experience in execution of HVAC and Proce
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: JR118465-2 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Projects-Mechanical_JR118465-2
+
+8. **IN_RBIC_Sr. Engr/ Asst. Manager_ChkP/LOP1.1 | Bosch**
    - Nanekarwadi, MH, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 65
    - Fit: yes | will be preferable 4-6 Years Inventory control, KANBAN, MIN-MAX, FIFO & e
    - Experience: 4-6 yrs | Qualification: Bachelor
    - ID: 744000167358439 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167358439
-
-8. **Risk Specialist - Spanish, SPIV-IPI | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 56 | second job
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 10630592 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi

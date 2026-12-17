@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-17 01:27 UTC
-8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-17 02:21 UTC
+9 jobs, best score first: 6 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Application Engineer II | Amazon**
    - Chennai, India | Work mode: unspecified | Section: IT / Software
@@ -33,12 +33,12 @@
    - ID: 744000167359359 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167359359
 
-5. **Advisor, Software Development Engineering | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 67
+5. **PCIe Verification Engineer | Broadcom**
+   - IND-Pune EON Kharadi Infrastructure | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-17 (0 days ago) | fresh | Score 70
    - Fit: unknown
-   - ID: R-10408072 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Software-Development-Engineering_R-10408072
+   - ID: R028204-2 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
 
 6. **Business Analyst | Bangalore | Paytm Money | Paytm**
    - Bangalore, Karnataka | Work mode: onsite | Section: IT / Software
@@ -56,7 +56,15 @@
    - ID: JR337715 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
 
-8. **Application engineer | MongoDB**
+8. **Engineering Technician - GEL | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 60
+   - Fit: yes | Clean room Requirement: 4-5 year experience with Diploma in Electronics & Com
+   - Experience: 4-5 yrs | Qualification: Diploma
+   - ID: JR93921 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Equipment-maintenance-technician---GEL_JR93921
+
+9. **Application engineer | MongoDB**
    - Bengaluru | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-10 (7 days ago) | fallback | Score 51
    - Fit: yes | Key Qualifications 4–7 years of experience in software development, with

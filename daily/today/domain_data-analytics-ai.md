@@ -1,5 +1,5 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-17 01:27 UTC
-3 jobs, best score first: 2 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-17 02:21 UTC
+4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Machine Learning Engineer II, Field AI Inference | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
@@ -24,3 +24,10 @@
    - Experience: 4+ yrs
    - ID: 10625885 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10625885/data-engineer-ii-amazon-selection-and-catalog-systems-ascs
+
+4. **ESI AI Data Engineer | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 54
+   - Fit: unknown
+   - ID: JR119806 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ESI-AI-Data-Engineer_JR119806

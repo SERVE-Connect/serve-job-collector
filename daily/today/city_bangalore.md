@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-17 01:27 UTC
-9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-17 02:21 UTC
+10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. ** Client Assurance Analyst (Security Questionnaires) | AlphaSense**
    - Bengaluru | Work mode: unspecified | Section: Cybersecurity
@@ -34,22 +34,20 @@
    - ID: 8354832 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
 
-5. **Summer 2027 Intern - Software Engineer | Salesforce**
+5. **Cybersecurity Threat Analyst | PayPal**
+   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-17 (0 days ago) | fresh | Score 61
+   - Fit: unknown
+   - ID: R0139124 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Threat-Analyst_R0139124
+
+6. **Summer 2027 Intern - Software Engineer | Salesforce**
    - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-16 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
    - ID: JR337715 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
-
-6. **Cybersecurity Threat Analyst | PayPal**
-   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 58
-   - Fit: no | Minimum Qualifications: 5+ years relevant experience and a Bachelor’s degree
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - Requirements: 5+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications : Meet our team The Cyber Defense Center (CDC) protects PayPal’s services, information, and customers through security monitoring,
-   - ID: R0139124 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Threat-Analyst_R0139124
 
 7. **Product Manager II  | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
@@ -75,3 +73,12 @@
    - Experience: 5 yrs | Qualification: Bachelor
    - ID: 8491171 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8491171
+
+10. **Staff Engineer HIG HBM Layout | Micron**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 53
+   - Fit: no | • 8 to 15 year experience in analog/custom layout in advanc
+   - Experience: 8-15 yrs | Qualification: Bachelor
+   - Requirements: strong skills in layout and floor planning skills and manual routing. • Strong ability to build, and continuously develop a premier analog/mixed-signal layout team • Experienced in running multiple Custom IC layout projects. Excellent verbal and written communication skills required. • Capable of
+   - ID: JR119485 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Staff-Engineer-HIG-HBM-Layout_JR119485

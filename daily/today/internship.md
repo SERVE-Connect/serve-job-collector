@@ -1,5 +1,5 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-17 01:27 UTC
-6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-17 02:21 UTC
+8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -11,10 +11,12 @@
    - Apply: https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02
 
 2. **Technology Analyst Trainee (Apprentice) | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (0 days ago) | fresh | Score 75
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 80
    - Fit: unknown
-   - ID: R-10406911 | unchecked (HTTP 429)
+   - Qualification: Bachelor
+   - Requirements: to Have: • Recent graduate with a Bachelor’s degree in STEM (Computer Science, IT, etc.). • 8.0+ CGPA (No Backlogs) equivalent academic excellence. • Strong analytical and problem-solving skills. • Proficiency in Excel and PowerPoint for reporting and presentations. • Foundational exposure to AI/ML
+   - ID: R-10406911 | open (ATS verified)
    - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Technology-Analyst-Trainee--Apprentice-_R-10406911
 
 3. **Data Science Intern | PayPal**
@@ -41,10 +43,25 @@
    - ID: JR337715 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
 
-6. **SDE I Intern, Amazon University Talent Acquisition | Amazon**
+6. **Intern - AT Supply Management, Capital | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 57
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: JR113021 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---AT-Supply-Management--Capital_JR113021
+
+7. **SDE I Intern, Amazon University Talent Acquisition | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-14 (3 days ago) | fallback | Score 55 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10627794 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition
+
+8. **Intern , DRAM PE | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-17 (0 days ago) | fresh | Score 53 | second job
+   - Fit: unknown
+   - ID: JR112321 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321
