@@ -1,9 +1,9 @@
-# SERVE ranked list: QA / Testing jobs (0-5 years), collected 2026-12-16 11:02 UTC
-4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: QA / Testing jobs (0-5 years), collected 2026-12-17 01:27 UTC
+4 jobs, best score first: 1 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **ECT2_Embedded-IoT-TestEngineer_Kadi | Bosch**
    - pune, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-16 (0 days ago) | fresh | Score 82
+   - Posted: 2026-12-16 (1 days ago) | fresh | Score 79
    - Fit: yes | discipline.· 3 to 5 years of relevant experience in embedded systems,
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000167360219 | open (ATS verified)
@@ -11,7 +11,7 @@
 
 2. **Quality Assurance Engineer I, Alexa Connectivity Devices | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-14 (2 days ago) | fallback | Score 75
+   - Posted: 2026-12-14 (3 days ago) | fallback | Score 72
    - Fit: yes | - 1+ years of quality assurance engineering experience
    - Experience: 1+ yrs
    - ID: 10628059 | open (listed in employer's live search)
@@ -19,7 +19,7 @@
 
 3. **System test Engineer Electrification | Bosch**
    - coimbatore, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-15 (1 days ago) | fresh | Score 74 | second job
+   - Posted: 2026-12-15 (2 days ago) | fallback | Score 71 | second job
    - Fit: yes | standards. EEE 1-5 years
    - Experience: 1-5 yrs
    - ID: 744000167191448 | open (ATS verified)
@@ -27,7 +27,7 @@
 
 4. **Quality Assurance Engineer II, In-Store Signage Experiences, GRAISE | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-14 (2 days ago) | fallback | Score 61 | second job
+   - Posted: 2026-12-14 (3 days ago) | fallback | Score 58 | second job
    - Fit: yes | - 4+ years of quality assurance engineering experience
    - Experience: 4+ yrs
    - ID: 10628665 | open (listed in employer's live search)
