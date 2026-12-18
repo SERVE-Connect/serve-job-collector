@@ -1,9 +1,9 @@
-# SERVE ranked list: Customer Support jobs (0-5 years, matched by keyword), collected 2026-12-16 11:02 UTC
+# SERVE ranked list: Customer Support jobs (0-5 years, matched by keyword), collected 2026-12-17 03:21 UTC
 2 jobs, best score first: 0 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **People Support Associate (Recruitment Coordination) | Stripe**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (6 days ago) | fallback | Score 70
+   - Posted: 2026-12-10 (7 days ago) | fallback | Score 70
    - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
    - Experience: 0-2 yrs | Qualification: Bachelor
    - ID: 8447243 | open (ATS verified)
@@ -11,7 +11,7 @@
 
 2. **People Support Associate (Talent Mobility) | Stripe**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (6 days ago) | fallback | Score 70 | second job
+   - Posted: 2026-12-10 (7 days ago) | fallback | Score 70 | second job
    - Fit: yes | Minimum requirements 1-2 years of operations experience with processing hig
    - Experience: 1-2 yrs | Qualification: Bachelor
    - ID: 8447237 | open (ATS verified)

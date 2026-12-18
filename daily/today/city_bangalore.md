@@ -1,84 +1,69 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-17 03:21 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-17 23:40 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. ** Client Assurance Analyst (Security Questionnaires) | AlphaSense**
-   - Bengaluru | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 82
-   - Fit: yes | Who You Are: 1 to 2 years of hands-on experience completing DDQs and c
-   - Experience: 1-2 yrs | Qualification: Bachelor
-   - ID: 8988028002 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/alphasenseindia/jobs/8988028002
-
-2. **Software Dev Engg 2, DynamoDB | Amazon**
+1. **Business Analyst, Delivery CX, CFX DeX | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 72
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10628486 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10628486/software-dev-engg-2-dynamodb
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 78
+   - Fit: yes | - 2+ years of data analytics or automation experience -
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10631687 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10631687/business-analyst-delivery-cx-cfx-dex
 
-3. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 71
-   - Fit: yes | QualificationsRequired3–5 years of experience in software development with a
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 744000167359359 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167359359
+2. **Orders & Installed Base Specialist | Rubrik**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 77
+   - Fit: yes | Experience you’ll need: 2+ years of relevant experience in Order Management,
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 8492525 | open (ATS verified)
+   - Apply: https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525
 
-4. **Global People Operations, Compliance & Mobility Specialist | Okta**
+3. **Executive, Finance | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 71
-   - Fit: yes | &amp; Experience 3 to 5 years of experience in People Operations, Global M
-   - Experience: 3-5 yrs
-   - Requirements: We’re looking for someone who sees the bigger picture, thinks proactively and takes ownership beyond individual tasks.&nbsp;You combine deep regional employment knowledge with practical global mobility expertise, enabling you to anticipate risks, advise stakeholders and connect the right teams to
-   - ID: 8354832 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 77
+   - Fit: yes | professional with 1-2 years work experience&nbsp; In-depth knowledge of
+   - Experience: 1-2 yrs | Qualification: Bachelor
+   - Requirements: &amp; Skills: Accounts Payable professional with 1-2 years work experience&nbsp; In-depth knowledge of accounting principles, TDS, GST Strong Excel skills; Working knowledge of SAP Excellent analytical, problem-solving, and organizational skills. Ability to manage multiple tasks and work under
+   - ID: 4765352005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005
 
-5. **Cybersecurity Threat Analyst | PayPal**
-   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-17 (0 days ago) | fresh | Score 61
-   - Fit: unknown
-   - ID: R0139124 | unchecked (HTTP 429)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Threat-Analyst_R0139124
+4. **Consultant - Compliance Quality Assurance | Nium**
+   - Bangalore | Work mode: hybrid | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 72
+   - Fit: yes | and audits. Minimum 3+ years of financial crime, Compliance, Audit or QA
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: f77cd168-6c9e-44e8-8860-65c92518e355 | open (ATS verified)
+   - Apply: https://jobs.lever.co/nium/f77cd168-6c9e-44e8-8860-65c92518e355
 
-6. **Summer 2027 Intern - Software Engineer | Salesforce**
-   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 60
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: JR337715 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715
+5. **2026/03: HW Developer (PS-DC Projects) | Bosch**
+   - bengaluru, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 71
+   - Fit: yes | MTech (Electronics) > 3 yrs
+   - Experience: 3 yrs | Qualification: Bachelor
+   - ID: 744000167649028 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167649028
 
-6. **Product Manager II  | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 58
-   - Fit: no | exist yet. Must-haves 2–4 years of product management experience. Strong tec
-   - Experience: 2-4 yrs | Qualification: Bachelor
-   - Requirements: s 2–4 years of product management experience. Strong technical aptitude — comfortable with APIs, system design, data models, webhooks and reading architecture. For a platform role this is a hard requirement, not a nice-to-have. Track record of owning a technically complex product end to end,
-   - ID: 4759465005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005
+6. **Product Management - Lending Product. | Experience : 4 -7 yrs | Paytm**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 64
+   - Fit: yes | What you bring *4–7 years of product management in B2C fintech, paymen
+   - Experience: 4-7 yrs | Qualification: Bachelor
+   - Requirements: 1. Design is your superpower – an exceptional eye for UI/UX. You sweat the details of every screen, on the customer's phone and on the merchant's device, and every second of the checkout. 2. Point-of-sale / consumer-durable EMI experience – a must. You've worked hands-on on transaction EMI, card
+   - ID: d472ed24-43e2-4ca5-99b4-bbe919f006e8 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8
 
-7. **Senior Manager – Financial Crime Strategy | Nium**
-   - Bangalore | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 54
-   - Fit: no | and detection quality. 10+ years in AML / financial crime compliance at a ban
+7. **Sr. Staff Site Reliability Engineer (SRE / Dev-Python) | Zscaler**
+   - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 53
+   - Fit: no | your functional domain 7 to 11 years of experience managing reliability, scalabil
+   - Experience: 7-11 yrs | Qualification: Bachelor
+   - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 7 to 11 years of experience managing reliability, scalability, and availability for large-scale
+   - ID: 5318468007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5318468007
+
+8. **Named Account Executive - Automotive Industry | Salesforce**
+   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 53
+   - Fit: no | You're Our Person If... 10+ years of enterprise solution sales experience sell
    - Experience: 10+ yrs | Qualification: Bachelor
-   - ID: 2309faa6-a554-4a20-8cf2-174bafaddc8f | open (ATS verified)
-   - Apply: https://jobs.lever.co/nium/2309faa6-a554-4a20-8cf2-174bafaddc8f
-
-8. **Senior Engagement Manager | MongoDB**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 53
-   - Fit: no | experience A minimum of 5 years experience in the sale of Professional Servi
-   - Experience: 5 yrs | Qualification: Bachelor
-   - ID: 8491171 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8491171
-
-10. **Staff Engineer HIG HBM Layout | Micron**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 53
-   - Fit: no | • 8 to 15 year experience in analog/custom layout in advanc
-   - Experience: 8-15 yrs | Qualification: Bachelor
-   - Requirements: strong skills in layout and floor planning skills and manual routing. • Strong ability to build, and continuously develop a premier analog/mixed-signal layout team • Experienced in running multiple Custom IC layout projects. Excellent verbal and written communication skills required. • Capable of
-   - ID: JR119485 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Staff-Engineer-HIG-HBM-Layout_JR119485
+   - ID: JR371839 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Named-Account-Executive---Automotive-Industry_JR371839
