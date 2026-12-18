@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-18 01:00 UTC
-5 jobs: 3 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-18 02:28 UTC
+8 jobs: 8 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Analyst, Delivery CX, CFX DeX | Amazon**
    - Bengaluru, India | Work mode: unspecified | Posted: 2026-12-17 (1 days ago) | fresh
@@ -15,30 +15,45 @@
    - Experience: 3 yrs | Qualification: Bachelor
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167649028
 
-3. **Software Development Engineer II, Alexa Excellence | Amazon**
+3. **Advisor, Systems Engineering (Application Operations) | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Posted: 2026-12-18 (0 days ago) | fresh
+   - Fit: unknown | Score 70
+   - ID: R-10408869 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Systems-Engineering---Advisor-I_R-10408869
+
+4. **PCIe Verification Engineer | Broadcom**
+   - IND-Pune EON Kharadi Infrastructure | Work mode: unspecified | Posted: 2026-12-17 (1 days ago) | fresh
+   - Fit: unknown | Score 67
+   - ID: R028204-2 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
+
+5. **Full Stack Engineer | Adobe**
+   - Bangalore | Work mode: unspecified | Posted: 2026-12-17 (1 days ago) | fresh
+   - Fit: unknown | Score 53
+   - ID: R174197 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197
+
+6. **Post SI System Validation engineer | Intel**
+   - India, Bangalore | Work mode: unspecified | Posted: 2026-12-17 (1 days ago) | fresh
+   - Fit: unknown | Score 53
+   - ID: JR0289715 | unchecked (HTTP 429)
+   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Post-SI-System-Validation-engineer_JR0289715
+
+7. **Software Development Engineer II, Alexa Excellence | Amazon**
    - Chennai, India | Work mode: unspecified | Posted: 2026-12-17 (1 days ago) | fresh
    - Fit: yes | - 3+ years of non-internship professional software deve | Score 74 | second job
    - ID: 10632644 | open (listed in employer's live search)
    - Experience: 3+ yrs
    - Apply: https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence
 
-4. **Technical Support Engineer 2 | Twilio**
-   - Remote - India | Work mode: remote | Posted: 2026-12-16 (2 days ago) | fallback (older than yesterday)
-   - Fit: unknown | Score 72
-   - ID: 8486142 | open (ATS verified)
-   - Qualification: Diploma
-   - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
-   - Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
-
-5. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
-   - bangalore, India | Work mode: unspecified | Posted: 2026-12-16 (2 days ago) | fallback (older than yesterday)
-   - Fit: yes | QualificationsRequired3–5 years of experience in software development with a | Score 68 | second job
-   - ID: 744000167359359 | open (ATS verified)
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167359359
+8. **Advisor, Systems Engineering (Openshift) | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Posted: 2026-12-17 (1 days ago) | fresh
+   - Fit: unknown | Score 67 | second job
+   - ID: R-10408909 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Systems-Engineering--Openshift-_R-10408909
 
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-18 10631687 744000167649028 10632644 8486142 744000167359359
+2026-12-18 10631687 744000167649028 R-10408869 R028204-2 R174197 JR0289715 10632644 R-10408909
 ```

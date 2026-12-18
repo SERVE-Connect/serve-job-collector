@@ -1,5 +1,5 @@
-# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-18 01:00 UTC
-5 jobs, best score first: 2 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-18 02:28 UTC
+7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Operations Compliance Analyst | Zinnia**
    - Gurugram, Haryana, India | Work mode: unspecified | Section: Non-IT / Other
@@ -43,3 +43,17 @@
    - Requirements: 1. Design is your superpower – an exceptional eye for UI/UX. You sweat the details of every screen, on the customer's phone and on the merchant's device, and every second of the checkout. 2. Point-of-sale / consumer-durable EMI experience – a must. You've worked hands-on on transaction EMI, card
    - ID: d472ed24-43e2-4ca5-99b4-bbe919f006e8 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8
+
+6. **Wells Fargo Investment Banking Analyst (Securities Research Associate) | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: Clinical / Research
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 62
+   - Fit: unknown
+   - ID: R-592214 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Wells-Fargo-Investment-Banking-Analyst--Securities-Research-Associate-_R-592214
+
+7. **Loan Servicing Representative | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 53 | second job
+   - Fit: unknown
+   - ID: R-593095 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Loan-Servicing-Representative_R-593095

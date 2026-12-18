@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-18 01:00 UTC
-8 jobs, best score first: 1 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-18 02:28 UTC
+8 jobs, best score first: 2 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate - Contact Center | Zinnia**
    - Gurugram, Haryana, India | Work mode: unspecified | Section: Non-IT / Other
@@ -62,10 +62,9 @@
    - ID: 5324078007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324078007
 
-8. **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
-   - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-15 (3 days ago) | fallback | Score 50 | second job
-   - Fit: no | You're Our Person If... 6+ years of enterprise solution sales experience sell
-   - Experience: 6+ yrs | Qualification: Bachelor
-   - ID: JR371844 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844
+8. **Senior Enterprise Architect | Adobe**
+   - Noida | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 50
+   - Fit: no
+   - ID: R174229 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Enterprise-Architect_R174229

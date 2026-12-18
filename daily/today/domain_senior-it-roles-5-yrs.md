@@ -1,7 +1,14 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-18 01:00 UTC
-10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-18 02:28 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Principal, Account Solution Engineer - IT/ITES | Salesforce**
+1. **Director Software Development I | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 66
+   - Fit: no
+   - ID: R-10401261 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Director-Software-Development-I_R-10401261
+
+2. **Principal, Account Solution Engineer - IT/ITES | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-17 (1 days ago) | fresh | Score 66
    - Fit: no | You're Our Person If... 15+ years of experience in Solution Engineering, Techn
@@ -9,7 +16,7 @@
    - ID: JR344881 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881
 
-2. **Senior Data Analyst / Business Analyst (Power BI & Power Platform) for LEADS Activities | Bosch**
+3. **Senior Data Analyst / Business Analyst (Power BI & Power Platform) for LEADS Activities | Bosch**
    - Bengaluru, KA, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-17 (1 days ago) | fresh | Score 58
    - Fit: no | or related field. 8–10 years of experience in Data Analysis, Business Ana
@@ -18,15 +25,15 @@
    - ID: 744000167611390 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167611390
 
-3. **Computer Vision Engineer (Remote, Contract) {AS358] | Smart Working Solutions**
-   - Bangalore, Delhi, Hyderabad, India, Jaipur, Mumbai, Pune [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (4 days ago) | fallback | Score 54
-   - Fit: no | manual intervention. 5+ years of experience in computer vision, including
-   - Experience: 5+ yrs | Qualification: PhD
-   - ID: 1c752f1d-1073-4e68-9c59-2fbb4b021112 | open (ATS verified)
-   - Apply: https://jobs.lever.co/smart-working-solutions/1c752f1d-1073-4e68-9c59-2fbb4b021112
+4. **Senior Analytics Consultant | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 54
+   - Fit: no | Qualifications: 4+ years of Analytics experience, or equivalent demon
+   - Experience: 4+ yrs | Qualification: Bachelor
+   - ID: R-583205-1 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Analytics-Consultant_R-583205-1
 
-4. **Sr. Staff Site Reliability Engineer (SRE / Dev-Python) | Zscaler**
+5. **Sr. Staff Site Reliability Engineer (SRE / Dev-Python) | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-17 (1 days ago) | fresh | Score 53
    - Fit: no | your functional domain 7 to 11 years of experience managing reliability, scalabil
@@ -35,21 +42,13 @@
    - ID: 5318468007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5318468007
 
-5. **SAP System Landscape & RISE Transformation Architect | Bosch**
-   - hosur road bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 51 | second job
+6. **Lead Forward Deployed Engineer | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 51
    - Fit: no
    - Qualification: Bachelor
-   - ID: 744000167626210 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167626210
-
-6. **Staff Software Engineer - Infra & Database | Okta**
-   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-16 (2 days ago) | fallback | Score 50
-   - Fit: no | a good fit if you: Have 7+ years of platform / infrastructure engineering exp
-   - Experience: 7+ yrs | Qualification: Bachelor
-   - ID: 8022950 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8022950
+   - ID: R174234 | open (ATS verified)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Lead-Forward-Deployed-Engineer_R174234
 
 7. **Sr. Software Dev Engineer, Ads AI Core Infra | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -59,26 +58,9 @@
    - ID: 10621189 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10621189/sr-software-dev-engineer-ads-ai-core-infra
 
-8. **Senior Analyst - Compliance Analytics | Nium**
-   - Bangalore | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-14 (4 days ago) | fallback | Score 48
+8. **Staff / Principal Engineer, Agentic Solutions | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 48
    - Fit: no
-   - Qualification: Bachelor
-   - ID: fd524f85-0a73-4b68-b151-59c4b04fe49d | open (ATS verified)
-   - Apply: https://jobs.lever.co/nium/fd524f85-0a73-4b68-b151-59c4b04fe49d
-
-9. **Lead Software Development Engineer | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-15 (3 days ago) | fallback | Score 47
-   - Fit: no | we are looking for: 5+ years of experience in professional software techn
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 4764674005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005
-
-10. **Solutions Architect | MongoDB**
-   - Bengaluru | Work mode: unspecified | Also hiring in: Hyderabad | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-15 (3 days ago) | fallback | Score 47
-   - Fit: no | you will have: 6 to 10 years of related industry experience, ideally 4-6
-   - Experience: 6-10 yrs | Qualification: Bachelor
-   - ID: 8484523 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8484523
+   - ID: JR120481 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff---Principal-Engineer--Agentic-Solutions_JR120481

@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-18 01:00 UTC
-5 jobs, best score first: 2 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-18 02:28 UTC
+6 jobs, best score first: 2 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -42,3 +42,10 @@
    - Experience: 5+ yrs | Qualification: PhD
    - ID: 1c752f1d-1073-4e68-9c59-2fbb4b021112 | open (ATS verified)
    - Apply: https://jobs.lever.co/smart-working-solutions/1c752f1d-1073-4e68-9c59-2fbb4b021112
+
+6. **Senior Consultant | Adobe**
+   - Remote India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-11 (7 days ago) | fallback | Score 42
+   - Fit: no
+   - ID: R171852 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Senior-Technical-Support-Engineer_R171852

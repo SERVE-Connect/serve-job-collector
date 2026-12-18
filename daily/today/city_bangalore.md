@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-18 01:00 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-18 02:28 UTC
+10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Analyst, Delivery CX, CFX DeX | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
@@ -51,7 +51,28 @@
    - ID: d472ed24-43e2-4ca5-99b4-bbe919f006e8 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8
 
-7. **Sr. Staff Site Reliability Engineer (SRE / Dev-Python) | Zscaler**
+7. **Value Analyst | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 61
+   - Fit: unknown
+   - ID: R174248 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Value-Analyst_R174248
+
+8. **Wealth Underwriting Assistant | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: R-584418 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Wealth-Underwriting-Assistant_R-584418
+
+9. **CPU Physical Design Engineer | Intel**
+   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: JR0288387-1 | unchecked (HTTP 429)
+   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/CPU-Physical-Design-Engineer_JR0288387-1
+
+10. **Sr. Staff Site Reliability Engineer (SRE / Dev-Python) | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-17 (1 days ago) | fresh | Score 53
    - Fit: no | your functional domain 7 to 11 years of experience managing reliability, scalabil
@@ -59,11 +80,3 @@
    - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 7 to 11 years of experience managing reliability, scalability, and availability for large-scale
    - ID: 5318468007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5318468007
-
-8. **Named Account Executive - Automotive Industry | Salesforce**
-   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 53
-   - Fit: no | You're Our Person If... 10+ years of enterprise solution sales experience sell
-   - Experience: 10+ yrs | Qualification: Bachelor
-   - ID: JR371839 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Named-Account-Executive---Automotive-Industry_JR371839

@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-18 01:00 UTC
-7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-18 02:28 UTC
+8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Data Center Engineering Operations Engineer, DCEO | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
@@ -56,3 +56,10 @@
    - Qualification: Bachelor
    - ID: c8392d01-4ed5-4fbb-b622-61b02119991f | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/c8392d01-4ed5-4fbb-b622-61b02119991f
+
+8. **Adaptive Planning Sales Specialist | Workday**
+   - India, Mumbai | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-11 (7 days ago) | fallback | Score 54
+   - Fit: unknown
+   - ID: JR-0111950-1 | unchecked (HTTP 429)
+   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/India-Mumbai/Adaptive-Planning-Sales-Specialist_JR-0111950-1

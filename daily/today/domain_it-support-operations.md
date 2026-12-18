@@ -1,5 +1,5 @@
-# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-18 01:00 UTC
-4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT Support / Operations jobs (0-5 years), collected 2026-12-18 02:28 UTC
+6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Support Engineer, Amazon Pharmacy Operations | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
@@ -18,7 +18,15 @@
    - ID: 8486142 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
 
-3. **ITS_Associate_IT Support | Bosch**
+3. **Business Accountability Specialist – Audit Support | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: IT Support / Operations
+   - Posted: 2026-12-14 (4 days ago) | fallback | Score 69
+   - Fit: yes | Qualifications: 2+ years of risk management, business controls, quali
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: R-577962 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Business-Accountability-Specialist---Audit-Support_R-577962
+
+4. **ITS_Associate_IT Support | Bosch**
    - bangalore, India | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-16 (2 days ago) | fallback | Score 68
    - Fit: yes | advantage. Experience : 3-5 years of experience in a technical support or help
@@ -27,7 +35,14 @@
    - ID: 744000167363699 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167363699
 
-4. **Support Engineer IV, Amazon Pharmacy Operations | Amazon**
+5. **Technical Support Engineer | Broadcom**
+   - IND-Pune EON Kharadi Infrastructure | Work mode: unspecified | Section: IT Support / Operations
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 67
+   - Fit: unknown
+   - ID: R027713 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/Technical-Support-Engineer_R027713
+
+6. **Support Engineer IV, Amazon Pharmacy Operations | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-17 (1 days ago) | fresh | Score 59 | second job
    - Fit: yes | - 4+ years of software development, or 4+ years of tech
