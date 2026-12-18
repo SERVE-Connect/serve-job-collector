@@ -1,4 +1,4 @@
-# SERVE ranked list: Cloud / DevOps / Infrastructure jobs (0-5 years), collected 2026-12-17 23:40 UTC
+# SERVE ranked list: Cloud / DevOps / Infrastructure jobs (0-5 years), collected 2026-12-18 01:00 UTC
 4 jobs, best score first: 1 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Controls System Engineer, APAC Controls Deployment and Service Team | Amazon**

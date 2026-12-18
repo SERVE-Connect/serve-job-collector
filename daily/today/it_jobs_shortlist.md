@@ -1,4 +1,4 @@
-# SERVE jobs, collected 2026-12-17 23:40 UTC
+# SERVE jobs, collected 2026-12-18 01:00 UTC
 Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 45. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
@@ -11,7 +11,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Dev Engineer, Hub Tech | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of programming using a modern programming la | Score: 70
 - Experience: 3+ yrs
 - ID: 10632142 | Status: open (listed in employer's live search)
@@ -21,7 +21,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Business Analyst, Delivery CX, CFX DeX | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 2+ years of data analytics or automation experience - | Score: 78
 - Experience: 2+ yrs | Qualification: Bachelor
 - ID: 10631687 | Status: open (listed in employer's live search)
@@ -29,7 +29,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **2026/03: HW Developer (PS-DC Projects) | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | MTech (Electronics) > 3 yrs | Score: 71
 - Experience: 3 yrs | Qualification: Bachelor
 - ID: 744000167649028 | Status: open (ATS verified)
@@ -37,7 +37,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Dev Engg 2, DynamoDB | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-16 (2 days ago) | New today: yes
+- Posted: 2026-12-16 (2 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 69
 - Experience: 3+ yrs
 - ID: 10628486 | Status: open (listed in employer's live search)
@@ -93,7 +93,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Embedded and Firmware, Alexa Excellence | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of embedded firmware development experience | Score: 61
 - Experience: 3+ yrs
 - ID: 10632564 | Status: open (listed in employer's live search)
@@ -127,7 +127,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Development Engineer II, Alexa Excellence | Amazon**
 - Location: Chennai, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 74
 - Experience: 3+ yrs
 - ID: 10632644 | Status: open (listed in employer's live search)
@@ -137,7 +137,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Development Engineer II, Timehub Pay Extract | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-16 (2 days ago) | New today: yes
+- Posted: 2026-12-16 (2 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 70
 - Experience: 3+ yrs
 - ID: 10629799 | Status: open (listed in employer's live search)
@@ -169,7 +169,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Business Intel Engineer, FBA EU | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-12 (6 days ago) | New today: yes
+- Posted: 2026-12-12 (6 days ago) | New today: no
 - Fit: yes | - 2+ years of analyzing and interpreting data with Reds | Score: 62
 - Experience: 2+ yrs
 - ID: 10616250 | Status: open (listed in employer's live search)
@@ -208,7 +208,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Machine Learning Engineer II, Field AI Inference | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-16 (2 days ago) | New today: yes
+- Posted: 2026-12-16 (2 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 69
 - Experience: 3+ yrs
 - ID: 10628689 | Status: open (listed in employer's live search)
@@ -224,7 +224,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Data Engineer II, Amazon Selection and Catalog Systems (ASCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-16 (2 days ago) | New today: yes
+- Posted: 2026-12-16 (2 days ago) | New today: no
 - Fit: yes | experience - 4+ years of SQL experience - Experience with data mod | Score: 61
 - Experience: 4+ yrs
 - ID: 10625885 | Status: open (listed in employer's live search)
@@ -262,7 +262,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Controls System Engineer, APAC Controls Deployment and Service Team | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of data center or mission critical facilitie | Score: 68
 - Experience: 3+ yrs
 - ID: 10631664 | Status: open (listed in employer's live search)
@@ -296,7 +296,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Compliance QA Specialist, ACQA | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - Bachelor's degree - 2+ years of experience in tax, compliance, quality as | Score: 73
 - Experience: 2+ yrs | Qualification: Bachelor
 - ID: 10626756 | Status: open (listed in employer's live search)
@@ -322,7 +322,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Quality Assurance Engineer, Echo Performance Team | Amazon**
 - Location: Chennai, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 4+ years of quality assurance engineering experience | Score: 61
 - Experience: 4+ yrs
 - ID: 10632566 | Status: open (listed in employer's live search)
@@ -355,7 +355,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Support Engineer, Amazon Pharmacy Operations | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 2+ years of software development, or 2+ years of tech | Score: 73
 - Experience: 2+ yrs
 - ID: 10632099 | Status: open (listed in employer's live search)
@@ -380,7 +380,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Support Engineer IV, Amazon Pharmacy Operations | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-17 (1 days ago) | New today: yes
+- Posted: 2026-12-17 (1 days ago) | New today: no
 - Fit: yes | - 4+ years of software development, or 4+ years of tech | Score: 59
 - Experience: 4+ yrs
 - ID: 10632097 | Status: open (listed in employer's live search)
@@ -398,7 +398,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Support Engineer, EU SSO tech  Engineering | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-16 (2 days ago) | New today: yes
+- Posted: 2026-12-16 (2 days ago) | New today: no
 - Fit: yes | - 2+ years of software development, or 2+ years of tech | Score: 71
 - Experience: 2+ yrs
 - ID: 10616254 | Status: open (listed in employer's live search)

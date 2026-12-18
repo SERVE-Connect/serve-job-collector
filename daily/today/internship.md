@@ -1,4 +1,4 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-17 23:40 UTC
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-18 01:00 UTC
 3 jobs, best score first: 0 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**

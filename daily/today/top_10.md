@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-17 23:40 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-18 01:00 UTC
 10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Real Time Analyst - (RTA) | DoorDash India**
@@ -44,13 +44,13 @@
    - ID: 4765352005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005
 
-6. **Software Development Engineer II, Alexa Excellence | Amazon**
-   - Chennai, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 74 | second job
+6. **SDE-2, WW Returns and ReCommerce | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 76 | second job
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs
-   - ID: 10632644 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence
+   - ID: 10632734 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10632734/sde-2-ww-returns-and-recommerce
 
 7. **Consultant - Compliance Quality Assurance | Nium**
    - Bangalore | Work mode: hybrid | Section: Non-IT / Other

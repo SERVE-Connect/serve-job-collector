@@ -1,4 +1,4 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-17 23:40 UTC
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-18 01:00 UTC
 10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Real Time Analyst - (RTA) | DoorDash India**
@@ -36,21 +36,21 @@
    - ID: 4765352005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005
 
-5. **Associate _ Project Management Associate | Bosch**
+5. **SDE-2, WW Returns and ReCommerce | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 76
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs
+   - ID: 10632734 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10632734/sde-2-ww-returns-and-recommerce
+
+6. **Associate _ Project Management Associate | Bosch**
    - coimbatore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-15 (3 days ago) | fallback | Score 73
    - Fit: yes | Experience : 1-3 Years of Experience Required skills: • ??Quality M
    - Experience: 1-3 yrs | Qualification: Bachelor
    - ID: 744000167203388 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167203388
-
-6. **Data Center Engineering Operations Engineer, DCEO | Amazon**
-   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 72
-   - Fit: yes | - 4+ years of relevant work experience - Experience in
-   - Experience: 4+ yrs
-   - ID: 10631905 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10631905/data-center-engineering-operations-engineer-dceo
 
 7. **Consultant - Compliance Quality Assurance | Nium**
    - Bangalore | Work mode: hybrid | Section: Non-IT / Other
@@ -60,13 +60,13 @@
    - ID: f77cd168-6c9e-44e8-8860-65c92518e355 | open (ATS verified)
    - Apply: https://jobs.lever.co/nium/f77cd168-6c9e-44e8-8860-65c92518e355
 
-8. **SDE II, Global Trade Foundations, Global Trade | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+8. **Data Center Engineering Operations Engineer, DCEO | Amazon**
+   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-17 (1 days ago) | fresh | Score 72 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 10631614 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade
+   - Fit: yes | - 4+ years of relevant work experience - Experience in
+   - Experience: 4+ yrs
+   - ID: 10631905 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10631905/data-center-engineering-operations-engineer-dceo
 
 9. **CRED store- growth and traffic | CRED**
    - bengaluru | Work mode: onsite | Section: Non-IT / Other

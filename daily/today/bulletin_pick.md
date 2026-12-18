@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-17 23:40 UTC
+# SERVE bulletin picks, 2026-12-18 01:00 UTC
 5 jobs: 3 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Analyst, Delivery CX, CFX DeX | Amazon**

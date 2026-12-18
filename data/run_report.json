@@ -45,11 +45,11 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 765
+  "listed": 762
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 555
+  "listed": 554
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -57,7 +57,7 @@
  },
  "greenhouse:Twilio": {
   "ok": true,
-  "listed": 109
+  "listed": 108
  },
  "greenhouse:Okta": {
   "ok": true,
@@ -105,7 +105,7 @@
  },
  "lever:Saviynt": {
   "ok": true,
-  "listed": 62
+  "listed": 61
  },
  "lever:Mindtickle": {
   "ok": true,

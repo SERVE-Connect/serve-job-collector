@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-17 23:40 UTC
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-18 01:00 UTC
 4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Real Time Analyst - (RTA) | DoorDash India**
@@ -10,21 +10,21 @@
    - ID: 8495558 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8495558
 
-2. **Controls System Engineer, APAC Controls Deployment and Service Team | Amazon**
+2. **SDE-2, WW Returns and ReCommerce | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 76
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs
+   - ID: 10632734 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10632734/sde-2-ww-returns-and-recommerce
+
+3. **Controls System Engineer, APAC Controls Deployment and Service Team | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 68
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 68 | second job
    - Fit: yes | - 3+ years of data center or mission critical facilitie
    - Experience: 3+ yrs
    - ID: 10631664 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10631664/controls-system-engineer-apac-controls-deployment-and-service-team
-
-3. **FGBS ACES continuous improvement Expert, FGBS ACES | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 50 | second job
-   - Fit: no | - 5+ years of program or project management experience
-   - Experience: 5+ yrs
-   - ID: 10630215 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10630215/fgbs-aces-continuous-improvement-expert-fgbs-aces
 
 4. **Solutions Architect | MongoDB**
    - Bengaluru | Work mode: unspecified | Also hiring in: Hyderabad | Section: Senior IT roles (5+ yrs)
