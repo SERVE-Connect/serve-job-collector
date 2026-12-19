@@ -1,87 +1,66 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-17 03:21 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-18 02:28 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
-   - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 87
-   - Fit: yes | Experience Experience: 0–1 year (Students / Recent Graduates) Duration & Ava
-   - Experience: 0-1 yrs | Qualification: Bachelor
-   - Requirements: Prior internship or project experience in recruitment, field hiring, sales support, or customer-facing roles. Familiarity with job portals (Naukri, WorkIndia, Apna, LinkedIn), MS Excel / Google Sheets, and basic Applicant Tracking Systems (ATS). Strong interest in building a career in Talent
-   - ID: 572e7bf8-6a5b-4393-b550-f66fa409fb02 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02
-
-2. **Real Time Analyst - (RTA) | DoorDash India**
+1. **Legal Operations Processor | Wells Fargo**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 83
-   - Fit: yes | environment. You Have: 1-2 years of experience in real-time or workforce mana
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 78
+   - Fit: yes | Qualifications: 1+ year of legal operations support experience, or e
+   - Experience: 1+ yrs | Qualification: Bachelor
+   - ID: R-588651 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Legal-Operations-Processor_R-588651
+
+2. **Orders & Installed Base Specialist | Rubrik**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 77
+   - Fit: yes | Experience you’ll need: 2+ years of relevant experience in Order Management,
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 8492525 | open (ATS verified)
+   - Apply: https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525
+
+3. **Executive, Finance | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 77
+   - Fit: yes | professional with 1-2 years work experience&nbsp; In-depth knowledge of
    - Experience: 1-2 yrs | Qualification: Bachelor
-   - Requirements: 1-2 years of experience in real-time or workforce management, including time as a real-time analyst or in planning/reporting within a contact center. Demonstrated knowledge of core call center metrics such as service level, AHT, and adherence. Strong analytical abilities with proficiency in WFM
-   - ID: 8495558 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8495558
+   - Requirements: &amp; Skills: Accounts Payable professional with 1-2 years work experience&nbsp; In-depth knowledge of accounting principles, TDS, GST Strong Excel skills; Working knowledge of SAP Excellent analytical, problem-solving, and organizational skills. Ability to manage multiple tasks and work under
+   - ID: 4765352005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005
 
-3. **Associate - Contact Center | Zinnia**
-   - Gurugram, Haryana, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-15 (2 days ago) | fallback | Score 82
-   - Fit: yes | degree with 2+ years of experience in a US Voice Process. ● 2 to
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: a desire to grow personally and professionally with an aptitude for advancement. You enjoy working effectively with your teammates and enjoy developing relationships with clients and customers by becoming a dedicated resource. The Associate – Contact Center, Insurance Platforms will be responsible
-   - ID: 4736119006 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4736119006
-
-4. **Technical Care Associate, AMZ Leo Global Business OPs | Amazon**
+4. **SDE-2, WW Returns and ReCommerce | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 79
-   - Fit: yes | - Bachelor's degree - 2+ years of customer service experience
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10623120 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10623120/technical-care-associate-amz-leo-global-business-ops
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 76
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs
+   - ID: 10632734 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10632734/sde-2-ww-returns-and-recommerce
 
-5. **CRED store- growth and traffic | CRED**
-   - bengaluru | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-15 (2 days ago) | fallback | Score 75
-   - Fit: yes | of the curve. have 2 - 5 years relevant experience in growth, strategy, pro
-   - Experience: 2-5 yrs
-   - ID: d35908c1-4a6f-409b-9312-75acb103d83d | open (ATS verified)
-   - Apply: https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d
+5. **Consultant - Compliance Quality Assurance | Nium**
+   - Bangalore | Work mode: hybrid | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 72
+   - Fit: yes | and audits. Minimum 3+ years of financial crime, Compliance, Audit or QA
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: f77cd168-6c9e-44e8-8860-65c92518e355 | open (ATS verified)
+   - Apply: https://jobs.lever.co/nium/f77cd168-6c9e-44e8-8860-65c92518e355
 
-6. **Global People Operations, Compliance & Mobility Specialist | Okta**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 71
-   - Fit: yes | &amp; Experience 3 to 5 years of experience in People Operations, Global M
-   - Experience: 3-5 yrs
-   - Requirements: We’re looking for someone who sees the bigger picture, thinks proactively and takes ownership beyond individual tasks.&nbsp;You combine deep regional employment knowledge with practical global mobility expertise, enabling you to anticipate risks, advise stakeholders and connect the right teams to
-   - ID: 8354832 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
+6. **Product Management - Lending Product. | Experience : 4 -7 yrs | Paytm**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-17 (1 days ago) | fresh | Score 64
+   - Fit: yes | What you bring *4–7 years of product management in B2C fintech, paymen
+   - Experience: 4-7 yrs | Qualification: Bachelor
+   - Requirements: 1. Design is your superpower – an exceptional eye for UI/UX. You sweat the details of every screen, on the customer's phone and on the merchant's device, and every second of the checkout. 2. Point-of-sale / consumer-durable EMI experience – a must. You've worked hands-on on transaction EMI, card
+   - ID: d472ed24-43e2-4ca5-99b4-bbe919f006e8 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8
 
-7. **People Support Associate (Recruitment Coordination) | Stripe**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-10 (7 days ago) | fallback | Score 70
-   - Fit: yes | Minimum requirements 0-2 years of experience in recruitment coordination (R
-   - Experience: 0-2 yrs | Qualification: Bachelor
-   - ID: 8447243 | open (ATS verified)
-   - Apply: https://stripe.com/jobs/search?gh_jid=8447243
-
-8. **Recruiter, Contract | MongoDB**
-   - Bengaluru; Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-11 (6 days ago) | fallback | Score 68
-   - Fit: yes | Experience: 2+ years of full life cycle recruiting experience, pr
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: Professional Experience: 2+ years of full life cycle recruiting experience, preferably with a focus on technical, customer facing roles Sourcing Expertise: Demonstrated success sourcing and engaging talent through LinkedIn Recruiter, Boolean search, CRM/ATS tools, and market research. Proven
-   - ID: 8473189 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8473189
-
-9. **IN_RBIC_Sr. Engr/ Asst. Manager_ChkP/LOP1.1 | Bosch**
-   - Nanekarwadi, MH, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 65
-   - Fit: yes | will be preferable 4-6 Years Inventory control, KANBAN, MIN-MAX, FIFO & e
-   - Experience: 4-6 yrs | Qualification: Bachelor
-   - ID: 744000167358439 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167358439
-
-10. **Risk Specialist - Spanish, SPIV-IPI | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (1 days ago) | fresh | Score 56 | second job
+7. **Value Analyst | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 61
    - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 10630592 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10630592/risk-specialist-spanish-spiv-ipi
+   - ID: R174248 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Value-Analyst_R174248
+
+8. **CPU Physical Design Engineer | Intel**
+   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: JR0288387-1 | unchecked (HTTP 429)
+   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/CPU-Physical-Design-Engineer_JR0288387-1
