@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-19 00:54 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-19 02:18 UTC
 10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Data Center Technician (DCO), Data Center Operations | Amazon**
@@ -17,7 +17,15 @@
    - ID: 10633418 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
 
-3. **influencer marketing | CRED**
+3. **Business Operations Analyst – Inquiries Support | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-14 (5 days ago) | fallback | Score 79
+   - Fit: yes | or a related field. 3-5 years of experience in Payment Acceptance, payment
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: R-10407731 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analyst---Inquiries-Support_R-10407731
+
+4. **influencer marketing | CRED**
    - bengaluru | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-18 (1 days ago) | fresh | Score 78
    - Fit: yes | not found yet. have 1–3 years of experience in influencer or creator marke
@@ -25,21 +33,13 @@
    - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
    - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
 
-4. **Loan Servicing Representative | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+5. **System Security Software Engineer | NVIDIA**
+   - India, Pune | Work mode: unspecified | Section: Cybersecurity
    - Posted: 2026-12-18 (1 days ago) | fresh | Score 77
-   - Fit: yes | Qualifications: 1+ year of loan servicing support experience, or equ
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R-593376 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Loan-Servicing-Representative_R-593376
-
-5. **CIB Lending operations Middle office Specialist | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (1 days ago) | fresh | Score 77 | second job
-   - Fit: yes | Qualifications: 2+ years of credit operations, loan operations, or de
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: R-582012 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/CIB-Lending-operations-Middle-office-Specialist_R-582012
+   - Fit: yes | equivalent experience. 4+ yrs of relevant software development experience,
+   - Experience: 4+ yrs | Qualification: Bachelor
+   - ID: JR2032130 | open (ATS verified)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130
 
 6. **Real Time Analyst - (RTA) | DoorDash India**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
@@ -75,11 +75,11 @@
    - ID: 8492525 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525
 
-10. **Executive, Finance | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (2 days ago) | fallback | Score 74
-   - Fit: yes | professional with 1-2 years work experience&nbsp; In-depth knowledge of
-   - Experience: 1-2 yrs | Qualification: Bachelor
-   - Requirements: &amp; Skills: Accounts Payable professional with 1-2 years work experience&nbsp; In-depth knowledge of accounting principles, TDS, GST Strong Excel skills; Working knowledge of SAP Excellent analytical, problem-solving, and organizational skills. Ability to manage multiple tasks and work under
-   - ID: 4765352005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005
+10. **Product Management - AI Product | Paytm**
+   - Bangalore, Karnataka, Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 64 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: ● Daily, hands-on use of LLMs and agents in your PM work, with examples you can share. ● Built at least one working prototype or internal tool using AI coding tools, with a link or demo. ● Automated at least one recurring workflow using an agent or automation tool, with a measurable result. ●
+   - ID: a1579930-8f2d-4046-bc7c-067a97ca8d11 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11

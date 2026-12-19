@@ -49,7 +49,7 @@
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 560
+  "listed": 563
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -128,28 +128,28 @@
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": true,
-  "listed": 63
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Autodesk": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 154
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 13
  },
  "workday:BMC Software": {
   "ok": true,
   "listed": 0
  },
  "workday:Fiserv": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 30
  },
  "workday:Salesforce": {
   "ok": true,
@@ -164,8 +164,8 @@
   "error": "HTTP 429"
  },
  "workday:Wells Fargo": {
-  "ok": true,
-  "listed": 84
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Barclays": {
   "ok": false,

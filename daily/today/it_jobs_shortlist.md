@@ -1,13 +1,13 @@
-# SERVE jobs, collected 2026-12-19 00:54 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 46. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-19 02:18 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 54. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (21)
+## IT / Software (26)
 
-### Pune (1)
+### Pune (6)
 
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -16,6 +16,42 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10633418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
+
+**System Software Engineer - GPU Profiling Engineer | NVIDIA**
+- Location: India, Pune India, Bengaluru India | Work mode: unspecified
+- Posted: 2026-12-16 (3 days ago) | New today: yes
+- Fit: yes | or equivalent with 4+ years of experience, or M.Tech. with 2+ years of e | Score: 71
+- Experience: 4+ yrs | Qualification: Bachelor
+- ID: JR2031871 / JR2031871 | Status: open (ATS verified)
+- Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871
+
+**Database Administration - Advisor II | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-16 (3 days ago) | New today: no
+- Fit: unknown | Score: 66
+- ID: R-10408067 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Database-Administration---Advisor-II_R-10408067
+
+**PCIe Verification Engineer | Broadcom**
+- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
+- Posted: 2026-12-17 (2 days ago) | New today: no
+- Fit: unknown | Score: 64
+- ID: R028204-2 | Status: unchecked (HTTP 429)
+- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
+
+**Advisor, Database Administration | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-16 (3 days ago) | New today: no
+- Fit: unknown | Score: 61
+- ID: R-10408068 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Database-Administration_R-10408068
+
+**Advisor, Software Development Engineering | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-16 (3 days ago) | New today: no
+- Fit: unknown | Score: 61
+- ID: R-10408072 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Software-Development-Engineering_R-10408072
 
 ### Bangalore (10)
 
@@ -244,7 +280,35 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10625885 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10625885/data-engineer-ii-amazon-selection-and-catalog-systems-ascs
 
-## Cloud / DevOps / Infrastructure (7)
+## Cybersecurity (1)
+
+### Pune (1)
+
+**System Security Software Engineer | NVIDIA**
+- Location: India, Pune | Work mode: unspecified
+- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Fit: yes | equivalent experience. 4+ yrs of relevant software development experience, | Score: 77
+- Experience: 4+ yrs | Qualification: Bachelor
+- ID: JR2032130 / JR2032130 | Status: open (ATS verified)
+- Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130
+
+## Cloud / DevOps / Infrastructure (9)
+
+### Pune (2)
+
+**Advisor, Systems Engineering (Openshift) | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-17 (2 days ago) | New today: no
+- Fit: unknown | Score: 64
+- ID: R-10408909 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Systems-Engineering--Openshift-_R-10408909
+
+**Business Operations Analyst – Network Reporting & Fee Oversight Support | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-15 (4 days ago) | New today: no
+- Fit: unknown | Score: 63
+- ID: R-10407720 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analyst---Network-Reporting---Fee-Oversight-Support_R-10407720
 
 ### Bangalore (3)
 

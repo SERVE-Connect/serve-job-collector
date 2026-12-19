@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-19 00:54 UTC
-7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-19 02:18 UTC
+5 jobs, best score first: 3 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Real Time Analyst - (RTA) | DoorDash India**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
@@ -26,22 +26,7 @@
    - ID: 10632953 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10632953/front-end-engineer-ii-transportation-financial-system
 
-4. **Business Execution Associate | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (1 days ago) | fresh | Score 66
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: R-588537 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Business-Execution-Associate_R-588537
-
-5. **Wells Fargo Investment Banking Analyst (Securities Research Associate) | Wells Fargo**
-   - Hyderabad, India | Work mode: unspecified | Section: Clinical / Research
-   - Posted: 2026-12-18 (1 days ago) | fresh | Score 59 | second job
-   - Fit: unknown
-   - ID: R-592214 | unchecked (HTTP 429)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Wells-Fargo-Investment-Banking-Analyst--Securities-Research-Associate-_R-592214
-
-6. **Product Management Director, AI SRE and Event Intelligence | Salesforce**
+4. **Product Management Director, AI SRE and Event Intelligence | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-18 (1 days ago) | fresh | Score 54
    - Fit: no | Minimum Requirements 12+ years of product management or related experience,
@@ -50,7 +35,7 @@
    - ID: JR369576 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576
 
-7. **Solutions Architect | MongoDB**
+5. **Solutions Architect | MongoDB**
    - Bengaluru | Work mode: unspecified | Also hiring in: Hyderabad | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-15 (4 days ago) | fallback | Score 44
    - Fit: no | you will have: 6 to 10 years of related industry experience, ideally 4-6

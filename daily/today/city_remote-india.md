@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-19 00:54 UTC
-5 jobs, best score first: 2 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Remote (India) (all domains, all experience levels), collected 2026-12-19 02:18 UTC
+6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -27,7 +27,15 @@
    - ID: 10630373 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10630373/mhls-advisor-s
 
-4. **Associate, ML Data Operations, GO-AI Operations | Amazon**
+4. **Principal Network Infrastructure Engineer | NVIDIA**
+   - India, Remote India, Mumbai India, Gurugram India, Hyderabad India, Pune India [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 63
+   - Fit: no | DNS, and MACsec. Over 15 years of experience in network operations. Skilled
+   - Experience: 15 yrs | Qualification: Bachelor
+   - ID: JR2032007 | open (ATS verified)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Remote/Principal-Network-Infrastructure-Engineer_JR2032007
+
+5. **Associate, ML Data Operations, GO-AI Operations | Amazon**
    - Mumbai - Virtual, India | Work mode: remote | Section: Data / Analytics / AI
    - Posted: 2026-12-18 (1 days ago) | fresh | Score 60 | second job
    - Fit: unknown
@@ -35,7 +43,7 @@
    - ID: 10633020 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations
 
-5. **Computer Vision Engineer (Remote, Contract) {AS358] | Smart Working Solutions**
+6. **Computer Vision Engineer (Remote, Contract) {AS358] | Smart Working Solutions**
    - Bangalore, Delhi, Hyderabad, India, Jaipur, Mumbai, Pune [multi-city] | Work mode: remote | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-14 (5 days ago) | fallback | Score 51
    - Fit: no | manual intervention. 5+ years of experience in computer vision, including
