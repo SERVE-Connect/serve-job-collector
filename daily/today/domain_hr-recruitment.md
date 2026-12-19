@@ -1,5 +1,5 @@
-# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-18 23:44 UTC
-4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: HR & Recruitment jobs (0-5 years, matched by keyword), collected 2026-12-19 00:54 UTC
+5 jobs, best score first: 0 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -34,3 +34,10 @@
    - Requirements: We’re looking for someone who sees the bigger picture, thinks proactively and takes ownership beyond individual tasks.&nbsp;You combine deep regional employment knowledge with practical global mobility expertise, enabling you to anticipate risks, advise stakeholders and connect the right teams to
    - ID: 8354832 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
+
+5. **HR Service Delivery Representative (APAC/EMEA)-HR Operation | Wells Fargo**
+   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (3 days ago) | fallback | Score 48
+   - Fit: unknown
+   - ID: R-583864 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/HR-Service-Delivery-Representative--APAC-EMEA-_R-583864

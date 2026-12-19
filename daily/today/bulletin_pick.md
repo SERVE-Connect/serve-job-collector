@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-18 23:44 UTC
+# SERVE bulletin picks, 2026-12-19 00:54 UTC
 5 jobs: 2 from today/yesterday, 3 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Software Development Engineer, Alexa Endpoint Experiences | Amazon**

@@ -45,11 +45,11 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 748
+  "listed": 746
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 561
+  "listed": 560
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -117,7 +117,7 @@
  },
  "lever:Palantir": {
   "ok": true,
-  "listed": 314
+  "listed": 315
  },
  "lever:Nium": {
   "ok": true,
@@ -128,8 +128,8 @@
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 63
  },
  "workday:Autodesk": {
   "ok": false,
@@ -144,8 +144,8 @@
   "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 0
  },
  "workday:Fiserv": {
   "ok": false,
@@ -164,8 +164,8 @@
   "error": "HTTP 429"
  },
  "workday:Wells Fargo": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 84
  },
  "workday:Barclays": {
   "ok": false,
@@ -214,7 +214,7 @@
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 44,
+  "kept": 45,
   "undated_skipped": 0,
   "without_company": 0
  },

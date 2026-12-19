@@ -1,4 +1,4 @@
-# SERVE jobs, collected 2026-12-18 23:44 UTC
+# SERVE jobs, collected 2026-12-19 00:54 UTC
 Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 46. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
@@ -11,7 +11,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship design or architecture (de | Score: 81
 - Experience: 3+ yrs
 - ID: 10633418 | Status: open (listed in employer's live search)
@@ -113,7 +113,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Dev Engineer II, Amazon Freight | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 73
 - Experience: 3+ yrs
 - ID: 10633308 | Status: open (listed in employer's live search)
@@ -121,7 +121,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Front-End Engineer II, Transportation Financial System | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional front end, we | Score: 73
 - Experience: 3+ yrs
 - ID: 10632953 | Status: open (listed in employer's live search)
@@ -192,7 +192,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **SDE II, Gale, Alexa-Central Analytics and Research&Science, Alexa Central Analytics and R&S | Amazon**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-15 (4 days ago) | New today: yes
+- Posted: 2026-12-15 (4 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 77
 - Experience: 3+ yrs
 - ID: 10629400 | Status: open (listed in employer's live search)
@@ -202,7 +202,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Associate, ML Data Operations, GO-AI Operations | Amazon**
 - Location: Mumbai - Virtual, India | Work mode: remote
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: unknown | Score: 60
 - Qualification: Bachelor
 - ID: 10633020 | Status: open (listed in employer's live search)
@@ -212,7 +212,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Machine Learning Engineer II, Amazon Freight | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 75
 - Experience: 3+ yrs
 - ID: 10633235 | Status: open (listed in employer's live search)
@@ -220,7 +220,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Data Engineer II, Amazon Freight | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: yes | experience - 4+ years of SQL experience - Experience with data mod | Score: 67
 - Experience: 4+ yrs
 - ID: 10633440 | Status: open (listed in employer's live search)
@@ -230,7 +230,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip | Score: 72
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10632946 | Status: open (listed in employer's live search)
@@ -284,7 +284,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **System Development Engineer, Amazon Global Logistics | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-18 (1 days ago) | New today: yes
+- Posted: 2026-12-18 (1 days ago) | New today: no
 - Fit: unknown | Score: 57
 - ID: 10633505 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics

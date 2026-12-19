@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-18 23:44 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-19 00:54 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **influencer marketing | CRED**
@@ -9,7 +9,15 @@
    - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
    - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
 
-2. **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
+2. **Loan Servicing Representative | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 77
+   - Fit: yes | Qualifications: 1+ year of loan servicing support experience, or equ
+   - Experience: 1+ yrs | Qualification: Bachelor
+   - ID: R-593376 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Loan-Servicing-Representative_R-593376
+
+3. **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
    - Posted: 2026-12-18 (1 days ago) | fresh | Score 72
    - Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip
@@ -17,21 +25,13 @@
    - ID: 10632946 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs
 
-3. **Senior Director, Analytics ( Risk & Compliance ) | Nium**
+4. **Senior Director, Analytics ( Risk & Compliance ) | Nium**
    - Bangalore | Work mode: onsite | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-18 (1 days ago) | fresh | Score 54
    - Fit: no | relevant. Experience: 12+ years in financial crime, risk analytics, or fraud
    - Experience: 12+ yrs | Qualification: Bachelor
    - ID: 2b4e9ffb-097d-4a82-8483-b353364a8526 | open (ATS verified)
    - Apply: https://jobs.lever.co/nium/2b4e9ffb-097d-4a82-8483-b353364a8526
-
-4. **Program Manager II, MCD Program Support | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (1 days ago) | fresh | Score 54 | second job
-   - Fit: no | - 3+ years of program or project management experience
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 10632942 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10632942/program-manager-ii-mcd-program-support
 
 5. **Director - AI Engineering | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
