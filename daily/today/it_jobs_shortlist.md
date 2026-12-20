@@ -1,13 +1,13 @@
-# SERVE jobs, collected 2026-12-19 23:10 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 55. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-20 00:03 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 42. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (31)
+## IT / Software (20)
 
-### Pune (4)
+### Pune (1)
 
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -17,28 +17,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10633418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
 
-**Database Administration - Advisor II | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: no
-- Fit: unknown | Score: 60
-- ID: R-10408067 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Database-Administration---Advisor-II_R-10408067
-
-**PCIe Verification Engineer | Broadcom**
-- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
-- Posted: 2026-12-16 (4 days ago) | New today: no
-- Fit: unknown | Score: 58
-- ID: R028204-2 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
-
-**Advisor, Database Administration | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: no
-- Fit: unknown | Score: 55
-- ID: R-10408068 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Database-Administration_R-10408068
-
-### Bangalore (11)
+### Bangalore (10)
 
 **MES Application Engineer-ECF2 | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -137,15 +116,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632644 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence
 
-**Software Engineer, Fullstack | PayPal**
-- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
-- Posted: 2026-12-17 (3 days ago) | New today: yes
-- Fit: yes | a full stack developer 3+ years relevant experience and a Bachelor’s degree | Score: 67
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: R0139730-1 / R0139730 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1
-
-### Hyderabad (8)
+### Hyderabad (7)
 
 **Engineer, IT EIS Observability | Micron**
 - Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
@@ -325,16 +296,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10625885 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10625885/data-engineer-ii-amazon-selection-and-catalog-systems-ascs
-
-### Chennai (1)
-
-**Data Science Intern | PayPal**
-- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: no
-- Fit: yes | and A/B Testing. 3 to 4 years analytics/Internship experience is a plus. E | Score: 61
-- Experience: 3-4 yrs | Qualification: Bachelor
-- ID: R0139639 / R0139639 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
 
 ## Cloud / DevOps / Infrastructure (4)
 

@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-19 23:10 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-20 00:03 UTC
 10 jobs, best score first: 0 from today/yesterday, 10 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **influencer marketing | CRED**
@@ -59,16 +59,7 @@
    - ID: 8354832 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8354832
 
-8. **Data Scientist | PayPal**
-   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-18 (2 days ago) | fallback | Score 57
-   - Fit: unknown
-   - Qualification: Bachelor
-   - Requirements: graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science or related field from an accredited college or university. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews,
-   - ID: R0137569 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569
-
-9. **Director - AI Engineering | Capital One**
+8. **Director - AI Engineering | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-18 (2 days ago) | fallback | Score 50
    - Fit: no | an engineering team 8+ years of experience deploying scalable and respons
@@ -77,10 +68,18 @@
    - ID: R1004322-1 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Director---AI-Engineering_R1004322-1
 
-10. **Senior Manager, Consulting | Elastic**
+9. **Senior Manager, Consulting | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-18 (2 days ago) | fallback | Score 50
    - Fit: no | What You Bring&nbsp; 12+ years of experience in technology consulting or pr
    - Experience: 12+ yrs | Qualification: Bachelor
    - ID: 8155959 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8155959&gh_jid=8155959
+
+10. **Senior Manager Control Tower | Meesho**
+   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-17 (3 days ago) | fallback | Score 48
+   - Fit: no | a premier institution. 5-8 years across generalist strategy, Supply Chain Pla
+   - Experience: 5-8 yrs | Qualification: Bachelor
+   - ID: 304e4b71-20d4-4dc1-ada3-42704198be95 | open (ATS verified)
+   - Apply: https://jobs.lever.co/meesho/304e4b71-20d4-4dc1-ada3-42704198be95

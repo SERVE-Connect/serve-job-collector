@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-19 23:10 UTC
-7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-20 00:03 UTC
+5 jobs, best score first: 0 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Engineer, IT EIS Observability | Micron**
    - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: IT / Software
