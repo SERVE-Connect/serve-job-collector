@@ -37,7 +37,7 @@
  },
  "greenhouse:Razorpay": {
   "ok": true,
-  "listed": 25
+  "listed": 24
  },
  "greenhouse:Graviton Research Capital": {
   "ok": true,
@@ -136,28 +136,28 @@
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 154
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 13
  },
  "workday:BMC Software": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 0
  },
  "workday:Fiserv": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 28
  },
  "workday:Salesforce": {
   "ok": true,
   "listed": 102
  },
  "workday:Adobe": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 59
  },
  "workday:HP": {
   "ok": false,
@@ -180,24 +180,24 @@
   "listed": 9
  },
  "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 87
  },
  "workday:Qualcomm": {
   "ok": true,
   "listed": 0
  },
  "workday:Micron": {
-  "ok": true,
-  "listed": 80
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:PayPal": {
   "ok": true,
   "listed": 54
  },
  "workday:Workday": {
-  "ok": true,
-  "listed": 28
+  "ok": false,
+  "error": "HTTP 429"
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -209,7 +209,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 313
+  "listed": 314
  },
  "remote:We Work Remotely": {
   "ok": true,

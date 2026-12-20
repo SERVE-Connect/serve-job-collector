@@ -1,4 +1,4 @@
-# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-20 00:03 UTC
+# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-20 01:59 UTC
 3 jobs, best score first: 0 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Operations Compliance Analyst | Zinnia**
@@ -26,10 +26,3 @@
    - Experience: 3+ yrs | Qualification: Bachelor
    - ID: 10632951 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10632951/software-development-engineer-ii-tax-services
-
-4. **Payroll Analyst | Workday**
-   - IND.Pune | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (2 days ago) | fallback | Score 69
-   - Fit: unknown
-   - ID: JR-0112509 | unchecked (HTTP 429)
-   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/Payroll-Analyst_JR-0112509

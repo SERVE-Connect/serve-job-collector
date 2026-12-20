@@ -1,13 +1,13 @@
-# SERVE jobs, collected 2026-12-20 00:03 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 42. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-20 01:59 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 51. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (20)
+## IT / Software (27)
 
-### Pune (1)
+### Pune (2)
 
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -17,7 +17,22 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10633418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
 
-### Bangalore (10)
+**Advisor, Software Development Engineering | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-16 (4 days ago) | New today: no
+- Fit: unknown | Score: 58
+- ID: R-10408072 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Software-Development-Engineering_R-10408072
+
+### Bangalore (15)
+
+**Software Engineer, iOS | PayPal**
+- Location: Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified
+- Posted: 2026-12-17 (3 days ago) | New today: yes
+- Fit: yes | Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree | Score: 71
+- Experience: 1+ yrs | Qualification: Bachelor
+- ID: R0139495 / R0139495 | Status: open (ATS verified)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495
 
 **MES Application Engineer-ECF2 | Bosch**
 - Location: bengaluru, India | Work mode: unspecified
@@ -93,10 +108,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Engineer | PayPal**
 - Location: Bangalore, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-18 (2 days ago) | New today: yes
-- Fit: unknown | Score: 50
+- Posted: 2026-12-19 (1 days ago) | New today: no
+- Fit: unknown | Score: 53
 - ID: R0139513 | Status: unchecked (HTTP 429)
 - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513
+
+**Formal Verification Engineer | Intel**
+- Location: India, Bangalore | Work mode: unspecified
+- Posted: 2026-12-18 (2 days ago) | New today: yes
+- Fit: unknown | Score: 50
+- ID: JR0290123 | Status: unchecked (HTTP 429)
+- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Formal-Verification-Engineer_JR0290123
 
 **EAD2-JD003 Drive Software Developer | Bosch**
 - Location: hosur road bangalore, India | Work mode: unspecified
@@ -105,6 +127,20 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 744000167187116 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167187116
+
+**Full Stack Engineer | Adobe**
+- Location: Bangalore | Work mode: unspecified
+- Posted: 2026-12-17 (3 days ago) | New today: no
+- Fit: unknown | Score: 47
+- ID: R174197 | Status: unchecked (HTTP 429)
+- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197
+
+**EMIB Design Engineer | Intel**
+- Location: India, Bangalore | Work mode: unspecified
+- Posted: 2026-12-16 (4 days ago) | New today: yes
+- Fit: unknown | Score: 44
+- ID: JR0289817-1 | Status: unchecked (HTTP 429)
+- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/EMIB-Design-Engineer_JR0289817-1
 
 ### Chennai (2)
 
@@ -116,15 +152,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632644 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence
 
-### Hyderabad (7)
+**Software Engineer, Fullstack | PayPal**
+- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
+- Posted: 2026-12-17 (3 days ago) | New today: yes
+- Fit: yes | a full stack developer 3+ years relevant experience and a Bachelor’s degree | Score: 67
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: R0139730-1 / R0139730 | Status: open (ATS verified)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1
 
-**Engineer, IT EIS Observability | Micron**
-- Location: Hyderabad - Phoenix Aquila, India | Work mode: unspecified
-- Posted: 2026-12-18 (2 days ago) | New today: yes
-- Fit: yes | or equivalent, with 2 to 4 years in infrastructure monitoring, NOC/L2 operati | Score: 75
-- Experience: 2-4 yrs | Qualification: Bachelor
-- ID: JR120672 / JR120672 | Status: open (ATS verified)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer--IT-EIS-Observability_JR120672
+### Hyderabad (7)
 
 **Software Dev Engineer II, Amazon Freight | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -182,23 +218,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10627463 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation
 
-### Other India (6)
-
-**Engineer, ELV Commissioning | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: yes
-- Fit: yes | related discipline. • 3-5 years of experience in ELV systems, electrical/ins | Score: 56
-- Experience: 3-5 yrs | Qualification: Bachelor
-- ID: JR118470-1 / JR118470 | Status: open (ATS verified)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--ELV-Commissioning_JR118470-1
-
-**Engineering Technician - GEL | Micron**
-- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
-- Posted: 2026-12-16 (4 days ago) | New today: no
-- Fit: yes | Clean room Requirement: 4-5 year experience with Diploma in Electronics & Com | Score: 51
-- Experience: 4-5 yrs | Qualification: Diploma
-- ID: JR93921 / JR93921 | Status: open (ATS verified)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Equipment-maintenance-technician---GEL_JR93921
+### Other India (1)
 
 **Application SW Developer (Model-based) for Steering Platform | Bosch**
 - Location: coimbatore, India | Work mode: unspecified
@@ -209,28 +229,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000167088911 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167088911
 
-**Engineer, Material Handling | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: yes
-- Fit: unknown | Score: 38
-- ID: JR118536-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Handling_JR118536-1
-
-**Engineer, Material Preservation | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: yes
-- Fit: unknown | Score: 38
-- ID: JR118538-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--Material-Preservation_JR118538-1
-
-**Facilities UPW & WWTP Project Engineer | Micron**
-- Location: Sanand - 303C - Facilities/Construction, India | Work mode: unspecified
-- Posted: 2026-12-15 (5 days ago) | New today: yes
-- Fit: unknown | Score: 38
-- ID: JR118620-1 | Status: unchecked (HTTP 429)
-- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Facilities-UPW---WWTP-Project-Engineer_JR118620-1
-
-## Data / Analytics / AI (8)
+## Data / Analytics / AI (7)
 
 ### Pune (1)
 
@@ -270,7 +269,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10633440 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633440/data-engineer-ii-amazon-freight
 
-### Bangalore (3)
+### Bangalore (2)
 
 **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -280,15 +279,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632946 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs
 
-**Data Scientist | PayPal**
-- Location: Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified
-- Posted: 2026-12-18 (2 days ago) | New today: yes
-- Fit: unknown | Score: 57
-- Qualification: Bachelor
-- Requirements: graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science or related field from an accredited college or university. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews,
-- ID: R0137569 / R0137569 | Status: open (ATS verified)
-- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569
-
 **Data Engineer II, Amazon Selection and Catalog Systems (ASCS) | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-16 (4 days ago) | New today: no
@@ -296,6 +286,27 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10625885 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10625885/data-engineer-ii-amazon-selection-and-catalog-systems-ascs
+
+### Chennai (1)
+
+**Data Science Intern | PayPal**
+- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
+- Posted: 2026-12-15 (5 days ago) | New today: no
+- Fit: yes | and A/B Testing. 3 to 4 years analytics/Internship experience is a plus. E | Score: 61
+- Experience: 3-4 yrs | Qualification: Bachelor
+- ID: R0139639 / R0139639 | Status: open (ATS verified)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
+
+## Cybersecurity (1)
+
+### Pune (1)
+
+**System Security Software Engineer | NVIDIA**
+- Location: India, Pune | Work mode: unspecified
+- Posted: 2026-12-19 (1 days ago) | New today: no
+- Fit: unknown | Score: 67
+- ID: JR2032130 | Status: unchecked (HTTP 429)
+- Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130
 
 ## Cloud / DevOps / Infrastructure (4)
 

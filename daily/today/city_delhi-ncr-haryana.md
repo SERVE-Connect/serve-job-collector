@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-20 00:03 UTC
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-20 01:59 UTC
 8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate - Contact Center | Zinnia**
@@ -27,15 +27,7 @@
    - ID: 10633235 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight
 
-4. **Data Engineer II, Amazon Freight | Amazon**
-   - Gurugram, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-18 (2 days ago) | fallback | Score 64 | second job
-   - Fit: yes | experience - 4+ years of SQL experience - Experience with data mod
-   - Experience: 4+ yrs
-   - ID: 10633440 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10633440/data-engineer-ii-amazon-freight
-
-5. **Product Management - AI Product | Paytm**
+4. **Product Management - AI Product | Paytm**
    - Bangalore, Karnataka, Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-18 (2 days ago) | fallback | Score 61
    - Fit: unknown
@@ -44,7 +36,7 @@
    - ID: a1579930-8f2d-4046-bc7c-067a97ca8d11 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11
 
-6. **Technical Services Engineer | MongoDB**
+5. **Technical Services Engineer | MongoDB**
    - Bengaluru; Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-17 (3 days ago) | fallback | Score 50
    - Fit: no | need You should have 5+ years of database industry experience deploying an
@@ -52,7 +44,7 @@
    - ID: 8431899 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8431899
 
-7. **Staff Analyst, Business Operations | Zscaler**
+6. **Staff Analyst, Business Operations | Zscaler**
    - Gurugram, IND | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-14 (6 days ago) | fallback | Score 49
    - Fit: no | or a related field 6-8 years of experience in strategy, management consul
@@ -61,7 +53,7 @@
    - ID: 5324078007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324078007
 
-8. **Named Account Executive - TTH, Aviation | Salesforce**
+7. **Named Account Executive - TTH, Aviation | Salesforce**
    - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-16 (4 days ago) | fallback | Score 47
    - Fit: no | Required Qualifications 10–15 years of enterprise software or technology sales e
@@ -69,3 +61,10 @@
    - Requirements: Background in SaaS, CRM, CX, data or AI solutions sales. Existing relationships with Aviation or TTH decision-makers in India. Familiarity with the Salesforce ecosystem and the competitive landscape. Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our
    - ID: JR371843 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Named-Account-Executive---TTH--Aviation_JR371843
+
+8. **Senior Tax Analyst | Adobe**
+   - Noida | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (4 days ago) | fallback | Score 43
+   - Fit: no
+   - ID: R173915 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Tax-Analyst_R173915
