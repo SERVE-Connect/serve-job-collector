@@ -1,82 +1,69 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-18 02:28 UTC
-10 jobs, best score first: 10 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-19 02:18 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Business Analyst, Delivery CX, CFX DeX | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 78
-   - Fit: yes | - 2+ years of data analytics or automation experience -
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10631687 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10631687/business-analyst-delivery-cx-cfx-dex
+1. **influencer marketing | CRED**
+   - bengaluru | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 78
+   - Fit: yes | not found yet. have 1–3 years of experience in influencer or creator marke
+   - Experience: 1-3 yrs | Qualification: Bachelor
+   - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
+   - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
 
-2. **Orders & Installed Base Specialist | Rubrik**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 77
-   - Fit: yes | Experience you’ll need: 2+ years of relevant experience in Order Management,
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 8492525 | open (ATS verified)
-   - Apply: https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525
-
-3. **Executive, Finance | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 77
-   - Fit: yes | professional with 1-2 years work experience&nbsp; In-depth knowledge of
-   - Experience: 1-2 yrs | Qualification: Bachelor
-   - Requirements: &amp; Skills: Accounts Payable professional with 1-2 years work experience&nbsp; In-depth knowledge of accounting principles, TDS, GST Strong Excel skills; Working knowledge of SAP Excellent analytical, problem-solving, and organizational skills. Ability to manage multiple tasks and work under
-   - ID: 4765352005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005
-
-4. **Consultant - Compliance Quality Assurance | Nium**
-   - Bangalore | Work mode: hybrid | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 72
-   - Fit: yes | and audits. Minimum 3+ years of financial crime, Compliance, Audit or QA
+2. **Data Scientist II, Risk and Compliance Solutions (RCS) | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 72
+   - Fit: yes | scientist experience - 3+ years of data querying languages (e.g. SQL), scrip
    - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: f77cd168-6c9e-44e8-8860-65c92518e355 | open (ATS verified)
-   - Apply: https://jobs.lever.co/nium/f77cd168-6c9e-44e8-8860-65c92518e355
+   - ID: 10632946 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs
 
-5. **2026/03: HW Developer (PS-DC Projects) | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 71
-   - Fit: yes | MTech (Electronics) > 3 yrs
-   - Experience: 3 yrs | Qualification: Bachelor
-   - ID: 744000167649028 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167649028
+3. **Senior Director, Analytics ( Risk & Compliance ) | Nium**
+   - Bangalore | Work mode: onsite | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 54
+   - Fit: no | relevant. Experience: 12+ years in financial crime, risk analytics, or fraud
+   - Experience: 12+ yrs | Qualification: Bachelor
+   - ID: 2b4e9ffb-097d-4a82-8483-b353364a8526 | open (ATS verified)
+   - Apply: https://jobs.lever.co/nium/2b4e9ffb-097d-4a82-8483-b353364a8526
 
-6. **Product Management - Lending Product. | Experience : 4 -7 yrs | Paytm**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 64
-   - Fit: yes | What you bring *4–7 years of product management in B2C fintech, paymen
-   - Experience: 4-7 yrs | Qualification: Bachelor
-   - Requirements: 1. Design is your superpower – an exceptional eye for UI/UX. You sweat the details of every screen, on the customer's phone and on the merchant's device, and every second of the checkout. 2. Point-of-sale / consumer-durable EMI experience – a must. You've worked hands-on on transaction EMI, card
-   - ID: d472ed24-43e2-4ca5-99b4-bbe919f006e8 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8
-
-7. **Value Analyst | Adobe**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (0 days ago) | fresh | Score 61
-   - Fit: unknown
-   - ID: R174248 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Value-Analyst_R174248
-
-8. **Wealth Underwriting Assistant | Wells Fargo**
+4. **Program Manager II, MCD Program Support | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (0 days ago) | fresh | Score 56
-   - Fit: unknown
-   - ID: R-584418 | unchecked (HTTP 429)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Wealth-Underwriting-Assistant_R-584418
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 54 | second job
+   - Fit: no | - 3+ years of program or project management experience
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 10632942 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10632942/program-manager-ii-mcd-program-support
 
-9. **CPU Physical Design Engineer | Intel**
-   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (0 days ago) | fresh | Score 56
-   - Fit: unknown
-   - ID: JR0288387-1 | unchecked (HTTP 429)
-   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/CPU-Physical-Design-Engineer_JR0288387-1
+5. **Director - AI Engineering | Capital One**
+   - Bangalore, In | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 53
+   - Fit: no | an engineering team 8+ years of experience deploying scalable and respons
+   - Experience: 8+ yrs | Qualification: Bachelor
+   - Requirements: the courage to share new ideas even when they are unproven. You are deeply Technical. You possess a strong foundation in engineering and mathematics, and your expertise in hardware, software, and AI enable you to see and exploit optimization opportunities that others miss. You are a resilient trail
+   - ID: R1004322-1 | open (ATS verified)
+   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Director---AI-Engineering_R1004322-1
 
-10. **Sr. Staff Site Reliability Engineer (SRE / Dev-Python) | Zscaler**
-   - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-17 (1 days ago) | fresh | Score 53
-   - Fit: no | your functional domain 7 to 11 years of experience managing reliability, scalabil
-   - Experience: 7-11 yrs | Qualification: Bachelor
-   - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 7 to 11 years of experience managing reliability, scalability, and availability for large-scale
-   - ID: 5318468007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5318468007
+6. **ServiceNow AI Developer | Bosch**
+   - bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 53
+   - Fit: no | · Experience: 7–12 years overall with strong hands-on ServiceNow deve
+   - Experience: 7-12 yrs | Qualification: Bachelor
+   - Requirements: Experience & Qualifications · Experience: 7–12 years overall with strong hands-on ServiceNow development and delivery of AI-enabled solutions or enterprise integrations. · Platform: Strong JavaScript, Script Includes, Flow Designer / Workflow Studio, REST, security and troubleshooting. · Core AI:
+   - ID: 744000167808616 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167808616
+
+7. **Senior Payroll Specialist - EMEA | Rubrik**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 53
+   - Fit: no | Experience: 6+ years of progressive payroll experience, including
+   - Experience: 6+ yrs | Qualification: Bachelor
+   - Requirements: (Nice to Have) Professional payroll certification such as CIPP, CPP , or equivalent regional qualification. Experience managing shadow payrolls and expatriate tax compliance across EMEA Prior involvement in payroll system implementations, vendor transitions, or new entity setups. Familiarity with
+   - ID: 8500174 | open (ATS verified)
+   - Apply: https://www.rubrik.com/company/careers/departments/job.8500174?gh_jid=8500174
+
+8. **Senior Manager, Consulting | Elastic**
+   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-18 (1 days ago) | fresh | Score 53
+   - Fit: no | What You Bring&nbsp; 12+ years of experience in technology consulting or pr
+   - Experience: 12+ yrs | Qualification: Bachelor
+   - ID: 8155959 | open (ATS verified)
+   - Apply: https://jobs.elastic.co/jobs?gh_jid=8155959&gh_jid=8155959

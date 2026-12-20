@@ -13,7 +13,7 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 241
+  "listed": 240
  },
  "greenhouse:Elastic": {
   "ok": true,
@@ -45,15 +45,15 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 746
+  "listed": 745
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 563
+  "listed": 561
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 742
+  "listed": 741
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -136,8 +136,8 @@
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": true,
-  "listed": 154
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Broadcom": {
   "ok": true,
@@ -149,7 +149,7 @@
  },
  "workday:Fiserv": {
   "ok": true,
-  "listed": 30
+  "listed": 28
  },
  "workday:Salesforce": {
   "ok": true,
@@ -188,16 +188,16 @@
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 54
  },
  "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 28
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -214,14 +214,14 @@
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 45,
+  "kept": 38,
   "undated_skipped": 0,
   "without_company": 0
  },
  "remote:WordPress Jobs": {
   "ok": true,
   "listed": 9,
-  "kept": 5,
+  "kept": 4,
   "undated_skipped": 0,
   "without_company": 0
  }

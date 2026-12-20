@@ -1,39 +1,25 @@
-# SERVE ranked list: Cloud / DevOps / Infrastructure jobs (0-5 years), collected 2026-12-19 02:18 UTC
-5 jobs, best score first: 1 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Cloud / DevOps / Infrastructure jobs (0-5 years), collected 2026-12-19 23:10 UTC
+3 jobs, best score first: 0 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Controls System Engineer, APAC Controls Deployment and Service Team | Amazon**
+1. **System Development Engineer, Amazon Global Logistics | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-17 (2 days ago) | fallback | Score 65 | second job
-   - Fit: yes | - 3+ years of data center or mission critical facilitie
-   - Experience: 3+ yrs
-   - ID: 10631664 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10631664/controls-system-engineer-apac-controls-deployment-and-service-team
-
-2. **Network Engineer | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-14 (5 days ago) | fallback | Score 65
-   - Fit: yes | is appreciated. 2 years+ working experience on network design for a
-   - Experience: 2 yrs | Qualification: Bachelor
-   - ID: 744000166913364 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000166913364
-
-3. **Advisor, Systems Engineering (Openshift) | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-17 (2 days ago) | fallback | Score 64
-   - Fit: unknown
-   - ID: R-10408909 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Systems-Engineering--Openshift-_R-10408909
-
-4. **Business Operations Analyst – Network Reporting & Fee Oversight Support | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-15 (4 days ago) | fallback | Score 63 | second job
-   - Fit: unknown
-   - ID: R-10407720 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analyst---Network-Reporting---Fee-Oversight-Support_R-10407720
-
-5. **System Development Engineer, Amazon Global Logistics | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-18 (1 days ago) | fresh | Score 57
+   - Posted: 2026-12-18 (2 days ago) | fallback | Score 54
    - Fit: unknown
    - ID: 10633505 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics
+
+2. **System Development Engineer I, Transportation Financial System | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-14 (6 days ago) | fallback | Score 50 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 10628226 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10628226/system-development-engineer-i-transportation-financial-system
+
+3. **Devops - CI/CD Engineer | Bosch**
+   - bangalore, India | Work mode: unspecified | Also hiring in: bengaluru, India; coimbatore, India | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-15 (5 days ago) | fallback | Score 48
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 744000167095240 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167095240
