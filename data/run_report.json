@@ -5,7 +5,7 @@
  },
  "greenhouse:Zinnia": {
   "ok": true,
-  "listed": 22
+  "listed": 21
  },
  "greenhouse:Meltplan": {
   "ok": true,
@@ -13,11 +13,11 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 240
+  "listed": 241
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 324
+  "listed": 323
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -25,7 +25,7 @@
  },
  "greenhouse:Zscaler": {
   "ok": true,
-  "listed": 345
+  "listed": 343
  },
  "greenhouse:PubMatic": {
   "ok": true,
@@ -45,15 +45,15 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 745
+  "listed": 744
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 561
+  "listed": 560
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 741
+  "listed": 740
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 331
+  "listed": 330
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -128,36 +128,36 @@
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": true,
-  "listed": 63
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Autodesk": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": true,
-  "listed": 154
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": true,
-  "listed": 13
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:BMC Software": {
   "ok": true,
   "listed": 0
  },
  "workday:Fiserv": {
-  "ok": true,
-  "listed": 28
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Salesforce": {
   "ok": true,
   "listed": 102
  },
  "workday:Adobe": {
-  "ok": true,
-  "listed": 59
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:HP": {
   "ok": false,
@@ -180,8 +180,8 @@
   "listed": 9
  },
  "workday:Intel": {
-  "ok": true,
-  "listed": 87
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Qualcomm": {
   "ok": true,
@@ -192,8 +192,8 @@
   "error": "HTTP 429"
  },
  "workday:PayPal": {
-  "ok": true,
-  "listed": 54
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Workday": {
   "ok": false,
@@ -214,7 +214,7 @@
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 38,
+  "kept": 31,
   "undated_skipped": 0,
   "without_company": 0
  },
