@@ -1,5 +1,5 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-20 23:40 UTC
-4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-21 00:45 UTC
+6 jobs, best score first: 0 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
    - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
@@ -33,3 +33,18 @@
    - Qualification: Bachelor
    - ID: 10627794 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition
+
+5. **Intern , DRAM PE | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-16 (5 days ago) | fallback | Score 45
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: JR112321 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321
+
+6. **Data Science Intern | PayPal**
+   - Chennai, Tamil Nadu, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-16 (5 days ago) | fallback | Score 43
+   - Fit: unknown
+   - ID: R0139639 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639

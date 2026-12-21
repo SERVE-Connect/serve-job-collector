@@ -1,5 +1,5 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-20 23:40 UTC
-2 jobs, best score first: 0 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-21 00:45 UTC
+4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **SDE II, Gale, Alexa-Central Analytics and Research&Science, Alexa Central Analytics and R&S | Amazon**
    - Pune, India | Work mode: unspecified | Section: Data / Analytics / AI
@@ -16,3 +16,19 @@
    - Experience: 3+ yrs
    - ID: 10633235 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight
+
+3. **Data Scientist | PayPal**
+   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-18 (3 days ago) | fallback | Score 54
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science or related field from an accredited college or university. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews,
+   - ID: R0137569 | open (ATS verified)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569
+
+4. **Data Science Intern | PayPal**
+   - Chennai, Tamil Nadu, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-16 (5 days ago) | fallback | Score 43 | second job
+   - Fit: unknown
+   - ID: R0139639 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
