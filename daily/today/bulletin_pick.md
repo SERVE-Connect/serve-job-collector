@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-22 03:04 UTC
-7 jobs: 5 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-22 04:04 UTC
+9 jobs: 7 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Intel Engineer II, GTS Field | Amazon**
    - Hyderabad, India | Work mode: unspecified | Posted: 2026-12-21 (1 days ago) | fresh
@@ -23,21 +23,34 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168217989
 
-4. **Software Dev Engineer II, Amazon Freight | Amazon**
+4. **Solutions Engineer Management (India, Bangalore, Remote) | Broadcom**
+   - India-Bangalore-Remote Location | Work mode: remote | Posted: 2026-12-22 (0 days ago) | fresh
+   - Fit: unknown | Score 66
+   - ID: R028411 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/India-Bangalore-Remote-Location/Solutions-Engineer-Management--India--Bangalore--Remote-_R028411
+
+5. **ATSM NETWORK SUPPLY MGR | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Posted: 2026-12-21 (1 days ago) | fresh
+   - Fit: unknown | Score 61
+   - ID: JR120781 | open (ATS verified)
+   - Qualification: Bachelor
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781
+
+6. **Software Dev Engineer II, Amazon Freight | Amazon**
    - Hyderabad, India | Work mode: unspecified | Posted: 2026-12-21 (1 days ago) | fresh
    - Fit: yes | - 3+ years of non-internship professional software deve | Score 73 | second job
    - ID: 10634232 | open (listed in employer's live search)
    - Experience: 3+ yrs
    - Apply: https://www.amazon.jobs/en/jobs/10634232/software-dev-engineer-ii-amazon-freight
 
-5. **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
+7. **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Posted: 2026-12-21 (1 days ago) | fresh
    - Fit: yes | institutions with 3 to 5 Years relevant experience Preferred Knowledge / Ex | Score 68 | second job
    - ID: 744000168188179 | open (ATS verified)
    - Experience: 3-5 yrs | Qualification: Bachelor
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-6. **Technical Support Engineer 2 | Twilio**
+8. **Technical Support Engineer 2 | Twilio**
    - Remote - India | Work mode: remote | Posted: 2026-12-16 (6 days ago) | fallback (older than yesterday)
    - Fit: unknown | Score 63
    - ID: 8486142 | open (ATS verified)
@@ -45,14 +58,14 @@
    - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
 
-7. **Java App Developer | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Posted: 2026-12-18 (4 days ago) | fallback (older than yesterday)
-   - Fit: unknown | Score 58
-   - ID: 261012954 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
+9. **Software Engineer, Fullstack | PayPal**
+   - Chennai, Tamil Nadu, India | Work mode: unspecified | Posted: 2026-12-18 (4 days ago) | fallback (older than yesterday)
+   - Fit: unknown | Score 46
+   - ID: R0139730-1 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1
 
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-22 10634728 JR366273 744000168217989 10634232 744000168188179 8486142 261012954
+2026-12-22 10634728 JR366273 744000168217989 R028411 JR120781 10634232 744000168188179 8486142 R0139730-1
 ```

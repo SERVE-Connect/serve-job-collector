@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-22 03:04 UTC
-6 jobs, best score first: 5 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-22 04:04 UTC
+8 jobs, best score first: 7 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer II, GTS Field | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software
@@ -42,9 +42,23 @@
    - ID: 744000168188179 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-6. **Java App Developer | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-18 (4 days ago) | fallback | Score 58
+6. **Solutions Engineer Management (India, Bangalore, Remote) | Broadcom**
+   - India-Bangalore-Remote Location | Work mode: remote | Section: IT / Software
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 66
    - Fit: unknown
-   - ID: 261012954 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
+   - ID: R028411 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/India-Bangalore-Remote-Location/Solutions-Engineer-Management--India--Bangalore--Remote-_R028411
+
+7. **Automation Intern/Engineer | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 53
+   - Fit: unknown
+   - ID: JR107412 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412
+
+8. **Software Engineer, Fullstack | PayPal**
+   - Chennai, Tamil Nadu, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-18 (4 days ago) | fallback | Score 46
+   - Fit: unknown
+   - ID: R0139730-1 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1

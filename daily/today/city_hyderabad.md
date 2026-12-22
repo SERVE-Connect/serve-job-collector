@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-22 03:04 UTC
-5 jobs, best score first: 3 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-22 04:04 UTC
+6 jobs, best score first: 5 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer II, GTS Field | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software
@@ -35,11 +35,17 @@
    - ID: 8495558 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8495558
 
-5. **Product Management Director, AI SRE and Event Intelligence | Salesforce**
-   - India - Hyderabad | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (4 days ago) | fallback | Score 45 | second job
-   - Fit: no | Minimum Requirements 12+ years of product management or related experience,
-   - Experience: 12+ yrs | Qualification: Bachelor
-   - Requirements: Hands-on time as an SRE, operations engineer, or NOC or IT operations leader, or as a product leader at an observability, AIOps or incident-management company. Experience shipping agentic or LLM-based products into production for technical users. Experience building a prototype-first team:
-   - ID: JR369576 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576
+5. **ATSM NETWORK SUPPLY MGR | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 61
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: JR120781 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781
+
+6. **Principal HPC Workflow Engineer | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 48 | second job
+   - Fit: no
+   - ID: JR121203 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-HPC-Workflow-Engineer_JR121203

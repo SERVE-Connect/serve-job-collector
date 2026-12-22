@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-22 03:04 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-22 04:04 UTC
+8 jobs, best score first: 6 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs | Paytm**
    - Bengaluru, Karnataka, Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
@@ -9,7 +9,16 @@
    - ID: ad86b3f8-98f6-4bbe-b36e-46bd33308f0a | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a
 
-2. **Associate Manager, Banking Alliances | Razorpay**
+2. **Associate - Contact Center | Zinnia**
+   - Gurugram, Haryana, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-15 (7 days ago) | fallback | Score 73
+   - Fit: yes | degree with 2+ years of experience in a US Voice Process. ● 2 to
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - Requirements: a desire to grow personally and professionally with an aptitude for advancement. You enjoy working effectively with your teammates and enjoy developing relationships with clients and customers by becoming a dedicated resource. The Associate – Contact Center, Insurance Platforms will be responsible
+   - ID: 4736119006 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4736119006
+
+3. **Associate Manager, Banking Alliances | Razorpay**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 61
    - Fit: no | Qualifications: 6-8 years of overall experience of which 4+ years in M
@@ -17,20 +26,13 @@
    - ID: 4765710005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765710005
 
-3. **Senior Internal Audit Analyst | MongoDB**
+4. **Senior Internal Audit Analyst | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 61
    - Fit: no | Requirements:&nbsp; 2+ years of accounting and auditing experience requir
    - Experience: 2+ yrs | Qualification: Bachelor
    - ID: 8456124 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8456124
-
-4. **Trade Processing - Securities and Derivatives | Citi**
-   - Gurugram Haryana India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 59
-   - Fit: unknown
-   - ID: 261010668 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Officer--Trade-Processing---Securities-and-Derivatives-Analyst_261010668
 
 5. **Named Account Executive - Realestate & Healthcare | Salesforce**
    - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
@@ -56,9 +58,10 @@
    - ID: 10634049 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10634049/channel-relationship-manager
 
-8. **Wealth Lending Model Sponsorship & Business Oversight Director | Citi**
-   - Gurugram Haryana India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 50 | second job
+8. **Senior Tax Analyst | Adobe**
+   - Noida | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-15 (7 days ago) | fallback | Score 47
    - Fit: no
-   - ID: 261013883 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth-Lending-Model-Sponsorship---Business-Oversight-Director_261013883
+   - Qualification: Bachelor
+   - ID: R173915 | open (ATS verified)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Tax-Analyst_R173915

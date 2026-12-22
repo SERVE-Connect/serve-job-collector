@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-22 03:04 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-22 04:04 UTC
+8 jobs, best score first: 1 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Operations Analyst – Interchange Reconciliation Support | Fiserv**
    - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
@@ -43,29 +43,15 @@
    - ID: JR-0111885-1 | open (ATS verified)
    - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/Senior-DataOps-Engineer_JR-0111885-1
 
-6. **Cloud Engineer | HP**
-   - Bengaluru, Karnataka, India Pune, Maharashtra, India India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-21 (1 days ago) | fresh | Score 67
-   - Fit: no | Typically has 8-10 years of work experience, preferably in distribute
-   - Experience: 8-10 yrs | Qualification: Bachelor
-   - ID: 3170491-1 | open (ATS verified)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Cloud-Engineer_3170491-1
+5. **Senior CPU Compiler Performance Engineer | NVIDIA**
+   - India, Pune | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-18 (4 days ago) | fallback | Score 58
+   - Fit: no | What we need to see: 5+ years of experience e with BS or MS degree in Comp
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: JR2032143 | open (ATS verified)
+   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-CPU-Compiler-Performance-Engineer_JR2032143
 
-7. **Applications Development Sr Programmer Analyst - C12 - PUNE | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 66
-   - Fit: no
-   - ID: 261010537 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Applications-Development-Sr-Programmer-Analyst---C12---PUNE_261010537
-
-8. **Senior Python Developer - Assistant Vice President | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 61 | second job
-   - Fit: no
-   - ID: 261014535 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Python-Developer---Assistant-Vice-President_261014535
-
-9. **Sr. Lead Software Engineer (12+ years) - ROR - 12005 | Coupa**
+6. **Sr. Lead Software Engineer (12+ years) - ROR - 12005 | Coupa**
    - Pune, India | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-16 (6 days ago) | fallback | Score 56
    - Fit: no | as we expand. ● Minimum 10+ years of hands-on experience in enterprise softwar
@@ -73,10 +59,17 @@
    - ID: 0145c259-eeed-4fde-ba34-ce73d4f9718f | open (ATS verified)
    - Apply: https://jobs.lever.co/coupa/0145c259-eeed-4fde-ba34-ce73d4f9718f
 
-10. **Senior Graphic Designer | Mindtickle**
+7. **Senior Graphic Designer | Mindtickle**
    - Pune, Maharashtra | Work mode: hybrid | Section: Non-IT / Other
    - Posted: 2026-12-16 (6 days ago) | fallback | Score 56
    - Fit: no | or a related field. 4+ years of relevant experience in graphic design, mo
    - Experience: 4+ yrs | Qualification: Bachelor
    - ID: af7eca69-e4cf-4eda-a17e-430d44af5be0 | open (ATS verified)
    - Apply: https://jobs.lever.co/mindtickle/af7eca69-e4cf-4eda-a17e-430d44af5be0
+
+8. **PCIe Verification Engineer | Broadcom**
+   - IND-Pune EON Kharadi Infrastructure | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-17 (5 days ago) | fallback | Score 55
+   - Fit: unknown
+   - ID: R028204-2 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2

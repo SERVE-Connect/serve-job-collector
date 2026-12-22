@@ -53,11 +53,11 @@
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 733
+  "listed": 732
  },
  "greenhouse:Twilio": {
   "ok": true,
-  "listed": 108
+  "listed": 107
  },
  "greenhouse:Okta": {
   "ok": true,
@@ -136,12 +136,12 @@
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 152
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 16
  },
  "workday:BMC Software": {
   "ok": false,
@@ -188,12 +188,12 @@
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 58
  },
  "workday:Workday": {
   "ok": true,
@@ -209,7 +209,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 300
+  "listed": 317
  },
  "remote:We Work Remotely": {
   "ok": true,

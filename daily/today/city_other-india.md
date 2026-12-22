@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-22 03:04 UTC
-5 jobs, best score first: 3 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-22 04:04 UTC
+5 jobs, best score first: 5 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
@@ -9,7 +9,23 @@
    - ID: 744000168188179 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-2. **Technical Success Manager-AMS | Zscaler**
+2. **Engineer, Manufacturing | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 57
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: Bachelor’s degree in Mechanical, Industrial, or Manufacturing Engineering. Proven leadership in managing production teams and driving strategic initiatives. Strong understanding of production planning, quality systems, and cost management. Proficiency in ERP systems, data analysis, and reporting
+   - ID: JR120488 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Engineer--Manufacturing_JR120488
+
+3. **Automation Intern/Engineer | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 53 | second job
+   - Fit: unknown
+   - ID: JR107412 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412
+
+4. **Technical Success Manager-AMS | Zscaler**
    - Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 50
    - Fit: no | your functional domain 5+ years of experience in customer-facing roles with
@@ -18,7 +34,7 @@
    - ID: 5327782007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5327782007
 
-3. **AWS DevOps Support for BHC APAC - HC | Bosch**
+5. **AWS DevOps Support for BHC APAC - HC | Bosch**
    - coimbatore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 50 | second job
    - Fit: no | background. B.E B.Tech 6 to 8 years

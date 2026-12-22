@@ -1,21 +1,21 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-22 03:04 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-22 04:04 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **DCO Tech, BOM NORTH - DCO | Amazon**
+1. **Brand Specialist - Italian | Amazon**
+   - Gurgaon - Virtual, India | Work mode: remote | Section: Non-IT / Other
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 86
+   - Fit: yes | - 2+ years of sales or account management or digital ad
+   - Experience: 2+ yrs
+   - ID: 10634974 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10634974/brand-specialist-italian
+
+2. **DCO Tech, BOM NORTH - DCO | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (1 days ago) | fresh | Score 86
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 86 | second job
    - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
    - Experience: 2+ yrs | Qualification: Bachelor
    - ID: 10634368 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10634368/dco-tech-bom-north-dco
-
-2. **Data Center Technician (DCO), Data Center Operations | Amazon**
-   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (1 days ago) | fresh | Score 86 | second job
-   - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
-   - Experience: 2+ yrs | Qualification: Diploma
-   - ID: 10625642 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations
 
 3. **HR Executive - Event Management | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -42,23 +42,25 @@
    - ID: JR366273 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273
 
-6. **Credit Officer - MUMBAI | Citi**
-   - Mumbai Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 69
-   - Fit: unknown
-   - ID: 261017833 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833
+6. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
+   - bangalore, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 71 | second job
+   - Fit: yes | Required - 3–5 years of experience in software development with a
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: 744000168217989 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168217989
 
-7. **Technical Consultant | Adobe**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 56
+7. **Solutions Engineer Management (India, Bangalore, Remote) | Broadcom**
+   - India-Bangalore-Remote Location | Work mode: remote | Section: IT / Software
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 66
    - Fit: unknown
-   - ID: R174253 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Technical-Consultant_R174253
+   - ID: R028411 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/India-Bangalore-Remote-Location/Solutions-Engineer-Management--India--Bangalore--Remote-_R028411
 
-8. **Supply Planner | HP**
-   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 56
+8. **ATSM NETWORK SUPPLY MGR | Micron**
+   - Hyderabad - Phoenix Aquila, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 61
    - Fit: unknown
-   - ID: 3172021-1 | unchecked (HTTP 429)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Supply-Planner_3172021-1
+   - Qualification: Bachelor
+   - ID: JR120781 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781
