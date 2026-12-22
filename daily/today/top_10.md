@@ -1,5 +1,5 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-22 02:12 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-22 03:04 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **DCO Tech, BOM NORTH - DCO | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
@@ -17,15 +17,7 @@
    - ID: 10625642 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations
 
-3. **Business Operations Analyst – Interchange Reconciliation Support | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-15 (7 days ago) | fallback | Score 79
-   - Fit: yes | to the field. 3-5 years of experience in controls, payment operation
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: R-10407717 | open (ATS verified)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analyst---Interchange-Reconciliation-Support_R-10407717
-
-4. **HR Executive - Event Management | Bosch**
+3. **HR Executive - Event Management | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 77
    - Fit: yes | graduate Experience : 2-4 years in event management Mandatory/requires Skill
@@ -33,7 +25,7 @@
    - ID: 744000168166785 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168166785
 
-5. **Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs | Paytm**
+4. **Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs | Paytm**
    - Bengaluru, Karnataka, Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 75
    - Fit: yes | Skills & Experience ● 3–6 years of hands-on product management experience in
@@ -41,16 +33,7 @@
    - ID: ad86b3f8-98f6-4bbe-b36e-46bd33308f0a | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a
 
-6. **Associate - Contact Center | Zinnia**
-   - Gurugram, Haryana, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-15 (7 days ago) | fallback | Score 73
-   - Fit: yes | degree with 2+ years of experience in a US Voice Process. ● 2 to
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: a desire to grow personally and professionally with an aptitude for advancement. You enjoy working effectively with your teammates and enjoy developing relationships with clients and customers by becoming a dedicated resource. The Associate – Contact Center, Insurance Platforms will be responsible
-   - ID: 4736119006 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zinnia/jobs/4736119006
-
-7. **Software Engineering MTS | Salesforce**
+5. **Software Engineering MTS | Salesforce**
    - India - Hyderabad | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 72
    - Fit: yes | practical experience. 3–5 years of software development experience. Proficie
@@ -59,27 +42,23 @@
    - ID: JR366273 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273
 
-8. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-21 (1 days ago) | fresh | Score 71 | second job
-   - Fit: yes | Required - 3–5 years of experience in software development with a
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 744000168217989 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168217989
+6. **Credit Officer - MUMBAI | Citi**
+   - Mumbai Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 69
+   - Fit: unknown
+   - ID: 261017833 | unchecked (HTTP 429)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833
 
-9. **Real Time Analyst - (RTA) | DoorDash India**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (6 days ago) | fallback | Score 71
-   - Fit: yes | environment. You Have: 2+ years of experience in contact centers, including
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: 2+ years of experience in contact centers, including 1 year as a real time analyst, general analyst, or in planning/reporting. Demonstrated knowledge of core call center metrics such as service level, AHT, and adherence. Strong analytical abilities with proficiency in WFM tools (e.g., Assembled,
-   - ID: 8495558 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8495558
+7. **Technical Consultant | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: R174253 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Technical-Consultant_R174253
 
-10. **influencer marketing | CRED**
-   - bengaluru | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-18 (4 days ago) | fallback | Score 69
-   - Fit: yes | not found yet. have 1–3 years of experience in influencer or creator marke
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
-   - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
+8. **Supply Planner | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: 3172021-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Supply-Planner_3172021-1

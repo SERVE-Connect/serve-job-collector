@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-22 02:12 UTC
-10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-22 03:04 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **HR Executive - Event Management | Bosch**
    - bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -25,39 +25,21 @@
    - ID: 10630984 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10630984/software-development-engineer-ii-groceryx
 
-4. **SW_TypeScript_NodeJS_Developer_ECT | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-21 (1 days ago) | fresh | Score 71 | second job
-   - Fit: yes | Required - 3–5 years of experience in software development with a
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 744000168217989 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168217989
+4. **Technical Consultant | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: R174253 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Technical-Consultant_R174253
 
-5. **influencer marketing | CRED**
-   - bengaluru | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-18 (4 days ago) | fallback | Score 69
-   - Fit: yes | not found yet. have 1–3 years of experience in influencer or creator marke
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
-   - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
+5. **Supply Planner | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: 3172021-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Supply-Planner_3172021-1
 
-6. **Customer Success Specialist  II | Rubrik**
-   - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-20 (2 days ago) | fallback | Score 65
-   - Fit: yes | &amp; Experience: 4+ years in CSM/Account Management or Customer Facing
-   - Experience: 4+ yrs | Qualification: Bachelor
-   - ID: 8500149 | open (ATS verified)
-   - Apply: https://www.rubrik.com/company/careers/departments/job.8500149?gh_jid=8500149
-
-7. **Consultant - Compliance Quality Assurance | Nium**
-   - Bangalore | Work mode: hybrid | Section: Non-IT / Other
-   - Posted: 2026-12-17 (5 days ago) | fallback | Score 60
-   - Fit: yes | and audits. Minimum 3+ years of financial crime, Compliance, Audit or QA
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: f77cd168-6c9e-44e8-8860-65c92518e355 | open (ATS verified)
-   - Apply: https://jobs.lever.co/nium/f77cd168-6c9e-44e8-8860-65c92518e355
-
-8. **Manager, Engineering | Okta**
+6. **Manager, Engineering | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 53
    - Fit: no | experience of at least 6 years, of either hands-on software development and
@@ -65,7 +47,7 @@
    - ID: 8501105 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8501105
 
-9. **Customer Success Manager- Mulesoft exp mandatory | Salesforce**
+7. **Customer Success Manager- Mulesoft exp mandatory | Salesforce**
    - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 53
    - Fit: no | is required Overall 8+ years with 6+ years of experience building or supp
@@ -73,7 +55,7 @@
    - ID: JR351592 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592
 
-10. **Staff Threat Researcher | Zscaler**
+8. **Staff Threat Researcher | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-21 (1 days ago) | fresh | Score 51
    - Fit: no

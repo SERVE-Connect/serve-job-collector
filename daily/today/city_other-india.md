@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-22 02:12 UTC
-3 jobs, best score first: 3 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-22 03:04 UTC
+5 jobs, best score first: 3 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
@@ -25,3 +25,19 @@
    - Experience: 6-8 yrs | Qualification: Bachelor
    - ID: 744000168222449 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168222449
+
+4. **Enterprise Account Executive - Large Enterprise | Workday**
+   - IND.BLR.Home Office | Work mode: unspecified | Also hiring in: IND.DEL.Home Office | Section: Non-IT / Other
+   - Posted: 2026-12-19 (3 days ago) | fallback | Score 44
+   - Fit: unknown
+   - ID: JR-0111924 | unchecked (HTTP 429)
+   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/INDBLRHome-Office/Enterprise-Account-Executive---Large-Enterprise_JR-0111924
+
+5. **Regional Sales Director | Workday**
+   - IND.DEL.Home Office | Work mode: hybrid | Section: Non-IT / Other
+   - Posted: 2026-12-18 (4 days ago) | fallback | Score 42 | second job
+   - Fit: no | Qualifications: Minimum 15 years experience as a sales leader successfully se
+   - Experience: 15 yrs | Qualification: Bachelor
+   - Requirements: Basic Qualifications: Minimum 15 years experience as a sales leader successfully selling solutions at the C-Level. Proven experience in developing through to execution of a go-to-market strategy. Experience in leading a team that sells net-new solutions into enterprise-sized organizations.
+   - ID: JR-0112493 | open (ATS verified)
+   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/INDDELHome-Office/Regional-Sales-Director_JR-0112493

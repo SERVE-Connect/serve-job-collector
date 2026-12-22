@@ -144,8 +144,8 @@
   "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
   "ok": true,
@@ -156,12 +156,12 @@
   "listed": 102
  },
  "workday:Adobe": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 62
  },
  "workday:HP": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 81
  },
  "workday:Wells Fargo": {
   "ok": false,
@@ -172,8 +172,8 @@
   "error": "HTTP 429"
  },
  "workday:Citi": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 267
  },
  "workday:Capital One": {
   "ok": true,
@@ -196,8 +196,8 @@
   "error": "HTTP 429"
  },
  "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 29
  },
  "smartrecruiters:Bosch": {
   "ok": true,

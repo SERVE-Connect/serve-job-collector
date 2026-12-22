@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-22 02:12 UTC
-6 jobs: 5 from today/yesterday, 1 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-22 03:04 UTC
+7 jobs: 5 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Intel Engineer II, GTS Field | Amazon**
    - Hyderabad, India | Work mode: unspecified | Posted: 2026-12-21 (1 days ago) | fresh
@@ -45,8 +45,14 @@
    - Requirements: &nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people
    - Apply: https://job-boards.greenhouse.io/twilio/jobs/8486142
 
+7. **Java App Developer | Citi**
+   - Pune Maharashtra India | Work mode: unspecified | Posted: 2026-12-18 (4 days ago) | fallback (older than yesterday)
+   - Fit: unknown | Score 58
+   - ID: 261012954 | unchecked (HTTP 429)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
+
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-22 10634728 JR366273 744000168217989 10634232 744000168188179 8486142
+2026-12-22 10634728 JR366273 744000168217989 10634232 744000168188179 8486142 261012954
 ```

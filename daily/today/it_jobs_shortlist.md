@@ -1,13 +1,13 @@
-# SERVE jobs, collected 2026-12-22 02:12 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 38. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-22 03:04 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 40. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (20)
+## IT / Software (21)
 
-### Pune (1)
+### Pune (2)
 
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -16,6 +16,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10633418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
+
+**Java App Developer | Citi**
+- Location: Pune Maharashtra India | Work mode: unspecified
+- Posted: 2026-12-18 (4 days ago) | New today: yes
+- Fit: unknown | Score: 58
+- ID: 261012954 | Status: unchecked (HTTP 429)
+- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
 
 ### Bangalore (9)
 
@@ -179,7 +186,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000167088911 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000167088911
 
-## Data / Analytics / AI (7)
+## Data / Analytics / AI (8)
 
 ### Remote (India) (1)
 
@@ -191,7 +198,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10633020 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations
 
-### Delhi NCR / Haryana (1)
+### Delhi NCR / Haryana (2)
 
 **Data Engineer II, Amazon Freight | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
@@ -200,6 +207,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10633440 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633440/data-engineer-ii-amazon-freight
+
+**Reference Data Services Representative (Static Data Set-up) | Citi**
+- Location: Gurugram Haryana India | Work mode: unspecified
+- Posted: 2026-12-19 (3 days ago) | New today: yes
+- Fit: unknown | Score: 50
+- ID: 261011591 | Status: unchecked (HTTP 429)
+- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Reference-Data-Services-Representative_261011591
 
 ### Bangalore (5)
 

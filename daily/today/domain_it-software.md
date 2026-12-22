@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-22 02:12 UTC
-5 jobs, best score first: 5 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-22 03:04 UTC
+6 jobs, best score first: 5 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer II, GTS Field | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software
@@ -41,3 +41,10 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000168188179 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
+
+6. **Java App Developer | Citi**
+   - Pune Maharashtra India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-18 (4 days ago) | fallback | Score 58
+   - Fit: unknown
+   - ID: 261012954 | unchecked (HTTP 429)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
