@@ -1,34 +1,25 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-21 00:45 UTC
-4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-22 04:04 UTC
+2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **SDE II, Gale, Alexa-Central Analytics and Research&Science, Alexa Central Analytics and R&S | Amazon**
-   - Pune, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-15 (6 days ago) | fallback | Score 74
-   - Fit: yes | - 3+ years of non-internship professional software deve
+1. **Data Engineer II - Contractual, XB Davengers | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 72
+   - Fit: yes | - 3+ years of data engineering experience - Experience
    - Experience: 3+ yrs
-   - ID: 10629400 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10629400/sde-ii-gale-alexa-central-analytics-and-research-science-alexa-central-analytics-and-r-s
+   - ID: 10634088 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10634088/data-engineer-ii-contractual-xb-davengers
 
-2. **Machine Learning Engineer II, Amazon Freight | Amazon**
-   - Gurugram, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-18 (3 days ago) | fallback | Score 69 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10633235 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight
+2. **Business Intelligence Engineer, Compliance Shared Services (CoSS) | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-21 (1 days ago) | fresh | Score 67 | second job
+   - Fit: yes | - 3+ years of analyzing and interpreting data with Reds
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: 10627606 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10627606/business-intelligence-engineer-compliance-shared-services-coss
 
-3. **Data Scientist | PayPal**
-   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-18 (3 days ago) | fallback | Score 54
+3. **Reference Data Services Representative (Static Data Set-up) | Citi**
+   - Gurugram Haryana India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-19 (3 days ago) | fallback | Score 50
    - Fit: unknown
-   - Qualification: Bachelor
-   - Requirements: graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science or related field from an accredited college or university. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews,
-   - ID: R0137569 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569
-
-4. **Data Science Intern | PayPal**
-   - Chennai, Tamil Nadu, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-16 (5 days ago) | fallback | Score 43 | second job
-   - Fit: unknown
-   - ID: R0139639 | unchecked (HTTP 429)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
+   - ID: 261011591 | unchecked (HTTP 429)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Reference-Data-Services-Representative_261011591
