@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-24 00:28 UTC
-10 jobs, best score first: 6 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-24 01:56 UTC
+9 jobs, best score first: 5 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
    - Bengaluru, KA, India | Work mode: unspecified | Section: Non-IT / Other
@@ -26,14 +26,7 @@
    - ID: 8509387 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8509387
 
-4. **Cheque Returns Processing Specialist C04 | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 67
-   - Fit: unknown
-   - ID: 261014334 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Cheque-Returns-Processing-Specialist-C04_261014334
-
-5. **influencer marketing | CRED**
+4. **influencer marketing | CRED**
    - bengaluru | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-18 (6 days ago) | fallback | Score 66
    - Fit: yes | not found yet. have 1–3 years of experience in influencer or creator marke
@@ -41,7 +34,7 @@
    - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
    - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
 
-6. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
+5. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
    - Bangalore, Karnataka, Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-18 (6 days ago) | fallback | Score 62
    - Fit: unknown
@@ -49,7 +42,7 @@
    - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
 
-7. **Investigation Associate, Middle Mile Product & Technology | Amazon**
+6. **Investigation Associate, Middle Mile Product & Technology | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 61 | second job
    - Fit: unknown
@@ -57,7 +50,7 @@
    - ID: 10636423 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10636423/investigation-associate-middle-mile-product-technology
 
-8. **Specialist Sales Engineer, Cloud (India) | Rubrik**
+7. **Specialist Sales Engineer, Cloud (India) | Rubrik**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 60
    - Fit: unknown
@@ -65,7 +58,7 @@
    - ID: 8486852 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852
 
-9. **Specialist Sales Engineer, Identity Resilience (India) | Rubrik**
+8. **Specialist Sales Engineer, Identity Resilience (India) | Rubrik**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 60 | second job
    - Fit: unknown
@@ -73,7 +66,7 @@
    - ID: 8486849 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8486849?gh_jid=8486849
 
-10. **Consultant - Compliance Quality Assurance | Nium**
+9. **Consultant - Compliance Quality Assurance | Nium**
    - Bangalore | Work mode: hybrid | Section: Non-IT / Other
    - Posted: 2026-12-17 (7 days ago) | fallback | Score 60
    - Fit: yes | and audits. Minimum 3+ years of financial crime, Compliance, Audit or QA

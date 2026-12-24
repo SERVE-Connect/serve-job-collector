@@ -1,13 +1,13 @@
-# SERVE jobs, collected 2026-12-24 00:28 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 38. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-24 01:56 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 33. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (20)
+## IT / Software (17)
 
-### Pune (4)
+### Pune (2)
 
 **IN_RBIC_Senior Engineer_VM/QMC2-ChkP | Bosch**
 - Location: Pune, MH, India | Work mode: unspecified
@@ -17,15 +17,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168704849 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168704849
 
-**Java App Developer | Citi**
-- Location: Pune Maharashtra India | Work mode: hybrid
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: yes | Qualifications: 2-5 years of relevant experience in Apps Development r | Score: 80
-- Experience: 2-5 yrs | Qualification: Bachelor
-- Requirements: 2-5 years of relevant experience in Apps Development role In depth knowledge of Java, Spring, Kafka, Distributed Cache/Systems (e.g. Apache Ignite) Hands-on experience with relational databases like Oracle. Hands-on experience with GenAI development tools like GitHub Co-pilot, Devin etc. Any
-- ID: 261012954 / 261012954 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
-
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
 - Posted: 2026-12-18 (6 days ago) | New today: no
@@ -33,13 +24,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10633418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
-
-**PCIe Verification Engineer | Broadcom**
-- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: unknown | Score: 55
-- ID: R028204-2 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
 
 ### Delhi NCR / Haryana (1)
 
@@ -51,7 +35,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636916 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
 
-### Bangalore (9)
+### Bangalore (8)
 
 **Software Development Engineer II, Prime Video Resilience, Prime Video App Experience | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -108,13 +92,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10634086 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits
-
-**R&D Engineer SW Quality | Broadcom**
-- Location: IND-Bangalore Electronic City - S1 | Work mode: unspecified
-- Posted: 2026-12-22 (2 days ago) | New today: no
-- Fit: unknown | Score: 50
-- ID: R028379-6 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
 
 **Embedded and Firmware, Alexa Excellence | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -178,16 +155,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168188179 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-## Data / Analytics / AI (11)
-
-### Mumbai (1)
-
-**Data Quality Assurance -Risk and control | Citi**
-- Location: Mumbai Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-19 (5 days ago) | New today: no
-- Fit: unknown | Score: 54
-- ID: 261015741 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Data-Quality-Assurance--Risk-and-control_261015741
+## Data / Analytics / AI (9)
 
 ### Remote (India) (1)
 
@@ -199,15 +167,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10633020 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations
 
-### Delhi NCR / Haryana (2)
-
-**Reference Data Services Representative (Static Data Set-up) | Citi**
-- Location: Gurugram Haryana India | Work mode: hybrid
-- Posted: 2026-12-18 (6 days ago) | New today: no
-- Fit: yes | exposure: MBA required 1-3 years relevant experience or fresher with regular | Score: 69
-- Experience: 1-3 yrs | Qualification: Diploma
-- ID: 261011591 / 261011591 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Reference-Data-Services-Representative_261011591
+### Delhi NCR / Haryana (1)
 
 **Data Engineer II, Amazon Freight | Amazon**
 - Location: Gurugram, India | Work mode: unspecified

@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 724
+  "listed": 721
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 327
+  "listed": 328
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -140,16 +140,16 @@
   "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": true,
-  "listed": 16
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
-  "ok": true,
-  "listed": 23
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Salesforce": {
   "ok": true,

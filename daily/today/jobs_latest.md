@@ -1,14 +1,14 @@
-# SERVE jobs, collected 2026-12-24 00:28 UTC
-Window: last 7 days. Boards read OK: 42. Boards failed: 13. Jobs: 229 (IT: 107).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-24 01:56 UTC
+Window: last 7 days. Boards read OK: 39. Boards failed: 16. Jobs: 207 (IT: 96).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (24)
+## IT / Software (21)
 
-### Pune (4)
+### Pune (2)
 
 **IN_RBIC_Senior Engineer_VM/QMC2-ChkP | Bosch**
 - Location: Pune, MH, India | Work mode: unspecified
@@ -18,15 +18,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168704849 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168704849
 
-**Java App Developer | Citi**
-- Location: Pune Maharashtra India | Work mode: hybrid
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: yes | Qualifications: 2-5 years of relevant experience in Apps Development r | Score: 80
-- Experience: 2-5 yrs | Qualification: Bachelor
-- Requirements: 2-5 years of relevant experience in Apps Development role In depth knowledge of Java, Spring, Kafka, Distributed Cache/Systems (e.g. Apache Ignite) Hands-on experience with relational databases like Oracle. Hands-on experience with GenAI development tools like GitHub Co-pilot, Devin etc. Any
-- ID: 261012954 / 261012954 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
-
 **Software Development Engineer, Alexa Endpoint Experiences | Amazon**
 - Location: Pune, India | Work mode: unspecified
 - Posted: 2026-12-18 (6 days ago) | New today: no
@@ -34,13 +25,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10633418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
-
-**PCIe Verification Engineer | Broadcom**
-- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: unknown | Score: 55
-- ID: R028204-2 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
 
 ### Delhi NCR / Haryana (1)
 
@@ -52,7 +36,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636916 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
 
-### Bangalore (12)
+### Bangalore (11)
 
 **Product Development Engineer | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified
@@ -134,13 +118,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634086 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits
 
-**R&D Engineer SW Quality | Broadcom**
-- Location: IND-Bangalore Electronic City - S1 | Work mode: unspecified
-- Posted: 2026-12-22 (2 days ago) | New today: no
-- Fit: unknown | Score: 50
-- ID: R028379-6 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
-
 **Embedded and Firmware, Alexa Excellence | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-17 (7 days ago) | New today: no
@@ -211,16 +188,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168188179 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-## Data / Analytics / AI (16)
-
-### Mumbai (1)
-
-**Data Quality Assurance -Risk and control | Citi**
-- Location: Mumbai Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-19 (5 days ago) | New today: no
-- Fit: unknown | Score: 54
-- ID: 261015741 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Data-Quality-Assurance--Risk-and-control_261015741
+## Data / Analytics / AI (14)
 
 ### Remote (India) (1)
 
@@ -232,15 +200,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10633020 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations
 
-### Delhi NCR / Haryana (3)
-
-**Reference Data Services Representative (Static Data Set-up) | Citi**
-- Location: Gurugram Haryana India | Work mode: hybrid
-- Posted: 2026-12-18 (6 days ago) | New today: no
-- Fit: yes | exposure: MBA required 1-3 years relevant experience or fresher with regular | Score: 69
-- Experience: 1-3 yrs | Qualification: Diploma
-- ID: 261011591 / 261011591 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Reference-Data-Services-Representative_261011591
+### Delhi NCR / Haryana (2)
 
 **Machine Learning Engineer II, Amazon Freight | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
@@ -363,16 +323,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10629376 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp
 
-## Cloud / DevOps / Infrastructure (5)
-
-### Pune (1)
-
-**Advisor, Network Operations | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-23 (1 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 67
-- ID: R-10407557 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
+## Cloud / DevOps / Infrastructure (4)
 
 ### Delhi NCR / Haryana (1)
 
@@ -452,16 +403,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632566 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632566/quality-assurance-engineer-echo-performance-team
 
-## IT Support / Operations (6)
-
-### Pune (1)
-
-**Technical Support Engineer | Broadcom**
-- Location: IND-Pune EON Kharadi Infrastructure | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 55
-- ID: R027713 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/Technical-Support-Engineer_R027713
+## IT Support / Operations (5)
 
 ### Bangalore (4)
 
@@ -508,17 +450,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635463 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635463/support-engineer-iii-quest
 
-## Senior IT roles (5+ yrs) (51)
+## Senior IT roles (5+ yrs) (47)
 
-### Pune (7)
-
-**Applications Development Sr Programmer Analyst - C12 - PUNE | Citi**
-- Location: Pune Maharashtra India | Work mode: hybrid
-- Posted: 2026-12-21 (3 days ago) | New today: no
-- Fit: no | Qualifications: 5-8 years of relevant experience Experience in systems | Score: 67
-- Experience: 5-8 yrs | Qualification: Bachelor
-- ID: 261010537 / 261010537 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Applications-Development-Sr-Programmer-Analyst---C12---PUNE_261010537
+### Pune (4)
 
 **Senior Data Engineer Analyst | PubMatic**
 - Location: Pune, IN | Work mode: unspecified
@@ -545,39 +479,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR355896 / JR355896 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896
 
-**Advisor, Systems Engineering (Application Operations) | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-17 (7 days ago) | New today: no | ALREADY SENT
-- Fit: no | Experience: 10-13 Years Location: Pune Mandatory Skills - ITIL Certi | Score: 56
-- Experience: 10-13 yrs | Qualification: Bachelor
-- Requirements: to have: 10+ years of Experience in working on service delivery process including Incident Management, Problem Management and Change Management. Strong understanding of Infrastructure Capacity Management and Release Management Strong knowledge of SRE architecture and principles. Strong Linux/Unix
-- ID: R-10408869 / R-10408869 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Systems-Engineering---Advisor-I_R-10408869
-
 **Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | Salesforce**
 - Location: India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no | ALREADY SENT
+- Posted: 2026-12-17 (7 days ago) | New today: yes | ALREADY SENT
 - Fit: no | contributors. 8+ years of people management and Technical Architect | Score: 55
 - Experience: 8+ yrs | Qualification: Bachelor
 - ID: JR372187 / JR372187 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187
-
-**Manager, Network Operations (NOC Manager) | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no | ALREADY SENT
-- Fit: no | Score: 46
-- ID: R-10407559 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Manager--Network-Operations--NOC-Manager-_R-10407559
-
-### Mumbai (1)
-
-**Wholesale Credit Risk – In-Business Quality Assurance (Methodology & Practices AI Lead) - Senior Vice President | Citi**
-- Location: Mumbai Maharashtra India | Work mode: hybrid
-- Posted: 2026-12-21 (3 days ago) | New today: no
-- Fit: no | and Skills: Over 10 years’ experience in banking, internal audit, risk | Score: 61
-- Experience: 10 yrs | Qualification: Bachelor
-- ID: 261017597 / 261017597 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Methodology---Practices-AI-Lead---Senior-Vice-President_261017597
 
 ### Remote (India) (1)
 
@@ -644,7 +552,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **AI/ML Technical Architect/Senior Technical Architect | Salesforce**
 - Location: India - Bangalore | Work mode: unspecified
-- Posted: 2026-12-22 (2 days ago) | New today: no
+- Posted: 2026-12-22 (2 days ago) | New today: yes
 - Fit: no | Required Qualifications 12+ years of experience in software, security or platf | Score: 50
 - Experience: 12+ yrs | Qualification: Bachelor
 - Requirements: Security certifications such as CISSP, CCSP, OSCP or cloud security specialty certifications. Experience with AI guardrail and evaluation tooling, and open-source LLM security tools. Experience in startup or 0→1 product environments. Contributions to OWASP, open source, patents or publications.
@@ -946,23 +854,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168222449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168222449
 
-## Non-IT / Other (122)
+## Non-IT / Other (111)
 
-### Pune (3)
-
-**Cheque Returns Processing Specialist C04 | Citi**
-- Location: Pune Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-23 (1 days ago) | New today: no
-- Fit: unknown | Score: 67
-- ID: 261014334 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Cheque-Returns-Processing-Specialist-C04_261014334
-
-**Securities & Derivatives Analyst 2 - C10 - PUNE | Citi**
-- Location: Pune Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-18 (6 days ago) | New today: no
-- Fit: unknown | Score: 60
-- ID: 261002608 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Securities---Derivatives-Analyst-2---C10---PUNE_261002608
+### Pune (1)
 
 **Sr. U.S. Payroll Analyst, US Payroll  | Amazon**
 - Location: Pune, India | Work mode: unspecified
@@ -972,7 +866,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632898 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632898/sr-u-s-payroll-analyst-us-payroll
 
-### Mumbai (22)
+### Mumbai (16)
 
 **DCO Tech, BOM NORTH - DCO | Amazon**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1014,14 +908,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
 
-**Credit Officer - MUMBAI | Citi**
-- Location: Mumbai Maharashtra India | Work mode: hybrid
-- Posted: 2026-12-21 (3 days ago) | New today: no
-- Fit: no | Qualifications: 5-8 years relevant experience Degree in Quantitative F | Score: 61
-- Experience: 5-8 yrs | Qualification: Diploma
-- ID: 261017833 / 261017833 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer---MUMBAI_261017833
-
 **Named Account Executive - Healthcare & Realestate | Salesforce**
 - Location: India - Mumbai | Work mode: unspecified
 - Posted: 2026-12-21 (3 days ago) | New today: no
@@ -1029,21 +915,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 12+ yrs | Qualification: Bachelor
 - ID: JR371842 / JR371842 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842
-
-**Risk Reporting 2LOD Senior Analyst, Assistant Vice President | Citi**
-- Location: Mumbai Maharashtra India DLF CYBERCITY 12B India | Work mode: hybrid
-- Posted: 2026-12-18 (6 days ago) | New today: no
-- Fit: no | analytical discipline. 5+ years of progressive financial services experience | Score: 60
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: 261016168 / 261016168 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Risk-Reporting-2LOD-Senior-Analyst--Assistant-Vice-President_261016168
-
-**Chief Auditor – Banking, International & Client (BIC) - India and Sub-Cluster Head of Audit Indian Sub-Continent & CAE CBNA India, Managing Director | Citi**
-- Location: Mumbai Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-24 (0 days ago) | New today: no
-- Fit: no | Score: 60
-- ID: 261017080 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Chief-Auditor---Banking--International---Client--BIC----India-and-Sub-Cluster-Head-of-Audit-Indian-Sub-Continent---CAE-CBNA-India--Managing-Director_261017080
 
 **Data Centre Engineering Operations Engineer, Data Centre Engineering Operations (Level 4) | Amazon**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1060,20 +931,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10631905 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10631905/data-center-engineering-operations-engineer-dceo
-
-**Services – Full Time Analyst, India, 2027 | Citi**
-- Location: Mumbai Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: unknown | Score: 59
-- ID: 261009060 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Services---Full-Time-Analyst--India--2027_261009060
-
-**Banking - Corporate Banking, Full Time Analyst, India – APAC, 2027 | Citi**
-- Location: Mumbai Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: unknown | Score: 59
-- ID: 261002954 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Banking---Corporate-Banking--Full-Time-Analyst--India---APAC--2027_261002954
 
 **Data Centre Engineering Operations, Data Centre Engineering Operations  | Amazon**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1130,13 +987,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5-8 yrs | Qualification: Bachelor
 - ID: 4751749005 / 14935 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751749005
-
-**Credit Officer  - MUMBAI | Citi**
-- Location: Mumbai Maharashtra India | Work mode: unspecified
-- Posted: 2026-12-17 (7 days ago) | New today: no
-- Fit: unknown | Score: 54
-- ID: 261016373 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Credit-Officer----MUMBAI_261016373
 
 **Team Lead | Amazon**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1205,7 +1055,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10630373 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10630373/mhls-advisor-s
 
-### Delhi NCR / Haryana (13)
+### Delhi NCR / Haryana (11)
 
 **WHS Officer | Amazon**
 - Location: Gurugram, India | Work mode: unspecified
@@ -1225,18 +1075,11 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
 - Location: India - Gurgaon | Work mode: unspecified
-- Posted: 2026-12-23 (1 days ago) | New today: no
+- Posted: 2026-12-23 (1 days ago) | New today: yes
 - Fit: no | You're Our Person If... 6+ years of enterprise solution sales experience sell | Score: 56
 - Experience: 6+ yrs | Qualification: Bachelor
 - ID: JR371844 / JR371844 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844
-
-**Trade Processing - Securities and Derivatives | Citi**
-- Location: Gurugram Haryana India | Work mode: unspecified
-- Posted: 2026-12-23 (1 days ago) | New today: no
-- Fit: unknown | Score: 56
-- ID: 261010668 | Status: unchecked (HTTP 429)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Officer--Trade-Processing---Securities-and-Derivatives-Analyst_261010668
 
 **Associate Manager, Banking Alliances | Razorpay**
 - Location: Gurugram | Work mode: unspecified
@@ -1262,15 +1105,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: ● Daily, hands-on use of LLMs and agents in your PM work, with examples you can share. ● Built at least one working prototype or internal tool using AI coding tools, with a link or demo. ● Automated at least one recurring workflow using an agent or automation tool, with a measurable result. ●
 - ID: a1579930-8f2d-4046-bc7c-067a97ca8d11 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11
-
-**Wealth Lending Model Sponsorship & Business Oversight Director | Citi**
-- Location: Gurugram Haryana India | Work mode: hybrid
-- Posted: 2026-12-21 (3 days ago) | New today: no
-- Fit: no | Experience & Leadership 14–18+ years of progressive experience in Quantitative An | Score: 51
-- Experience: 14-18 yrs | Qualification: Bachelor
-- Requirements: , Experience & Core Competencies Experience & Leadership 14–18+ years of progressive experience in Quantitative Analytics, Credit Risk Modeling, or Model Governance within a Tier-1 global financial institution or premier risk consulting firm. 6–8+ years of direct people management experience
-- ID: 261013883 / 261013883 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth-Lending-Model-Sponsorship---Business-Oversight-Director_261013883
 
 **Internal Audit Manager | MongoDB**
 - Location: Gurugram | Work mode: unspecified
@@ -1312,7 +1146,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632906 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632906/team-lead-quick-commerce-f-f-center-var
 
-### Bangalore (54)
+### Bangalore (53)
 
 **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified
@@ -1663,13 +1497,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 12+ yrs | Qualification: Bachelor
 - ID: 8155959 / R12265 | Status: open (ATS verified)
 - Apply: https://jobs.elastic.co/jobs?gh_jid=8155959&gh_jid=8155959
-
-**Account Director - South & West | Broadcom**
-- Location: IND-Bangalore-Kalyani Vista II | Work mode: unspecified
-- Posted: 2026-12-22 (2 days ago) | New today: no
-- Fit: no | Score: 41
-- ID: R028368 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Account-Director---South---West_R028368
 
 **Named Account Executive - Automotive Industry | Salesforce**
 - Location: India - Bangalore | Work mode: unspecified

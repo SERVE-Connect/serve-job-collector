@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-24 00:28 UTC
-8 jobs: 6 from today/yesterday, 2 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-24 01:56 UTC
+6 jobs: 6 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **IN_RBIC_Senior Engineer_VM/QMC2-ChkP | Bosch**
    - Pune, MH, India | Work mode: unspecified | Posted: 2026-12-23 (1 days ago) | fresh
@@ -43,22 +43,8 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678530
 
-7. **Java App Developer | Citi**
-   - Pune Maharashtra India | Work mode: hybrid | Posted: 2026-12-17 (7 days ago) | fallback (older than yesterday)
-   - Fit: yes | Qualifications: 2-5 years of relevant experience in Apps Development r | Score 80
-   - ID: 261012954 | open (ATS verified)
-   - Experience: 2-5 yrs | Qualification: Bachelor
-   - Requirements: 2-5 years of relevant experience in Apps Development role In depth knowledge of Java, Spring, Kafka, Distributed Cache/Systems (e.g. Apache Ignite) Hands-on experience with relational databases like Oracle. Hands-on experience with GenAI development tools like GitHub Co-pilot, Devin etc. Any
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-App-Developer_261012954
-
-8. **PCIe Verification Engineer | Broadcom**
-   - IND-Pune EON Kharadi Infrastructure | Work mode: unspecified | Posted: 2026-12-17 (7 days ago) | fallback (older than yesterday)
-   - Fit: unknown | Score 55
-   - ID: R028204-2 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2
-
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-24 744000168704849 10636304 8511228 JR358037 10636916 744000168678530 261012954 R028204-2
+2026-12-24 744000168704849 10636304 8511228 JR358037 10636916 744000168678530
 ```

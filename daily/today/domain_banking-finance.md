@@ -1,5 +1,5 @@
-# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-24 00:28 UTC
-6 jobs, best score first: 4 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-24 01:56 UTC
+4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
    - Bengaluru, KA, India | Work mode: unspecified | Section: Non-IT / Other
@@ -25,24 +25,10 @@
    - ID: 8486849 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8486849?gh_jid=8486849
 
-4. **Securities & Derivatives Analyst 2 - C10 - PUNE | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-18 (6 days ago) | fallback | Score 60 | second job
-   - Fit: unknown
-   - ID: 261002608 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Securities---Derivatives-Analyst-2---C10---PUNE_261002608
-
-5. **Quality Audit Representative, NOC Vigil | Amazon**
+4. **Quality Audit Representative, NOC Vigil | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 57
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10634076 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil
-
-6. **Trade Processing - Securities and Derivatives | Citi**
-   - Gurugram Haryana India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 56
-   - Fit: unknown
-   - ID: 261010668 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Officer--Trade-Processing---Securities-and-Derivatives-Analyst_261010668

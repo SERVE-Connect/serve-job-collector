@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-24 00:28 UTC
-7 jobs, best score first: 1 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-24 01:56 UTC
+6 jobs, best score first: 0 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **DCO Tech, BOM NORTH - DCO | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
@@ -34,22 +34,15 @@
    - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
 
-5. **Wholesale Credit Risk – In-Business Quality Assurance (Methodology & Practices AI Lead) - Senior Vice President | Citi**
-   - Mumbai Maharashtra India | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 61 | second job
-   - Fit: no | and Skills: Over 10 years’ experience in banking, internal audit, risk
-   - Experience: 10 yrs | Qualification: Bachelor
-   - ID: 261017597 | open (ATS verified)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Methodology---Practices-AI-Lead---Senior-Vice-President_261017597
+5. **Named Account Executive - Healthcare & Realestate | Salesforce**
+   - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-21 (3 days ago) | fallback | Score 60 | second job
+   - Fit: no | You're Our Person If... 12+ years of experience carrying quota and closing dea
+   - Experience: 12+ yrs | Qualification: Bachelor
+   - ID: JR371842 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842
 
-6. **Chief Auditor – Banking, International & Client (BIC) - India and Sub-Cluster Head of Audit Indian Sub-Continent & CAE CBNA India, Managing Director | Citi**
-   - Mumbai Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-24 (0 days ago) | fresh | Score 60
-   - Fit: no
-   - ID: 261017080 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/Chief-Auditor---Banking--International---Client--BIC----India-and-Sub-Cluster-Head-of-Audit-Indian-Sub-Continent---CAE-CBNA-India--Managing-Director_261017080
-
-7. **Manager, Banking Alliances | Razorpay**
+6. **Manager, Banking Alliances | Razorpay**
    - Mumbai | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-17 (7 days ago) | fallback | Score 54
    - Fit: no | We're Looking For • 5–8 years of experience in BFSI sales, bank/NBFC partn
