@@ -1,34 +1,35 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-22 04:04 UTC
-4 jobs, best score first: 1 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-23 00:32 UTC
+4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Paytm**
-   - Bengaluru, Karnataka | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-16 (6 days ago) | fallback | Score 75
-   - Fit: yes | Experience Experience: 0–1 year (Students / Recent Graduates) Duration & Ava
+1. **Automation Intern/Engineer | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-21 (2 days ago) | fallback | Score 71
+   - Fit: yes | reputed college with 0-1 year experience About Micron Technology, Inc. We
    - Experience: 0-1 yrs | Qualification: Bachelor
-   - Requirements: Prior internship or project experience in recruitment, field hiring, sales support, or customer-facing roles. Familiarity with job portals (Naukri, WorkIndia, Apna, LinkedIn), MS Excel / Google Sheets, and basic Applicant Tracking Systems (ATS). Strong interest in building a career in Talent
-   - ID: 572e7bf8-6a5b-4393-b550-f66fa409fb02 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02
+   - ID: JR107412 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412
 
 2. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
    - Bangalore, Karnataka, Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-18 (4 days ago) | fallback | Score 65 | second job
+   - Posted: 2026-12-18 (5 days ago) | fallback | Score 62
    - Fit: unknown
    - Qualification: Bachelor
    - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
 
-3. **Automation Intern/Engineer | Micron**
-   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (0 days ago) | fresh | Score 53
-   - Fit: unknown
-   - ID: JR107412 | unchecked (HTTP 429)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412
-
-4. **Intern , DRAM PE | Micron**
-   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-16 (6 days ago) | fallback | Score 45 | second job
+3. **Machine Learning, AI Intern | PayPal**
+   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-22 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: JR112321 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321
+   - ID: R0139940 | open (ATS verified)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940
+
+4. **Cyber Security Engineer – Intern | PayPal**
+   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-22 (1 days ago) | fresh | Score 60 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: Currently pursuing a degree in Computer Science, Information Technology, Cyber Security, Information Security, Data Science, or a related field (or equivalent self-study), with the following. Security basics Understanding of concepts: confidentiality, integrity, availability, authentication vs.
+   - ID: R0139912 | open (ATS verified)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912

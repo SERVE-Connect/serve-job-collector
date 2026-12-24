@@ -1,64 +1,57 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-23 00:32 UTC
-8 jobs, best score first: 2 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-24 00:28 UTC
+7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs | Paytm**
-   - Bengaluru, Karnataka, Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-21 (2 days ago) | fallback | Score 72
-   - Fit: yes | Skills & Experience ● 3–6 years of hands-on product management experience in
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: ad86b3f8-98f6-4bbe-b36e-46bd33308f0a | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a
+1. **Associate Technical Services Engineer, Cloud | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 79
+   - Fit: yes | You should also have: 3- 5 years of relevant experience, technical customer s
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - ID: 8511228 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8511228
 
-2. **Data Engineer 3 | Adobe**
-   - Noida | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-23 (0 days ago) | fresh | Score 59
+2. **WHS Officer | Amazon**
+   - Gurugram, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 76
+   - Fit: yes | - 2+ years of workplace health & safety (WHS) related f
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10636332 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10636332/whs-officer
+
+3. **Software Development Engineer II, Relay Fleet Technology | Amazon**
+   - Gurugram, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 75 | second job
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs
+   - ID: 10636916 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
+
+4. **Reference Data Services Representative (Static Data Set-up) | Citi**
+   - Gurugram Haryana India | Work mode: hybrid | Section: Data / Analytics / AI
+   - Posted: 2026-12-18 (6 days ago) | fallback | Score 69 | second job
+   - Fit: yes | exposure: MBA required 1-3 years relevant experience or fresher with regular
+   - Experience: 1-3 yrs | Qualification: Diploma
+   - ID: 261011591 | open (ATS verified)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Reference-Data-Services-Representative_261011591
+
+5. **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
+   - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 56
+   - Fit: no | You're Our Person If... 6+ years of enterprise solution sales experience sell
+   - Experience: 6+ yrs | Qualification: Bachelor
+   - ID: JR371844 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844
+
+6. **Trade Processing - Securities and Derivatives | Citi**
+   - Gurugram Haryana India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 56
    - Fit: unknown
-   - ID: R173680 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3_R173680
+   - ID: 261010668 | unchecked (HTTP 429)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Officer--Trade-Processing---Securities-and-Derivatives-Analyst_261010668
 
-3. **Senior Data Analyst | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 59
-   - Fit: no
-   - ID: 8237571 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8237571
-
-4. **Associate Manager, Banking Alliances | Razorpay**
+7. **Associate Manager, Banking Alliances | Razorpay**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (2 days ago) | fallback | Score 58
+   - Posted: 2026-12-21 (3 days ago) | fallback | Score 55
    - Fit: no | Qualifications: 6-8 years of overall experience of which 4+ years in M
    - Experience: 6-8 yrs | Qualification: Bachelor
    - ID: 4765710005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765710005
-
-5. **Senior Internal Audit Analyst | MongoDB**
-   - Gurugram | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (2 days ago) | fallback | Score 58 | second job
-   - Fit: no | Requirements:&nbsp; 2+ years of accounting and auditing experience requir
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 8456124 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8456124
-
-6. **Data Engineer II, Amazon Freight | Amazon**
-   - Gurugram, India | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-18 (5 days ago) | fallback | Score 55
-   - Fit: yes | experience - 4+ years of SQL experience - Experience with data mod
-   - Experience: 4+ yrs
-   - ID: 10633440 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10633440/data-engineer-ii-amazon-freight
-
-7. **Named Account Executive - Realestate & Healthcare | Salesforce**
-   - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (2 days ago) | fallback | Score 53
-   - Fit: no | You're Our Person If... 12+ years of experience carrying quota and closing dea
-   - Experience: 12+ yrs | Qualification: Bachelor
-   - ID: JR371841-1 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Named-Account-Executive---Realestate---Healthcare_JR371841-1
-
-8. **Channel Relationship Manager | Amazon**
-   - New Delhi, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (2 days ago) | fallback | Score 49 | second job
-   - Fit: no | or equivalent, or 3+ years of Amazon (blue badge/FTE) experience - 3+ y
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 10634049 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10634049/channel-relationship-manager
