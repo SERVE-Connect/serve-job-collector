@@ -1,7 +1,15 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-24 01:56 UTC
-10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-24 03:26 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Business Analyst II, GFS PPT | Amazon**
+1. **Solutions Engineer Management (India, Delhi, Remote) | Broadcom**
+   - IND-Bangalore-Kalyani Vista II India-All Remote Location India | Work mode: remote | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 63
+   - Fit: no | teams. · Experience: 10+ years in Technical Sales / SE leadership #LI-Remot
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: R028411 | open (ATS verified)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Solutions-Engineer-Management--India--Bangalore--Remote-_R028411
+
+2. **Business Analyst II, GFS PPT | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 54
    - Fit: no | Analysis experience - 5+ years of Excel (including VBA, pivot tables, array
@@ -9,7 +17,7 @@
    - ID: 10636320 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10636320/business-analyst-ii-gfs-ppt
 
-2. **Sr. Threat Researcher | Zscaler**
+3. **Sr. Threat Researcher | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 53
    - Fit: no | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an
@@ -18,7 +26,7 @@
    - ID: 5316968007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5316968007
 
-3. **Senior Salesforce Developer- SMTS | Salesforce**
+4. **Senior Salesforce Developer- SMTS | Salesforce**
    - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 53
    - Fit: no | Minimum Requirements 6+ years of software development experience, includin
@@ -27,7 +35,7 @@
    - ID: JR373781 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781
 
-4. **Software Engineering SMTS-SDET | Salesforce**
+5. **Software Engineering SMTS-SDET | Salesforce**
    - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 53 | second job
    - Fit: no | having a minimum of 7+ years of relevant technical experience. Strong kno
@@ -35,7 +43,14 @@
    - ID: JR372520 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520
 
-5. **Solutions Architect | Databricks**
+6. **Lead Data Management Analyst | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-24 (0 days ago) | fresh | Score 52
+   - Fit: no
+   - ID: R-594041-1 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Data-Management-Analyst_R-594041-1
+
+7. **Solutions Architect | Databricks**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 50
    - Fit: no | What we look for: 10+ years in a data engineering, data science, technic
@@ -43,43 +58,10 @@
    - ID: 8874900002 | open (ATS verified)
    - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002
 
-6. **Principal Engineer, AI Command Center  | Netskope**
+8. **Principal Engineer, AI Command Center  | Netskope**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 50
    - Fit: no | and experience At least 12+ years of relevant software engineering experience,
    - Experience: 12+ yrs | Qualification: Bachelor
    - ID: 8511324 | open (ATS verified)
    - Apply: https://www.netskope.com/company/careers/open-positions/?gh_jid=8511324
-
-7. **ECT2_TestAutomation_8+years_ | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-22 (2 days ago) | fallback | Score 50
-   - Fit: no | Expected skill set:· 8+ years of experience in Software Testing / Test Aut
-   - Experience: 8+ yrs | Qualification: Bachelor
-   - ID: 744000168460795 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168460795
-
-8. **Business Developer, FaaS | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 49 | second job
-   - Fit: no | - 6+ years of professional or military experience - Exp
-   - Experience: 6+ yrs
-   - ID: 10622218 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10622218/business-developer-faas
-
-9. **Senior Software Engineer, Security | Okta**
-   - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 47
-   - Fit: no | distributed systems. 5+ years of software development experience in Java,
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - Requirements: Required 3+ years of experience designing and implementing security solutions for applications and distributed systems. 5+ years of software development experience in Java, Python or Go, building highly reliable, mission-critical software. Deep understanding of application security, including
-   - ID: 8505863 | open (ATS verified)
-   - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8505863
-
-10. **Technical Services Engineer | MongoDB**
-   - Bengaluru; Gurugram | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-17 (7 days ago) | fallback | Score 44
-   - Fit: no | need You should have 5+ years of database industry experience deploying an
-   - Experience: 5+ yrs | Qualification: Bachelor
-   - ID: 8431899 | open (ATS verified)
-   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8431899

@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-24 01:56 UTC
-8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-24 03:26 UTC
+9 jobs, best score first: 9 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate Technical Services Engineer, Cloud | MongoDB**
    - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Cloud / DevOps / Infrastructure
@@ -25,15 +25,7 @@
    - ID: 10635003 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10635003/business-intelligence-engineer-ii-minerva
 
-4. **Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 72 | second job
-   - Fit: yes | - 3+ years of analyzing and interpreting data with Reds
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 10629376 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp
-
-5. **Technical Support Engineer | Salesforce**
+4. **Technical Support Engineer | Salesforce**
    - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 71
    - Fit: yes | /Computer Networking 3+ years of experience in customer-facing technical s
@@ -41,13 +33,20 @@
    - ID: JR358037 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Technical-Support-Engineer_JR358037
 
-6. **Specialist Sales Engineer, Cloud (India) | Rubrik**
+5. **Specialist Sales Engineer, Cloud (India) | Rubrik**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 8486852 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852
+
+6. **Business Execution Consultant | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-24 (0 days ago) | fresh | Score 56
+   - Fit: unknown
+   - ID: R-584083 | unchecked (HTTP 429)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584083
 
 7. **Sr. Threat Researcher | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -58,7 +57,14 @@
    - ID: 5316968007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5316968007
 
-8. **Accounting, Audit and Tax Manager | Capital One**
+8. **College Intern | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 53
+   - Fit: unknown
+   - ID: UNI4993-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1
+
+9. **Accounting, Audit and Tax Manager | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (1 days ago) | fresh | Score 53
    - Fit: no | Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Exce

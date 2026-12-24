@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-24 01:56 UTC
+# SERVE bulletin picks, 2026-12-24 03:26 UTC
 6 jobs: 6 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **IN_RBIC_Senior Engineer_VM/QMC2-ChkP | Bosch**

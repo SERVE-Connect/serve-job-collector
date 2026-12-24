@@ -1,4 +1,4 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-24 01:56 UTC
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-24 03:26 UTC
 2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Data Engineer -I | Amazon**
