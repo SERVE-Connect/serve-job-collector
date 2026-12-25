@@ -1,10 +1,10 @@
-# SERVE ranked lists, collected 2026-12-25 00:20 UTC
+# SERVE ranked lists, collected 2026-12-25 01:52 UTC
 Each file below is a ready top-10 list. Commands read one file only.
 
 | File | List | Jobs |
 |---|---|---|
-| top_10.md | Top jobs, all cities and domains (0-5 years) | 10 |
-| city_pune.md | Jobs in Pune (all domains, all experience levels) | 3 |
+| top_10.md | Top jobs, all cities and domains (0-5 years) | 9 |
+| city_pune.md | Jobs in Pune (all domains, all experience levels) | 5 |
 | city_mumbai.md | Jobs in Mumbai (all domains, all experience levels) | 5 |
 | city_chhatrapati-sambhajinagar.md | Jobs in Chhatrapati Sambhajinagar (all domains, all experience levels) | 0 |
 | city_remote-india.md | Jobs in Remote (India) (all domains, all experience levels) | 3 |
@@ -15,13 +15,13 @@ Each file below is a ready top-10 list. Commands read one file only.
 | city_hyderabad.md | Jobs in Hyderabad (all domains, all experience levels) | 5 |
 | city_ahmedabad.md | Jobs in Ahmedabad (all domains, all experience levels) | 1 |
 | city_other-india.md | Jobs in Other India (all domains, all experience levels) | 5 |
-| domain_it-software.md | IT / Software jobs (0-5 years) | 6 |
+| domain_it-software.md | IT / Software jobs (0-5 years) | 5 |
 | domain_data-analytics-ai.md | Data / Analytics / AI jobs (0-5 years) | 2 |
 | domain_cybersecurity.md | Cybersecurity jobs (0-5 years) | 1 |
 | domain_cloud-devops-infrastructure.md | Cloud / DevOps / Infrastructure jobs (0-5 years) | 1 |
 | domain_qa-testing.md | QA / Testing jobs (0-5 years) | 1 |
 | domain_it-support-operations.md | IT Support / Operations jobs (0-5 years) | 3 |
-| domain_senior-it-roles-5-yrs.md | Senior IT roles (5+ yrs) jobs | 8 |
+| domain_senior-it-roles-5-yrs.md | Senior IT roles (5+ yrs) jobs | 9 |
 | domain_clinical-research.md | Clinical / Research jobs (0-5 years) | 0 |
 | domain_non-it-other.md | Non-IT / Other jobs (0-5 years) | 8 |
 | domain_pharma.md | Pharma jobs (0-5 years, matched by keyword) | 0 |

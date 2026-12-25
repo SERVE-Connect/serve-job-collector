@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-25 00:20 UTC
-7 jobs: 3 from today/yesterday, 4 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-25 01:52 UTC
+6 jobs: 3 from today/yesterday, 3 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Support Engineer II, CMT Tech Support | Amazon**
    - Bengaluru, India | Work mode: unspecified | Posted: 2026-12-24 (1 days ago) | fresh
@@ -37,13 +37,7 @@
    - Requirements: We care more about how you think and learn than the exact degree on your résumé. You should be a final-year student in Computer Science, Data Science, or AI - or demonstrate equivalent ability through projects. You should have: Strong problem decomposition and analytical reasoning. Genuine hands-on
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
 
-6. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Posted: 2026-12-22 (3 days ago) | fallback (older than yesterday)
-   - Fit: unknown | Score 47
-   - ID: R028379-6 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
-
-7. **MES Application Engineer-ECF2 | Bosch**
+6. **MES Application Engineer-ECF2 | Bosch**
    - bengaluru, India | Work mode: unspecified | Posted: 2026-12-22 (3 days ago) | fallback (older than yesterday)
    - Fit: yes | EE or any equivalent 3 - 6 years | Score 65 | second job
    - ID: 744000168461099 | open (ATS verified)
@@ -53,5 +47,5 @@
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-25 10634418 8998855002 10636965 744000168462029 JR369932 R028379-6 744000168461099
+2026-12-25 10634418 8998855002 10636965 744000168462029 JR369932 744000168461099
 ```

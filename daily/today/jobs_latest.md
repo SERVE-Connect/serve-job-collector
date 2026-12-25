@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-25 00:20 UTC
-Window: last 7 days. Boards read OK: 41. Boards failed: 14. Jobs: 173 (IT: 87).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-25 01:52 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 185 (IT: 90).
+Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (21)
+## IT / Software (20)
 
 ### Pune (2)
 
@@ -36,7 +36,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636916 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
 
-### Bangalore (11)
+### Bangalore (10)
 
 **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -117,13 +117,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs
 - ID: 10634086 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits
-
-**R&D Engineer SW Quality | Broadcom**
-- Location: IND-Bangalore Electronic City - S1 | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
-- Fit: unknown | Score: 47
-- ID: R028379-6 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
 
 ### Chennai (1)
 
@@ -437,9 +430,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635463 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635463/support-engineer-iii-quest
 
-## Senior IT roles (5+ yrs) (39)
+## Senior IT roles (5+ yrs) (43)
 
-### Pune (4)
+### Pune (8)
 
 **Principal/Senior Software Engineer - Mobile Monetization (Data Analytics) | PubMatic**
 - Location: Pune, IN | Work mode: unspecified
@@ -458,6 +451,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5514711008 / 436 | Status: open (ATS verified)
 - Apply: https://pubmatic.com/job/?gh_jid=5514711008
 
+**Vice President, Software Engineering | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-25 (0 days ago) | New today: yes
+- Fit: no | Score: 61
+- ID: R-296630 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Software-Engineering_R-296630
+
 **Salesforce Project Manager | Salesforce**
 - Location: India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified
 - Posted: 2026-12-22 (3 days ago) | New today: no | ALREADY SENT
@@ -473,6 +473,27 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 15+ yrs | Qualification: Bachelor
 - ID: JR355896 / JR355896 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896
+
+**Lead Software Engineer | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-22 (3 days ago) | New today: no
+- Fit: no | Score: 52
+- ID: R-294363 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-294363
+
+**Lead Database Architect - (SQL Server Architecture, SQL Server performance, security, storage, backup and recovery architecture, including RPO/RTO, encryption and Transparent Data Encryption (TDE) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-22 (3 days ago) | New today: no
+- Fit: no | Score: 52
+- ID: R-296205 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Database-Architect----SQL-Server-Architecture--SQL-Server-performance--security--storage--backup-and-recovery-architecture--including-RPO-RTO--encryption-and-Transparent-Data-Encryption--TDE-_R-296205
+
+**Manager, Software Engineering (Golang, gRPC) R-276612 | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-22 (3 days ago) | New today: no
+- Fit: no | Score: 52
+- ID: R-295933 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933
 
 ### Remote (India) (1)
 
@@ -549,7 +570,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **LMTS - Lead AI/ML Engineer (LLM Post-Training) | Salesforce**
 - Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
+- Posted: 2026-12-22 (3 days ago) | New today: yes
 - Fit: no | Minimum Requirements 10+ years of software engineering experience, includin | Score: 47
 - Experience: 10+ yrs | Qualification: Bachelor
 - Requirements: trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference optimization, RL, distillation, or continued pre-training is strongly valued. API integration alone does not qualify. Hands-on ownership of training-data generation and curation. You
@@ -773,7 +794,79 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168222449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168222449
 
-## Non-IT / Other (86)
+## Non-IT / Other (95)
+
+### Pune (10)
+
+**Senior Accountant (Statutory Centre of Excellence) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-24 (1 days ago) | New today: no
+- Fit: no | Score: 58
+- ID: R-295936 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Accountant--Statutory-Centre-of-Excellence-_R-295936
+
+**Senior Specialist, Implementation | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-24 (1 days ago) | New today: no
+- Fit: no | Score: 58
+- ID: R-296598 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Specialist--Implementation_R-296598
+
+**Lead Product Manager (AI)-1 | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-22 (3 days ago) | New today: no | ALREADY SENT
+- Fit: no | Score: 57
+- ID: R-292456 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--AI--1_R-292456
+
+**Lead Storage Architect - (Veritas Backup Appliances and NetBackup, SAN technologies (Brocade Switches / FOS / SAN Fabrics) | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-22 (3 days ago) | New today: no
+- Fit: no | Score: 52
+- ID: R-296203 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Storage-Architect----Veritas-Backup-Appliances-and-NetBackup--SAN-technologies--Brocade-Switches---FOS---SAN-Fabrics-_R-296203
+
+**Manager, Accounting | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-19 (6 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-296680 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Accounting_R-296680
+
+**Vice President, Product Management-Technical | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-19 (6 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-295533 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Product-Management-Technical_R-295533
+
+**Director, Product Commercialization | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-18 (7 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-296576-1 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Commercialization_R-296576-1
+
+**Director, Product Management | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-18 (7 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-296571 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296571
+
+**Lead Product Manager | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-18 (7 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-292350 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager_R-292350
+
+**Director, Product Management - Technical | Mastercard**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-18 (7 days ago) | New today: no
+- Fit: no | Score: 46
+- ID: R-287016 | Status: unchecked (HTTP 429)
+- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016
 
 ### Mumbai (8)
 
@@ -991,7 +1084,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10632906 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10632906/team-lead-quick-commerce-f-f-center-var
 
-### Bangalore (42)
+### Bangalore (41)
 
 **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified
@@ -1304,13 +1397,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634054 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634054/finance-manager-in-marketplace-finance
 
-**Account Director - South & West | Broadcom**
-- Location: IND-Bangalore-Kalyani Vista II | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
-- Fit: no | Score: 38
-- ID: R028368 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Account-Director---South---West_R028368
-
 **Principal Program manager, FBA capacity and Inventory planning | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-18 (7 days ago) | New today: no
@@ -1432,7 +1518,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Product Management Director, AI SRE and Event Intelligence | Salesforce**
 - Location: India - Hyderabad | Work mode: unspecified
-- Posted: 2026-12-18 (7 days ago) | New today: no
+- Posted: 2026-12-18 (7 days ago) | New today: yes
 - Fit: no | Minimum Requirements 12+ years of product management or related experience, | Score: 42
 - Experience: 12+ yrs | Qualification: Bachelor
 - Requirements: Hands-on time as an SRE, operations engineer, or NOC or IT operations leader, or as a product leader at an observability, AIOps or incident-management company. Experience shipping agentic or LLM-based products into production for technical users. Experience building a prototype-first team:

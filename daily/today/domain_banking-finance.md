@@ -1,4 +1,4 @@
-# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-25 00:20 UTC
+# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-25 01:52 UTC
 4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**

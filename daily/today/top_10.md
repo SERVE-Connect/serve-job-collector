@@ -1,5 +1,5 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-25 00:20 UTC
-10 jobs, best score first: 4 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-25 01:52 UTC
+9 jobs, best score first: 4 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Investigation Associate | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
@@ -74,10 +74,3 @@
    - Requirements: Experience with identity security tooling such as identity threat detection and response, PAM, or IGA. Background as an AD or Entra ID administrator, identity architect, or incident responder. Experience selling into regulated industries such as financial services, healthcare, or government.
    - ID: 8486849 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8486849?gh_jid=8486849
-
-10. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (3 days ago) | fallback | Score 47
-   - Fit: unknown
-   - ID: R028379-6 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
