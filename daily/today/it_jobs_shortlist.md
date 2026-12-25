@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-25 01:52 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 32. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-25 03:12 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 33. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -272,7 +272,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168462029 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168462029
 
-## IT Support / Operations (3)
+## IT Support / Operations (4)
+
+### Pune (1)
+
+**Professional, Application Support(Kafka/Spark, Java) | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-25 (0 days ago) | New today: yes
+- Fit: unknown | Score: 70
+- ID: R-10408916 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Application-Support-Kafka-Spark--Java-_R-10408916
 
 ### Bangalore (2)
 

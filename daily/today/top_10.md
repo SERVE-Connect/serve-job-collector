@@ -1,5 +1,5 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-25 01:52 UTC
-9 jobs, best score first: 4 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-25 03:12 UTC
+10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Investigation Associate | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
@@ -43,7 +43,14 @@
    - ID: 8509387 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8509387
 
-6. **influencer marketing | CRED**
+6. **Professional, Application Support(Kafka/Spark, Java) | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: IT Support / Operations
+   - Posted: 2026-12-25 (0 days ago) | fresh | Score 70
+   - Fit: unknown
+   - ID: R-10408916 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Application-Support-Kafka-Spark--Java-_R-10408916
+
+7. **influencer marketing | CRED**
    - bengaluru | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-18 (7 days ago) | fallback | Score 66
    - Fit: yes | not found yet. have 1–3 years of experience in influencer or creator marke
@@ -51,7 +58,7 @@
    - ID: 7fb37860-3138-4ea7-9a16-06ab8aabd498 | open (ATS verified)
    - Apply: https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
 
-7. **Workday Integration Developer | Databricks**
+8. **Workday Integration Developer | Databricks**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-24 (1 days ago) | fresh | Score 63
    - Fit: yes | What we look for: 4+ years of experience in software or integration eng
@@ -59,7 +66,7 @@
    - ID: 8998855002 | open (ATS verified)
    - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002
 
-8. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
+9. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
    - Bangalore, Karnataka, Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-18 (7 days ago) | fallback | Score 62
    - Fit: unknown
@@ -67,7 +74,7 @@
    - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
 
-9. **Specialist Sales Engineer, Identity Resilience (India) | Rubrik**
+10. **Specialist Sales Engineer, Identity Resilience (India) | Rubrik**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (2 days ago) | fallback | Score 57
    - Fit: unknown

@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-25 01:52 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 185 (IT: 90).
-Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-25 03:12 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 174 (IT: 89).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -322,7 +322,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10629376 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp
 
-## Cloud / DevOps / Infrastructure (4)
+## Cloud / DevOps / Infrastructure (6)
+
+### Pune (2)
+
+**Advisor, Network Operations | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-23 (2 days ago) | New today: no | ALREADY SENT
+- Fit: unknown | Score: 64
+- ID: R-10407557 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
+
+**Advisor, Systems Engineering (Application Operations) | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-18 (7 days ago) | New today: no | ALREADY SENT
+- Fit: unknown | Score: 55
+- ID: R-10408869 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Systems-Engineering---Advisor-I_R-10408869
 
 ### Delhi NCR / Haryana (1)
 
@@ -383,7 +399,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634042/sdet-embedded-ssg
 
-## IT Support / Operations (5)
+## IT Support / Operations (6)
+
+### Pune (1)
+
+**Professional, Application Support(Kafka/Spark, Java) | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: unspecified
+- Posted: 2026-12-25 (0 days ago) | New today: yes
+- Fit: unknown | Score: 70
+- ID: R-10408916 | Status: unchecked (HTTP 429)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Application-Support-Kafka-Spark--Java-_R-10408916
 
 ### Bangalore (4)
 
@@ -430,9 +455,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635463 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635463/support-engineer-iii-quest
 
-## Senior IT roles (5+ yrs) (43)
+## Senior IT roles (5+ yrs) (39)
 
-### Pune (8)
+### Pune (4)
 
 **Principal/Senior Software Engineer - Mobile Monetization (Data Analytics) | PubMatic**
 - Location: Pune, IN | Work mode: unspecified
@@ -451,13 +476,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5514711008 / 436 | Status: open (ATS verified)
 - Apply: https://pubmatic.com/job/?gh_jid=5514711008
 
-**Vice President, Software Engineering | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-25 (0 days ago) | New today: yes
-- Fit: no | Score: 61
-- ID: R-296630 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Software-Engineering_R-296630
-
 **Salesforce Project Manager | Salesforce**
 - Location: India - Hyderabad India - Bangalore India - Pune India - Mumbai India - Gurgaon India [multi-city] | Work mode: unspecified
 - Posted: 2026-12-22 (3 days ago) | New today: no | ALREADY SENT
@@ -473,27 +491,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 15+ yrs | Qualification: Bachelor
 - ID: JR355896 / JR355896 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896
-
-**Lead Software Engineer | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
-- Fit: no | Score: 52
-- ID: R-294363 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-294363
-
-**Lead Database Architect - (SQL Server Architecture, SQL Server performance, security, storage, backup and recovery architecture, including RPO/RTO, encryption and Transparent Data Encryption (TDE) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
-- Fit: no | Score: 52
-- ID: R-296205 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Database-Architect----SQL-Server-Architecture--SQL-Server-performance--security--storage--backup-and-recovery-architecture--including-RPO-RTO--encryption-and-Transparent-Data-Encryption--TDE-_R-296205
-
-**Manager, Software Engineering (Golang, gRPC) R-276612 | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
-- Fit: no | Score: 52
-- ID: R-295933 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933
 
 ### Remote (India) (1)
 
@@ -794,79 +791,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168222449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168222449
 
-## Non-IT / Other (95)
-
-### Pune (10)
-
-**Senior Accountant (Statutory Centre of Excellence) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-24 (1 days ago) | New today: no
-- Fit: no | Score: 58
-- ID: R-295936 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Accountant--Statutory-Centre-of-Excellence-_R-295936
-
-**Senior Specialist, Implementation | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-24 (1 days ago) | New today: no
-- Fit: no | Score: 58
-- ID: R-296598 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Specialist--Implementation_R-296598
-
-**Lead Product Manager (AI)-1 | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no | ALREADY SENT
-- Fit: no | Score: 57
-- ID: R-292456 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--AI--1_R-292456
-
-**Lead Storage Architect - (Veritas Backup Appliances and NetBackup, SAN technologies (Brocade Switches / FOS / SAN Fabrics) | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-22 (3 days ago) | New today: no
-- Fit: no | Score: 52
-- ID: R-296203 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Storage-Architect----Veritas-Backup-Appliances-and-NetBackup--SAN-technologies--Brocade-Switches---FOS---SAN-Fabrics-_R-296203
-
-**Manager, Accounting | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-19 (6 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-296680 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Accounting_R-296680
-
-**Vice President, Product Management-Technical | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-19 (6 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-295533 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Product-Management-Technical_R-295533
-
-**Director, Product Commercialization | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-18 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-296576-1 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Commercialization_R-296576-1
-
-**Director, Product Management | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-18 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-296571 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296571
-
-**Lead Product Manager | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-18 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-292350 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager_R-292350
-
-**Director, Product Management - Technical | Mastercard**
-- Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-18 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: R-287016 | Status: unchecked (HTTP 429)
-- Apply: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016
+## Non-IT / Other (85)
 
 ### Mumbai (8)
 
