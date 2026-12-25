@@ -13,11 +13,11 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 235
+  "listed": 234
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 315
+  "listed": 316
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -37,39 +37,39 @@
  },
  "greenhouse:Razorpay": {
   "ok": true,
-  "listed": 23
+  "listed": 20
  },
  "greenhouse:Graviton Research Capital": {
   "ok": true,
-  "listed": 19
+  "listed": 18
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 722
+  "listed": 719
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 544
+  "listed": 543
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 726
+  "listed": 724
  },
  "greenhouse:Twilio": {
   "ok": true,
-  "listed": 110
+  "listed": 111
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 327
+  "listed": 317
  },
  "greenhouse:Datadog": {
   "ok": true,
-  "listed": 379
+  "listed": 375
  },
  "greenhouse:MongoDB": {
   "ok": true,
-  "listed": 445
+  "listed": 441
  },
  "greenhouse:Netskope": {
   "ok": true,
@@ -97,7 +97,7 @@
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 186
+  "listed": 188
  },
  "lever:Coupa": {
   "ok": true,
@@ -105,11 +105,11 @@
  },
  "lever:Saviynt": {
   "ok": true,
-  "listed": 60
+  "listed": 59
  },
  "lever:Mindtickle": {
   "ok": true,
-  "listed": 18
+  "listed": 17
  },
  "lever:CRED": {
   "ok": true,
@@ -121,23 +121,23 @@
  },
  "lever:Nium": {
   "ok": true,
-  "listed": 39
+  "listed": 40
  },
  "workday:Accenture": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": true,
-  "listed": 62
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Autodesk": {
-  "ok": true,
-  "listed": 1
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": true,
-  "listed": 151
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Broadcom": {
   "ok": true,
@@ -148,24 +148,24 @@
   "listed": 0
  },
  "workday:Fiserv": {
-  "ok": true,
-  "listed": 23
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Salesforce": {
   "ok": true,
-  "listed": 97
+  "listed": 95
  },
  "workday:Adobe": {
-  "ok": true,
-  "listed": 61
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:HP": {
-  "ok": true,
-  "listed": 80
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Wells Fargo": {
-  "ok": true,
-  "listed": 77
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Barclays": {
   "ok": false,
@@ -177,7 +177,7 @@
  },
  "workday:Capital One": {
   "ok": true,
-  "listed": 10
+  "listed": 9
  },
  "workday:Intel": {
   "ok": false,
@@ -209,19 +209,19 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 326
+  "listed": 303
  },
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 41,
+  "kept": 35,
   "undated_skipped": 0,
   "without_company": 0
  },
  "remote:WordPress Jobs": {
   "ok": true,
-  "listed": 9,
-  "kept": 3,
+  "listed": 8,
+  "kept": 2,
   "undated_skipped": 0,
   "without_company": 0
  }

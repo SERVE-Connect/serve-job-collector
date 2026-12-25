@@ -1,9 +1,9 @@
-# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-24 03:26 UTC
-5 jobs, best score first: 3 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-25 00:20 UTC
+5 jobs, best score first: 0 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Engineer_Full_Stack | Bosch**
    - coimbatore, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 68
+   - Posted: 2026-12-23 (2 days ago) | fallback | Score 65
    - Fit: yes | field. Experience : • 3-5 years of proven experience as a Full Stack Develop
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000168678530 | open (ATS verified)
@@ -11,7 +11,7 @@
 
 2. **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 62 | second job
+   - Posted: 2026-12-21 (4 days ago) | fallback | Score 59 | second job
    - Fit: yes | institutions with 3 to 5 Years relevant experience Preferred Knowledge / Ex
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000168188179 | open (ATS verified)
@@ -19,7 +19,7 @@
 
 3. **Solutions Architect | Databricks**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 50
+   - Posted: 2026-12-23 (2 days ago) | fallback | Score 47
    - Fit: no | What we look for: 10+ years in a data engineering, data science, technic
    - Experience: 10+ yrs | Qualification: Bachelor
    - ID: 8874900002 | open (ATS verified)
@@ -27,7 +27,7 @@
 
 4. **Principal Engineer, AI Command Center  | Netskope**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-23 (1 days ago) | fresh | Score 50
+   - Posted: 2026-12-23 (2 days ago) | fallback | Score 47
    - Fit: no | and experience At least 12+ years of relevant software engineering experience,
    - Experience: 12+ yrs | Qualification: Bachelor
    - ID: 8511324 | open (ATS verified)
@@ -35,7 +35,7 @@
 
 5. **Technical Success Manager-AMS | Zscaler**
    - Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 44
+   - Posted: 2026-12-21 (4 days ago) | fallback | Score 41
    - Fit: no | your functional domain 5+ years of experience in customer-facing roles with
    - Experience: 5+ yrs | Qualification: Bachelor
    - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose. What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and

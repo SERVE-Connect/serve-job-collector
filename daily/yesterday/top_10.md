@@ -1,67 +1,65 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-23 00:32 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-24 03:26 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Brand Specialist - Italian | Amazon**
-   - Gurgaon - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 83
-   - Fit: yes | - 2+ years of sales or account management or digital ad
+1. **IN_RBIC_Senior Engineer_VM/QMC2-ChkP | Bosch**
+   - Pune, MH, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 91
+   - Fit: yes | / Electrical -2 to 5 Years Critical: Problem solving Safety system know
+   - Experience: 2-5 yrs | Qualification: Bachelor
+   - ID: 744000168704849 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168704849
+
+2. **Data Engineer -I | Amazon**
+   - Chennai, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 80
+   - Fit: yes | - 2+ years of data engineering experience - Experience
    - Experience: 2+ yrs
-   - ID: 10634974 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10634974/brand-specialist-italian
+   - ID: 10636304 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10636304/data-engineer-i
 
-2. **ECT2_Embedded-IoT-TestEngineer_Kadi | Bosch**
-   - pune, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 79
-   - Fit: yes | discipline.· 3 to 5 years of relevant experience in embedded systems,
+3. **Associate Technical Services Engineer, Cloud | MongoDB**
+   - Gurugram | Work mode: unspecified | Also hiring in: Bengaluru | Section: Cloud / DevOps / Infrastructure
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 79
+   - Fit: yes | You should also have: 3- 5 years of relevant experience, technical customer s
    - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 744000168462029 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168462029
+   - ID: 8511228 | open (ATS verified)
+   - Apply: https://www.mongodb.com/careers/job/?gh_jid=8511228
 
-3. **Team Leader, Customer Experience | DoorDash India**
+4. **Technology Business Systems Consultant | Wells Fargo**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 78
-   - Fit: yes | experience You have 2+ year or more of people management or team lead ex
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 78
+   - Fit: yes | Qualifications: 2+ years of business systems data experience, or equi
    - Experience: 2+ yrs | Qualification: Bachelor
-   - Requirements: experience in the tech, restaurant, or logistics industries (preferred) You have familiarity with working with large, diverse customer support, operations, and sales organizations (preferred) You have flexibility to occasionally work shifts, holidays, and outside of standard schedule Are bilingual
-   - ID: 8509387 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8509387
+   - ID: R-561055-1 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Technology-Business-Systems-Consultant_R-561055-1
 
-4. **Software Engineer, Back End | PayPal**
-   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 77
-   - Fit: yes | Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: R0139595 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139595
+5. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
+   - Bengaluru, KA, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 77 | second job
+   - Fit: yes | with Minimum 2+ years in Quality / Product Audit in automotive or
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 744000168678639 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678639
 
-5. **Product Development Engineer | Bosch**
-   - Bengaluru, KA, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 77 | second job
-   - Fit: yes | related field) 1-4 years experience in Product Development, Design, P
-   - Experience: 1-4 yrs | Qualification: Bachelor
-   - ID: 744000168491958 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168491958
+6. **Technical Support Engineer | Salesforce**
+   - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: IT Support / Operations
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 71
+   - Fit: yes | /Computer Networking 3+ years of experience in customer-facing technical s
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: JR358037 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Technical-Support-Engineer_JR358037
 
-6. **Advisor, Network Operations | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: onsite | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 75
+7. **Specialist Sales Engineer, Cloud (India) | Rubrik**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
-   - Requirements: to have: A successful Network Professional Engineer will possess the following key skills/behaviors: Thorough understanding of LAN/WAN technology and protocols including but not limited to BGP, EIGRP, HTTP, FTP, TCP, and Spanning Tree. Experience in troubleshooting SDWAN technologies Experience
-   - ID: R-10407557 | open (ATS verified)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
+   - ID: 8486852 | open (ATS verified)
+   - Apply: https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852
 
-7. **Data Engineer 3 | Adobe**
-   - Noida | Work mode: unspecified | Section: Data / Analytics / AI
-   - Posted: 2026-12-23 (0 days ago) | fresh | Score 59
+8. **College Intern | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (1 days ago) | fresh | Score 53
    - Fit: unknown
-   - ID: R173680 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3_R173680
-
-8. **Test Equipment Engineer | Micron**
-   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-22 (1 days ago) | fresh | Score 57
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: JR121445 | open (ATS verified)
-   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Test-Equipment-Engineer_JR121445
+   - ID: UNI4993-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1
