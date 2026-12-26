@@ -1,10 +1,4 @@
-# SERVE ranked list: QA / Testing jobs (0-5 years), collected 2026-12-25 03:12 UTC
-1 jobs, best score first: 0 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: QA / Testing jobs (0-5 years), collected 2026-12-26 00:11 UTC
+0 jobs, best score first: 0 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **ECT2_Embedded-IoT-TestEngineer_Kadi | Bosch**
-   - pune, India | Work mode: unspecified | Section: QA / Testing
-   - Posted: 2026-12-22 (3 days ago) | fallback | Score 73
-   - Fit: yes | discipline.· 3 to 5 years of relevant experience in embedded systems,
-   - Experience: 3-5 yrs | Qualification: Bachelor
-   - ID: 744000168462029 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168462029
+No qualifying jobs in this list today.

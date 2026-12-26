@@ -1,9 +1,9 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-24 03:26 UTC
-6 jobs, best score first: 0 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-25 03:12 UTC
+5 jobs, best score first: 0 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **DCO Tech, BOM NORTH - DCO | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 80
+   - Posted: 2026-12-21 (4 days ago) | fallback | Score 77
    - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
    - Experience: 2+ yrs | Qualification: Bachelor
    - ID: 10634368 | open (listed in employer's live search)
@@ -11,41 +11,33 @@
 
 2. **Data Center Technician (DCO), Data Center Operations | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 80 | second job
+   - Posted: 2026-12-21 (4 days ago) | fallback | Score 77 | second job
    - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
    - Experience: 2+ yrs | Qualification: Diploma
    - ID: 10625642 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations
 
-3. **Enterprise Account Executive - IT/ITES | Salesforce**
+3. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
+   - Bangalore, Karnataka, Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-18 (7 days ago) | fallback | Score 62
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
+
+4. **Enterprise Account Executive - IT/ITES | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (2 days ago) | fallback | Score 63
+   - Posted: 2026-12-22 (3 days ago) | fallback | Score 60
    - Fit: no | Minimum Requirements 12+ years of experience carrying quota and closing dea
    - Experience: 12+ yrs | Qualification: Bachelor
    - Requirements: Strong and demonstrated written and verbal communications skills. Previous Sales Methodology training preferred. CRM experience preferred. Ability to work at a fast pace, team environment. Strong customer references. Strong computer skills, including CRM, Microsoft Word, PowerPoint and Excel.
    - ID: JR371840 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Enterprise-Account-Executive---IT-ITES_JR371840
 
-4. **Intern - Business Growth(Broking) - Paytm Money | Paytm**
-   - Bangalore, Karnataka, Mumbai, Maharashtra | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-18 (6 days ago) | fallback | Score 62
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: e3c540e6-83f6-442e-a8ad-4943d0e49aba | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba
-
 5. **Named Account Executive - Healthcare & Realestate | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (3 days ago) | fallback | Score 60 | second job
+   - Posted: 2026-12-21 (4 days ago) | fallback | Score 57 | second job
    - Fit: no | You're Our Person If... 12+ years of experience carrying quota and closing dea
    - Experience: 12+ yrs | Qualification: Bachelor
    - ID: JR371842 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842
-
-6. **Manager, Banking Alliances | Razorpay**
-   - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-17 (7 days ago) | fallback | Score 54
-   - Fit: no | We're Looking For • 5–8 years of experience in BFSI sales, bank/NBFC partn
-   - Experience: 5-8 yrs | Qualification: Bachelor
-   - ID: 4751749005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751749005
