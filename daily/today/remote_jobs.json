@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-26 01:48",
+ "generated_utc": "2026-12-26 03:07",
  "window_days": 7,
- "job_count": 36,
+ "job_count": 37,
  "jobs": [
   {
    "title": "Senior React Full-stack Developer",
@@ -134,6 +134,23 @@
    "requirements": "",
    "apply_url": "https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "id": "https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter",
+   "board": "We Work Remotely",
+   "board_key": "wwr",
+   "source": "remote-board",
+   "status": "listed on the board's feed, not checked on an employer page"
+  },
+  {
+   "title": "SEASONAL TAX PREPARER (PRIOR EXPERIENCE REQUIRED)",
+   "company": "ACCOUNTING & ADVISORY SERVICES PA",
+   "location": "USA Only",
+   "posted": "2026-12-24",
+   "age_days": 2,
+   "exp_label": "",
+   "qualification": "",
+   "salary": "",
+   "requirements": "",
+   "apply_url": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "id": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required",
    "board": "We Work Remotely",
    "board_key": "wwr",
    "source": "remote-board",

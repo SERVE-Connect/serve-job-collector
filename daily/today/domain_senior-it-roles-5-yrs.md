@@ -1,4 +1,4 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-26 01:48 UTC
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-26 03:07 UTC
 8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Principal DevOps Engineer | Zscaler**

@@ -144,12 +144,12 @@
   "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 0
  },
  "workday:Fiserv": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 21
  },
  "workday:Salesforce": {
   "ok": true,
@@ -214,7 +214,7 @@
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 36,
+  "kept": 37,
   "undated_skipped": 0,
   "without_company": 0
  },

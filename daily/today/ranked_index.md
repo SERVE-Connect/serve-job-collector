@@ -1,4 +1,4 @@
-# SERVE ranked lists, collected 2026-12-26 01:48 UTC
+# SERVE ranked lists, collected 2026-12-26 03:07 UTC
 Each file below is a ready top-10 list. Commands read one file only.
 
 | File | List | Jobs |

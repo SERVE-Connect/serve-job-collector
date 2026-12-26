@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-26 01:48 UTC
-Window: last 7 days. Boards read OK: 39. Boards failed: 16. Jobs: 147 (IT: 76).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-26 03:07 UTC
+Window: last 7 days. Boards read OK: 41. Boards failed: 14. Jobs: 148 (IT: 77).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -331,7 +331,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634042/sdet-embedded-ssg
 
-## IT Support / Operations (5)
+## IT Support / Operations (6)
+
+### Pune (1)
+
+**Professional, Application Support(Kafka/Spark, Java) | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-24 (2 days ago) | New today: no | ALREADY SENT
+- Fit: unknown | Score: 72
+- Qualification: Bachelor
+- Requirements: r role: At Fiserv, we are committed to providing exceptional service and support to our clients. As an Application Support - Professional, you will be part of a dedicated team ensuring the smooth operation and maintenance of critical business applications. This role involves diagnosing and
+- ID: R-10408916 / R-10408916 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Application-Support-Kafka-Spark--Java-_R-10408916
 
 ### Bangalore (4)
 
