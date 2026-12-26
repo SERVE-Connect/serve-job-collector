@@ -1,5 +1,5 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-26 00:11 UTC
-8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-26 01:48 UTC
+7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Investigation Associate | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
@@ -58,10 +58,3 @@
    - Requirements: We care more about how you think and learn than the exact degree on your résumé. You should be a final-year student in Computer Science, Data Science, or AI - or demonstrate equivalent ability through projects. You should have: Strong problem decomposition and analytical reasoning. Genuine hands-on
    - ID: JR369932 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
-
-8. **Mgr, Resource Deployment | Adobe**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (4 days ago) | fallback | Score 44
-   - Fit: unknown
-   - ID: R174217 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Mgr--Resource-Deployment_R174217

@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-26 00:11 UTC
-7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-26 01:48 UTC
+6 jobs, best score first: 0 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Investigation Associate | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Non-IT / Other
@@ -50,10 +50,3 @@
    - Requirements: In-depth knowledge of Inbound & Outbound logistics, transport & warehouse management processes. Strong project management skills, including the ability to manage multiple projects simultaneously. Excellent communication and interpersonal skills for engaging with stakeholders at all levels.
    - ID: 744000168489679 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168489679
-
-7. **Mgr, Resource Deployment | Adobe**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (4 days ago) | fallback | Score 44
-   - Fit: unknown
-   - ID: R174217 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Mgr--Resource-Deployment_R174217

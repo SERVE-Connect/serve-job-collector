@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-26 00:11 UTC
+# SERVE bulletin picks, 2026-12-26 01:48 UTC
 5 jobs: 0 from today/yesterday, 5 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Data Scientist II, AWS - Quick | Amazon**

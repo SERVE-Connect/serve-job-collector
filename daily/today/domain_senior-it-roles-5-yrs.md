@@ -1,15 +1,7 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-26 00:11 UTC
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-26 01:48 UTC
 8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Manager, AI in Video, Multimedia Systems Software | NVIDIA**
-   - India, Pune India, Bengaluru India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-21 (5 days ago) | fallback | Score 55
-   - Fit: no | or a related field. 10+ years of software industry experience, including 5
-   - Experience: 10+ yrs | Qualification: Bachelor
-   - ID: JR2031750 | open (ATS verified)
-   - Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Manager--AI-in-Video--Multimedia-Systems-Software_JR2031750
-
-2. **Principal DevOps Engineer | Zscaler**
+1. **Principal DevOps Engineer | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-24 (2 days ago) | fallback | Score 50
    - Fit: no | your functional domain 10+ years of engineering experience, including 5+ year
@@ -18,13 +10,21 @@
    - ID: 5298621007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5298621007
 
-3. **Sr Data Scientist, AWS Quick | Amazon**
+2. **Sr Data Scientist, AWS Quick | Amazon**
    - Chennai, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-24 (2 days ago) | fallback | Score 48
    - Fit: no | - 5+ years of data querying languages (e.g. SQL), scrip
    - Experience: 5+ yrs
    - ID: 10637091 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10637091/sr-data-scientist-aws-quick
+
+3. **Business Analyst II, GFS PPT | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-23 (3 days ago) | fallback | Score 48 | second job
+   - Fit: no | Analysis experience - 5+ years of Excel (including VBA, pivot tables, array
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 10636320 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10636320/business-analyst-ii-gfs-ppt
 
 4. **Senior Salesforce Developer- SMTS | Salesforce**
    - India - Hyderabad India - Bangalore India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)

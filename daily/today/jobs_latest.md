@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-26 00:11 UTC
-Window: last 7 days. Boards read OK: 43. Boards failed: 12. Jobs: 157 (IT: 81).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:Broadcom (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-26 01:48 UTC
+Window: last 7 days. Boards read OK: 39. Boards failed: 16. Jobs: 147 (IT: 76).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -331,18 +331,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634042 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634042/sdet-embedded-ssg
 
-## IT Support / Operations (6)
-
-### Pune (1)
-
-**Professional, Application Support(Kafka/Spark, Java) | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-24 (2 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 72
-- Qualification: Bachelor
-- Requirements: r role: At Fiserv, we are committed to providing exceptional service and support to our clients. As an Application Support - Professional, you will be part of a dedicated team ensuring the smooth operation and maintenance of critical business applications. This role involves diagnosing and
-- ID: R-10408916 / R-10408916 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Application-Support-Kafka-Spark--Java-_R-10408916
+## IT Support / Operations (5)
 
 ### Bangalore (4)
 
@@ -389,9 +378,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635463 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635463/support-engineer-iii-quest
 
-## Senior IT roles (5+ yrs) (39)
+## Senior IT roles (5+ yrs) (35)
 
-### Pune (7)
+### Pune (4)
 
 **Principal/Senior Software Engineer - Mobile Monetization (Data Analytics) | PubMatic**
 - Location: Pune, IN | Work mode: unspecified
@@ -426,29 +415,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR355896 / JR355896 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896
 
-**Manager, AI in Video, Multimedia Systems Software | NVIDIA**
-- Location: India, Pune India, Bengaluru India | Work mode: unspecified
-- Posted: 2026-12-21 (5 days ago) | New today: no
-- Fit: no | or a related field. 10+ years of software industry experience, including 5 | Score: 55
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: JR2031750 / JR2031750 | Status: open (ATS verified)
-- Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Manager--AI-in-Video--Multimedia-Systems-Software_JR2031750
-
-**Senior System Software Engineer - AV Functional Safety | NVIDIA**
-- Location: India, Bengaluru India, Hyderabad India, Pune India [multi-city] | Work mode: unspecified
-- Posted: 2026-12-21 (5 days ago) | New today: no
-- Fit: no | equivalent experience 5+ years of experience Strong programming skills in C | Score: 55
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: JR2030419 / JR2030419 | Status: open (ATS verified)
-- Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---AV-Functional-Safety_JR2030419
-
-**Senior CPU Compiler Performance Engineer | NVIDIA**
-- Location: India, Pune | Work mode: unspecified
-- Posted: 2026-12-19 (7 days ago) | New today: no | ALREADY SENT
-- Fit: no | Score: 46
-- ID: JR2032143 | Status: unchecked (HTTP 429)
-- Apply: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-CPU-Compiler-Performance-Engineer_JR2032143
-
 ### Remote (India) (1)
 
 **Computer Vision Engineer (Remote, Contract) {AS358] (PK) | Smart Working Solutions**
@@ -468,7 +434,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8237571 / 3273564600 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8237571
 
-### Bangalore (25)
+### Bangalore (24)
 
 **Principal DevOps Engineer | Zscaler**
 - Location: Bangalore, IND | Work mode: unspecified
@@ -613,15 +579,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8505874 / REQ5549 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8505874
 
-**Forward Deployed Engineer | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-21 (5 days ago) | New today: no | ALREADY SENT
-- Fit: no | (FDE) Experience: 8–12+ years About the Role As a Forward Deployed Enginee | Score: 41
-- Experience: 8-12 yrs | Qualification: Bachelor
-- Requirements: Knowledge of or hands-on implementation experience with the Adobe Digital Experience (DX) stack , such as Adobe Experience Platform (AEP), Real-Time CDP, Adobe Journey Optimizer, Customer Journey Analytics, Adobe Experience Manager, Adobe Campaign, Adobe Target, or Adobe Workfront. Experience
-- ID: R174269 / R174269 | Status: open (ATS verified)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269
-
 **IN_RBAI_Maintenance Shift Leader Breakdown Maintenance(Final Assembly Testing & Inspection)  | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified
 - Posted: 2026-12-21 (5 days ago) | New today: no
@@ -725,7 +682,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168222449 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168222449
 
-## Non-IT / Other (76)
+## Non-IT / Other (71)
 
 ### Mumbai (7)
 
@@ -918,7 +875,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634049 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634049/channel-relationship-manager
 
-### Bangalore (39)
+### Bangalore (34)
 
 **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
 - Location: Bengaluru, KA, India | Work mode: unspecified
@@ -1091,13 +1048,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637188 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637188/senior-program-manager-last-mile-analytics-and-quality
 
-**Mgr, Resource Deployment | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-22 (4 days ago) | New today: no
-- Fit: unknown | Score: 44
-- ID: R174217 | Status: unchecked (HTTP 429)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Mgr--Resource-Deployment_R174217
-
 **BGSW_SAP_Sr.FICO_Consultant | Bosch**
 - Location: hosur road bangalore, India | Work mode: unspecified
 - Posted: 2026-12-22 (4 days ago) | New today: no
@@ -1164,31 +1114,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8505865 / REQ5548 | Status: open (ATS verified)
 - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8505865
 
-**Technical Consultant | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-21 (5 days ago) | New today: no
-- Fit: no | Agentic AI Experience: 8–12+ years About the Role A key part of the job is appl | Score: 41
-- Experience: 8-12 yrs | Qualification: Bachelor
-- Requirements: Hands-on experience with Adobe CX Enterprise Coworker, including custom skills, MCP integrations, and agentic workflows. Experience implementing AI-driven automation within Adobe Experience Cloud applications. (AEP, AJO, RTCDP, CJA, AEM, Workfront) Exposure to multiple Adobe Experience Cloud
-- ID: R174253 / R174253 | Status: open (ATS verified)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Technical-Consultant_R174253
-
-**Customer Value Manager | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-21 (5 days ago) | New today: no
-- Fit: no | work experience. 8-14 years of experience in Customer Success, Adoption, | Score: 41
-- Experience: 8-14 yrs | Qualification: Bachelor
-- ID: R174274 / R174274 | Status: open (ATS verified)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Customer-Value-Manager_R174274
-
-**Program Design and Marketing Manager | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-21 (5 days ago) | New today: no
-- Fit: no | work experience. 7+ years of experience in program management, B2B or | Score: 41
-- Experience: 7+ yrs | Qualification: Bachelor
-- ID: R174280 / R174280 | Status: open (ATS verified)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Program-Design-and-Marketing-Manager_R174280
-
 **Business_Development_Specialist_ECT3 | Bosch**
 - Location: bangalore, India | Work mode: unspecified
 - Posted: 2026-12-21 (5 days ago) | New today: no
@@ -1228,13 +1153,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 6+ yrs | Qualification: Bachelor
 - ID: 10634054 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634054/finance-manager-in-marketplace-finance
-
-**Enterprise Architect (AEP) | Adobe**
-- Location: Bangalore | Work mode: unspecified
-- Posted: 2026-12-19 (7 days ago) | New today: no
-- Fit: no | Score: 32
-- ID: R174216 | Status: unchecked (HTTP 429)
-- Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Enterprise-Architect--AEP-_R174216
 
 ### Chennai (1)
 

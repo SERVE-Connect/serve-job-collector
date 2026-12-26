@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-26 00:11 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-26 01:48 UTC
 8 jobs, best score first: 1 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
@@ -9,7 +9,15 @@
    - ID: 744000168678639 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678639
 
-2. **Customer Success Specialist  II | Rubrik**
+2. **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-24 (2 days ago) | fallback | Score 69 | second job
+   - Fit: yes | - 3+ years of non-internship professional software deve
+   - Experience: 3+ yrs
+   - ID: 10636714 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm
+
+3. **Customer Success Specialist  II | Rubrik**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-20 (6 days ago) | fallback | Score 56
    - Fit: yes | &amp; Experience: 4+ years in CSM/Account Management or Customer Facing
@@ -17,7 +25,7 @@
    - ID: 8500149 | open (ATS verified)
    - Apply: https://www.rubrik.com/company/careers/departments/job.8500149?gh_jid=8500149
 
-3. **Summer 2027 Intern- Technical Support | Salesforce**
+4. **Summer 2027 Intern- Technical Support | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-23 (3 days ago) | fallback | Score 54
    - Fit: unknown
@@ -26,7 +34,7 @@
    - ID: JR369932 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
 
-4. **Principal DevOps Engineer | Zscaler**
+5. **Principal DevOps Engineer | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-24 (2 days ago) | fallback | Score 50
    - Fit: no | your functional domain 10+ years of engineering experience, including 5+ year
@@ -35,7 +43,7 @@
    - ID: 5298621007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5298621007
 
-5. **Category Merchant Manager, MENA Marketplace | Amazon**
+6. **Category Merchant Manager, MENA Marketplace | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-25 (1 days ago) | fresh | Score 49
    - Fit: no | - 3+ years of finance or a related analytical field exp
@@ -43,7 +51,7 @@
    - ID: 10637616 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10637616/category-merchant-manager-mena-marketplace
 
-6. **Accounting, Audit and Tax Manager | Capital One**
+7. **Accounting, Audit and Tax Manager | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (3 days ago) | fallback | Score 47
    - Fit: no | Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Exce
@@ -51,13 +59,6 @@
    - Requirements: Certified Chartered Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Excellent communication skills - verbal, written and presentation At this time, Capital One will not sponsor a new applicant for employment authorization for this position. No agencies please. Capital One
    - ID: R247703 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703
-
-7. **Mgr, Resource Deployment | Adobe**
-   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (4 days ago) | fallback | Score 44
-   - Fit: unknown
-   - ID: R174217 | unchecked (HTTP 429)
-   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Mgr--Resource-Deployment_R174217
 
 8. **Senior Software Engineer, Security | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)

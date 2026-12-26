@@ -1,10 +1,10 @@
-# SERVE ranked lists, collected 2026-12-26 00:11 UTC
+# SERVE ranked lists, collected 2026-12-26 01:48 UTC
 Each file below is a ready top-10 list. Commands read one file only.
 
 | File | List | Jobs |
 |---|---|---|
-| top_10.md | Top jobs, all cities and domains (0-5 years) | 8 |
-| city_pune.md | Jobs in Pune (all domains, all experience levels) | 2 |
+| top_10.md | Top jobs, all cities and domains (0-5 years) | 7 |
+| city_pune.md | Jobs in Pune (all domains, all experience levels) | 0 |
 | city_mumbai.md | Jobs in Mumbai (all domains, all experience levels) | 4 |
 | city_chhatrapati-sambhajinagar.md | Jobs in Chhatrapati Sambhajinagar (all domains, all experience levels) | 0 |
 | city_remote-india.md | Jobs in Remote (India) (all domains, all experience levels) | 3 |
@@ -23,7 +23,7 @@ Each file below is a ready top-10 list. Commands read one file only.
 | domain_it-support-operations.md | IT Support / Operations jobs (0-5 years) | 2 |
 | domain_senior-it-roles-5-yrs.md | Senior IT roles (5+ yrs) jobs | 8 |
 | domain_clinical-research.md | Clinical / Research jobs (0-5 years) | 0 |
-| domain_non-it-other.md | Non-IT / Other jobs (0-5 years) | 7 |
+| domain_non-it-other.md | Non-IT / Other jobs (0-5 years) | 6 |
 | domain_pharma.md | Pharma jobs (0-5 years, matched by keyword) | 0 |
 | domain_logistics.md | Logistics jobs (0-5 years, matched by keyword) | 3 |
 | domain_hospitality.md | Hospitality jobs (0-5 years, matched by keyword) | 1 |

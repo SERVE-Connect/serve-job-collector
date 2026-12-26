@@ -136,28 +136,28 @@
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": true,
-  "listed": 151
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Broadcom": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
-  "ok": true,
-  "listed": 21
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Salesforce": {
   "ok": true,
   "listed": 95
  },
  "workday:Adobe": {
-  "ok": true,
-  "listed": 61
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:HP": {
   "ok": false,
