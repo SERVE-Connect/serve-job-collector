@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 314
+  "listed": 313
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -73,7 +73,7 @@
  },
  "greenhouse:Netskope": {
   "ok": true,
-  "listed": 132
+  "listed": 131
  },
  "greenhouse:PagerDuty": {
   "ok": true,
@@ -81,7 +81,7 @@
  },
  "lever:JumpCloud": {
   "ok": true,
-  "listed": 29
+  "listed": 28
  },
  "lever:Termgrid": {
   "ok": true,
@@ -128,20 +128,20 @@
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 59
  },
  "workday:Autodesk": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 151
  },
  "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 16
  },
  "workday:BMC Software": {
   "ok": true,
@@ -153,19 +153,19 @@
  },
  "workday:Salesforce": {
   "ok": true,
-  "listed": 95
+  "listed": 93
  },
  "workday:Adobe": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 60
  },
  "workday:HP": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:Wells Fargo": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 54
  },
  "workday:Barclays": {
   "ok": false,
@@ -196,8 +196,8 @@
   "error": "HTTP 429"
  },
  "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 22
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -209,12 +209,12 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 303
+  "listed": 304
  },
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 37,
+  "kept": 39,
   "undated_skipped": 0,
   "without_company": 0
  },
