@@ -45,7 +45,7 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 716
+  "listed": 715
  },
  "greenhouse:Cloudflare": {
   "ok": true,
@@ -128,8 +128,8 @@
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": true,
-  "listed": 58
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Autodesk": {
   "ok": false,
@@ -156,8 +156,8 @@
   "listed": 93
  },
  "workday:Adobe": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 60
  },
  "workday:HP": {
   "ok": false,
@@ -172,8 +172,8 @@
   "error": "HTTP 429"
  },
  "workday:Citi": {
-  "ok": true,
-  "listed": 268
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Capital One": {
   "ok": true,
@@ -188,12 +188,12 @@
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 52
  },
  "workday:Workday": {
   "ok": false,
@@ -209,12 +209,12 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 304
+  "listed": 305
  },
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 36,
+  "kept": 37,
   "undated_skipped": 0,
   "without_company": 0
  },

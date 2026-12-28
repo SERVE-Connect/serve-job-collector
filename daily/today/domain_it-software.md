@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-28 01:43 UTC
-4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-28 02:55 UTC
+7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
@@ -32,3 +32,24 @@
    - Experience: 3-5 yrs | Qualification: Bachelor
    - ID: 744000168217989 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168217989
+
+5. **Software Engineer | PayPal**
+   - Chennai, Tamil Nadu, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-23 (5 days ago) | fallback | Score 43
+   - Fit: unknown
+   - ID: R0139731 | unchecked (HTTP 429)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731
+
+6. **Automation Technician | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-24 (4 days ago) | fallback | Score 41
+   - Fit: unknown
+   - ID: JR114884 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Technician_JR114884
+
+7. **R&D Engineer SW Quality | Broadcom**
+   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-22 (6 days ago) | fallback | Score 41
+   - Fit: unknown
+   - ID: R028379-6 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6

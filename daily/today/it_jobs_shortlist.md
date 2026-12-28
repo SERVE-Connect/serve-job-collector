@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-28 01:43 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 22. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-28 02:55 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 25. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (13)
+## IT / Software (16)
 
 ### Delhi NCR / Haryana (1)
 
@@ -17,7 +17,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636916 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
 
-### Bangalore (8)
+### Bangalore (9)
 
 **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -83,7 +83,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634086 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits
 
-### Chennai (1)
+**R&D Engineer SW Quality | Broadcom**
+- Location: IND-Bangalore Electronic City - S1 | Work mode: unspecified
+- Posted: 2026-12-22 (6 days ago) | New today: no
+- Fit: unknown | Score: 41
+- ID: R028379-6 | Status: unchecked (HTTP 429)
+- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
+
+### Chennai (2)
 
 **System Devlopment Engineer | Amazon**
 - Location: Chennai, India | Work mode: unspecified
@@ -91,6 +98,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 49
 - ID: 10637186 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer
+
+**Software Engineer | PayPal**
+- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
+- Posted: 2026-12-23 (5 days ago) | New today: no
+- Fit: unknown | Score: 43
+- ID: R0139731 | Status: unchecked (HTTP 429)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731
 
 ### Hyderabad (2)
 
@@ -110,7 +124,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635427 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience
 
-### Other India (1)
+### Other India (2)
 
 **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
 - Location: Sanand, GJ, India | Work mode: unspecified
@@ -120,17 +134,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168188179 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-## Data / Analytics / AI (5)
+**Automation Technician | Micron**
+- Location: Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified
+- Posted: 2026-12-24 (4 days ago) | New today: yes
+- Fit: unknown | Score: 41
+- ID: JR114884 | Status: unchecked (HTTP 429)
+- Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Technician_JR114884
 
-### Mumbai (1)
-
-**Credit Portfolio Analytics - Existing Customer Management - Analyst I | Citi**
-- Location: Gurgaon Haryana India Bangalore Karnataka India Mumbai Maharashtra India India [multi-city] | Work mode: hybrid
-- Posted: 2026-12-22 (6 days ago) | New today: yes
-- Fit: yes | quantitative fields. 0-2 years experience Technical Skills Strong working k | Score: 84
-- Experience: 0-2 yrs | Qualification: Bachelor
-- ID: 261017787 / 261017787 | Status: open (ATS verified)
-- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurgaon-Haryana-India/Credit-Portfolio-Analytics---Existing-Customer-Management---Analyst-I_261017787
+## Data / Analytics / AI (4)
 
 ### Bangalore (3)
 
@@ -167,9 +178,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636334 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636334/data-engineer-amazon-business-flywheel-inputs
 
-## Cybersecurity (1)
+## Cybersecurity (2)
 
-### Bangalore (1)
+### Bangalore (2)
 
 **Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -178,6 +189,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10629376 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp
+
+**Cyber Security Engineer – Intern | PayPal**
+- Location: Bangalore, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-22 (6 days ago) | New today: no
+- Fit: unknown | Score: 48
+- Qualification: Bachelor
+- Requirements: Currently pursuing a degree in Computer Science, Information Technology, Cyber Security, Information Security, Data Science, or a related field (or equivalent self-study), with the following. Security basics Understanding of concepts: confidentiality, integrity, availability, authentication vs.
+- ID: R0139912 / R0139912 | Status: open (ATS verified)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912
 
 ## Cloud / DevOps / Infrastructure (1)
 

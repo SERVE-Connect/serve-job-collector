@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-28 01:43 UTC
-5 jobs, best score first: 0 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2026-12-28 02:55 UTC
+7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **IN_Bosch Rexroth India_Engineer / Executive – Design | Bosch**
    - Sanand, GJ, India | Work mode: unspecified | Section: IT / Software
@@ -17,7 +17,22 @@
    - ID: 744000168459739 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168459739
 
-3. **Solutions Architect | Databricks**
+3. **Post Electrical QDR Technician | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (5 days ago) | fallback | Score 45
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: JR119293 | open (ATS verified)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Post-Electrical-QDR-Technician_JR119293
+
+4. **Automation Technician | Micron**
+   - Sanand - 303A - AT/SSD/MOD, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-24 (4 days ago) | fallback | Score 41 | second job
+   - Fit: unknown
+   - ID: JR114884 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Technician_JR114884
+
+5. **Solutions Architect | Databricks**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (5 days ago) | fallback | Score 38
    - Fit: no | What we look for: 10+ years in a data engineering, data science, technic
@@ -25,7 +40,7 @@
    - ID: 8874900002 | open (ATS verified)
    - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002
 
-4. **Principal Engineer, AI Command Center  | Netskope**
+6. **Principal Engineer, AI Command Center  | Netskope**
    - India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-23 (5 days ago) | fallback | Score 38
    - Fit: no | and experience At least 12+ years of relevant software engineering experience,
@@ -33,7 +48,7 @@
    - ID: 8511324 | open (ATS verified)
    - Apply: https://www.netskope.com/company/careers/open-positions/?gh_jid=8511324
 
-5. **Technical Success Manager-AMS | Zscaler**
+7. **Technical Success Manager-AMS | Zscaler**
    - Mohali, IND | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-21 (7 days ago) | fallback | Score 38
    - Fit: no | your functional domain 5+ years of experience in customer-facing roles with

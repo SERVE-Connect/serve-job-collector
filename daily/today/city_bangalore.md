@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-28 01:43 UTC
-8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-28 02:55 UTC
+10 jobs, best score first: 0 from today/yesterday, 10 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Investigation Associate, Middle Mile Product & Technology | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -17,15 +17,7 @@
    - ID: 744000168678639 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678639
 
-3. **Software Development Engineer II, Featured Merchant Algorithm | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-24 (4 days ago) | fallback | Score 63 | second job
-   - Fit: yes | - 3+ years of non-internship professional software deve
-   - Experience: 3+ yrs
-   - ID: 10636714 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm
-
-4. **Summer 2027 Intern- Technical Support | Salesforce**
+3. **Summer 2027 Intern- Technical Support | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-23 (5 days ago) | fallback | Score 48
    - Fit: unknown
@@ -33,6 +25,15 @@
    - Requirements: We care more about how you think and learn than the exact degree on your résumé. You should be a final-year student in Computer Science, Data Science, or AI - or demonstrate equivalent ability through projects. You should have: Strong problem decomposition and analytical reasoning. Genuine hands-on
    - ID: JR369932 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
+
+4. **Cyber Security Engineer – Intern | PayPal**
+   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-22 (6 days ago) | fallback | Score 48
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: Currently pursuing a degree in Computer Science, Information Technology, Cyber Security, Information Security, Data Science, or a related field (or equivalent self-study), with the following. Security basics Understanding of concepts: confidentiality, integrity, availability, authentication vs.
+   - ID: R0139912 | open (ATS verified)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912
 
 5. **Principal DevOps Engineer | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -52,7 +53,21 @@
    - ID: R247703 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703
 
-7. **Senior Software Engineer, Security | Okta**
+7. **R&D Engineer SW Quality | Broadcom**
+   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: IT / Software
+   - Posted: 2026-12-22 (6 days ago) | fallback | Score 41
+   - Fit: unknown
+   - ID: R028379-6 | unchecked (HTTP 429)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
+
+8. **Mgr, Resource Deployment | Adobe**
+   - Bangalore | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (6 days ago) | fallback | Score 41
+   - Fit: unknown
+   - ID: R174217 | unchecked (HTTP 429)
+   - Apply: https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Mgr--Resource-Deployment_R174217
+
+9. **Senior Software Engineer, Security | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-21 (7 days ago) | fallback | Score 41
    - Fit: no | distributed systems. 5+ years of software development experience in Java,
@@ -61,10 +76,9 @@
    - ID: 8505863 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8505863
 
-8. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-21 (7 days ago) | fallback | Score 41
-   - Fit: no | Validation Engineer (6–12 years of experience) to join our team. Job Descrip
-   - Experience: 6-12 yrs | Qualification: Bachelor
-   - ID: R028379-6 | open (ATS verified)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
+10. **Staff Lead Engineer , NVMe ESSD Validation | Micron**
+   - Bengaluru, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-25 (3 days ago) | fallback | Score 38
+   - Fit: no
+   - ID: JR110519-1 | unchecked (HTTP 429)
+   - Apply: https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Staff-Engineer---ESSD-Validation_JR110519-1
