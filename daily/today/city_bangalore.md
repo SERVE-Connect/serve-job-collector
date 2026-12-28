@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-27 23:59 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-28 01:43 UTC
 8 jobs, best score first: 0 from today/yesterday, 8 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Investigation Associate, Middle Mile Product & Technology | Amazon**
@@ -25,15 +25,7 @@
    - ID: 10636714 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm
 
-4. **MES Application Engineer-ECF2 | Bosch**
-   - bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (6 days ago) | fallback | Score 59 | second job
-   - Fit: yes | EE or any equivalent 3 - 6 years
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: 744000168461099 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168461099
-
-5. **Summer 2027 Intern- Technical Support | Salesforce**
+4. **Summer 2027 Intern- Technical Support | Salesforce**
    - India - Bangalore | Work mode: unspecified | Section: IT Support / Operations
    - Posted: 2026-12-23 (5 days ago) | fallback | Score 48
    - Fit: unknown
@@ -42,7 +34,7 @@
    - ID: JR369932 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
 
-6. **Principal DevOps Engineer | Zscaler**
+5. **Principal DevOps Engineer | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-24 (4 days ago) | fallback | Score 44
    - Fit: no | your functional domain 10+ years of engineering experience, including 5+ year
@@ -51,7 +43,7 @@
    - ID: 5298621007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5298621007
 
-7. **Accounting, Audit and Tax Manager | Capital One**
+6. **Accounting, Audit and Tax Manager | Capital One**
    - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (5 days ago) | fallback | Score 41
    - Fit: no | Financial Analyst (CFA) 8+ years of experience as a Chartered Accountant Exce
@@ -60,7 +52,7 @@
    - ID: R247703 | open (ATS verified)
    - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Accounting--Audit-and-Tax-Manager_R247703
 
-8. **Senior Software Engineer, Security | Okta**
+7. **Senior Software Engineer, Security | Okta**
    - Bengaluru | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-21 (7 days ago) | fallback | Score 41
    - Fit: no | distributed systems. 5+ years of software development experience in Java,
@@ -68,3 +60,11 @@
    - Requirements: Required 3+ years of experience designing and implementing security solutions for applications and distributed systems. 5+ years of software development experience in Java, Python or Go, building highly reliable, mission-critical software. Deep understanding of application security, including
    - ID: 8505863 | open (ATS verified)
    - Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8505863
+
+8. **R&D Engineer SW Quality | Broadcom**
+   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-21 (7 days ago) | fallback | Score 41
+   - Fit: no | Validation Engineer (6–12 years of experience) to join our team. Job Descrip
+   - Experience: 6-12 yrs | Qualification: Bachelor
+   - ID: R028379-6 | open (ATS verified)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6

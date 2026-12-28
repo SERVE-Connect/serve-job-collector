@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-27 23:59 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 21. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-28 01:43 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 22. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -120,7 +120,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168188179 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168188179
 
-## Data / Analytics / AI (4)
+## Data / Analytics / AI (5)
+
+### Mumbai (1)
+
+**Credit Portfolio Analytics - Existing Customer Management - Analyst I | Citi**
+- Location: Gurgaon Haryana India Bangalore Karnataka India Mumbai Maharashtra India India [multi-city] | Work mode: hybrid
+- Posted: 2026-12-22 (6 days ago) | New today: yes
+- Fit: yes | quantitative fields. 0-2 years experience Technical Skills Strong working k | Score: 84
+- Experience: 0-2 yrs | Qualification: Bachelor
+- ID: 261017787 / 261017787 | Status: open (ATS verified)
+- Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurgaon-Haryana-India/Credit-Portfolio-Analytics---Existing-Customer-Management---Analyst-I_261017787
 
 ### Bangalore (3)
 

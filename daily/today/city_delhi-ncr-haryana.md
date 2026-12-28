@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-27 23:59 UTC
-7 jobs, best score first: 1 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-28 01:43 UTC
+8 jobs, best score first: 1 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Development Engineer II, Relay Fleet Technology | Amazon**
    - Gurugram, India | Work mode: unspecified | Section: IT / Software
@@ -50,7 +50,16 @@
    - ID: 8507403 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8507403
 
-7. **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
+7. **Wealth Lending Model Sponsorship & Business Oversight Director | Citi**
+   - Gurugram Haryana India | Work mode: hybrid | Section: Non-IT / Other
+   - Posted: 2026-12-21 (7 days ago) | fallback | Score 45
+   - Fit: no | Experience & Leadership 14–18+ years of progressive experience in Quantitative An
+   - Experience: 14-18 yrs | Qualification: Bachelor
+   - Requirements: , Experience & Core Competencies Experience & Leadership 14–18+ years of progressive experience in Quantitative Analytics, Credit Risk Modeling, or Model Governance within a Tier-1 global financial institution or premier risk consulting firm. 6–8+ years of direct people management experience
+   - ID: 261013883 | open (ATS verified)
+   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Wealth-Lending-Model-Sponsorship---Business-Oversight-Director_261013883
+
+8. **Territory Account Executive - Travel, Transportation & Hospitality | Salesforce**
    - India - Gurgaon | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-23 (5 days ago) | fallback | Score 44
    - Fit: no | You're Our Person If... 6+ years of enterprise solution sales experience sell
