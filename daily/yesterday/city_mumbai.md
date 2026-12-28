@@ -1,9 +1,9 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-26 03:07 UTC
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-26 23:45 UTC
 4 jobs, best score first: 0 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **DCO Tech, BOM NORTH - DCO | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (5 days ago) | fallback | Score 74
+   - Posted: 2026-12-21 (6 days ago) | fallback | Score 74
    - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
    - Experience: 2+ yrs | Qualification: Bachelor
    - ID: 10634368 | open (listed in employer's live search)
@@ -11,7 +11,7 @@
 
 2. **Data Center Technician (DCO), Data Center Operations | Amazon**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (5 days ago) | fallback | Score 74 | second job
+   - Posted: 2026-12-21 (6 days ago) | fallback | Score 74 | second job
    - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
    - Experience: 2+ yrs | Qualification: Diploma
    - ID: 10625642 | open (listed in employer's live search)
@@ -19,7 +19,7 @@
 
 3. **Enterprise Account Executive - IT/ITES | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (4 days ago) | fallback | Score 57
+   - Posted: 2026-12-22 (5 days ago) | fallback | Score 54
    - Fit: no | Minimum Requirements 12+ years of experience carrying quota and closing dea
    - Experience: 12+ yrs | Qualification: Bachelor
    - Requirements: Strong and demonstrated written and verbal communications skills. Previous Sales Methodology training preferred. CRM experience preferred. Ability to work at a fast pace, team environment. Strong customer references. Strong computer skills, including CRM, Microsoft Word, PowerPoint and Excel.
@@ -28,7 +28,7 @@
 
 4. **Named Account Executive - Healthcare & Realestate | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (5 days ago) | fallback | Score 54 | second job
+   - Posted: 2026-12-21 (6 days ago) | fallback | Score 54 | second job
    - Fit: no | You're Our Person If... 12+ years of experience carrying quota and closing dea
    - Experience: 12+ yrs | Qualification: Bachelor
    - ID: JR371842 | open (ATS verified)

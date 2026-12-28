@@ -1,7 +1,7 @@
 {
  "greenhouse:AlphaSense": {
   "ok": true,
-  "listed": 31
+  "listed": 30
  },
  "greenhouse:Zinnia": {
   "ok": true,
@@ -17,7 +17,7 @@
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 316
+  "listed": 315
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -25,7 +25,7 @@
  },
  "greenhouse:Zscaler": {
   "ok": true,
-  "listed": 320
+  "listed": 319
  },
  "greenhouse:PubMatic": {
   "ok": true,
@@ -37,7 +37,7 @@
  },
  "greenhouse:Razorpay": {
   "ok": true,
-  "listed": 20
+  "listed": 19
  },
  "greenhouse:Graviton Research Capital": {
   "ok": true,
@@ -45,15 +45,15 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 719
+  "listed": 716
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 542
+  "listed": 540
  },
  "greenhouse:Stripe": {
   "ok": true,
-  "listed": 721
+  "listed": 722
  },
  "greenhouse:Twilio": {
   "ok": true,
@@ -97,7 +97,7 @@
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 188
+  "listed": 187
  },
  "lever:Coupa": {
   "ok": true,
@@ -121,51 +121,51 @@
  },
  "lever:Nium": {
   "ok": true,
-  "listed": 40
+  "listed": 41
  },
  "workday:Accenture": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:Mastercard": {
-  "ok": true,
-  "listed": 59
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Autodesk": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:NVIDIA": {
-  "ok": true,
-  "listed": 151
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": true,
-  "listed": 16
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
-  "ok": true,
-  "listed": 21
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Salesforce": {
   "ok": true,
   "listed": 93
  },
  "workday:Adobe": {
-  "ok": true,
-  "listed": 60
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:HP": {
   "ok": false,
   "error": "HTTP 429"
  },
  "workday:Wells Fargo": {
-  "ok": true,
-  "listed": 54
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Barclays": {
   "ok": false,
@@ -196,8 +196,8 @@
   "error": "HTTP 429"
  },
  "workday:Workday": {
-  "ok": true,
-  "listed": 22
+  "ok": false,
+  "error": "HTTP 429"
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -214,7 +214,7 @@
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 39,
+  "kept": 36,
   "undated_skipped": 0,
   "without_company": 0
  },

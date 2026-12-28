@@ -1,9 +1,9 @@
-# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2026-12-26 23:45 UTC
+# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2026-12-27 23:59 UTC
 2 jobs, best score first: 0 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Support Engineer III, Quest | Amazon**
    - Chennai, India | Work mode: unspecified | Section: IT Support / Operations
-   - Posted: 2026-12-23 (4 days ago) | fallback | Score 66
+   - Posted: 2026-12-23 (5 days ago) | fallback | Score 63
    - Fit: yes | - 2+ years of software development, or 2+ years of tech
    - Experience: 2+ yrs
    - ID: 10635463 | open (listed in employer's live search)
@@ -11,7 +11,7 @@
 
 2. **Rights Reviewer - Books Risk, Amazon | Amazon**
    - Chennai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (5 days ago) | fallback | Score 63 | second job
+   - Posted: 2026-12-22 (6 days ago) | fallback | Score 63 | second job
    - Fit: yes | Degree Certificate) - 2+ years of work experience
    - Experience: 2+ yrs | Qualification: Bachelor
    - ID: 10635355 | open (listed in employer's live search)
