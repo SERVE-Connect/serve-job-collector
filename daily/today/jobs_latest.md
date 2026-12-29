@@ -1,12 +1,12 @@
-# SERVE jobs, collected 2026-12-29 03:02 UTC
-Window: last 7 days. Boards read OK: 41. Boards failed: 14. Jobs: 129 (IT: 60).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-29 04:01 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 130 (IT: 59).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (14)
+## IT / Software (13)
 
 ### Pune (1)
 
@@ -36,7 +36,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636916 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
 
-### Bangalore (7)
+### Bangalore (6)
 
 **Business Intel Engineer I, FinOps | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -85,13 +85,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs | Qualification: Master
 - ID: 8998855002 / P-1643 | Status: open (ATS verified)
 - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002
-
-**R&D Engineer SW Quality | Broadcom**
-- Location: IND-Bangalore Electronic City - S1 | Work mode: unspecified
-- Posted: 2026-12-22 (7 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: R028379-6 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
 
 ### Chennai (1)
 
@@ -544,7 +537,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8511324 / R-004901 | Status: open (ATS verified)
 - Apply: https://www.netskope.com/company/careers/open-positions/?gh_jid=8511324
 
-## Non-IT / Other (69)
+## Non-IT / Other (71)
 
 ### Mumbai (4)
 
@@ -673,7 +666,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR371844 / JR371844 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844
 
-### Bangalore (38)
+### Bangalore (40)
 
 **BIE, Speed Benchmarking, CXBT Capability Team | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -847,6 +840,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637633 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical
 
+**College Intern | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-23 (6 days ago) | New today: no
+- Fit: unknown | Score: 41
+- ID: UNI4993-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1
+
 **Accounting, Audit and Tax Manager | Capital One**
 - Location: Bangalore, In | Work mode: unspecified
 - Posted: 2026-12-23 (6 days ago) | New today: no
@@ -979,12 +979,19 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637245 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637245/account-manager-ad-sales-amazon-ads
 
-**Account Director - South & West | Broadcom**
-- Location: IND-Bangalore-Kalyani Vista II | Work mode: unspecified
+**Manager - Internal Communications | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-24 (5 days ago) | New today: no
+- Fit: no | Score: 32
+- ID: 3172158-2 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Manager---Internal-Communications_3172158-2
+
+**Supply Chain Program Manager | HP**
+- Location: Bengaluru, Karnataka, India | Work mode: unspecified
 - Posted: 2026-12-22 (7 days ago) | New today: no
 - Fit: no | Score: 32
-- ID: R028368 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Account-Director---South---West_R028368
+- ID: 3170413-1 | Status: unchecked (HTTP 429)
+- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Program-Manager-Supply-Chain-Analytics_3170413-1
 
 ### Chennai (1)
 
@@ -1000,11 +1007,11 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Catalog Specialist, WWRR Science Annotation Team | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-28 (1 days ago) | New today: yes
-- Fit: yes | and applications - 1+ years of proven experience in data annotation and | Score: 74
+- Posted: 2026-12-29 (0 days ago) | New today: yes
+- Fit: yes | and applications - 1+ years of proven experience in data annotation and | Score: 77
 - Experience: 1+ yrs | Qualification: Bachelor
-- ID: 10637752 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team
+- ID: 10638317 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team
 
 **Team Leader, Customer Experience | DoorDash India**
 - Location: Hyderabad, India | Work mode: unspecified

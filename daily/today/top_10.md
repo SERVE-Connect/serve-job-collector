@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-29 03:02 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-29 04:01 UTC
 8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer I, FinOps | Amazon**
@@ -11,11 +11,11 @@
 
 2. **Catalog Specialist, WWRR Science Annotation Team | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 74 | second job
+   - Posted: 2026-12-29 (0 days ago) | fresh | Score 77 | second job
    - Fit: yes | and applications - 1+ years of proven experience in data annotation and
    - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10637752 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team
+   - ID: 10638317 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team
 
 3. **Communication Designer | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
@@ -58,9 +58,9 @@
    - ID: 744000168678639 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678639
 
-8. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (7 days ago) | fallback | Score 41
+8. **College Intern | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (6 days ago) | fallback | Score 41
    - Fit: unknown
-   - ID: R028379-6 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
+   - ID: UNI4993-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1

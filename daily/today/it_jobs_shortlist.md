@@ -1,11 +1,11 @@
-# SERVE jobs, collected 2026-12-29 03:02 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 17. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-29 04:01 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 16. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (10)
+## IT / Software (9)
 
 ### Delhi NCR / Haryana (2)
 
@@ -25,7 +25,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636916 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
 
-### Bangalore (5)
+### Bangalore (4)
 
 **Business Intel Engineer I, FinOps | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -58,13 +58,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10636714 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm
-
-**R&D Engineer SW Quality | Broadcom**
-- Location: IND-Bangalore Electronic City - S1 | Work mode: unspecified
-- Posted: 2026-12-22 (7 days ago) | New today: no
-- Fit: unknown | Score: 41
-- ID: R028379-6 | Status: unchecked (HTTP 429)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
 
 ### Chennai (1)
 

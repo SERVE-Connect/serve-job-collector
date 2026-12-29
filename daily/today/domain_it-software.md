@@ -1,5 +1,5 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-29 03:02 UTC
-4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-29 04:01 UTC
+3 jobs, best score first: 3 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer I, FinOps | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
@@ -24,10 +24,3 @@
    - Experience: 4+ yrs | Qualification: Bachelor
    - ID: 8358109 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8358109
-
-4. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (7 days ago) | fallback | Score 41
-   - Fit: unknown
-   - ID: R028379-6 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6

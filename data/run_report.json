@@ -140,12 +140,12 @@
   "error": "HTTP 429"
  },
  "workday:Broadcom": {
-  "ok": true,
-  "listed": 16
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Fiserv": {
   "ok": false,
@@ -160,8 +160,8 @@
   "error": "HTTP 429"
  },
  "workday:HP": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:Wells Fargo": {
   "ok": false,

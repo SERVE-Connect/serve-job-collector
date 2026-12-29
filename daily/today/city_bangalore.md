@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-29 03:02 UTC
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-29 04:01 UTC
 10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer I, FinOps | Amazon**
@@ -75,9 +75,9 @@
    - ID: 5316968007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5316968007
 
-10. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-22 (7 days ago) | fallback | Score 41
+10. **College Intern | HP**
+   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-23 (6 days ago) | fallback | Score 41
    - Fit: unknown
-   - ID: R028379-6 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
+   - ID: UNI4993-1 | unchecked (HTTP 429)
+   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1

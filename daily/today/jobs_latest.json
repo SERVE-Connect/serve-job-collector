@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-29 03:02",
+ "generated_utc": "2026-12-29 04:01",
  "window_days": 7,
- "job_count": 129,
+ "job_count": 130,
  "jobs": [
   {
    "score_rank": 1,
@@ -317,41 +317,6 @@
    "domains": [],
    "internship": false,
    "description": "P-1643\nYou will join the Business Systems Engineering team within the IT group, which builds and provides essential services and infrastructure to enable productivity, resilience, and rapid growth across Databricks. We focus on optimizing business processes and technology, including enterprise platforms such as Workday, Salesforce, Netsuite etc.to support Bricksters worldwide.\nWe're looking for a Workday Integration Engineer to join our Workday Integration team. This team builds and manages our HR systems, ensuring they scale with Databricks growth. You'll develop and maintain integrations that connect Workday to dozens of internal and external systems. Your work will support our People, FP&amp;A&nbsp; and Payroll teams, helping streamline operations and improve the employee experience.\nThe impact you will have:\n• Design, build, and maintain scalable Workday transformations using Workday Studio, Extend, Core Connectors, and EIB, including the creation of custom applications to enhance user experience\n• Serve as a subject matter expert on integration architecture, development patterns, and best practices across the Workday ecosystem\n• Lead technical planning, development, deployment, unit testing, and support of new and existing integrations\n• Configure and optimize PECI integrations, including custom fields, mapping logic, and file formats, while resolving payroll-related data issues\n• Investigate integration failures, perform root cause analysis, and communicate findings to business and technical stakeholders\n• Collaborate with internal teams (People, Payroll, IT, InfoSec) and third-party vendors to define integration requirements and ensure security and compliance\n• Maintain clear, up-to-date documentation, including version control, test plans, and CI/CD processes\n• Contribute to the ongoing evolution of our Workday strategy\nWhat we look for:\n• 4+ years of experience in software or integration engineering, including deep Workday expertise\n• Experience with at…"
-  },
-  {
-   "score_rank": 91,
-   "score": 41,
-   "section": "IT / Software",
-   "city_group": "Bangalore",
-   "geo_rank": 6,
-   "posted": "2026-12-22",
-   "age_days": 7,
-   "title": "R&D Engineer SW Quality",
-   "company": "Broadcom",
-   "location": "IND-Bangalore Electronic City - S1",
-   "work_mode": "unspecified",
-   "multi_city": false,
-   "fit_0_5": "unknown",
-   "exp_years_est": "",
-   "exp_hint": "",
-   "exp_label": "",
-   "qualification": "",
-   "salary": "",
-   "requirements": "",
-   "bulletin_pick": 4,
-   "new_today": false,
-   "already_sent": false,
-   "id": "R028379-6",
-   "req_id": "",
-   "status": "unchecked (HTTP 429)",
-   "apply_url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6",
-   "source": "workday",
-   "cities": [
-    "Bangalore"
-   ],
-   "domains": [],
-   "internship": false,
-   "description": ""
   },
   {
    "score_rank": 81,
@@ -1545,7 +1510,7 @@
    "description": "The Production Planning Team (PPT), part of Global Finance Solutions (GFS), is looking for a Business Analyst II/I to join its Business Finance, Supply Chain and Operations Analytics team, supporting Amazon's operations in Europe and the Rest of World (RoW). PPT builds and scales the planning processes, tools and analytics that operations teams use to plan labor, capacity and resources, and that Finance teams use to understand the cost and performance of those plans.\nAs a Business Analyst II/I, you will turn operational and financial data into insights that business teams can act on, find the root causes of complex planning and performance problems, and design data-driven solutions. You will use AI tools to work faster and more accurately: to explore data, write and check queries, draft analyses, and automate repetitive work. You stay accountable for the accuracy, judgement, and business context of everything you deliver. You will work closely with planners, program managers, BI engineers, and operations and finance stakeholders to analyze large datasets, define performance metrics, find automation opportunities, and improve existing processes.\nKey job responsibilities\nBusiness finance\nLink operational plans to their cost, productivity and budget impact, and explain variances between plan, forecast and actuals.\nPartner with Finance teams on budgeting, forecasting and business reviews, and provide the operational inputs and analysis they need.\nSupply chain and operations analytics\nAnalyze capacity, labor and volume data to support planning decisions across EU and RoW operations and explain the drivers behind changes in plans.\nDesign and build analytical solutions that identify trends and outliers, run scenario and what-if analyses, produce forecasts and generate insights through predictive analytics.\nDefine, track and improve the operational and financial KPIs used to measure planning accuracy and site performance.\nProcess, automation and AI\nAssess existing planning…"
   },
   {
-   "score_rank": 92,
+   "score_rank": 91,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1580,7 +1545,7 @@
    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\nRole\nWe are looking for a Principal DevOps Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the VP, DevOps - AI Security in the AI Guard department in the Engineering department.&nbsp;\nThis role owns and evolves the multi-region Kubernetes platform behind our AI Security products, inspecting LLM and agent traffic in real time using ML models on GPU infrastructure. As the Principal DevOps Engineer, you will set technical direction for infrastructure, delivery, and tooling, while building the automation that enables a small team to run a large, globally distributed fleet safely.\nWhat you’ll do (Role Expectations)\n• Own multi-region infrastructure and delivery, designing and maintaining OpenTofu/Terraform modules, CI/CD pipelines, Helm charts, and GitOps workflows to ensure repeatable, low-risk deployments\n• Keep EKS clusters healthy and cost-efficient across microservices, API gateways, Kafka-based…"
   },
   {
-   "score_rank": 93,
+   "score_rank": 92,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1615,7 +1580,7 @@
    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\nRole &nbsp;\nWe are looking for a Senior Threat Researcher to join our team. This is a Hybrid role in Bangalore/Mohali/Pune, reporting to the Manager, Threat Research in the Engineering department. We are seeking a motivated Threat Researcher with 1 to 3 years of hands-on experience in Windows malware analysis and threat hunting to join our security research team.\nWhat you’ll do (Role Expectations)\n• Track the threat landscape, investigate emerging vulnerabilities and attacks, identify TTPs, and develop detection and protection signatures across web-application and network threats. Analyze threat indicators, assess their reputation, and translate findings into effective protections.\n• Develop, tune, and validate WAF, IDS/IPS, and other detection rules against representative malicious and benign traffic; investigate false positives and missed detections, measure coverage, and recommend improvements.\n• Develop complex…"
   },
   {
-   "score_rank": 94,
+   "score_rank": 93,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1650,7 +1615,7 @@
    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nCustomer Success\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nAbout the Role\nYou will be a senior, deeply hands-on AI/ML engineer and individual contributor. You build and ship AI systems yourself, including LLM, RAG and agentic applications, and you design, build and verify the security, governance and trust layers around them. You write production code, fine-tune and evaluate models, build reference architectures, and implement controls directly in the AI stack. You need strong command of how models, pipelines and agents work, so you can find real weaknesses and fix them in code. You will work with product, engineering, data science, legal and compliance teams to get these controls into production.\nWhat You Will Do\n• Secure AI architecture and threat modelling.\n•\n• Lead AI threat modelling for LLM, Generative AI and Agentic AI systems.\n• Use the OWASP Top 10 for LLM Applications to find and rank risks.\n• Maintain the AI Risk Register and define Security Acceptance Criteria for every release.\n• LLM, RAG and agent security.\n•\n• Build defences against prompt injection and jailbreaks, and test them.\n• Secure RAG pipelines, covering document-level access control, embedding and vector store security, and data poisoning and…"
   },
   {
-   "score_rank": 95,
+   "score_rank": 94,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1685,7 +1650,7 @@
    "description": "Education and Work Experience Requirements:\n• Should have done B.E or B.Tech from a reputed college or university\nJob Description:\n• We are looking for a Senior Test Automation Engineer / Test Lead with strong experience in software testing, test automation, and Agile methodologies.\n• The ideal candidate will be responsible for designing and executing test strategies, developing automation scripts, managing defects, and leading testing activities across web, mobile, API, IoT, and cloud-based applications.\nResponsibilities:\n• Lead end-to-end testing activities across the SDLC and STLC.\n• Analyze requirements and prepare test plans, estimates, scenarios, and test cases.\n• Develop and maintain automation test scripts using Java and Selenium.\n• Perform functional, integration, system, regression, smoke, sanity, API, cloud, and data migration testing.\n• Test Android/iOS mobile applications, web applications, and IoT-based products.\n• Perform API testing using Postman.\n• Identify, log, track, and manage defects using JIRA and other test management tools.\n• Conduct test reviews and ensure adequate test coverage and traceability.·\n• Prepare test execution reports, defect analysis reports, and test summary reports.·\n• Participate in Agile/Scrum ceremonies including sprint planning, daily stand-ups, backlog refinement, and retrospectives.·\n• Coordinate with developers, business analysts, product teams, and customers for defect analysis and resolution.·\n• Support SIT, UAT, and production releases, ensuring quality and timely delivery.·\n• Lead, mentor, and support testing team members while promoting continuous improvement.·\n• Contribute to improving test processes, automation coverage, and overall product quality.\nExpected skill set:·\n• 8+ years of experience in Software Testing / Test Automation.·\n• Strong hands-on experience with Java and Selenium.·\n• Experience in API testing using Postman.·\n• Good understanding of web and mobile application testing.·\n• Experience with…"
   },
   {
-   "score_rank": 96,
+   "score_rank": 95,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1720,7 +1685,7 @@
    "description": "Responsibilities:\n• Responsible for eAxle torque, power, efficiency and operating-envelope dimensioning, prediction, measurement and optimization across e-machine, inverter, transmission (system design & development)\n• Apply expertise in simulation methodologies, measurement uncertainty quantification and performance correlation techniques\n• Dimension peak and continuous torque, power and efficiency targets based on vehicle requirements and system constraints\n• Develop and correlate system-level performance models to predict eAxle behavior across operating conditions\n• Define map-measurement procedures, boundary conditions and test protocols to ensure accurate performance characterization\n• Perform sensitivity, tolerance and trade-off assessments to optimize system design and identify critical performance drivers\n• Analyze dynamometer and vehicle test data using MATLAB/Simulink and INCA to validate performance predictions and identify optimization opportunities\n• Coordinate optimization initiatives across controls, hardware and mechanical domains to achieve integrated system performance targets\n• Lead cross-functional technical teams in eAxle system development, providing technical guidance and mentoring to junior engineers\n• Prepare technical reports, performance benchmarking analyses and recommendations for senior management and OEM stakeholders\n• Drive continuous improvement initiatives to enhance eAxle system efficiency, reliability and manufacturability\n• Establish and maintain technical documentation, interface matrices and traceability records in accordance with automotive development standards\nRequired Qualifications:\n• Bachelor or Master degree in Electrical-Electronics or Mechatronics\n• More than 10 years of experience in automotive system development\n• More than 5 years of experience in electrified powertrain or eAxle system engineering with focus on eMachine, Inverter design\n• Demonstrated expertise in system architecture design and functional…"
   },
   {
-   "score_rank": 97,
+   "score_rank": 96,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1755,7 +1720,7 @@
    "description": "**Key Responsibilities:**\n• Design and execute comprehensive validation test programs for eAxle platform and customer projects, ensuring alignment with project timelines and technical specifications\n• Conduct thorough assessment of validation requirements specific to the Indian market through simulation studies, reference vehicle analysis, and market research\n• Implement new test procedures and optimize existing test plans to enhance efficiency and reduce costs without compromising quality\n• Partition detailed test plans into individual tests and test series, coordinating effectively with test field teams to ensure seamless execution\n• Evaluate test samples and generate detailed technical reports documenting findings, analysis, and recommendations\n• Collaborate with system and design engineers to discuss validation results, identify root causes, and implement corrective actions\n• Support the planning, commissioning, and optimization of eAxle validation test infrastructure and facilities\n• Lead and mentor validation engineering team members, fostering a culture of technical excellence and continuous improvement\n• Manage budgets and allocate resources effectively for validation projects to maximize return on investment\n• Communicate validation progress, risks, and outcomes to stakeholders and senior management through regular reporting and presentations\n• Ensure compliance with industry standards, regulatory requirements, and company quality policies throughout all validation activities\n• Coordinate with external vendors and suppliers to procure specialized test equipment and services as needed\n• Track and analyze key performance metrics related to validation activities, identifying opportunities for process optimization and efficiency gains\n• Maintain comprehensive documentation of validation procedures, test data, and lessons learned to support organizational knowledge management\n**Required Qualifications:**\n• Bachelor's degree in Mechanical Engineering, Automotive…"
   },
   {
-   "score_rank": 98,
+   "score_rank": 97,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1790,7 +1755,7 @@
    "description": "Key Responsibilities:\n• Execute functional safety engineering activities for the eAxle system in accordance with ISO 26262 standards and automotive industry best practices\n• Conduct hazard analysis and risk assessment activities to identify potential safety risks in eAxle design and operation\n• Determine and justify Automotive Safety Integrity Level (ASIL) classifications for eAxle functions and subsystems\n• Define and document safety goals that address identified hazards and establish clear safety requirements\n• Develop Functional and Technical Safety Concepts that translate safety goals into implementable design solutions\n• Establish comprehensive safety requirements and conduct system and hardware safety analyses to ensure compliance\n• Plan, execute, and oversee verification and validation activities to confirm safety requirements are met\n• Prepare and maintain detailed safety documentation, including safety cases and traceability matrices\n• Assess supplier capabilities and conduct safety audits to ensure third-party compliance with functional safety standards\n• Evaluate change impacts on functional safety and recommend mitigation strategies for design modifications\n• Lead cross-functional safety discussions with internal teams and external customers to align on safety objectives and resolutions\n• Mentor and guide junior safety engineers on functional safety methodologies and ISO 26262 compliance\n• Participate in design reviews and safety assessments at various project phases to ensure continuous safety assurance\nRequired Qualifications:\n• Bachelor's degree (B.E. / B.Tech) in Mechanical, Electrical, Electronics engineering\n• >8 years of professional experience in automotive functional safety engineering\n• Functional Safety Engineer (FSE) certification or equivalent functional safety credential\n• Demonstrated functional safety expertise in powertrain electrification, including inverters, electric motors, and eAxle systems\n• In-depth knowledge of ISO 26262…"
   },
   {
-   "score_rank": 99,
+   "score_rank": 98,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -2249,7 +2214,7 @@
    "description": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.\nYou’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.\nAWS Infrastructure Operations is hiring a Data Center Engineering Operations Engineer to maintain and operate the critical infrastructure that keeps AWS's global cloud running 24/7. What You'll Do: 1/ Manage day-to-day engineering operations of data center critical infrastructure 2/ Plan and execute corrective and preventative maintenance 3/ Respond to facility incidents as a first responder 4/ Supervise specialist vendors and contractors 5/ Drive operational excellence across safety, security, availability, and cost 6/ Develop into a subject matter expert for your facility What You'll Need: 1/ Experience in critical facilities management 2/ Strong technical understanding of data center systems 3/ Results-driven mindset with a focus on continuous improvement Why It Matters: You're not just maintaining a building — you're ensuring the reliability of infrastructure that millions of AWS customers depend on every day.\nKey job responsibilities\nThe Data Center Engineering Operation Engineer is…"
   },
   {
-   "score_rank": 3,
+   "score_rank": 4,
    "score": 76,
    "section": "Non-IT / Other",
    "city_group": "Remote (India)",
@@ -3404,6 +3369,41 @@
    "description": "Product Managers are the builders at Amazon. They own building new features, tools, processes, and businesses, then scaling them to serve hundreds of millions of customers.\nAmazon is looking for a motivated product leader within the External Fulfillment Organization. The Seller Assurance for E-Commerce Transactions (SAFE-T) product suite enables worldwide sellers across 16 countries to manage their reimbursement claims. We envision SAFE-T as the go-to capability for all seller reimbursements across every fulfillment program on Amazon, providing the highest levels of seller experience and investigator experience. Our goal is to ensure that resolutions are timely, transparent, and accurate while maintaining a high bar on financial prudence. We continuously innovate to improve seller experience, investigator experience, and abuse detection capabilities that help reduce Amazon's cost to serve. SAFE-T captures signals from sellers that are critical for the larger ecosystem to detect and deter abuse.\nOne of our key strategic priorities is to continuously invest in capabilities that make the best use of these seller signals and detect abuse on returns, refunds, and concessions upstream. Building these capabilities requires integration with products and systems managed by partner teams focused on buyer abuse prevention, net cost of refunds and concessions reduction, international machine learning, and cost of business waste. The product leader in this role will understand how these different systems interact, identify opportunities where signals can be leveraged more efficiently upstream, and engage with the relevant teams to build the needed capabilities worldwide for external fulfillment channels. You will work closely with cross-functional teams including global business teams, user experience and research, program management, and transportation to identify new opportunities and develop innovative solutions that reduce cost to serve.\nA successful candidate will be a…"
   },
   {
+   "score_rank": 99,
+   "score": 41,
+   "section": "Non-IT / Other",
+   "city_group": "Bangalore",
+   "geo_rank": 6,
+   "posted": "2026-12-23",
+   "age_days": 6,
+   "title": "College Intern",
+   "company": "HP",
+   "location": "Bengaluru, Karnataka, India",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "unknown",
+   "exp_years_est": "",
+   "exp_hint": "",
+   "exp_label": "",
+   "qualification": "",
+   "salary": "",
+   "requirements": "",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "UNI4993-1",
+   "req_id": "",
+   "status": "unchecked (HTTP 429)",
+   "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1",
+   "source": "workday",
+   "cities": [
+    "Bangalore"
+   ],
+   "domains": [],
+   "internship": true,
+   "description": ""
+  },
+  {
    "score_rank": 100,
    "score": 41,
    "section": "Non-IT / Other",
@@ -3985,11 +3985,11 @@
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
    "geo_rank": 6,
-   "posted": "2026-12-22",
-   "age_days": 7,
-   "title": "Account Director - South & West",
-   "company": "Broadcom",
-   "location": "IND-Bangalore-Kalyani Vista II",
+   "posted": "2026-12-24",
+   "age_days": 5,
+   "title": "Manager - Internal Communications",
+   "company": "HP",
+   "location": "Bengaluru, Karnataka, India",
    "work_mode": "unspecified",
    "multi_city": false,
    "fit_0_5": "no",
@@ -4002,15 +4002,52 @@
    "bulletin_pick": "",
    "new_today": false,
    "already_sent": false,
-   "id": "R028368",
+   "id": "3172158-2",
    "req_id": "",
    "status": "unchecked (HTTP 429)",
-   "apply_url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/Account-Director---South---West_R028368",
+   "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Manager---Internal-Communications_3172158-2",
    "source": "workday",
    "cities": [
     "Bangalore"
    ],
    "domains": [],
+   "internship": false,
+   "description": ""
+  },
+  {
+   "score_rank": 130,
+   "score": 32,
+   "section": "Non-IT / Other",
+   "city_group": "Bangalore",
+   "geo_rank": 6,
+   "posted": "2026-12-22",
+   "age_days": 7,
+   "title": "Supply Chain Program Manager",
+   "company": "HP",
+   "location": "Bengaluru, Karnataka, India",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "no",
+   "exp_years_est": "",
+   "exp_hint": "",
+   "exp_label": "",
+   "qualification": "",
+   "salary": "",
+   "requirements": "",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "3170413-1",
+   "req_id": "",
+   "status": "unchecked (HTTP 429)",
+   "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Program-Manager-Supply-Chain-Analytics_3170413-1",
+   "source": "workday",
+   "cities": [
+    "Bangalore"
+   ],
+   "domains": [
+    "Logistics"
+   ],
    "internship": false,
    "description": ""
   },
@@ -4050,13 +4087,13 @@
    "description": "The Amazon Books Risk Management team is looking for a Risk reviewer our Kindle Books Self-Publishing Operation. This is an exciting opportunity to work on highly visible projects and be part of history in the making!\nThe BRM Risk Reviewer will:\nEvaluate content appropriateness compliance for books submitted through Amazon.com's Kindle Direct Publishing\nEffectively prioritize work time to ensure productivity and fulfill team standards for time spent in order to consistently achieve service levels\nIdentify opportunities to eliminate process redundancy\nLeverage technology and innovation to bring continuous improvement to the operational processes\nWorks effectively in a cross-functional environment\nCandidate will be responsible for ensuring program compliance by conducting research to minimize risk to the Kindle Store\nDraft SOPs for the team to improve the customer experience and/or internal efficiency\nAssist team with performance improvement efforts\nIdentifies gaps in controls and processes and escalates to manager\nMaintain subject matter expertise specific to job functions and general industry awareness\nDrive root cause analysis of escalations\n- Experience in English-language communication skills, both written and verbal\n- Maturity and ability to review explicit adult content from a clinical perspective. This includes nudity, strong language, etc.\n- Possess accountability for executing the self-publishing review to achieve operational goals.\n- Experience in identifying opportunities to simplify and/or automate complex processes.\n- Educational qualification of Bachelor’s Degree or Higher. (Should have completed graduation and have documentary evidence of the same like Provisional Certificate and/or Degree Certificate)\n- 2+ years of work experience\n- Experience in content creation or copy editing, including online publishing\n- Experience with process improvement, Kaizan, and Six Sigma, or experience in creating process improvements with automation and analysis\n-…"
   },
   {
-   "score_rank": 4,
-   "score": 74,
+   "score_rank": 3,
+   "score": 77,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
    "geo_rank": 9,
-   "posted": "2026-12-28",
-   "age_days": 1,
+   "posted": "2026-12-29",
+   "age_days": 0,
    "title": "Catalog Specialist, WWRR Science Annotation Team",
    "company": "Amazon",
    "location": "Hyderabad, India",
@@ -4072,17 +4109,17 @@
    "bulletin_pick": "",
    "new_today": true,
    "already_sent": false,
-   "id": "10637752",
+   "id": "10638317",
    "req_id": "",
    "status": "open (listed in employer's live search)",
-   "apply_url": "https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team",
+   "apply_url": "https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team",
    "source": "amazon",
    "cities": [
     "Hyderabad"
    ],
    "domains": [],
    "internship": false,
-   "description": "In the Worldwide Returns, ReCommerce & Sustainability (WW RR&S) group at Amazon, we are dedicated to ‘making zero happen’ – zero cost of returns, zero waste, and zero defects – to benefit our customers, company, and environment. We are an agile and inclusive organization that constantly innovates to create long-term value by investing in our people and our planet, not simply focusing on the bottom line.\nWW R&R includes business, product, operations, data, and software engineering teams, who together manage the lifecycle of returned and damaged products. In WW R&R, you will partner across these teams to help customers discover great deals on quality used, rentals, and open box items; get the most value out of Amazon’s products; improve the customer returns experience; and reduce defects, waste, and cost in reverse logistics processes. You will be a leader, a builder, and an owner, collaborating cross-functionally with technical, operations, and business teams to design scalable and automated solutions to customer problems.\nAmazon is Earth’s most customer-centric company and in WW R&R, the Earth is our customer too. Come join us and innovate with the Amazon Worldwide Returns, ReCommerce & Sustainability team!\nWe are hiring an experienced Catalog Specialist to help us grow our business in innovative ways. In this role, you will work closely with our product, technology and science teams to support new Machine Learning (ML) models and data science classification algorithm development – all helping to delight our customers through new experiences throughout their Amazon shopping journey.\nNeed candidates in language proficiency in: French\nKey job responsibilities\n• Work closely with our product, technology, and science teams to support Machine Learning (ML) models\n• Perform data annotation required to train and evaluate ML models effectively\n• Support data scientists in the development of classification algorithms\n• Collaborate with cross-functional teams to ensure data…"
+   "description": "In the Worldwide Returns, ReCommerce & Sustainability (WW RR&S) group at Amazon, we are dedicated to ‘making zero happen’ – zero cost of returns, zero waste, and zero defects – to benefit our customers, company, and environment. We are an agile and inclusive organization that constantly innovates to create long-term value by investing in our people and our planet, not simply focusing on the bottom line.\nWW R&R includes business, product, operations, data, and software engineering teams, who together manage the lifecycle of returned and damaged products. In WW R&R, you will partner across these teams to help customers discover great deals on quality used, rentals, and open box items; get the most value out of Amazon’s products; improve the customer returns experience; and reduce defects, waste, and cost in reverse logistics processes. You will be a leader, a builder, and an owner, collaborating cross-functionally with technical, operations, and business teams to design scalable and automated solutions to customer problems.\nAmazon is Earth’s most customer-centric company and in WW R&R, the Earth is our customer too. Come join us and innovate with the Amazon Worldwide Returns, ReCommerce & Sustainability team!\nWe are hiring an experienced Catalog Specialist to help us grow our business in innovative ways. In this role, you will work closely with our product, technology and science teams to support new Machine Learning (ML) models and data science classification algorithm development – all helping to delight our customers through new experiences throughout their Amazon shopping journey.\nNeed candidates in language proficiency in: German\nKey job responsibilities\n• Work closely with our product, technology, and science teams to support Machine Learning (ML) models\n• Perform data annotation required to train and evaluate ML models effectively\n• Support data scientists in the development of classification algorithms\n• Collaborate with cross-functional teams to ensure data…"
   },
   {
    "score_rank": 20,

@@ -1,13 +1,13 @@
-# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-29 03:02 UTC
+# SERVE ranked list: Jobs in Hyderabad (all domains, all experience levels), collected 2026-12-29 04:01 UTC
 5 jobs, best score first: 4 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Catalog Specialist, WWRR Science Annotation Team | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 74
+   - Posted: 2026-12-29 (0 days ago) | fresh | Score 77
    - Fit: yes | and applications - 1+ years of proven experience in data annotation and
    - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10637752 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team
+   - ID: 10638317 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team
 
 2. **Software Development Engineer - II | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software

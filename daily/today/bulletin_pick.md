@@ -1,5 +1,5 @@
-# SERVE bulletin picks, 2026-12-29 03:02 UTC
-4 jobs: 3 from today/yesterday, 1 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
+# SERVE bulletin picks, 2026-12-29 04:01 UTC
+3 jobs: 3 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Intel Engineer I, FinOps | Amazon**
    - Bengaluru, India | Work mode: unspecified | Posted: 2026-12-28 (1 days ago) | fresh
@@ -22,14 +22,8 @@
    - Experience: 3+ yrs
    - Apply: https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii
 
-4. **R&D Engineer SW Quality | Broadcom**
-   - IND-Bangalore Electronic City - S1 | Work mode: unspecified | Posted: 2026-12-22 (7 days ago) | fallback (older than yesterday)
-   - Fit: unknown | Score 41
-   - ID: R028379-6 | unchecked (HTTP 429)
-   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-SW-Quality_R028379-6
-
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-29 10635021 8358109 10637688 R028379-6
+2026-12-29 10635021 8358109 10637688
 ```
