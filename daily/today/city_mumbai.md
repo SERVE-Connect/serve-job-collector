@@ -1,35 +1,26 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-28 02:55 UTC
-4 jobs, best score first: 1 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-29 03:02 UTC
+3 jobs, best score first: 0 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **DCO Tech, BOM NORTH - DCO | Amazon**
-   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (7 days ago) | fallback | Score 74 | second job
-   - Fit: yes | - 2+ years of computer hardware troubleshooting and rep
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10634368 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10634368/dco-tech-bom-north-dco
-
-2. **Channel Relationship Manager | Amazon**
-   - Navi Mumbai, India | Work mode: unspecified | Also hiring in: New Delhi, India | Section: Non-IT / Other
-   - Posted: 2026-12-27 (1 days ago) | fresh | Score 62
+1. **Channel Relationship Manager | Amazon**
+   - Navi Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-27 (2 days ago) | fallback | Score 59
    - Fit: no | - 2+ years of employee and performance management exper
    - Experience: 2+ yrs | Qualification: Bachelor
    - ID: 10637650 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10637650/channel-relationship-manager
 
+2. **Data Center Logistics Specialist, Data Center Logistics Specialist | Amazon**
+   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-22 (7 days ago) | fallback | Score 57 | second job
+   - Fit: unknown
+   - ID: 10634968 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist
+
 3. **Enterprise Account Executive - IT/ITES | Salesforce**
    - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-22 (6 days ago) | fallback | Score 54
+   - Posted: 2026-12-22 (7 days ago) | fallback | Score 54
    - Fit: no | Minimum Requirements 12+ years of experience carrying quota and closing dea
    - Experience: 12+ yrs | Qualification: Bachelor
    - Requirements: Strong and demonstrated written and verbal communications skills. Previous Sales Methodology training preferred. CRM experience preferred. Ability to work at a fast pace, team environment. Strong customer references. Strong computer skills, including CRM, Microsoft Word, PowerPoint and Excel.
    - ID: JR371840 | open (ATS verified)
    - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Enterprise-Account-Executive---IT-ITES_JR371840
-
-4. **Named Account Executive - Healthcare & Realestate | Salesforce**
-   - India - Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-21 (7 days ago) | fallback | Score 54 | second job
-   - Fit: no | You're Our Person If... 12+ years of experience carrying quota and closing dea
-   - Experience: 12+ yrs | Qualification: Bachelor
-   - ID: JR371842 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842
