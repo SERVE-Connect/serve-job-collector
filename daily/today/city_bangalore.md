@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-29 04:01 UTC
-10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-29 04:53 UTC
+9 jobs, best score first: 7 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer I, FinOps | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: IT / Software
@@ -74,10 +74,3 @@
    - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
    - ID: 5316968007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5316968007
-
-10. **College Intern | HP**
-   - Bengaluru, Karnataka, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (6 days ago) | fallback | Score 41
-   - Fit: unknown
-   - ID: UNI4993-1 | unchecked (HTTP 429)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1

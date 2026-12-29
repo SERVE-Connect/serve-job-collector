@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-29 04:01 UTC
-7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-29 04:53 UTC
+6 jobs, best score first: 4 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Catalog Specialist, WWRR Science Annotation Team | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other

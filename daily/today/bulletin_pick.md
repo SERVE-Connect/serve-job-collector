@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-29 04:01 UTC
+# SERVE bulletin picks, 2026-12-29 04:53 UTC
 3 jobs: 3 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Business Intel Engineer I, FinOps | Amazon**

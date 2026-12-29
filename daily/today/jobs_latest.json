@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-29 04:01",
+ "generated_utc": "2026-12-29 04:53",
  "window_days": 7,
- "job_count": 130,
+ "job_count": 128,
  "jobs": [
   {
    "score_rank": 1,
@@ -284,7 +284,7 @@
    "description": "Tasks / Responsibilities:\n• Configure, implement and deploy MES applications for manufacturing operations.\n• Integrate shop-floor equipment and PLCs with MES using XML telegrams and communication protocols.\n• Support manufacturing modules such as OEE, traceability, WIP and quality.\n• Perform testing, commissioning, troubleshooting and production support.\n• Analyze and troubleshoot communication issues between PLCs, shop-floor devices, and MES applications.\n• Collaborate with production, automation, quality, and IT teams during line implementation, application rollout, and go-live activities.\n• Support MES application enhancements, defect resolution, database analysis, and continuous improvement initiatives.\n• On-site commissioning for the project purpose to Plants.Custom Industry 4.0 applications development support.\nExpected skill set:\n• Hands-on experience configuring, implementing, and supporting NEXEED MES applications.Work experience in Ignition MES/SCADA.\n• Experience in configuring MES modules, manufacturing workflows, and production processes, including testing, commissioning, and go-live support.\n• Understanding of XML message structures and data exchange between PLCs, shop-floor devices, and MES applications.\n• C#/.NET Development experience developing, maintaining, or troubleshooting MES applications, business logic, and system integrations.\n• SQL Server / Oracle proficiency in database queries, manufacturing data validation, and troubleshooting MES-related data issues.\nGood to Have skills:\n• IT/OT Integration knowledge on manufacturing equipment and operational technology with IT/MES applications.\n• Experience connecting PLCs and shop-floor devices with MES applications.\n• Understanding of Overall Equipment Effectiveness (OEE), production monitoring, product genealogy, and material traceability.\n• Knowledge of shop-floor workflows, assembly-line operations, production requirements, and quality processes.\n• Familiarity with OPC UA, OPC Classic, MQTT, and…"
   },
   {
-   "score_rank": 64,
+   "score_rank": 65,
    "score": 51,
    "section": "IT / Software",
    "city_group": "Bangalore",
@@ -599,7 +599,7 @@
    "description": "At Amazon, our goal is to be earth’s most customer-centric company and to create a safe environment for both our customers and our associates. To achieve that, we need exceptionally talented, bright, dynamic, and driven people. If you'd like to help us build the place to find and buy anything online, this is your chance to make history. We are looking for a talented business analyst to join the Regulatory Intelligence, Safety & Compliance [RISC] Global Data & Analytics [GDA] team.\nThis role will be a key member of the Analytics team, responsible for driving analysis and insights to help make meaningful business decisions. As a BIE, you will focus on improving the success within business functions by analyzing data, discovering and solving real world problems, building metrics and business cases to improve customer experience, and providing timely data support for escalations to mitigate risk. We are focused on your success and want to build future leaders within Amazon. A key component of the role is to identify process and system improvement opportunities by developing the right metrics, analyzing data, and partnering with internal teams. In addition, you will design and develop automated reporting solutions to enable stakeholders to manage the business and make effective decisions. Lastly, you will enable effective decision making by retrieving and aggregating data from multiple sources and compiling it into a digestible and actionable format.\nThis role requires an individual with excellent statistical and analytical abilities, deep knowledge of business intelligence solutions and business acumen. The successful candidate will be a self-starter comfortable with ambiguity, with strong attention to detail, an ability to work in a fast-paced and ever-changing environment, and driven by a desire to innovate in this space.\nKey job responsibilities\n* Creating automated reports and dashboards with a combination of BI tools such as Tableau, Quicksight etc.\n* Partnering…"
   },
   {
-   "score_rank": 67,
+   "score_rank": 68,
    "score": 49,
    "section": "Data / Analytics / AI",
    "city_group": "Bangalore",
@@ -739,7 +739,7 @@
    "description": "Amazon Quick Suite is an enterprise AI platform that transforms how organizations work with their data and knowledge. Combining generative AI-powered search, deep research capabilities, intelligent agents and automations, and comprehensive business intelligence, Quick Suite serves tens of thousands of users. Our platform processes thousands of queries monthly, helping teams make faster, data-driven decisions while maintaining enterprise-grade security and governance. From natural language interactions with complex datasets to automated workflows and custom AI agents, Quick Suite is redefining workplace productivity at unprecedented scale.\nWe are seeking a Data Scientist II to join our Quick Data team, focusing on evaluation and benchmarking data development for Quick Suite features. Our mission is to engineer high-quality datasets that are essential to the success of Amazon Quick Suite. From human evaluations and Responsible AI safeguards to Retrieval-Augmented Generation and beyond, our work ensures that Generative AI is enterprise-ready, safe, and effective for users at scale.\nAs part of our diverse team—including data scientists, engineers, language engineers, linguists, and program managers—you will collaborate closely with science, engineering, and product teams. We are driven by customer obsession and a commitment to excellence.\nKey job responsibilities\nIn this role, you will leverage data-centric AI principles to assess the impact of data on model performance and the broader machine learning pipeline. You will apply Generative AI techniques to evaluate how well our data represents human language and conduct experiments to measure downstream interactions.\nSpecific responsibilities include:\n* Design and develop comprehensive evaluation and benchmarking datasets for Quick Suite AI-powered features\n* Leverage LLMs for synthetic data corpora generation; data evaluation and quality assessment using LLM-as-a-judge settings\n* Create ground truth datasets with…"
   },
   {
-   "score_rank": 70,
+   "score_rank": 71,
    "score": 48,
    "section": "Data / Analytics / AI",
    "city_group": "Hyderabad",
@@ -1020,13 +1020,13 @@
    "description": "Amazon Pharmacy delivers prescriptions safely, accurately, and fast. The business is defined by four things: cost, speed, scale, and patient safety. Our fulfillment network spans central and regional fill, small-format sites, kiosks, and growing automation, and every order is a patient’s prescription.\nThe team is the first line of technical support for that network, 24x7 across multiple shifts. We triage fulfillment issues, work with vendors on robotics and automation hardware problems, and route genuine defects to the right engineering team. The goal goes beyond fixing tickets. By finding the patterns behind recurring issues and the friction on the floor, you will turn manual work into automation and help move the operational metrics: faster order flow, higher throughput, lower cost per unit, and fewer escalations, with no compromise on patient safety.\nKey job responsibilities\n• Triage and resolve fulfillment issues from SIM and Trouble Ticket queues within defined SLAs, as part of a 24x7 multi-shift rotation.\n• Diagnose problems across Pharmacy fulfillment systems using logs, metrics, dashboards, and data queries, and restore service quickly.\n• Work with third-party vendors on robotics and automation hardware incidents: open and track escalations, share diagnostic data, and confirm fixes on site.\n• Resolve network issues that affect fulfillment, mainly orders routed to the wrong fulfillment center and inventory out-of-stock scenarios.\n• Route genuine defects to the right engineering team with clear reproduction steps, impact, and root-cause data, and follow them through to resolution.\n• Analyze ticket trends to find recurring issues, then write scripts, automated remediation, and self-healing workflows that eliminate them.\n• Help automate site launch readiness and configuration checks for new pharmacy sites and formats.\n• Build and tune monitoring, dashboards, and alarms that catch issues before sites or patients feel them.\n• Write and maintain runbooks, and…"
   },
   {
-   "score_rank": 71,
-   "score": 48,
+   "score_rank": 91,
+   "score": 41,
    "section": "IT Support / Operations",
    "city_group": "Bangalore",
    "geo_rank": 6,
-   "posted": "2026-12-23",
-   "age_days": 6,
+   "posted": "2026-12-24",
+   "age_days": 5,
    "title": "Summer 2027 Intern- Technical Support",
    "company": "Salesforce",
    "location": "India - Bangalore",
@@ -1036,15 +1036,15 @@
    "exp_years_est": "",
    "exp_hint": "",
    "exp_label": "",
-   "qualification": "Bachelor",
+   "qualification": "",
    "salary": "",
-   "requirements": "We care more about how you think and learn than the exact degree on your résumé. You should be a final-year student in Computer Science, Data Science, or AI - or demonstrate equivalent ability through projects. You should have: Strong problem decomposition and analytical reasoning. Genuine hands-on",
+   "requirements": "",
    "bulletin_pick": "",
    "new_today": false,
    "already_sent": true,
    "id": "JR369932",
-   "req_id": "JR369932",
-   "status": "open (ATS verified)",
+   "req_id": "",
+   "status": "unchecked (HTTP 403)",
    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
    "source": "workday",
    "cities": [
@@ -1052,7 +1052,7 @@
    ],
    "domains": [],
    "internship": true,
-   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nAbout Futureforce University Recruiting\nOur Futureforce University Recruiting program is dedicated to attracting, retaining and cultivating talent. Our interns and new graduates work on real projects that affect how our business runs, giving them the opportunity to make a tangible impact on the future of our company. With offices all over the world, our recruits have the chance to collaborate and connect with fellow employees on a global scale. We offer job shadowing, mentorship programs, talent development courses, and much more.\nJob Category\nFixed Term & Temporary\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nAbout the Role\nWe are reimagining technical support for an AI-first world.\nOur support engineers increasingly work alongside AI agents and AI coding tools to investigate incidents, analyse logs, understand code, reproduce problems, identify root causes, generate and validate solutions, and automate repetitive troubleshooting.\nAs an AI-Native Technical Support Intern, you will not simply resolve tickets. You will learn how to work with, challenge, improve, and build workflows around AI agents while developing strong product and troubleshooting expertise.\nWe are looking for people who are naturally curious about how systems work,…"
+   "description": ""
   },
   {
    "score_rank": 25,
@@ -1370,7 +1370,7 @@
    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nCustomer Success\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nThe Experience\nAs a Senior Salesforce Project Manager, you will lead, orchestrate, and own the end-to-end delivery of complex, multi-cloud enterprise Salesforce implementations using Agile methodologies, SAFe frameworks, and modern, AI-enabled delivery practices. You will be directly accountable for delivery excellence across highly visible global accounts, program-level financial performance, strategic governance, and C-suite stakeholder alignment, operating with a mature business-owner, consultative, and customer-first mindset.\nThis role requires advanced strategic thinking, exceptional executive presence, and a proven track record of hands-on delivery leadership to turn around complex Salesforce programs, maximise project margins, mitigate systemic risks, and scale best-in-class delivery practices across the organisation.\nWhat You'll Actually Be Doing\n• AI-First Delivery & Agentic Productivity Strategy: Champion and strategically scale the adoption of authorized AI technologies and prompt engineering across your delivery teams. Actively utilizing advanced AI tools, developer assistants (e.g., Cursor, Claude), and agentic evaluation frameworks to accelerate…"
   },
   {
-   "score_rank": 65,
+   "score_rank": 66,
    "score": 51,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Remote (India)",
@@ -2179,7 +2179,7 @@
    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nSales\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nWhat You'll Be Doing & Why It Matters\nWe are seeking proven sales performers to help us grow our customer base for our Enterprise Business segment in West India. This is a role for someone who is a hunter and eager for new business success. Responsibilities include generating new business in new accounts and also expanding the footprint inside existing customers, as well as playing a key role as you drive strategic CRM initiatives for companies across the West India market.\nThis is a role for someone who can see the value of Cloud Computing and who can be a combination salesperson and evangelist to get the Salesforce penetration into the sector growing even more.\nOn top of your own business development, we provide a range of support functions to help create and drive opportunities from internal sales support to highly skilled pre-sales so it is not just you against the world.\nCore Responsibilities & Scope\n• Developing and maintaining relationships within our Enterprise Business segment focusing on customers in West India.\n• Leading complex sales-cycles and presenting to C-level executives the value of our enterprise suite of applications.\n• Forecast sales activity and…"
   },
   {
-   "score_rank": 66,
+   "score_rank": 67,
    "score": 50,
    "section": "Non-IT / Other",
    "city_group": "Mumbai",
@@ -2319,7 +2319,7 @@
    "description": "Designation: Selling Partner (SP) Support Associate, SPS\nDESCRIPTION\nThe SP-Support Associate acts as the primary point of contact between Amazon and our Selling Partners (SP). The SP-Support associate is responsible for providing timely and accurate operational support to Selling Partners who sell on Amazon stores. The successful candidate has a direct and immediate impact on the experience of buyers at Amazon. A strong track record of customer centricity is required for the role. A SP-Support associate is expected to address Selling Partners issues effectively, while working closely with other stakeholders within Amazon and adhering to service level agreements for phone, chat and/or email cases. In addition, SP-Support associate is also expected to contribute to a positive team environment and drive process improvements as applicable.\nKey Responsibilities:\n1. Comfortable working in a dynamic contact center environment with flexibility to adapt quickly to changing priorities with the appropriate sense of urgency.\n2. Resolve complex queries from Selling Partners leveraging strong critical thinking and decision-making skills\n3. Provides exceptional service to Selling Partners, building trust and strengthening relationships through empathy, active listening and rapport building.\n4. Adeptly navigates multiple communication channels concurrently including phone/chat and email to engage with Selling Partners effectively\n5. Demonstrates effective, clear and professional written and oral communication. Listens closely and empathetically to Selling Partners: understands, paraphrases, and prioritizes SP’s needs, then provides appropriate solutions.\n6. Consistently delivers on Selling Partner experience and efficiency (quality/productivity) goals,\n7. Ability to maintain excellent levels of confidentiality and data security standards. Also, adherence to company policies, code of conduct and a commitment to exceptional Selling Partner service\n8. Actively seeks solutions…"
   },
   {
-   "score_rank": 68,
+   "score_rank": 69,
    "score": 49,
    "section": "Non-IT / Other",
    "city_group": "Remote (India)",
@@ -3081,7 +3081,7 @@
    "description": "Voyager (94001), India, Bangalore, Karnātaka\nSenior Manager, Total Rewards\nAt Capital One, we think big and do bigger things. We were the first company to develop and offer mass customization and personalization of credit card, auto loans and other financial services products, and we have been innovating relentlessly ever since.\nToday, we are a progressive financial services powerhouse spanning Credit Cards, Auto Loans, Savings, and Commercial Banking and at the same time a high-tech company, a scientific laboratory, and a well-recognized brand all in one. We are a passionate and entrepreneurial team with heart - a team that embraces bold ideas, fosters collaboration, and delivers world-class products and services impacting over 65 million customer accounts. Still founder-led by Chairman and CEO Richard Fairbank, we dare to dream, disrupt and deliver a better way for our customers, the financial industry and for each other. Our goal is simple - bring ingenuity, simplicity and humanity to an industry ripe for change.\nAt Capital One India, we solve fundamental business problems at scale using advanced analytics, data science and machine learning. We specialize in deriving valuable insights about various aspects of the business - including product and process design, consumer behavior, regulatory and credit risk, and much more.\nRoles & Responsibilities\nStrategic Consulting & Leadership\n• Serve as the primary Total Rewards point of contact and trusted advisor to executives, HR Business Partners, and internal client groups, providing forward-thinking, data-backed guidance across compensation, benefits, and workplace policies.\n• Develop and deliver executive-level proposals and presentations to educate and influence senior decision-makers on program design, philosophy, and strategic investments.\n• Lead and coach junior Total Rewards team members, fostering analytical rigor, consultative excellence, and thoughtful leadership within the broader HR community.\n• Lead…"
   },
   {
-   "score_rank": 69,
+   "score_rank": 70,
    "score": 49,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -3980,78 +3980,6 @@
    "description": "With millions of customers visiting us every day to find, discover, and buy products, we’re obsessed with making the shopping experience the best it can be – and advertising is a part of that experience. We strive to make advertising so relevant that customers welcome it – on Amazon, on mobile devices, and across the web. We put the customer at the heart of everything we do.\nIf you’re obsessed with being a part of digital advertising that informs instead of interrupts; that helps customers deliver great products and brands, not just delivers impressions; and that empowers customers to be decisive, rather than distracts them – then we want you to come join us and make advertising even better.\nWe are looking for a hands-on, creative, detail-oriented, analytical, and highly-motivated Account manager/ Advertisement sales expert to help scale our growing Advertising program. This person will be responsible for all aspects of Brand's advertising journey on Amazon Advertising including sales, on-boarding and launch of ad campaign by developing and leveraging strong relationships with clients and internal teams. Ensuring seamless execution of smart, effective campaigns, deliver to clients’ needs and assist in driving new and repeat opportunities for the business.\nTo do this, this person needs to be extremely hands on, have a deep understanding of Amazon's advertising products, sales, operational capabilities, as well as the ability to synthesize analysis into a concise and compelling presentation. In addition to working closely with other brand facing teams, this person will interact with product development, technical teams, business teams, advertising agencies and clients.\nKey job responsibilities\n- Build solid relationships with advertisers, advertising agencies, medium and small brands/ clients, displaying a dedication to delivering first-class service and online advertising solutions\n- Liaise with Marketing, Product management, and Ad operations to help Brand launch…"
   },
   {
-   "score_rank": 129,
-   "score": 32,
-   "section": "Non-IT / Other",
-   "city_group": "Bangalore",
-   "geo_rank": 6,
-   "posted": "2026-12-24",
-   "age_days": 5,
-   "title": "Manager - Internal Communications",
-   "company": "HP",
-   "location": "Bengaluru, Karnataka, India",
-   "work_mode": "unspecified",
-   "multi_city": false,
-   "fit_0_5": "no",
-   "exp_years_est": "",
-   "exp_hint": "",
-   "exp_label": "",
-   "qualification": "",
-   "salary": "",
-   "requirements": "",
-   "bulletin_pick": "",
-   "new_today": false,
-   "already_sent": false,
-   "id": "3172158-2",
-   "req_id": "",
-   "status": "unchecked (HTTP 429)",
-   "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Manager---Internal-Communications_3172158-2",
-   "source": "workday",
-   "cities": [
-    "Bangalore"
-   ],
-   "domains": [],
-   "internship": false,
-   "description": ""
-  },
-  {
-   "score_rank": 130,
-   "score": 32,
-   "section": "Non-IT / Other",
-   "city_group": "Bangalore",
-   "geo_rank": 6,
-   "posted": "2026-12-22",
-   "age_days": 7,
-   "title": "Supply Chain Program Manager",
-   "company": "HP",
-   "location": "Bengaluru, Karnataka, India",
-   "work_mode": "unspecified",
-   "multi_city": false,
-   "fit_0_5": "no",
-   "exp_years_est": "",
-   "exp_hint": "",
-   "exp_label": "",
-   "qualification": "",
-   "salary": "",
-   "requirements": "",
-   "bulletin_pick": "",
-   "new_today": false,
-   "already_sent": false,
-   "id": "3170413-1",
-   "req_id": "",
-   "status": "unchecked (HTTP 429)",
-   "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Program-Manager-Supply-Chain-Analytics_3170413-1",
-   "source": "workday",
-   "cities": [
-    "Bangalore"
-   ],
-   "domains": [
-    "Logistics"
-   ],
-   "internship": false,
-   "description": ""
-  },
-  {
    "score_rank": 26,
    "score": 63,
    "section": "Non-IT / Other",
@@ -4522,6 +4450,43 @@
    "domains": [],
    "internship": false,
    "description": "Are you a data leader who wants to reinvent business intelligence around AI, and put that reinvention to work protecting Amazon from fraud and financial loss? Do you want to lead a team that is moving beyond static dashboards to production-grade AI agents that investigate, detect, and act autonomously?\nThe Fraud Investigations, Recovery and Enforcement (FIRE) team is looking for a Manager, Business Intelligence to lead a team of Business Intelligence Engineers and Data Engineering that owns fraud prevention, detection, and investigation analytics for FinOps. This is not a traditional reporting role. We are transforming BI from a passive, dashboard-centric function into an AI-powered fraud analytics engine, embedding AI in every layer of the stack, and shifting our stakeholders from reading static reports to interacting with active, conversational, and autonomous workflows that surface risk, explain it, and act on it.\nYou will set the technical and analytical direction for a team that has already delivered multi-agent investigation platforms, agents that cut per-query handling time by roughly 70%, and a billion-row entity layer that serves as a single source of truth across FIRE's fraud programs. Your mandate is to push this further: make AI the default in reporting, detection, and investigation; convert manual, human-in-the-loop analysis into agentic and self-service workflows; and keep the underlying data platform robust and scalable enough to deploy AI models with confidence.\nThis is a hands-on leadership role. You will coach BIEs and DE toward high-judgment ownership, partner deeply with Data Science, FinTech, and FinAuto, and work directly with FIRE Investigators and Program Managers to translate ambiguous fraud problems into agentic, measurable solutions. The position is based in Hyderabad and reports to FIRE leadership. The ideal candidate is a Think Big, invent-and-simplify leader who is energized by building AI at the frontier of fraud analytics and by…"
+  },
+  {
+   "score_rank": 64,
+   "score": 53,
+   "section": "Non-IT / Other",
+   "city_group": "Other India",
+   "geo_rank": 11,
+   "posted": "2026-12-29",
+   "age_days": 0,
+   "title": "IN_RBIN_Plant Physical Logistics and Packaging_GanP",
+   "company": "Bosch",
+   "location": "Gangaikondan, TN, India",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "no",
+   "exp_years_est": 10.5,
+   "exp_hint": "(Supply Chain) * 10–12 years of work experience in supply chain managemen",
+   "exp_label": "10-12 yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "Proficiency with ERP systems (SAP, Oracle), business intelligence tools (Power BI), or automation technologies (RPA, Python, AI tools)",
+   "bulletin_pick": "",
+   "new_today": true,
+   "already_sent": false,
+   "id": "744000169188759",
+   "req_id": "",
+   "status": "open (ATS verified)",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000169188759",
+   "source": "smartrecruiters",
+   "cities": [
+    "Other India"
+   ],
+   "domains": [
+    "Logistics"
+   ],
+   "internship": false,
+   "description": "**Role Overview**\nThis position supervises and enhances physical logistics operations, ensuring timely collection of materials, internal deliveries to Manufacturing, distribution to business partners, and shipment of finished goods. It focuses on reducing inventory and logistics costs through innovative solutions for zero defects in the supply chain, along with developing optimised packaging solutions and managing indirect material planning.\n**Key Responsibilities**\n**Logistics Operations Management**\nSupervise logistics standards, processes, and systems within physical logistics to fulfil customer delivery demands in a timely manner. Ensure compliance with internal guidelines (OMP/PS processes), safe and secure storage of raw materials, chemicals, and finished goods, and adherence to audit standards.\n**Logistics Transformation & Digitalization**\nDefine and develop end-to-end digital and connected value chain to optimise material and information flow. Develop digital reports, planning tools, and automation solutions to reduce repetitive tasks, enhance planning quality, and improve space optimisation.\n**Contract Labour & Vendor Management**\nManage third-party logistics providers, contracts, and ageing guidelines. Define standards and ensure year-on-year productivity improvements whilst maintaining strong supplier relationships.\n**Compliance & Regulatory Management**\nAdminister commercial processes in line with legal compliance, internal guidelines (OMP), central directives, and external laws including Foreign Trade, Customs, and taxation regulations.\n**People Development**\nIdentify logistics competency needs and develop employees to enhance operational efficiency and strengthen cross-functional collaboration.\n**Packaging Design & Optimisation**\nLiaise with Centre of Competency for new product releases, considering environmental impact, cost, and transport requirements whilst meeting customer and vendor specifications.\n**Required Qualifications:**\n* Bachelor's degree…"
   },
   {
    "score_rank": 77,

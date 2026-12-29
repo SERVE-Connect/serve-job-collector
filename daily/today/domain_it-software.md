@@ -1,4 +1,4 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-29 04:01 UTC
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-29 04:53 UTC
 3 jobs, best score first: 3 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Business Intel Engineer I, FinOps | Amazon**

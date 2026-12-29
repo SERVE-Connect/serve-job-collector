@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-29 04:01 UTC
-Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 130 (IT: 59).
-Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-29 04:53 UTC
+Window: last 7 days. Boards read OK: 40. Boards failed: 15. Jobs: 128 (IT: 59).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Citi (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -277,11 +277,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Summer 2027 Intern- Technical Support | Salesforce**
 - Location: India - Bangalore | Work mode: unspecified
-- Posted: 2026-12-23 (6 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 48
-- Qualification: Bachelor
-- Requirements: We care more about how you think and learn than the exact degree on your résumé. You should be a final-year student in Computer Science, Data Science, or AI - or demonstrate equivalent ability through projects. You should have: Strong problem decomposition and analytical reasoning. Genuine hands-on
-- ID: JR369932 / JR369932 | Status: open (ATS verified)
+- Posted: 2026-12-24 (5 days ago) | New today: no | ALREADY SENT
+- Fit: unknown | Score: 41
+- ID: JR369932 | Status: unchecked (HTTP 403)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932
 
 ### Chennai (1)
@@ -666,7 +664,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR371844 / JR371844 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844
 
-### Bangalore (40)
+### Bangalore (37)
 
 **BIE, Speed Benchmarking, CXBT Capability Team | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -979,20 +977,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637245 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637245/account-manager-ad-sales-amazon-ads
 
-**Manager - Internal Communications | HP**
-- Location: Bengaluru, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-24 (5 days ago) | New today: no
-- Fit: no | Score: 32
-- ID: 3172158-2 | Status: unchecked (HTTP 429)
-- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Manager---Internal-Communications_3172158-2
-
-**Supply Chain Program Manager | HP**
-- Location: Bengaluru, Karnataka, India | Work mode: unspecified
-- Posted: 2026-12-22 (7 days ago) | New today: no
-- Fit: no | Score: 32
-- ID: 3170413-1 | Status: unchecked (HTTP 429)
-- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Program-Manager-Supply-Chain-Analytics_3170413-1
-
 ### Chennai (1)
 
 **Rights Reviewer - Books Risk, Amazon | Amazon**
@@ -1105,7 +1089,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635015 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635015/manager-business-intelligence-fraud-investigations-recovery-enforcement-fire
 
-### Other India (3)
+### Other India (4)
+
+**IN_RBIN_Plant Physical Logistics and Packaging_GanP | Bosch**
+- Location: Gangaikondan, TN, India | Work mode: unspecified
+- Posted: 2026-12-29 (0 days ago) | New today: yes
+- Fit: no | (Supply Chain) * 10–12 years of work experience in supply chain managemen | Score: 53
+- Experience: 10-12 yrs | Qualification: Bachelor
+- Requirements: Proficiency with ERP systems (SAP, Oracle), business intelligence tools (Power BI), or automation technologies (RPA, Python, AI tools)
+- ID: 744000169188759 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169188759
 
 **IN_RBIC_Front_Line_Manager_Production_VDS | Bosch**
 - Location: Nanekarwadi, MH, India | Work mode: unspecified

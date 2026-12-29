@@ -1,4 +1,4 @@
-# SERVE jobs, collected 2026-12-29 04:01 UTC
+# SERVE jobs, collected 2026-12-29 04:53 UTC
 Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 16. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
