@@ -144,12 +144,12 @@
   "error": "HTTP 429"
  },
  "workday:BMC Software": {
-  "ok": true,
-  "listed": 0
- },
- "workday:Fiserv": {
   "ok": false,
   "error": "HTTP 429"
+ },
+ "workday:Fiserv": {
+  "ok": true,
+  "listed": 14
  },
  "workday:Salesforce": {
   "ok": true,
@@ -160,12 +160,12 @@
   "error": "HTTP 429"
  },
  "workday:HP": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:Wells Fargo": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 54
  },
  "workday:Barclays": {
   "ok": false,
@@ -180,24 +180,24 @@
   "listed": 7
  },
  "workday:Intel": {
-  "ok": true,
-  "listed": 87
+  "ok": false,
+  "error": "HTTP 429"
  },
  "workday:Qualcomm": {
   "ok": true,
   "listed": 0
  },
  "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 80
  },
  "workday:PayPal": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 53
  },
  "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+  "ok": true,
+  "listed": 26
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -214,7 +214,7 @@
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 32,
+  "kept": 33,
   "undated_skipped": 0,
   "without_company": 0
  },

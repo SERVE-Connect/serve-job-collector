@@ -1,5 +1,5 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-30 01:22 UTC
-7 jobs, best score first: 4 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-30 02:15 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Sales Development Representative | PubMatic**
    - Gurugram, IN | Work mode: unspecified | Section: Non-IT / Other
@@ -17,42 +17,46 @@
    - ID: 10638317 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team
 
-3. **Communication Designer | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (2 days ago) | fallback | Score 68
-   - Fit: yes | taste. Who you are 3-6 years in communication design, art direction, or b
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: 4754447005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005
+3. **Business Operations Analysis - Professional | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (0 days ago) | fresh | Score 70
+   - Fit: unknown
+   - ID: R-10409074 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis---Professional_R-10409074
 
-4. **VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR | Amazon**
+4. **Professional, Operations Management | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (0 days ago) | fresh | Score 70 | second job
+   - Fit: unknown
+   - ID: R-10409088 | unchecked (HTTP 429)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Operations-Management_R-10409088
+
+5. **Enterprise Account Executive - Large Enterprise | Workday**
+   - India, Mumbai | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (0 days ago) | fresh | Score 69
+   - Fit: unknown
+   - ID: JR-0111923 | unchecked (HTTP 429)
+   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0111923
+
+6. **VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR | Amazon**
    - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
    - Posted: 2026-12-29 (1 days ago) | fresh | Score 66 | second job
    - Fit: unknown
    - ID: 10638938 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var
 
-5. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
-   - Bengaluru, KA, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (7 days ago) | fallback | Score 65 | second job
-   - Fit: yes | with Minimum 2+ years in Quality / Product Audit in automotive or
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 744000168678639 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678639
+7. **Associate Fraud & Claims Operations Representative | Wells Fargo**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 65
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: R-592049 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049
 
-6. **IN_RBIN_Area Sales Manager_Siliguri (Power Tools) | Bosch**
+8. **IN_RBIN_Area Sales Manager_Siliguri (Power Tools) | Bosch**
    - Siliguri, WB, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-29 (1 days ago) | fresh | Score 60
    - Fit: yes | sales – minimum 4-8 years 2. Understanding of market, product or allie
    - Experience: 4-8 yrs | Qualification: Bachelor
    - ID: 744000169196039 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169196039
-
-7. **Platform Hardware Design Engineer | Intel**
-   - India, Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (7 days ago) | fallback | Score 53
-   - Fit: yes | or a related field with 3+ years of experience in electronics circuit design
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - Requirements: Minimum Qualifications - Bachelor's degree in Electronics Engineering, Electrical Engineering, or a related field with 3+ years of experience in electronics circuit design or hardware system/board design. OR Master's degree in Electronics Engineering, Electrical Engineering, or a related field with
-   - ID: JR0290322 | open (ATS verified)
-   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Platform-Hardware-Design-Engineer_JR0290322

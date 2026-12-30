@@ -1,5 +1,5 @@
-# SERVE jobs, collected 2026-12-30 01:22 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 13. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-30 02:15 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 15. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -54,7 +54,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637688 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii
 
-## Data / Analytics / AI (5)
+## Data / Analytics / AI (6)
 
 ### Bangalore (4)
 
@@ -74,6 +74,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637635 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services
 
+**Data Scientist | PayPal**
+- Location: Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified
+- Posted: 2026-12-30 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science or related field from an accredited college or university. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews,
+- ID: R0137569 / R0137569 | Status: open (ATS verified)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569
+
 **Business Intelligence Engineer II, Minerva | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-23 (7 days ago) | New today: no
@@ -82,12 +91,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10635003 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10635003/business-intelligence-engineer-ii-minerva
 
-**AI Model Optimization Engineer | Intel**
-- Location: India, Bangalore | Work mode: unspecified
+### Chennai (1)
+
+**Data Science Intern | PayPal**
+- Location: Chennai, Tamil Nadu, India | Work mode: unspecified
 - Posted: 2026-12-30 (0 days ago) | New today: yes
-- Fit: unknown | Score: 56
-- ID: JR0290481-1 | Status: unchecked (HTTP 429)
-- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1
+- Fit: unknown | Score: 58
+- ID: R0139639 | Status: unchecked (HTTP 429)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639
 
 ### Hyderabad (1)
 
@@ -99,9 +110,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10636334 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10636334/data-engineer-amazon-business-flywheel-inputs
 
-## Cybersecurity (1)
+## Cybersecurity (2)
 
-### Bangalore (1)
+### Bangalore (2)
+
+**Cyber Security Engineer – Intern | PayPal**
+- Location: Bangalore, Karnataka, India | Work mode: unspecified
+- Posted: 2026-12-30 (0 days ago) | New today: no
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: Currently pursuing a degree in Computer Science, Information Technology, Cyber Security, Information Security, Data Science, or a related field (or equivalent self-study), with the following. Security basics Understanding of concepts: confidentiality, integrity, availability, authentication vs.
+- ID: R0139912 / R0139912 | Status: open (ATS verified)
+- Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912
 
 **Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
