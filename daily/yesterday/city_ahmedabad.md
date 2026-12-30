@@ -1,10 +1,4 @@
-# SERVE ranked list: Jobs in Ahmedabad (all domains, all experience levels), collected 2026-12-28 02:55 UTC
-1 jobs, best score first: 0 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Ahmedabad (all domains, all experience levels), collected 2026-12-29 04:53 UTC
+0 jobs, best score first: 0 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Channel Team Lead, ASSPL - GJ | Amazon**
-   - Ahmedabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (5 days ago) | fallback | Score 38
-   - Fit: no | - 2+ years of customer-facing environment, warehousing,
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10636445 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10636445/channel-team-lead-asspl-gj
+No qualifying jobs in this list today.
