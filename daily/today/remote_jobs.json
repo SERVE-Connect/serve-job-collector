@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31 06:49",
+ "generated_utc": "2026-12-31 09:11",
  "window_days": 7,
  "job_count": 37,
  "jobs": [
@@ -310,6 +310,23 @@
    "status": "listed on the board's feed, not checked on an employer page"
   },
   {
+   "title": "Onboarding & Implementation Specialist",
+   "company": "Hiver",
+   "location": "USA Only",
+   "posted": "2026-12-31",
+   "age_days": 0,
+   "exp_label": "4+ yrs",
+   "qualification": "",
+   "salary": "",
+   "requirements": "hands-on experience designing and deploying AI-powered workflows and automations, and working knowledge of frontier AI models (e.g., OpenAI, Anthropic, Google), including their capabilities and limits. Migration experience: You have led platform migrations, ideally off a helpdesk or support tool,",
+   "apply_url": "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "id": "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist",
+   "board": "We Work Remotely",
+   "board_key": "wwr",
+   "source": "remote-board",
+   "status": "listed on the board's feed, not checked on an employer page"
+  },
+  {
    "title": "Technical Implementation Specialist",
    "company": "Keeper Security",
    "location": "USA Only",
@@ -423,23 +440,6 @@
    "requirements": "(What are we looking for in a candidate - degree, years of experience, technical knowledge, industries worked in, challenges faced, etc.) Degree in Finance, Economics, Business, Engineering, or similar. Typically 3–6 years in crypto, treasury, custody, payments, liquidity, or trading operations.",
    "apply_url": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
    "id": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity",
-   "board": "We Work Remotely",
-   "board_key": "wwr",
-   "source": "remote-board",
-   "status": "listed on the board's feed, not checked on an employer page"
-  },
-  {
-   "title": "Associate Client Manager - Retail",
-   "company": "NielsenIQ",
-   "location": "USA Only",
-   "posted": "2026-12-29",
-   "age_days": 2,
-   "exp_label": "3+ yrs",
-   "qualification": "Bachelor",
-   "salary": "$69,800.00 - $84,000.00",
-   "requirements": "a can-do attitude and are able to tell a story using data. You are the first to recognize an opportunity, then turn it into a solution. Curiosity, communication, and critical thinking drive your work. You are comfortable working with complex customer relationships and issue resolution. You are",
-   "apply_url": "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "id": "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail",
    "board": "We Work Remotely",
    "board_key": "wwr",
    "source": "remote-board",

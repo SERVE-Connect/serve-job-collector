@@ -1,16 +1,7 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-31 06:49 UTC
-8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-31 09:11 UTC
+8 jobs, best score first: 6 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Software Engineer – C/C++, Linux & SSL/TLS, PKI | SonicWall**
-   - Pune, Maharashtra, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-29 (2 days ago) | fallback | Score 64 | second job
-   - Fit: no | &nbsp; Requirements: 6-7+ years of experience in C/C++ systems development f
-   - Experience: 6-7 yrs
-   - Requirements: 6-7+ years of experience in C/C++ systems development for embedded platforms, security appliances, or network operating systems. Strong hands‑on expertise with&nbsp; configuration frameworks, service APIs, CLI development, logging systems, and secure remote access (SSH) . Solid understanding
-   - ID: 8521375 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8521375
-
-2. **Manager - FDE (Forward Deployed Engineering) | Databricks**
+1. **Manager - FDE (Forward Deployed Engineering) | Databricks**
    - Remote - India | Work mode: remote | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-30 (1 days ago) | fresh | Score 63
    - Fit: no | We Look For Must Have 11+ years of industry experience in software engineeri
@@ -18,13 +9,21 @@
    - ID: 9004186002 | open (ATS verified)
    - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002
 
-3. **Manager I, MLD Ops, GO-AI | Amazon**
+2. **Manager I, MLD Ops, GO-AI | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-29 (2 days ago) | fallback | Score 61
    - Fit: no | degree or equivalent, 4+ years of operations and people management experien
    - Experience: 4+ yrs | Qualification: Bachelor
    - ID: 10638352 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10638352/manager-i-mld-ops-go-ai
+
+3. **IN_RBIN_Senior Engineer_Front Line Manager _NaP/MFC14 | Bosch**
+   - Nashik, Maharashtra, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-31 (0 days ago) | fresh | Score 53
+   - Fit: no | Industrial production) 1+ years in Auto component / Auto ancillary manufactu
+   - Experience: 1+ yrs | Qualification: Bachelor
+   - ID: 744000169500800 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169500800
 
 4. **Manager, Implementation Engineering - SecOps & Data Security  | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -55,7 +54,7 @@
 
 7. **IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist | Bosch**
    - Bannikuppe (Bidadi), KA, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 51
+   - Posted: 2026-12-31 (0 days ago) | fresh | Score 51 | second job
    - Fit: no
    - Qualification: Bachelor
    - ID: 744000169491009 | open (ATS verified)

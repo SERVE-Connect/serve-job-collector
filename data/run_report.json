@@ -37,7 +37,7 @@
  },
  "greenhouse:Razorpay": {
   "ok": true,
-  "listed": 18
+  "listed": 16
  },
  "greenhouse:Graviton Research Capital": {
   "ok": true,
@@ -49,7 +49,7 @@
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 534
+  "listed": 533
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -105,7 +105,7 @@
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 187
+  "listed": 188
  },
  "lever:Coupa": {
   "ok": true,
@@ -151,41 +151,17 @@
   "ok": true,
   "listed": 40
  },
- "workday:Mastercard": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:NVIDIA": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:BMC Software": {
-  "ok": false,
-  "error": "HTTP 429"
- },
  "workday:Salesforce": {
   "ok": true,
   "listed": 93
  },
- "workday:HP": {
-  "ok": false,
-  "error": "HTTP 429"
+ "workday:Capital One": {
+  "ok": true,
+  "listed": 7
  },
- "workday:Barclays": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
+ "workday:Qualcomm": {
+  "ok": true,
+  "listed": 0
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -197,7 +173,7 @@
  },
  "smartrecruiters:WNS": {
   "ok": true,
-  "listed": 65
+  "listed": 66
  },
  "smartrecruiters:T-Systems India": {
   "ok": true,
@@ -206,6 +182,14 @@
  "smartrecruiters:EVERSANA": {
   "ok": true,
   "listed": 6
+ },
+ "smartrecruiters:Freshworks": {
+  "ok": true,
+  "listed": 26
+ },
+ "smartrecruiters:Tech Mahindra": {
+  "ok": true,
+  "listed": 1
  },
  "ashby:CertifyOS": {
   "ok": true,
@@ -217,7 +201,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 308
+  "listed": 313
  },
  "remote:We Work Remotely": {
   "ok": true,

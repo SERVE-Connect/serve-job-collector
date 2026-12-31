@@ -1,6 +1,5 @@
-# SERVE jobs, collected 2026-12-31 06:49 UTC
-Window: last 7 days. Boards read OK: 49. Boards failed: 8. Jobs: 102 (IT: 38).
-Failed boards: workday:Mastercard (HTTP 429); workday:NVIDIA (HTTP 429); workday:BMC Software (HTTP 429); workday:HP (HTTP 429); workday:Barclays (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:Workday (HTTP 429)
+# SERVE jobs, collected 2026-12-31 09:11 UTC
+Window: last 7 days. Boards read OK: 53. Boards failed: 0. Jobs: 107 (IT: 39).
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -191,7 +190,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634418/support-engineer-ii-cmt-tech-support
 
-## Senior IT roles (5+ yrs) (19)
+## Senior IT roles (5+ yrs) (20)
 
 ### Pune (6)
 
@@ -355,7 +354,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637091 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637091/sr-data-scientist-aws-quick
 
-### Other India (1)
+### Other India (2)
+
+**IN_RBIN_Senior Engineer_Front Line Manager _NaP/MFC14 | Bosch**
+- Location: Nashik, Maharashtra, India | Work mode: unspecified
+- Posted: 2026-12-31 (0 days ago) | New today: yes
+- Fit: no | Industrial production) 1+ years in Auto component / Auto ancillary manufactu | Score: 53
+- Experience: 1+ yrs | Qualification: Bachelor
+- ID: 744000169500800 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169500800
 
 **IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist | Bosch**
 - Location: Bannikuppe (Bidadi), KA, India | Work mode: unspecified
@@ -365,9 +372,17 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000169491009 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169491009
 
-## Non-IT / Other (64)
+## Non-IT / Other (68)
 
-### Pune (6)
+### Pune (7)
+
+**Prod Compliance Sr. Associate, Global Solutions & Risk Compliance (GSRC) | Amazon**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2026-12-31 (0 days ago) | New today: yes
+- Fit: no | Score: 69
+- Qualification: Bachelor
+- ID: 10639849 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10639849/prod-compliance-sr-associate-global-solutions-risk-compliance-gsrc
 
 **Assistant Manager, Order Processing | Zscaler**
 - Location: Bangalore, IND; Gurugram, IND; Mohali, IND; Pune, IND [multi-city] | Work mode: unspecified
@@ -381,11 +396,11 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 **Senior Financial Representative, Order Processing | Zscaler**
 - Location: Bangalore, IND; Gurugram, IND; Mohali, IND; Pune, IND [multi-city] | Work mode: unspecified
 - Posted: 2026-12-30 (1 days ago) | New today: yes
-- Fit: no | a related field Brings 3–5 years of hands-on experience in Order Management, | Score: 67
+- Fit: no | or a related field 3–5 years of hands-on experience in Order Management, | Score: 67
 - Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving Holds a Master’s degree in Finance, Business Administration, Accounting, Commerce, or a related field
-- ID: 5330871007 / 261106_B10752 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/zscaler/jobs/5330871007
+- Requirements: a genuine growth mindset and continuously invest in your own development, actively seeking feedback to become a stronger partner and teammate. You operate with urgency and a bias for action, knowing that speed and precision go hand in hand when delivering high-impact results in a fast-moving
+- ID: 5330869007 / 260327_B20429 | Status: open (ATS verified)
+- Apply: https://job-boards.greenhouse.io/zscaler/jobs/5330869007
 
 ** REF111473P-Assistant Manager - Record to Report- Qualified CA with 1-3 years of RTR experience- US Shift (5:30pm to 2:30am)- Pune | WNS**
 - Location: Pune, MH, India | Work mode: unspecified
@@ -421,7 +436,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168862998 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000168862998
 
-### Mumbai (4)
+### Mumbai (5)
+
+**Accounts Payable - Associate - Fresher's can apply ( BCom, BBI, BMS, BAF, BBA ) - Thane - US Shift ( Night Shift ) | WNS**
+- Location: Mumbai, MH, India | Work mode: unspecified
+- Posted: 2026-12-31 (0 days ago) | New today: yes
+- Fit: yes | Accounting Knowledge 0 - 1 year work experienceShould be flexible for all sh | Score: 98
+- Experience: 0-1 yrs | Qualification: Bachelor
+- Requirements: et PTPJob Description 'Minimum qualification - University (Bachelor’s) degree in accounting/commerce / M.COMSound Accounting Knowledge 0 - 1 year work experienceShould be flexible for all shiftsGood CommunicationEfficient query management and resolution as defined by the ProcessEscalation to the
+- ID: 744000169496063 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169496063
 
 **Imperva WAF || 3-6Yrs || Thane | WNS**
 - Location: Mumbai, MH, India | Work mode: unspecified
@@ -487,7 +511,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637303 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps
 
-### Delhi NCR / Haryana (10)
+### Delhi NCR / Haryana (11)
 
 **Sales Development Representative | PubMatic**
 - Location: Gurugram, IN | Work mode: unspecified
@@ -496,6 +520,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 2-3 yrs | Qualification: Bachelor
 - ID: 5519982008 / 445 | Status: open (ATS verified)
 - Apply: https://pubmatic.com/job/?gh_jid=5519982008
+
+**Product Operation - Associate | Paytm**
+- Location: Noida, Uttar Pradesh | Work mode: onsite
+- Posted: 2026-12-31 (0 days ago) | New today: yes
+- Fit: unknown | Score: 72
+- Qualification: Bachelor
+- ID: 6fc868eb-1069-4f68-adba-b02be122cf90 | Status: open (ATS verified)
+- Apply: https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90
 
 **Strategic Account Executive | Saviynt**
 - Location: Delhi | Work mode: hybrid
@@ -787,7 +819,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168883818 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000168883818
 
-### Hyderabad (11)
+### Hyderabad (12)
 
 **BIE II, GCOI | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -813,6 +845,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Experience with Salesforce, Agentforce, and automated sales compensation platforms such as Salesforce Spiff. Hands-on experience building Claude Skills, custom AI agents, and multi-step agentic workflows. Understanding of Retrieval-Augmented Generation (RAG), knowledge bases, and grounding AI
 - ID: JR366514 / JR366514 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
+
+**Process Assistant, Outbound | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-24 (7 days ago) | New today: yes
+- Fit: yes | - 1+ years of Microsoft Office products and application | Score: 62
+- Experience: 1+ yrs
+- ID: 10637230 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10637230/process-assistant-outbound
 
 **Associate Community Manager, Selling Partner Communities | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified

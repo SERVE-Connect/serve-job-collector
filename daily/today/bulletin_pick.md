@@ -1,4 +1,4 @@
-# SERVE bulletin picks, 2026-12-31 06:49 UTC
+# SERVE bulletin picks, 2026-12-31 09:11 UTC
 5 jobs: 4 from today/yesterday, 1 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
 1. **Associate Consultant - Data Warehouse (579) | Beghou Consulting**
