@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-31 06:40 UTC
-10 jobs, best score first: 4 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-31 06:49 UTC
+10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Vendor Consultant, Vendor Consultant | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -27,7 +27,16 @@
    - ID: 8522283 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8522283
 
-4. **Enterprise Account Executive - Digital Native | Elastic**
+4. **LMTS - Lead AI/ML Engineer (LLM Post-Training) | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 53
+   - Fit: no | Minimum Requirements 10+ years of software engineering experience, includin
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - Requirements: trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference optimization, RL, distillation, or continued pre-training is strongly valued. API integration alone does not qualify. Hands-on ownership of training-data generation and curation. You
+   - ID: JR368314 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314
+
+5. **Enterprise Account Executive - Digital Native | Elastic**
    - Bangalore, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-30 (1 days ago) | fresh | Score 53
    - Fit: no | quota‐carrying success: 5+ years closing complex Enterprise deals, consistent
@@ -35,7 +44,7 @@
    - ID: 8473390 | open (ATS verified)
    - Apply: https://jobs.elastic.co/jobs?gh_jid=8473390&gh_jid=8473390
 
-5. **KAM -Manager - Paytm Ads | Paytm**
+6. **KAM -Manager - Paytm Ads | Paytm**
    - Bengaluru, Karnataka | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-29 (2 days ago) | fallback | Score 51
    - Fit: no | Qualifications: ● 7+ years of relevant experience. ● Proven experience
@@ -43,7 +52,7 @@
    - ID: 3bdc952b-d9f0-4083-a85d-ddddc3220143 | open (ATS verified)
    - Apply: https://jobs.lever.co/paytm/3bdc952b-d9f0-4083-a85d-ddddc3220143
 
-6. **Manager - HR : CoE | Meesho**
+7. **Manager - HR : CoE | Meesho**
    - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-28 (3 days ago) | fallback | Score 48
    - Fit: no | from premium institutes 3+ years of work experience in HR (HR program managem
@@ -51,7 +60,7 @@
    - ID: cbc9971c-64e0-4a4c-89e1-1734b2565c91 | open (ATS verified)
    - Apply: https://jobs.lever.co/meesho/cbc9971c-64e0-4a4c-89e1-1734b2565c91
 
-7. **Manager, Cross Border | Razorpay**
+8. **Manager, Cross Border | Razorpay**
    - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-28 (3 days ago) | fallback | Score 47
    - Fit: no | Who you are&nbsp; 5+ years of B2B sales experience — fintech, payments,
@@ -60,7 +69,7 @@
    - ID: 4767128005 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005
 
-8. **Senior Manufacturing Engineer | Fictiv**
+9. **Senior Manufacturing Engineer | Fictiv**
    - Bengaluru, India Office | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-28 (3 days ago) | fallback | Score 47
    - Fit: no | engineering discipline. 6–8 years of relevant manufacturing engineering experi
@@ -68,7 +77,7 @@
    - ID: 8998482002 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/fictiv/jobs/8998482002
 
-9. **Director of Growth Marketing | Hevo Data**
+10. **Director of Growth Marketing | Hevo Data**
    - Bangalore, India | Work mode: onsite | Section: Non-IT / Other
    - Posted: 2026-12-24 (7 days ago) | fallback | Score 42
    - Fit: no | grow into leaders. 8 to 12 years in marketing, with a good part of it in B2B
@@ -76,11 +85,3 @@
    - Requirements: probably sat in a meeting where two dashboards showed two different CAC numbers. Hevo takes care of that. We bring all this data into a warehouse like Snowflake, BigQuery or Databricks, and keep it fresh. Our customers don’t have to build the pipelines or look after them. Here’s what’s live and
    - ID: e240798e-60ac-46f8-a8cf-6f443c61eb07 | open (ATS verified)
    - Apply: https://jobs.lever.co/hevodata/e240798e-60ac-46f8-a8cf-6f443c61eb07
-
-10. **BGSW_SAP_Controlling_Consultant | Bosch**
-   - bangalore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-26 (5 days ago) | fallback | Score 41
-   - Fit: no | region. Any location 7+ Years Proven experience as an SAP Functional Consu
-   - Experience: 7+ yrs | Qualification: Bachelor
-   - ID: 744000169000548 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169000548

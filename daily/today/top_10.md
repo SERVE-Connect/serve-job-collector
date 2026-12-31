@@ -1,4 +1,4 @@
-# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-31 06:40 UTC
+# SERVE ranked list: Top jobs, all cities and domains (0-5 years), collected 2026-12-31 06:49 UTC
 7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate Consultant - Data Warehouse (579) | Beghou Consulting**

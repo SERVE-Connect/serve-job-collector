@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-31 06:40",
+ "generated_utc": "2026-12-31 06:49",
  "window_days": 7,
- "job_count": 94,
+ "job_count": 102,
  "jobs": [
   {
-   "score_rank": 33,
+   "score_rank": 36,
    "score": 60,
    "section": "IT / Software",
    "city_group": "Delhi NCR / Haryana",
@@ -144,7 +144,7 @@
    "description": "The Amazon Devices team designs and engineers high-profile consumer electronics, including the best-selling Kindle family of products. We have also produced ground breaking devices like Fire tablets, Fire TV, Amazon Dash, and Amazon Echo. What will you help us create?\nAs a Platform BSP Engineer you will help build the kernel stack and BSP for various SoCs with custom hardware accelerators to be deployed in a range of Amazon devices. You will develop software for industry standard and custom hardware IP to accelerate applications in machine learning, computer vision and robotics.\nIn this role you will:\n- Developing/modifying BSP: this can include bootloaders (ATF or OPTEE or u-boot), device drivers, kernel and device tree support\n- Performing initial hardware bring-up and system integration\n- Maintaining/updating the embedded Linux Yocto distribution\n- Maintaining a continuous integration environment, including packaging and deployment of software releases\n- USB driver experience\n- Bachelor's degree in computer science or equivalent\n- 3+ years of non-internship professional software development experience\n- Experience in embedded development in C/C++\n- Hands-on experience in any of boot-loaders (ATF or OPTEE or u-boot)\n- Hand-on experience in Linux kernel internal\n- Proven experience in the Device controller or host client drivers\n- Master's degree in computer science or equivalent\n- Development experience in Silicon Software\n- HSIO devices (USB or eMMC or PCIE ) and LSIO devices (I2C, SPI, DMA, PWM etc.) driver experience\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
   },
   {
-   "score_rank": 34,
+   "score_rank": 37,
    "score": 60,
    "section": "IT / Software",
    "city_group": "Bangalore",
@@ -179,7 +179,7 @@
    "description": "Do you ever struggle to explain your work? How's this: \"Do you shop at Amazon? Do you know that box that says 'Add to Cart' and shows a price? Our team owns the model which picks that offer and the customer experience around the display of the offer price and the elements surrounding the 'Add to Cart' button which inform a purchase decision. We pick and display offers several billion times a day across all surfaces (mobile app, mobile web, desktop, Alexa shopping) worldwide.\" The mission of the Amazon Offers Experience organization is to be the world’s first and most trusted choice for every customer on earth to discover and evaluate any product or service.\nOur team blends machine learning models to rank and select the best offer from the most trusted merchant for all products sold on Amazon along with a world-class front-end user experience for offer comparison to our global customers. We are responsible for the experiences and services that enable developers, including our own, to create tailored shopping experiences for every customer, product, business and marketplace offered by Amazon. We build scalable and extensible frameworks which allow for many teams at Amazon to innovate within the Offers Experience in a federated manner. If you are passionate about influencing and delivering the next-generation Amazon customer buying experience, we want to meet you.\nWe are looking for a Software Development Engineer to join one of the most impactful and visible teams in Amazon. In this role you will work with business stakeholders throughout Amazon and provide technical direction and business expertise to strategize and help launch new businesses and features for our customers. You will use data to justify customer friendly decisions and present customer and financial impact of the changes we make to our stakeholders. You will work closely with engineers, product managers, applied scientists, TPMs, managers, and senior leadership team to understand and drive business…"
   },
   {
-   "score_rank": 55,
+   "score_rank": 59,
    "score": 51,
    "section": "IT / Software",
    "city_group": "Bangalore",
@@ -214,7 +214,7 @@
    "description": "P-1643\nYou will join the Business Systems Engineering team within the IT group, which builds and provides essential services and infrastructure to enable productivity, resilience, and rapid growth across Databricks. We focus on optimizing business processes and technology, including enterprise platforms such as Workday, Salesforce, Netsuite etc.to support Bricksters worldwide.\nWe're looking for a Workday Integration Engineer to join our Workday Integration team. This team builds and manages our HR systems, ensuring they scale with Databricks growth. You'll develop and maintain integrations that connect Workday to dozens of internal and external systems. Your work will support our People, FP&amp;A&nbsp; and Payroll teams, helping streamline operations and improve the employee experience.\nThe impact you will have:\n• Design, build, and maintain scalable Workday transformations using Workday Studio, Extend, Core Connectors, and EIB, including the creation of custom applications to enhance user experience\n• Serve as a subject matter expert on integration architecture, development patterns, and best practices across the Workday ecosystem\n• Lead technical planning, development, deployment, unit testing, and support of new and existing integrations\n• Configure and optimize PECI integrations, including custom fields, mapping logic, and file formats, while resolving payroll-related data issues\n• Investigate integration failures, perform root cause analysis, and communicate findings to business and technical stakeholders\n• Collaborate with internal teams (People, Payroll, IT, InfoSec) and third-party vendors to define integration requirements and ensure security and compliance\n• Maintain clear, up-to-date documentation, including version control, test plans, and CI/CD processes\n• Contribute to the ongoing evolution of our Workday strategy\nWhat we look for:\n• 4+ years of experience in software or integration engineering, including deep Workday expertise\n• Experience with at…"
   },
   {
-   "score_rank": 75,
+   "score_rank": 83,
    "score": 46,
    "section": "IT / Software",
    "city_group": "Chennai",
@@ -354,7 +354,7 @@
    "description": "Beghou brings over three decades of experience helping life sciences companies optimize their commercialization through strategic insight, advanced analytics, and technology. From developing go-to-market strategies and building foundational data analytics infrastructures to leveraging artificial intelligence to improve customer insights and engagement, Beghou helps life sciences companies maximize performance across their portfolios. Beghou also deploys proprietary and third-party technology solutions to help companies forecast performance, design territories, manage customer data, organize, and report on medical and commercial data, and more. Headquartered in Evanston, Illinois, we have 10 global offices.\nOur mission is to bring together analytical minds and innovative technology to help life sciences companies navigate the complexity of health care and improve patient outcomes.\nPropose of job\nAs a Associate Consultant in a Data Warehousing project, you have to design and implement effective data architectures, ensuring efficient data integration and management. Additionally, you should provide strategic insights to improve decision-making processes, implement best practices for data governance, and offer training for internal teams, ultimately driving the organization towards becoming more data-driven and efficient in its operations. If you are passionate about utilizing your expertise in U.S. pharmaceutical datasets to drive client success, we invite you to apply for this exciting opportunity!\nTranslate business requirements into technical terms and leads project teams in the design and development of data warehouse and reporting solutions that solve business problems Evaluate and assist in optimizing ETL processes and database performance to enhance overall system efficiency Works with project leadership to define project scope and development approach for each project, including conducting issue analysis and hypothesis development. Synthesizes findings,…"
   },
   {
-   "score_rank": 35,
+   "score_rank": 38,
    "score": 60,
    "section": "Data / Analytics / AI",
    "city_group": "Remote (India)",
@@ -459,7 +459,7 @@
    "description": "Are you curious about turning complex data into actionable insights that shape how millions of customers experience Amazon? Do you enjoy building analytical models that solve real problems and drive meaningful business outcomes?\nWe are looking for a Data Scientist to join our team at Amazon. In this role, you will apply your expertise in statistics, machine learning, and data analysis to tackle well-defined business problems and deliver solutions that improve processes and systems. You will work with large-scale datasets from multiple sources, build and validate models, and create metrics that quantify the impact of your work. This is an opportunity to collaborate with science, engineering, and business partners while growing your skills in a fast-paced, innovative environment.\nKey job responsibilities\nWe are seeking a stellar Data scientist who has experience developing science products, drive conversations with business stakeholders and visible customer impact. We would prefer if your previous work has been in scalable Agentic, RL or forecasting products. Strong academic background in Statistics, Machine Learning & Science is required with white paper publications/science cast studies about your work being a plus.\n• Master’s degree in statistics, CS or ML related fields\n• Scientist/Tech Lead creating and shipping impactful ML products.\n• Ability to write clear, structured and modularized scripts in Python.\n• Expertise in ML & Deep Learning frameworks such as Tensorflow, Keras and Pytorch & Agentic frameworks such as LangChain, Crew AI etc.\n• Industry experience working with complex AI systems.\n• Experience and technical expertise across various science domains. Crucial ones being statistics, deep & machine learning.\n• Experience creating data pipelines & proficient in querying data from Spark/HIVE/Redshift/other large scale data warehousing platforms.\n• Expert in distilling informal customer requirements into problem definitions, dealing with ambiguity and…"
   },
   {
-   "score_rank": 36,
+   "score_rank": 39,
    "score": 60,
    "section": "Data / Analytics / AI",
    "city_group": "Bangalore",
@@ -494,7 +494,7 @@
    "description": "Would you like to build highly available, scalable and distributed engineering systems for one of the largest data lakes in Amazon? Does Petabyte scale excite you?\nThe Analytics & Data Management (ADM) team in Ads AI Core Infra owns the central datalake for Advertising unifying Petabytes of data generated across the Ads pipeline such as campaigns, ad-serving, billing, clicks, impressions and more and into a single scalable repository. This is used across the organization to drive hundreds of thousands of complex queries for analysis, measurement and reporting decisions for our customers. The data lake enables customers such as data engineers, business analysts, ML engineers, research scientists, economists and data experts to collect what they need via world-class self-service tools.\nADM is building the next version of its data lake for 5x growth. An SDE on the ADM team has a unique opportunity to design and innovate solutions for this scale, delivering robust and scalable microservices built over Java and AWS as well as innovate with big data technologies like Spark, EMR, Athena and more. You will create value that materially impacts the speed and quality of decision making across the organization resulting in tangible business growth.\nKey job responsibilities\n- Engage with key decision makers such as Product & Program Managers to understand customer requirements and brainstorm on solutions\n- Design, code and deploy components and micro-services for the core job management pipeline\n- Ensure testability, maintanability and low operational footprint for your code\n- Participate in operational responsibilities with your team\n- Innovate on AWS technology to improve latency, reduce cost and operations\nA day in the life\n- Focus on core engineering opportunities to guarantee system availability that matches our data growth\n- Work with a skilled team of engineers, managers and decision makers to consistently meet customer demand\n- Automate monitoring of data availability,…"
   },
   {
-   "score_rank": 30,
+   "score_rank": 31,
    "score": 62,
    "section": "Data / Analytics / AI",
    "city_group": "Chennai",
@@ -599,7 +599,7 @@
    "description": "ROLE PURPOSEOperate the Tenable vulnerability management service, maintain scan coverage, analyse findings and provide risk-based reporting that supports timely remediation.KEY RESPONSIBILITIES• Configure and schedule authenticated and unauthenticated vulnerability scans for approved assets.• Maintain scanners, credentials, repositories, asset groups, tags and scan policies.• Monitor scan completion, credentialed scan success, coverage and platform health.• Validate vulnerabilities, identify false positives and enrich findings with asset and business context.• Prioritise remediation using severity, exploitability, exposure, asset criticality and available threat information.• Generate technical and management reports and track remediation progress with asset owners.• Support exception, risk-acceptance and vulnerability closure validation processes.• Coordinate scan windows to minimise operational impact and follow change requirements.• Support audit, compliance and penetration-testing evidence requests.• Maintain scan procedures, asset inventory alignment and service documentation.TECHNICAL KNOWLEDGE AND EXPERIENCE• Tenable Vulnerability Management or Tenable Security Center• Vulnerability scanning and CVSS concepts• Windows, Linux, network and cloud fundamentals• Authenticated scanning and credential troubleshooting• Risk-based remediation and reportingKEY PERFORMANCE INDICATORS# KPI area Expected evidence / measure1 Percentage of in-scope assets successfully scanned Measured through agreed SLA, quality review, service report or approved performance target.2 Authenticated scan success and scan completion rate Measured through agreed SLA, quality review, service report or approved performance target.3 Timeliness and accuracy of vulnerability reporting Measured through agreed SLA, quality review, service report or approved performance target.4 Reduction in overdue critical and high-risk vulnerabilities Measured through agreed SLA, quality review, service report or…"
   },
   {
-   "score_rank": 77,
+   "score_rank": 85,
    "score": 44,
    "section": "Cloud / DevOps / Infrastructure",
    "city_group": "Bangalore",
@@ -669,7 +669,7 @@
    "description": "At Amazon, you will define your goals, exceed them, and set new ones. We are looking for a seasoned Application Support Engineer, who has hands-on experience in managing incidents, operational issues and driving operational excellence for large-scale services/systems. This job requires you to constantly hit the ground running and your ability to learn quickly and work on disparate and overlapping tasks that will define your success.\nKey job responsibilities\n• Provide first level of support for handling tickets, operational issues from production services\n• Provide engineering support of our incoming tickets, including extensive troubleshooting and debugging, with responsibilities covering multiple product lines.\n• Work on maintenance driven coding projects, primarily in Perl or shell scripts, web technologies, and Java based projects.\n• Read and understand complex application code and make code fixes to resolve support issues\n• Software deployment support in staging and production environments.\n• Develop tools and automate manual operational tasks and easy maintenance of our services.\n• Build monitoring metrics dashboard, and report System health and Support status metrics.\n• Work with remote development (Seattle) teams for handing-off or taking over active support issues and to create a team specific knowledge base and skill set.\n- 2+ years of software development, or 2+ years of technical support experience\n- Experience troubleshooting and debugging technical systems\n- Experience in Unix\n- Experience scripting in modern program languages\n- Bachelor's degree in computer science or equivalent\n- Experience with AWS, networks and operating systems\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit…"
   },
   {
-   "score_rank": 27,
+   "score_rank": 28,
    "score": 64,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Pune",
@@ -704,7 +704,7 @@
    "description": "For more than 30 years, SonicWall &nbsp;has delivered a partner-first unified cybersecurity portfolio that helps SMBs, MSPs, and IT teams consolidate network security, endpoint security, security service edge (SSE), and threat response across hybrid environments. By bringing connected technology, real-time threat intelligence, automation, and expert services together, SonicWall helps organizations simplify security operations, achieve better security outcomes, and lower total cost of ownership. Backed by a global ecosystem of more than 17,000 partners, SonicWall delivers enterprise-grade protection built for SMB and mid-market realities. &nbsp;\nFor more information, visit www.sonicwall.com or follow us on X, LinkedIn , Facebook , and Instagram . &nbsp;\nResponsibilities:\n• Design and develop&nbsp; control‑plane and system services for a firewall platform, operating above the networking dataplane (OSI Layer 3+).\n• Build and maintain&nbsp; management interfaces and APIs , including configuration frameworks, CLI, secure access (SSH), logging, and diagnostics.\n• Implement&nbsp; security services such as authentication (SAML), guest access, SSL/TLS handling, and&nbsp; certificate lifecycle management .\n• Develop embedded services for&nbsp; content filtering , including URL categorization, reputation, and rating systems, along with SNMP/telemetry support.\n• Lead efforts in &nbsp; licensing systems , vulnerability remediation, and secure architecture in collaboration with cross‑functional teams.\n&nbsp;\nRequirements:\n• 6-7+ years of experience in C/C++ systems development for embedded platforms, security appliances, or network operating systems.\n• Strong hands‑on expertise with&nbsp; configuration frameworks, service APIs, CLI development, logging systems, and secure remote access (SSH) .\n• Solid understanding of&nbsp; L3–L7 networking and security concepts , including SSL/TLS, authentication, identity federation, and PKI.\n• Experience with &nbsp; certificate management,…"
   },
   {
-   "score_rank": 31,
+   "score_rank": 32,
    "score": 61,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Pune",
@@ -739,7 +739,77 @@
    "description": "About Druva\nDruva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS, on-premises, endpoint, and edge environments. Powered by Dru MetaGraph, Druva’s graph-powered intelligence layer, the platform connects critical business context so customers can understand risk, respond faster, recover cleanly, and govern data with greater confidence.\nTrusted by nearly 7,500 customers, including 75 of the Fortune 500, Druva helps safeguard the critical information and systems businesses depend on in an increasingly connected world.\nVisit &nbsp;druva.com &nbsp;and follow us on&nbsp; LinkedIn ,&nbsp; X &nbsp;and&nbsp; Facebook .\nDirector of Enterprise Security\nDruva helps organizations protect, manage and recover data across endpoints, servers and cloud applications. Its cloud-native platform brings together backup, disaster recovery, archiving and data governance, reducing the cost and complexity of protecting business-critical data.\nLocation &nbsp; &nbsp; Pune, India\nSummary\nReporting to Druva’s Chief Security Officer, the Director of Enterprise Security will lead the team responsible for architecting preventive security controls across Druva’s production cloud and corporate infrastructure. The Director will also serve as the technical lead for Information Security in India.\nWhat we expect you to do\n• Vulnerability scanning and management – Own vulnerability scanning across cloud and corporate infrastructure. Close coverage gaps, triage and prioritize findings by business risk and work with CloudOps and IT to meet remediation SLAs and verify fixes. Stay on top of emerging threats, zero-days vulnerabilities, OSS compromises and drive internal process to remediate exposures&nbsp;\n• Cloud infrastructure security – Own cloud security across AWS, GCP…"
   },
   {
-   "score_rank": 40,
+   "score_rank": 33,
+   "score": 61,
+   "section": "Senior IT roles (5+ yrs)",
+   "city_group": "Pune",
+   "geo_rank": 1,
+   "posted": "2026-12-28",
+   "age_days": 3,
+   "title": "Salesforce Health Cloud - Manager / Senior Manager",
+   "company": "Salesforce",
+   "location": "India - Bangalore India - Hyderabad India - Pune India - Gurgaon India",
+   "work_mode": "unspecified",
+   "multi_city": true,
+   "fit_0_5": "no",
+   "exp_years_est": 10.5,
+   "exp_hint": "Minimum Requirements 10-18 years of experience leading Salesforce technical c",
+   "exp_label": "10-18 yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "Salesforce Certification Preferred (Admin, Developer, Sales, and Service Clouds, Application Architect) OmniStudio Developer/Consultant Thorough individual with the ability to rapidly learn and take advantage of new concepts, business models, and technologies, specifically keeping pace with",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": true,
+   "id": "JR372194",
+   "req_id": "JR372194",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Health-Cloud---Manager---Senior-Manager_JR372194",
+   "source": "workday",
+   "cities": [
+    "Pune"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nCustomer Success\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nWhat You'll Be Doing & Why It Matters\nSalesforce is currently seeking a Manager/ Senior Manager, Technical Consulting to join our Global Delivery Centre (GDC) team. Our Manager, Technical Consulting role plays a meaningful part in managing, training, and building the careers of our technical consulting team. We are key players in this objective, as they can use Industry Cloud functionality to deliver customer requirements quickly with minimal customization.\nIn addition to people leadership, career coaching, and project oversight responsibilities for the team, you will build our Industries practice through leading internal initiatives, contributing to the technical practice business plan, developing methodology, creating team enablement, onboarding new architects, and recruiting to build the team.\nThis role is 50% billable and in addition to team leadership, you will work with our customers and partners as a technical architect to solve critically important business challenges using Salesforce’s Industries Cloud.\nCore Responsibilities & Scope\n• You’ll have up to 15 direct reports under your scope of responsibility.\n• You will be required to deliver technical…"
+  },
+  {
+   "score_rank": 34,
+   "score": 61,
+   "section": "Senior IT roles (5+ yrs)",
+   "city_group": "Pune",
+   "geo_rank": 1,
+   "posted": "2026-12-28",
+   "age_days": 3,
+   "title": "Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory)",
+   "company": "Salesforce",
+   "location": "India - Bangalore India - Hyderabad India - Pune India - Gurgaon India",
+   "work_mode": "unspecified",
+   "multi_city": true,
+   "fit_0_5": "no",
+   "exp_years_est": 8.5,
+   "exp_hint": "contributors. 8+ years of people management and Technical Architect",
+   "exp_label": "8+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": true,
+   "id": "JR372187",
+   "req_id": "JR372187",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187",
+   "source": "workday",
+   "cities": [
+    "Pune"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nCustomer Success\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nJob Description\nDepartment Description:\nSalesforce Professional Services - Global Delivery Centre (GDC) focuses on delivering strategic engagements that define transformational opportunities and execution of change programs. We are the trusted delivery partner for Salesforce Professional Services that ensures end to end multi-cloud delivery capabilities across all Salesforce technologies and scales with agility for successful customer outcomes! We at GDC strive to foster growth & innovation and enable for Salesforce Professional Services with focus on performance, productivity & impact.\nRole overview:\nSalesforce is currently seeking a Manager/ Sr Manager, Technical Consulting to join our Global Delivery Centre (GDC) team. Our Sr Manager, Technical Consulting role plays a meaningful part in managing, training, and building the careers of our technical consulting team. We are key players in this objective, as they can use Industry Cloud functionality to deliver customer requirements quickly with minimal customization.\nIn addition to people leadership, career coaching, and project oversight responsibilities for the team, you will build our Insurance and Financial…"
+  },
+  {
+   "score_rank": 43,
    "score": 56,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Pune",
@@ -774,7 +844,7 @@
    "description": "About the Role\nPubMatic is hiring a Principal or Senior Software Engineer to design and build the real-time systems behind our ad exchange and SSP. You'll work on real-time auction, bidding, targeting, decisioning and optimization at very high QPS, with a strong focus on yield for publishers and spend efficiency for DSPs and buyers.\nA key part of the work is our mobile app monetization stack: in-app inventory, OpenRTB mobile signals, SDK and mediation integrations, and privacy-safe, attribution-ready delivery across formats. You'll partner with Product, Data Science, Marketplace Quality, DSP Partnerships, Publisher teams and SRE to improve bid rate, win rate, fill rate, latency and reliability at scale.\nWhat You'll Do\n• Architect and build low-latency, horizontally scalable backend services for the auction and decisioning path, including traffic shaping and QPS optimization that prioritizes high-value inventory based on bid and win probability, spend potential and supply quality.\n• Build and optimize SSP-DSP integration workflows: bid request and response handling, loss-reason analysis, and DSP-specific troubleshooting.\n• Design supply-quality systems covering supply-chain validation (sellers.json, SupplyChain object), invalid-traffic and spoofing detection, and partner-quality scoring across web, app and CTV supply.\n• Support privacy-compliant ad delivery, including consent enforcement, regulatory treatment of child-directed traffic, and privacy-safe fallback when user identifiers are unavailable.\n• Build publisher-facing and buyer-facing diagnostics: no-bid reasons, fill and eCPM breakdowns, and supply-path insights.\n• Apply on-device computation, aggregation and differential privacy so publishers can target and measure without accessing persistent individual identities.\n• Champion operational excellence through observability, structured reason codes, dashboards, alerts, safe rollouts, latency protection and cross-team incident response.\n• Work with Product, Data…"
   },
   {
-   "score_rank": 42,
+   "score_rank": 45,
    "score": 55,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Pune",
@@ -844,7 +914,7 @@
    "description": "FEQ425R220\nAs a Solutions Architect part of a conglomerates focused Field Engineering team, you will shape the future of the Data and AI landscape by working with the most sophisticated Data and AI teams in the world, including Fortune 500 enterprises and global AI-forward SaaS customers operating globally. In this role, you will be deeply embedded with our named strategic accounts, serving as a trusted long-term technical advisor while also collaborating with internal sales, product, and engineering teams.\nYou will help our customers achieve tangible data-driven outcomes through the Databricks Data Intelligence Platform, helping data teams complete projects and integrate our platform into their enterprise ecosystem. You'll grow as a leader in your field, while finding solutions to our customers' biggest challenges in data engineering, analytics, AI and data science.\nReporting to the Field Engineering Manager, you will collaborate with our most strategic global prospects and customers, partner with regional field teams across geographies, work directly with product and engineering to drive the Databricks roadmap forward, and work with the broader customer-facing team to develop architectures and solutions using our platform. You will guide customers through the competitive landscape, best practices, and implementation, and develop technical champions along the way.\nThe impact you will have\n• Be the trusted technical advisor for one or more named strategic accounts — building deep, durable relationships with their data, AI/ML, and platform engineering leaders, and earning a seat at the table for their most important architectural decisions.\n• Help shape and drive your customer's AI strategy — partnering with their data science, ML, and AI platform teams to design GenAI and ML architectures, evaluate build-vs-buy decisions, and turn AI ambitions into production systems deployed on&nbsp; Databricks.\n• Partner with the sales team and provide hands-on technical…"
   },
   {
-   "score_rank": 28,
+   "score_rank": 29,
    "score": 63,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Remote (India)",
@@ -879,7 +949,7 @@
    "description": "CSQ427R331\nAbout the Team\nDatabricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture.\nRole Description\nAs a Manager , &nbsp;Forward Deployed Engineering , you will hire, develop, and lead a team of Forward Deployed Engineers who build production-grade solutions for our most strategic customers. You will set the technical bar for your team, participate in architecture and design decisions as a hands-on engineering leader, and ensure your team delivers transformational outcomes on the Databricks platform.\n&nbsp;\nThis role sits at the intersection of engineering leadership, customer delivery, and talent development. You will be responsible for building a team of exceptional software engineers who thrive in customer-facing environments, driving delivery excellence across engagements, and partnering with cross-functional stakeholders to scale impact.&nbsp;\nThe Impact You Will Have\n• Build an Elite Team : Hire and develop world-class Forward Deployed Engineers, applying the new FDE hiring bar — prioritizing grounded software engineering experience, top education, top company pedigree, standout builds, and entrepreneurial drive. Every candidate is assessed on five elements, with software engineering at the core.\n• Technical Leadership : Participate in key architecture and design decisions as a hands-on engineering manager. Guide your team in delivering production-grade systems spanning data engineering, AI/GenAI applications, and custom software — ensuring solutions are secure, scalable, and aligned with customer needs and Databricks best practices.\n• Delivery…"
   },
   {
-   "score_rank": 32,
+   "score_rank": 35,
    "score": 61,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Remote (India)",
@@ -914,7 +984,7 @@
    "description": "Want to join the Earth’s most customer centric company? Are you someone who like to design the right workforce strategy to meet long-term process targets? Do you like to develop the talent to create a high performing team? If yes, we have opportunities for you. Global Operations - AI (GO-AI) at Amazon is looking to hire candidates who can excel in a fast-paced dynamic environment.\nManager I / Front line manager is accountable for the overall direction and operations of our site a team of 20-25 employees, creating a culture of customer obsession, high performance and high-quality throughput.\nKey job responsibilities\n- Should be a Graduate or equivalent\n- Minimum 4 years of experience out of which 18 Months should be as team leader / team manager - Proven leadership abilities with a track record of successfully managing and motivating teams.\n- Excellent / V Good verbal and written communication skills in English\n- Very good Presentation, Feedback & Coaching skills\n- Ability to observe, analyze and identify process improvement opportunities\n- Highly energetic & enthusiastic\n- Should be able to lead by examples\n- Hands on experience on MS-Office, preferably on MS-Excel and Power Point\n- Ability to prioritize tasks, manage multiple responsibilities and ensure deadlines are met without compromising on quality\n- Basic data handling and Data interpretation skills\n- Should be comfortable with 24x7 rotational shifts\n- Ability to pull data from numerous databases (using Excel and other data management systems) and to perform ad hoc reporting and analysis, as needed, is a plus.\n- Communicating with Internal customers (ACES, Training, Quality etc.) – Drive and execute bar-raising initiatives aimed at hiring and developing top talent and build career development road-map for the associates.\nA day in the life\n- Lead, motivate and manage a team of 20 – 25 Employees.\n- Measuring Team Developmental and Performance Goals and regular 1x1 with the team members\n- Ensuring process…"
   },
   {
-   "score_rank": 47,
+   "score_rank": 50,
    "score": 53,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -949,7 +1019,7 @@
    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\nRole &nbsp;\nWe are looking for a Manager, Implementation Engineering - SecOps &amp; Data Security to join our team. This is an on-site role in Bangalore, India (Bagmane Tech Park), reporting to the Director of Professional Services, SecOps and local India GDC Leadership in the SecOps &amp; Data Security Implementation Hub department. You will lead a specialized, multi-pod team of Professional Service Consultants and Implementation Engineers delivering Unified Vulnerability Management (UVM / Exposure Management). As the foundational leader of this Center of Technical Excellence, you will transform our global implementation delivery into a high-velocity, scalable factory—managing daily technical intake queues across APJ, EMEA, and Americas time zones, enforcing rigorous engineering quality gates, and partnering desk-side with Bangalore-based Exposure Management R&amp;D and Support CoE leadership to turn field deployment…"
   },
   {
-   "score_rank": 48,
+   "score_rank": 51,
    "score": 53,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -984,7 +1054,42 @@
    "description": "For more than 30 years, SonicWall &nbsp;has delivered a partner-first unified cybersecurity portfolio that helps SMBs, MSPs, and IT teams consolidate network security, endpoint security, security service edge (SSE), and threat response across hybrid environments. By bringing connected technology, real-time threat intelligence, automation, and expert services together, SonicWall helps organizations simplify security operations, achieve better security outcomes, and lower total cost of ownership. Backed by a global ecosystem of more than 17,000 partners, SonicWall delivers enterprise-grade protection built for SMB and mid-market realities. &nbsp;\nFor more information, visit www.sonicwall.com or follow us on X, LinkedIn , Facebook , and Instagram . &nbsp;\n&nbsp;\nWe are looking for an experienced and technically strong&nbsp; Test Senior Engineer – SonicOS Testing &amp; Automation to contribute to quality engineering initiatives for SonicWall's next-generation firewall operating system, SonicOS.\nThe candidate will be responsible for developing and executing comprehensive test strategies, driving automation initiatives, ensuring functional and system-level validation, and delivering high-quality software releases.\nThe role requires strong expertise in networking and security technologies, firewall products, Python-based test automation frameworks, and troubleshooting complex product issues. The ideal candidate should be hands-on, proactive, innovative, and capable of collaborating with cross-functional engineering teams to drive product quality and continuous improvement.\nKey Responsibilities\n1.&nbsp; Technical Leadership &amp; Ownership\n• Provide technical leadership and direction to the SonicOS QA team\n• Own end-to-end QA activities for assigned SonicOS features, functional areas and\n• Define testing priorities, execution strategies and resource allocation in alignment with release milestones.\n• Mentor and guide team members in product knowledge, test methodologies,…"
   },
   {
-   "score_rank": 58,
+   "score_rank": 52,
+   "score": 53,
+   "section": "Senior IT roles (5+ yrs)",
+   "city_group": "Bangalore",
+   "geo_rank": 6,
+   "posted": "2026-12-30",
+   "age_days": 1,
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "India - Bangalore India - Hyderabad India",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "no",
+   "exp_years_est": 10.5,
+   "exp_hint": "Minimum Requirements 10+ years of software engineering experience, includin",
+   "exp_label": "10+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference optimization, RL, distillation, or continued pre-training is strongly valued. API integration alone does not qualify. Hands-on ownership of training-data generation and curation. You",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "JR368314",
+   "req_id": "JR368314",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "source": "workday",
+   "cities": [
+    "Bangalore"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nSoftware Engineering\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nWhat You'll Be Doing & Why It Matters\nSalesforce has immediate opportunities for engineers who want their work to shape how trusted enterprise AI is trained, evaluated, and delivered. You will work with a group of world-class engineers to train and post-train open-weight language models for demanding enterprise workflows.\nThis is a model-training role, not a wrapper around a hosted LLM and not a prompt-engineering-only role. You will own the complete post-training loop: data generation, supervised fine-tuning, preference or reinforcement learning when appropriate, rigorous evaluation, and production serving. You will materially improve the behavior of models, not merely integrate model APIs.\nThe role encompasses ML research engineering, data generation, fine-tuning, evaluation, inference systems, and technical leadership. You will own code, experiments, evaluation evidence, and production behavior. We value demonstrated engineering judgment and reproducible results over credentials, paper claims, or an extensive keyword list.\nWe pride ourselves on building high-quality, maintainable systems that make the model more capable without compromising trust,…"
+  },
+  {
+   "score_rank": 63,
    "score": 50,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1019,7 +1124,42 @@
    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\nRole\nWe are looking for a Senior Site Reliability Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the Sr. Manager, Site Reliability Engineering in the Engineering department.&nbsp;\nJoining our SRE-RR team, you will bring a strong software engineering foundation and hands-on Linux/UNIX systems expertise to build, scale, and operate mission-critical systems globally. In this role, you will apply software engineering rigor to infrastructure, automation, observability, and incident management, partnering cross-functionally with engineering and operations teams to champion the reliability, performance, and security of our customer-facing services.\nWhat you’ll do (Role Expectations)\n• Build and automate scalable infrastructure for customer-facing Linux/BSD systems, covering cloud provisioning, deployment, operations, and recovery\n• Create and evolve monitoring, alerting, dashboards, and observability…"
   },
   {
-   "score_rank": 66,
+   "score_rank": 64,
+   "score": 50,
+   "section": "Senior IT roles (5+ yrs)",
+   "city_group": "Bangalore",
+   "geo_rank": 6,
+   "posted": "2026-12-29",
+   "age_days": 2,
+   "title": "Software Engineering LMTS - Backend Distributed Systems",
+   "company": "Salesforce",
+   "location": "India - Bangalore India - Hyderabad India",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "no",
+   "exp_years_est": 10.5,
+   "exp_hint": "You’re Our Person If... 10+ years of experience in software development and la",
+   "exp_label": "10+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "JR338174",
+   "req_id": "JR338174",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
+   "source": "workday",
+   "cities": [
+    "Bangalore"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nSoftware Engineering\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nThe Experience\nSalesforce has immediate opportunities for software developers who want their lines of code to have significant and measurable positive impact for users, the company’s bottom line, and the industry. You will be working with a group of world-class engineers to build the breakthrough features our customers will love, adopt, and use while keeping our trusted CRM platform stable and scalable. The software engineer role at Salesforce encompasses architecture, design, implementation, and testing to ensure we build products right and release them with high quality.\nCode review, mentoring junior engineers, and providing technical guidance to the team (depending on the seniority level)\nWe pride ourselves on writing high-quality, maintainable code that strengthens the stability of the product and makes our lives easier. We embrace the hybrid model and celebrate the individual strengths of each team member while encouraging everyone on the team to grow into the best version of themselves. We believe that autonomous teams with the freedom to make decisions will empower the individuals, the product, the company, and the customers they serve to…"
+  },
+  {
+   "score_rank": 73,
    "score": 47,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1054,7 +1194,7 @@
    "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.\nWe are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce…"
   },
   {
-   "score_rank": 83,
+   "score_rank": 91,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1089,7 +1229,7 @@
    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\nRole\nWe are looking for a Principal DevOps Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the VP, DevOps - AI Security in the AI Guard department in the Engineering department.&nbsp;\nThis role owns and evolves the multi-region Kubernetes platform behind our AI Security products, inspecting LLM and agent traffic in real time using ML models on GPU infrastructure. As the Principal DevOps Engineer, you will set technical direction for infrastructure, delivery, and tooling, while building the automation that enables a small team to run a large, globally distributed fleet safely.\nWhat you’ll do (Role Expectations)\n• Own multi-region infrastructure and delivery, designing and maintaining OpenTofu/Terraform modules, CI/CD pipelines, Helm charts, and GitOps workflows to ensure repeatable, low-risk deployments\n• Keep EKS clusters healthy and cost-efficient across microservices, API gateways, Kafka-based…"
   },
   {
-   "score_rank": 84,
+   "score_rank": 92,
    "score": 41,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Bangalore",
@@ -1124,7 +1264,7 @@
    "description": "Role summaryThe Test Lead owns end-to-end quality assurance across Guidewire ClaimCenter, EasyForm/EasyDoc Cloud, MuleSoft, SmartIQ, SmartCOMM and the downstream services they feed. The role turns business, architecture and migration risks into a test strategy, then leads its execution through to release. It also builds the test team's claims testing capability and gives business users the structure and support they need for acceptance testing.Key responsibilitiesTest strategy and planningDefine the test strategy and test plans for each phase and release, based on business, architecture and migration risk.Plan and govern all test levels: component, integration (SIT), system, regression, coexistence, performance (PVT) and user acceptance (UAT).Set entry and exit criteria, quality gates and release readiness criteria.Environments, data and dependenciesPlan, set up and manage test environments across all connected systems.Own test data management, including realistic claims data and masked or synthetic data where needed.Track and manage environment, data and integration dependencies so testing is not blocked.Execution and quality managementLead test execution across multiple workstreams and releases.Introduce test automation where it gives value, especially for regression.Run defect management end to end: triage, prioritisation, tracking and closure with development and vendor teams.Report test progress, quality and risk clearly to project leadership and stakeholders.Leadership and capability buildingLead and coach the test team, building their claims testing skills.Support and guide business users through UAT, giving them structure, scripts and tools.Act as part of the project leadership team with the Delivery Lead, Technical Lead and Lead BA.Challenge designs and plans from a quality and risk point of view, and accept challenge in return.Essential skills and experience8 to 10 years in software testing, with proven experience as a Test Lead or Test Manager on large,…"
   },
   {
-   "score_rank": 90,
+   "score_rank": 98,
    "score": 39,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Chennai",
@@ -1159,7 +1299,7 @@
    "description": "About Amazon Quick: Amazon Quick is an enterprise AI workspace that brings together intelligent agents, deep research, business intelligence, and workflow automation. It lets employees find answers across their company's data, apps, and the web, turn insights into action, and automate repetitive work. Organizations of every size rely on Quick to make faster, better-informed decisions with AI they can trust.\nAbout the Team: The Quick Data team builds the high-quality datasets that power and measure Amazon Quick. Our work spans human evaluation, Responsible AI safeguards, Retrieval-Augmented Generation (RAG), and benchmarking. It makes sure Quick's generative AI features are enterprise-ready, safe, and effective at scale. The team includes data scientists, engineers, language engineers, linguists, and program managers who partner closely with science, engineering, and product teams. Customer obsession and high standards drive everything the team delivers.\nAbout the Role The Quick Data team is hiring a Data Scientist II to lead evaluation and benchmarking data development for Quick features. In this role, you will design the datasets, metrics, and evaluation frameworks that show whether Quick meets customer needs. Your insights will shape product direction and model improvements.\nKey job responsibilities\nDesign and build evaluation and benchmark datasets\nDefine quality metrics and evaluation frameworks, including human evaluation, model-based evaluation (LLM-as-a-Judge), and checks on how well the two correlate\nRun human annotation programs from start to finish: write guidelines, measure inter-annotator agreement, and control data quality\nAnalyze model and agent performance to find gaps, root causes, and the highest-impact improvements\nPartner with science, engineering, and product teams to turn evaluation results into launch decisions and roadmap priorities\nPresent findings and recommendations to senior leadership\nAbout the team\nAWS is the world’s most comprehensive…"
   },
   {
-   "score_rank": 56,
+   "score_rank": 60,
    "score": 51,
    "section": "Senior IT roles (5+ yrs)",
    "city_group": "Other India",
@@ -1305,7 +1445,7 @@
    "description": "The Senior Accountant is responsible for managing financial close, general ledger, balance sheet, and reporting processes in compliance with U.S. GAAP, company policies, and regulatory requirements. The role ensures accurate and timely financial reporting, supports budgeting and forecasting, and collaborates across departments to maintain operational efficiency, internal controls, and compliance. This role covers key areas of full cycle general ledger accounting, including but not limited to cash & bank, selling, general and administrative (SG&A) expenses, revenue and cost of goods accounting, operation accounting, intercompany transactions, asset management, balance sheet reconciliations, financial analysis, and tax.\nThis position will be responsible for performing and reviewing end-to-end Record to Report (R2R) processes to ensure compliance with the accounting standards (U.S. GAAP), internal controls, and company policies, while driving process improvement and operational excellence across all R2R functions.\nResponsibilities\n• Execute monthly, quarterly, and annual close activities to ensure timely and accurate financial results.\n• Prepare and review journal entries, accruals, prepayments, and adjustments.\n• Analyze trial balances and financial results, investigate variances and resolve discrepancies.\n• Prepare financial statements, P&L packages, and management reports with clear variance explanations.\n• Prepare local statutory, governmental, and other external reports.\n• Partner with FP&A and department leaders to support budgeting, forecasting, and performance analysis.\n• Maintain accounting records in accordance with U.S. GAAP, corporate policies, and the chart of accounts.\n• Perform and approve balance sheet and general ledger reconciliations; ensure completeness, accuracy, and timely resolution of open items.\n• Prepare monthly balance sheet review materials and communicate key findings to management.\n• Manage some SG&A expenses accounting, including cost…"
   },
   {
-   "score_rank": 37,
+   "score_rank": 40,
    "score": 60,
    "section": "Non-IT / Other",
    "city_group": "Pune",
@@ -1342,7 +1482,7 @@
    "description": "Job Summary\nWe are seeking a proactive and detail-oriented Collections Lead Associate to manage customer receivables, drive timely collections, resolve billing disputes, and partner closely with Sales and internal stakeholders to improve cash flow and reduce outstanding balances. The role requires strong communication, analytical, and relationship management skills to ensure prompt payment collection while maintaining positive customer relationships.\nKey Responsibilities\nCollections Management\n• Manage assigned portfolio of customer accounts to ensure timely collection of outstanding invoices.\n• Execute collection strategies through calls, emails, and customer follow-ups.\n• Monitor aging reports and prioritize collection efforts based on risk and overdue balances.\n• Meet monthly, quarterly, and annual cash collection targets.\n• Reduce Days Sales Outstanding (DSO) and improve overall receivable health.\nDispute Resolution\n• Investigate and resolve customer disputes related to pricing, billing, purchase orders, credits, service delivery, and contractual terms.\n• Act as the primary point of contact between customers and internal teams regarding payment issues.\n• Track disputes through to closure and ensure timely resolution.\n• Maintain detailed documentation of dispute cases and resolutions.\nSales & Cross-Functional Collaboration\n• Partner closely with Sales teams to resolve customer concerns impacting collections.\n• Work with Operations, Customer Success, Billing, and Finance teams to identify and address root causes of payment delays.\n• Participate in customer review meetings and provide updates on outstanding receivables.\n• Escalate high-risk accounts and recommend appropriate corrective actions.\nCash Application & Reconciliation\n• Process and apply customer payments accurately against open invoices.\n• Investigate and resolve unapplied cash, short payments, deductions, and payment variances.\n• Perform account reconciliations and maintain accurate customer account…"
   },
   {
-   "score_rank": 43,
+   "score_rank": 46,
    "score": 55,
    "section": "Non-IT / Other",
    "city_group": "Pune",
@@ -1377,7 +1517,7 @@
    "description": "Key Responsibilities\nOwn market customer and competitive intelligence for an assigned customer value area maintaining a fact based view of demand competitor moves pricing customer priorities and emerging trends\nTranslate market and customer insight into clear portfolio priorities identifying where T Systems should invest improve simplify combine reposition or retire offerings\nShape cross domain customer value propositions spanning IaaS PaaS Engineering capabilities and managed services ensuring the portfolio is viewed from the customer s buying perspective rather than internal technology boundaries\nChallenge Portfolio Domain leaders on market relevance competitiveness price position proposition gaps and commercial performance and require a clear response where evidence indicates material action is needed\nProvide market based input to pricing packaging business cases and investment decisions so propositions are commercially attractive deliverable at a defined cost and capable of sustainable margin\nTrack demand pipeline win loss performance competitive position pricing and adoption signals using these insights to steer priorities and identify growth opportunities\nRepresent the external market and customer perspective in portfolio governance strategic bids executive reviews and investment discussions including escalation of significant gaps or cross domain opportunities\nBuild strong networks across customers Sales industry teams partners analysts technology providers Delivery and Engineering so portfolio steering is grounded in external evidence and operational reality\nRequired Qualifications Experience\n10 years in enterprise cloud managed services technology portfolio strategy product management or a related field including significant senior portfolio market or commercial leadership experience\nProven ability to translate market and customer needs into portfolio strategy investment priorities and commercially viable propositions in complex enterprise technology…"
   },
   {
-   "score_rank": 49,
+   "score_rank": 53,
    "score": 53,
    "section": "Non-IT / Other",
    "city_group": "Pune",
@@ -1482,7 +1622,7 @@
    "description": "I2L Project Admin Specialist"
   },
   {
-   "score_rank": 50,
+   "score_rank": 54,
    "score": 53,
    "section": "Non-IT / Other",
    "city_group": "Mumbai",
@@ -1517,7 +1657,7 @@
    "description": "At Amazon, we're working to be the most customer- eccentric company on earth. To get there, we need exceptionally talented, bright, and self driven people. Amazon is seeking Channel Relationship Manager for our Last Mile team. Amazon is one of the most recognizable brand names in the world and we distribute millions of products each year to our loyal customers\nWe're seeking a Channel Relationship Manager for our EDSP and AMZL stations. In this role you will be responsible for Channel management , on-boarding delivery partners , scaling multiple channels for growing the delivery efficiency and network and support the Cluster Operations Manager in performance management and driving the operational plan to deliver defined above goal performance.\nTitle: Channel Relationship Manager\nLocation: Navi Mumbai, Maharashtra\nKey job responsibilities\nAccount Management: Managing and driving the growth of the Channel partners business with Amazon. Build and execute on a strategic account plan that delivers on key business opportunities for the stores and Amazon.\nTraining: Deliver training & coaching of Amazon processes, products, operating model and SOPs.\nWork on the ground to enable network with new product launches and partner with the operations and other teams.\nReporting: Maintaining & publishing routine reporting on the stores current performance & business with Amazon. Publish recommendations and action plans based on data. Reporting the overall Network Health in the assigned territory.\nTeam Management: Building and managing a multi-layer team and manage performance through on-the job coaching and mentoring. Driving team of associates for managing their targets.\nSet proper expectations, provide clear status communications, and manage relationships with the acquired/assigned stores for a mutual growth.\nEnhance Engagement with accounts to improve business and increase retention.\nDrive stores against goals (Volume, FTR and other key metrics).\nHandling day to day operational…"
   },
   {
-   "score_rank": 54,
+   "score_rank": 58,
    "score": 52,
    "section": "Non-IT / Other",
    "city_group": "Mumbai",
@@ -1626,7 +1766,7 @@
    "description": "A Transportation Specialist at NOC facilitates flow of information between different stakeholders (Warehouses/Category teams/Carriers) and resolves any potential issues that impact customer experience and business continuity. Transportation Specialist at NOC works across Inbound operations.\nInbound Operations deals with Vendor/Carrier/FC relationship, to plan the freight for delivery in warehouses as per given appointment time. Transportation Specialist on Inbound addresses any potential issues occurring during the lifecycle of forecasting to actual delivery of the appointment.\nKey job responsibilities\nA Transportation Specialist provides timely resolution to the issue in hand by researching and querying internal tools and by taking real-time decisions. An ideal candidate should be able to understand the requirements/be able to analyze data and notice trends and be able to drive Customer Experience without compromising on time. The candidate should have the basic understanding of Logistics and should be able to communicate clearly in the written and verbal form.\nA day in the life\nA Transportation Specialist is responsible for addressing vendor/seller requests via mails/calls/Ticketing mechanism in a timely manner within an ambiguous environment using data analysis and other tools. This requires high level of ownership by facilitating flow of information, reporting progress and identifying blockers & providing resolutions. A Transportation Specialist will insist on high standards while addressing requests, removing barriers and proposing solutions for better vendor experience.\nAbout the team\nNOC Inbound Team manages and owns the end to end execution of vendor’s/seller’s shipment inbounding process. This includes Appointment scheduling & prioritization, Appt sidelining and rescue, Appt modification etc and other related process/tasks across IN and ECCF countries.\n- Bachelor's degree in a quantitative/technical field such as computer science, engineering, statistics\n-…"
   },
   {
-   "score_rank": 29,
+   "score_rank": 30,
    "score": 63,
    "section": "Non-IT / Other",
    "city_group": "Remote (India)",
@@ -1661,7 +1801,7 @@
    "description": "Our overall mission is simple: We want Amazon to be the place where our customers can find, discover and buy anything online. Whatever our customers want, we will find the means to deliver it. With your help, Amazon will continue to enable people to discover new worlds. This is your chance to make history. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build trust of our customers and sellers. Amazon hires the brightest minds, are you one of them?\nCustomer Trust and Partner Support (CTPS) aims to make Amazon the safest place to transact online. CTPS safeguards every financial transaction across all Amazon sites, while striving to ensure that these efforts are transparent to our legitimate customers. As such, CTPS designs and builds the software systems, risk models and operational processes that minimize risk and maximize trust in Amazon.com.\nJob description:\nAmazon is seeking for individuals who are dedicated, hardworking, analytical and results-oriented. Candidates will be responsible for a wide range of duties related to the investigation and elimination of online e-commerce risk. The position relies on an analytical mind, detailed investigation and excellent judgment. Productivity and quality assurance will be evaluated along with the overall contribution to the development of the department.\nKey job responsibilities\n• Communicate effectively via live video call with our customer base – third party sellers who want to sell on Amazon in its various marketplaces.\n• Review the seller’s identity details (information & documents) over a live video call\n• Verify ownership of the documents submitted by sellers\n• Assess legitimacy of documents by reviewing online copy of documents\n• Reduce avoidable friction for legitimate sellers and keep updated on Standard Operating Procedures (SOPs) and other policies\n•…"
   },
   {
-   "score_rank": 38,
+   "score_rank": 41,
    "score": 59,
    "section": "Non-IT / Other",
    "city_group": "Remote (India)",
@@ -1733,7 +1873,7 @@
    "description": "About the Role\nWe are hiring an Outbound Sales Development Representative to build new pipeline. You will research target accounts, reach decision-makers by phone, LinkedIn and email, evaluate the opportunity, and book qualified meetings for our sellers across APAC, EMEA and North America.\nWhat You'll Do\n• Run outbound outreach across calls, LinkedIn and email, using personalized, multichannel sequences.\n• Research and prioritize accounts from the target account list and map the right decision makers.\n• Evaluate each opportunity against our qualification criteria and the ideal customer profile before it goes to a seller.\n• Book qualified meetings for sellers across APAC, EMEA and North America, and hand each one over within 24 hours with full context in Salesforce.\n• Use AI-assisted tools to speed up research and first drafts, while editing every message for relevance and tone.\n• Partner with sellers and Marketing to refine target lists, messaging and campaign timing, and share what you learn from the market.&nbsp;\nWe'd Love for You to Have\n• 2-3 years of experience in an SDR, BDR or outbound sales role, with a record of booking qualified meetings.\n• Strong knowledge of the programmatic advertising ecosystem: DSPs, SSPs, supply-path optimization, header bidding or mobile in-app monetization, and how publishers, agencies and advertisers buy and sell.\n• Working knowledge of outbound and enrichment tools: ZoomInfo, Lusha, LinkedIn Sales Navigator and Salesforce (including sales engagement).\n• Comfort with AI-assisted outreach tools for account research and message drafting, and the judgment to review the output.\n• Excellent written and spoken English, with confident cold-calling and the ability to hold a credible conversation with senior buyers.\n• Resilience and discipline: you are organized, curious and consistent, and you handle rejection well.\n• Willingness to work flexible hours to cover APAC, EMEA and North America time zones.&nbsp;\nWe'd Love for You to Have\n•…"
   },
   {
-   "score_rank": 46,
+   "score_rank": 49,
    "score": 54,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1770,7 +1910,7 @@
    "description": "Saviynt is looking for a professional, highly motivated and energetic software Strategic Account Executiveto drive regional enterprise sales for our disruptive IaaS Cloud Security, Access Governance & Privileged Access Mgmt. (PAM) solutions. The Strategic Account Executive will combine good working knowledge of (IaaS & SaaS) Identity, Cloud Security or PAM technology with prospecting and sales skills. S/he is ultimately responsible for the entire enterprise sales cycle and meeting or exceeding territory quota.\nStrategic Account Executive are the primary interface to both Prospects and Customers and responsible for actively driving and managing day to day prospecting & selling activity in the region. This activity includes opportunity Discovery, Demo, RFP/RFI, Evaluation & POC stages of the sales process, working in conjunction with SE & Product Management Teams to identify & close new deals.\nEffectively interact with Field Sales, Cloud Team, and Line of Business decision-makers. Learn and maintain knowledge of Saviynt’s solutions, focused on Cloud Security, Cloud Access Governance & PAM. Aggressively identify qualified sales opportunities across all assigned accounts. Develop and leverage all lead sources (personal and partner contacts, inbound leads, events, and outbound prospecting) to generate meaningful pipeline Maintain disciplined, detailed, and up-to-date records on Lead & Opportunity activity in SFDC to ensure effective lead development, proper team communication, and executive visibility. Be diligent in timely follow-up and provide quality work products. Attend and assist with corporate and field sales & marketing events. Achieve monthly and quarterly revenue objectives. Bachelor’s degree or an equivalent experience in related field. 15+ years experience in enterprise Identity, Cloud Security, or PAM sales and Lead Generation. Possess a knowledge base of Cloud Identity Management, Cloud Privileged Access Management and/or Cloud Security Governance…"
   },
   {
-   "score_rank": 51,
+   "score_rank": 55,
    "score": 53,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1808,7 +1948,7 @@
    "description": "Job summary\nTraining Specialist Job Description\nAt Amazon, our mission is to be the most customer-centric company on earth. To get there, we need self driven people. Amazon Last Mile learning team is seeking training specialist to support operations trainings to last mile vertical. Overall responsibility include boosting the competencies of our employees by developing and conducting effective training programs. The person will indirectly help enhance the employee’s workplace performance in conjunction with the company’s core values to meet the goal of organization. This role requires to travel for business requirements.\nTrainer Best Behavior\n1- Own business goals and intervene by identifying knowledge gaps to be filled.\n2- Proactively recommend ways and support the mapped AMZL and EDSP stations towards meeting business goals.\n3- Proactively track mapped stations performance and pre-announce training interventions.\n4- Must be approachable and exhibit the best behavior while at work.\n5- Always be up to date with the latest techniques, tools, and processes.\n6- Own to support territory specific or zonal projects.\n7- Drive in quality & learning related metrics\n8- Hold a strong hand in excel, PPT, AI tool content making, Email writing\n9- Build strong connect with stakeholders and support in shaping business by proactively offering visibility on recurring outliers.\n10- Keeping business and stakeholders updated about all the training interventions.\nKey job responsibilities\nJob Responsibilities:\n1- Own business goals and intervene by identifying knowledge gaps to be filled.\n2- Proactively recommend ways and support the mapped AMZL and EDSP stations towards meeting business goals.\n3- Proactively track mapped stations performance and pre-announce training interventions.\n4- Supervise structured learning metrices and also oversee their results for the assigned territory and region.\n5- Managing live performance metrices end to end for the assigned territory.\n6- Conducting…"
   },
   {
-   "score_rank": 52,
+   "score_rank": 56,
    "score": 53,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1845,7 +1985,42 @@
    "description": "At Amazon, we're working to be the most customer-centric company on earth. To get there, we need exceptionally talented, bright, and driven people. If you'd like to help us build the place to find and buy anything online, this is your chance to make history.\nWe are seeking a highly effective Procurement Receiver with capex and construction procurement experience to optimize and streamline the current work practices related to the procurement and invoicing cycle. The person in this role will coordinate with several teams across Amazon and will interact with our key vendors to satisfy organizational requirements. This role will partner with internal business owners and key stakeholders to track and monitor CAPEX, including material handling and conveyance, racking/storage, IT, facility construction and fit-out upgrades, compliance and other capex equipment.\nThe position will work and partner with multiple teams to develop, analyse and identify areas of improvement and roll out new processes to drive the right input at each stage. The role will also lead the adoption of AI tools to automate repetitive procurement and receiving tasks and build self-serve dashboards, so that work is faster, more accurate and easier to scale. Understanding of vendor management, invoicing and internal Amazon system workflows will be key to resolve and mitigate issues.\nKey job responsibilities\nThe candidate is required to coordinate the project procurement and receiving related work for all formats (FCs, SCs and RCs) and will be based out of North India. The Procurement Receiver role will be responsible for setting up the right processes on every project to meet the KPIs and metrics defined for this role. The Procurement Receiver has to work with all project managers and maintain the P2P (purchase to pay) tracker for all projects in the region. The key responsibilities are listed below:\n- Maintaining PR/PO tracker for all projects.\n- Work with project site Security and Loss Prevention…"
   },
   {
-   "score_rank": 59,
+   "score_rank": 61,
+   "score": 51,
+   "section": "Non-IT / Other",
+   "city_group": "Delhi NCR / Haryana",
+   "geo_rank": 5,
+   "posted": "2026-12-29",
+   "age_days": 2,
+   "title": "Director, Technical Consulting - Consumer Goods",
+   "company": "Salesforce",
+   "location": "India - Bangalore India - Hyderabad India - Gurgaon India",
+   "work_mode": "unspecified",
+   "multi_city": true,
+   "fit_0_5": "no",
+   "exp_years_est": "",
+   "exp_hint": "",
+   "exp_label": "",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "JR371259",
+   "req_id": "JR371259",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259",
+   "source": "workday",
+   "cities": [
+    "Delhi NCR / Haryana"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nCustomer Success\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nSalesforce Professional Services - Global Delivery Centre (GDC) focuses on delivering strategic engagements that define transformational opportunities and execution of change programs. We are the trusted delivery partner for Salesforce Professional Services that ensures end to end multi-cloud delivery capabilities across all Salesforce technologies and scales with agility for successful customer outcomes! We at GDC strive to foster growth & innovation and enable for Salesforce Professional Services with focus on performance, productivity & impact.\nRole overview:\nSalesforce is currently seeking a Director, Technical Consulting (in the Architects’ Practice) to join our Global Delivery Centre (GDC) team. We are looking for an experienced professional services leader who has experience in scaling professional services delivery centers across the world. The Director, Technical Consulting role plays a meaningful part in enabling, deploying, and building the careers of our technical architects team.\nResponsibilities:\n• You’ll be responsible for planning capacity, hiring, training, and mentoring our Technical Architects, as well as guide them on their CTA journey and…"
+  },
+  {
+   "score_rank": 65,
    "score": 50,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1880,7 +2055,7 @@
    "description": "The opportunity\nMongoDB is looking for an India Workplace Manager to shape an engaging, connected, and inclusive workplace experience across our Gurugram, Bengaluru, and Mumbai locations. This is a highly people-focused role: you will build trusted relationships, listen closely to employees and leaders, and turn what you hear into thoughtful programs and practical improvements.\nYou will bring people together across sites through a consistent rhythm of community, leadership connection, onboarding, and employee engagement. You will also ensure that our offices are welcoming, safe, reliable, and ready to support the needs of our growing business. Working in partnership with regional and global Workplace and Employee Experience teams, local leaders, and site partners, you will balance global consistency with the needs of each local community.\nWe are looking to speak to candidates who are based in Gurugram for our hybrid working model.\nWhat you’ll do\n• Create a strong sense of community: Develop and deliver a year-round holistic India engagement calendar in partnership with employees, site leaders, Employee Experience, employee resource groups, and other partners. Create meaningful opportunities for employees to connect, celebrate, learn, and contribute\n• Build relationships and listen: Be a visible, approachable point of contact for employees and leaders. Gather feedback through conversations, forums, surveys, and workplace observations; identify themes; and close the loop by communicating actions and outcomes\n• Strengthen site leadership and connection: Establish effective engagement rhythms with site leadership committees and senior leaders. Help leaders build connection, share context, welcome new colleagues, and support a consistent employee experience across locations\n• Make key employee moments count: Partner with recruiting, HR, and business teams to create welcoming office onboarding and intern experiences, support executive visits and town halls, and improve…"
   },
   {
-   "score_rank": 61,
+   "score_rank": 67,
    "score": 48,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1915,7 +2090,7 @@
    "description": "About Us:\nPaytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology.\nAbout the Team\nPaytm is building a central data intelligence layer across its businesses. It combines data, ML models and AI agents to tell business teams what is happening, why, and what to do next.\nAbout the Role\nIn this role, you will sit with one business (for example Lending, mutual funds or merchant payments) and own a real problem statement until a business number moves. Shipping a dashboard or an agent is not the finish line. The finish line is measurable impact.\nThe work follows a simple loop: prove it in one business, turn what worked into a reusable platform capability, then help other businesses adopt it. Seats follow problem statements, not org charts, so you may move to a different business as priorities change. This is a hands-on role. Expect to write queries, read data closely, prompt and test agents yourself, and sit with ops and business teams to understand how they actually work.\nExpectations\n* Own one or more problem statements end to end, from defining the problem to proving business impact.\n* Learn an unfamiliar business quickly: who the customer is, what hurts, and which numbers matter.\n* Dig into large datasets (transactions, funnels, clickstream, session data) and find the cut that changes a decision.\n* Separate cause from correlation, and explain why a number moved, not just that it moved.\n* Turn findings into action: a product change, a growth move, or a prioritised list a business head will act on.\n* Design, prompt, test and improve AI agents and ML models with engineering teams, and know when the output is wrong.\n* Contribute reusable pieces back to the shared platform so other businesses…"
   },
   {
-   "score_rank": 67,
+   "score_rank": 74,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1950,7 +2125,7 @@
    "description": "**About the Role**\nAt Amazon, we strive to be Earth's most customer-centric company, where people can find and discover anything they want to buy online. Innovation and creativity are built into our DNA and encouraged at all levels. Every day we solve complex technical and business problems with ingenuity and simplicity. We're making history, and the good news is we've only just begun.\n**Role Overview**\nAmazon is a highly data-driven company that is passionate about its customers, so it is vital that customers get their orders on time and with quality. We are looking for a Team Lead for our Produce Hub in Luhari, which is run by a third-party (3P) partner. You will help launch the Hub and ramp it up to full processing capacity. After that, you will independently manage daily end-to-end operations across inbound, outbound and ICQA (Inventory Control & Quality Assurance), and lead the 3P team to follow standard work with safety and quality in mind.\nKey job responsibilities\n**Key Responsibilities**\n*Hub Launch & Ramp-Up*\n- Help plan and carry out the launch of the Produce Hub.\n- Ramp the site up to the required processing capacity.\n*Daily Operations*\n- Independently manage daily end-to-end operations across inbound, outbound and ICQA.\n- Meet Amazon's performance and quality metrics while staying within the site's cost targets.\n- Closely monitor site health through daily 4M, 5S and inventory audits.\n- Act on audit findings and drive corrective actions to closure.\n*People & Safety*\n- Lead the 3P team that reports to you, and keep safety and morale high.\n- Make sure the team follows Amazon standard work, safety and quality practices.\n*Stakeholder Management*\n- Work with all stakeholders, including the 3P partner and internal Amazon teams, to keep operations running smoothly and give partners a great experience.\n- Escalate operational risks promptly, with data and recommended actions.\nA day in the life\n**Basic Qualifications**\n- Bachelor's degree.\n- 1–3 years of…"
   },
   {
-   "score_rank": 76,
+   "score_rank": 84,
    "score": 45,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -1985,7 +2160,7 @@
    "description": "About Us:\nPaytm is India’s leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Our mission is to serve half a billion Indians and bring them into the mainstream economy with the help of technology.\nAbout Paytm Travel\nPaytm Travel helps millions of Indians book flights, hotels, trains and buses inside the Paytm app and on paytm.com. We are now building a Corporate Travel portal: a self-serve platform where companies can sign up, set travel policies, approve trips and let their employees book business travel, with GST-compliant invoicing and the payment, credit and rewards strengths that Paytm already has.\nAbout the role\nYou will be the single product owner (single point of contact) for Corporate Travel, end to end and across all products. You will own the portal from 0 to 1 and then scale it: the corporate onboarding and admin experience, the booking flows for flights and hotels, the common platform (policies, approvals, payments, invoicing, reporting) and every integration in between. Engineering, Design, Business and Operations will look to you for one answer on what we build, in what order and why.\nWe work in an AI-first way. We expect you to use AI tools and agents in your daily work (analysis, PRDs, prototypes, monitoring) and to look for places where AI can make corporate travel simpler for admins and travellers.\nKey Responsibilities:\nOwn the Corporate Travel product end to end\nOwn the vision, roadmap and MVP scope for the Corporate Travel portal on desktop web and app. Decide what ships in the MVP and what follows, and keep one prioritised backlog across all products.\nAct as the single point of contact for Corporate Travel for Engineering, Design, Business, Sales, Finance, Customer Support and leadership.\nWrite clear PRDs, define acceptance criteria, run sprint planning with engineering, sign off UAT and own…"
   },
   {
-   "score_rank": 78,
+   "score_rank": 86,
    "score": 44,
    "section": "Non-IT / Other",
    "city_group": "Delhi NCR / Haryana",
@@ -2127,7 +2302,7 @@
    "description": "Amazon is looking for an Investigation Associate that has a background in transportation, risk management and data driven problem resolution skills. In this role the Investigation Associate will continuously work with stakeholders to build trust-based relationships in order to investigate suspicious activity and address escalations while creating long-term, systemic solutions for a world-class customer experience. In this role, the Investigation Associate will be responsible for a wide range of duties related to identity verification. Flexible to work in 24x7 shift and flexible week-offs\nKey job responsibilities\n- Conduct investigations\n- Take appropriate action to identify and help - minimize the risk posed by fraud or abuse patterns and trends\n- Consistently achieve daily/weekly/monthly targets and quality standards for investigations\n- Knowledge to systematically escalate problems or variance in the information\n- Experience to follow through on the resolutions to ensure they are delivered\n- Participate in ad-hoc projects and assignments as necessary\nA day in the life\n- Meet productivity, quality and other hygiene metrics/ goals\n- Share inputs for SOP enhancements\n- 6 months to 1 year of experience -Speak, write, and read fluently ( English ) -Experience with Microsoft Office products and applications -Work a flexible schedule/shift\n- Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. null\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the…"
   },
   {
-   "score_rank": 44,
+   "score_rank": 47,
    "score": 55,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2162,7 +2337,7 @@
    "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.\nWe are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce…"
   },
   {
-   "score_rank": 53,
+   "score_rank": 57,
    "score": 53,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2199,7 +2374,7 @@
    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\nWhat Is The Role Elastic, the Search AI company, is looking for a high-energy Enterprise Account Executive - Digital Native to drive net-new revenue and expansion within the digital native enterprise accounts. You’ll be the owner of a defined territory where you’ll build your own pipeline, tell the Elastic Search AI story, and close complex, multi-stakeholder deals in a consumption-based model. This role sits at the intersection of sales execution, technical fluency, and cross-functional collaboration—and is critical to our growth in the Enterprise segment.\nWhat You Will Be Doing\n• Own your territory &amp; build pipeline: Develop and execute a proactive outbound cadence (email, call, social) that generates ≥50 % of your booked opportunities.\n• Deep discovery &amp; qualification: Uncover pain, business impact, budget, and decision criteria using frameworks like MEDDPICC so you chase only the highest-confidence deals.\n• Value storytelling &amp; demos: Craft and deliver tailored narratives and live demos that map Elastic’s Search, Observability, and Security capabilities to measurable business outcomes.\n• Mutual deal strategy &amp; forecast accuracy: Collaborate with customers to build formal close plans and keep your CRM up-to-date, maintaining ≥90 % forecast accuracy within ±10 %.\n• Executive negotiation &amp; closing: Lead high-stakes contract…"
   },
   {
-   "score_rank": 57,
+   "score_rank": 62,
    "score": 51,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2234,7 +2409,7 @@
    "description": "About Us:\nPaytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile\nQR payments revolution in India, Paytm builds technologies that help small businesses with payments and\ncommerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with\nthe help of technology.\nAbout the team:\nPaytm Ads is digital advertising vertical that offers innovative ad solutions to clients across industries It offers\nadvertisers the opportunity to engage with 300Mn+ users who interact with over 200 payment; retail services,\nonline and offline - offered on the Paytm app. Paytm Ads maps the user transactions to their lifestyle choices\nand creates customized segmentation cohorts for sharp shooting ad campaigns to the most relevant TG.\nAdvertising Sales Manager:\nWe are hiring for the role of Advertising Sales Manager for FMCG, Consumer Internet, Gaming verticals. The\nresponsibilities would be as follows:\n● Become an expert in Paytm Ads solutions for businesses of all sizes and adapt recommendations\nquickly to suit varying client needs\n● Own end-to-end key business metrics like ads revenue, educate and lead strategic conversations with\nclients and navigate complex relationships\n● Be the voice of Paytm ads in the industry and present Paytm's advertising solutions to CXOs,\nmedia heads, brand managers, agency partners of large brands in the market\n● Build a strong pipeline of media briefs and respond with customized pitches and proposals aligned with\nthe client’s business and marketing objectives\n● Work closely with the campaign delivery and optimization team to monitor and deliver expected results\nto the advertiser\n● Lead initiatives which require significant cross team collaboration to build innovative advertising\nsolutions for key advertisers\n● Provide constant feedback to the product team to improve advertising performance and customer\nexperience.\nDesired Qualifications:\n● 7+ years of relevant…"
   },
   {
-   "score_rank": 62,
+   "score_rank": 68,
    "score": 48,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2271,7 +2446,7 @@
    "description": "About the Team\nOur Human Resources team operates as a strategic partner to the business, focused on cultivating a high-performance culture where exceptional talent thrives. Our work is fundamentally guided by the DICE (Democratize Internet Commerce for Everyone) mission, which underpins our approach to all people strategies. Our core mandate centers on two critical pillars: driving world-class Talent Density and continuously elevating Employee Experience. We achieve this by relentlessly attracting, developing, and retaining the highest caliber of professionals, ensuring that every individual contributes significantly to our success. Concurrently, we are committed to shaping an unparalleled employee experience—one defined by transparent communication, meaningful development, and a deeply engaging, inclusive culture. As stewards of the company's most valuable asset—its people—we design, implement, and champion people strategies that directly translate into sustained business growth and a position as one of India’s most sought-after e-commerce destinations.\nWithin HR, the COE builds the people programmes, policies and processes that Meesho runs on. It works across six charters:\nPerformance Management\nRewards\nCulture, Experience and Ways of Working\nTalent Density and Org Effectiveness\nTalent Management\nTalent Acquisition\nAbout the Role\nAs Manager HR in the COE, you will take charge of one charter at a time and be answerable for its results. You will find out what is getting in the way of our people, design a fix, and stay with it until it works. You will work closely with HRBPs and business teams, and present your thinking to leadership often.\nWe are currently hiring for the three charters described below, and you will be allocated to one based on factors such as how critical its projects are at that time. Ideally, you will rotate in 12-18 months. Your next move can be to any of the six HR COE charters, so you build experience across the COE. Each charter below starts…"
   },
   {
-   "score_rank": 63,
+   "score_rank": 69,
    "score": 48,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2306,7 +2481,7 @@
    "description": "About the Team:\nAt Meesho, we are building a next-generation Business Advisory, Governance & Risk function—one that goes\nbeyond traditional audit and compliance to actively shape how the business scales sustainably.\nThis team sits at the intersection of strategy, operations, and risk, working closely with leadership to identify control gaps, improve processes, create business operation frameworks and unlock efficiencies across the organization. From strengthening governance frameworks to enabling faster, smarter decision-making, we play a critical role in Meesho’s growth journey.\nWe operate with a first-principles mindset, a bias for action, and deep cross-functional collaboration. Team members gain exposure across business, product, supply chain, and finance—ensuring a steep learning curve and meaningful impact. Alongside high performance, we value strong team culture, ownership, and collective success.\nAbout the Role:\nThis is a high-visibility role with direct exposure to senior leadership and the Audit Committee. You will play a key part in strengthening governance at Meesho by shaping and presenting key findings, risk insights and control frameworks.\nThe role sits in the Business Advisory team, which covers internal audit and enterprise risk and reports to the CFO and the Audit Committee. This gives it independence, objectivity and strong oversight across Meesho's risk and control environment. You will act as a strategic advisor to the business, influencing decisions that improve efficiency, scalability and resilience.\nEnterprise Risk & Governance Carry out risk assessments across key business functions, including Supply Chain, Seller ecosystem, Customer Experience, Marketing and Technology Maintain and develop Meesho's ERM framework and risk register Internal Audit & Controls Plan and execute reviews under the risk-based internal audit plan Assess internal controls, recommend improvements and track them to closure Partnering with Business Teams Work closely…"
   },
   {
-   "score_rank": 64,
+   "score_rank": 70,
    "score": 48,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2343,7 +2518,7 @@
    "description": "About the Team\nDid you know that Meesho’s 0% seller commission helped sellers save over Rs 2 Billion? Making such impactful decisions couldn’t be possible without our rockstar Finance team. Here’s your chance to be a part of these growth stories😎\nAs Senior Manager - Taxation, you will be one among the 50+ professionals working in domains such as Financial Reporting, Finance Operations, Business Finance, Treasury Management and Taxation. The team consists of Chartered Accountants, Business experts and Engineers, who have previously worked for internationally renowned organizations.\nOur team believes in working hard and partying harder. We organise team trivia nights, board game marathons, and other fun events to foster our team spirit 💥\nAbout the Role\nAs Senior Manager – Direct Taxation, you will be a key member of the direct tax team for the Meesho group, working across the full range of direct tax matters, including compliance, assessments, appellate matters and intercompany transactions. You will work with internal teams, advisors and counsel to keep every group entity compliant and its tax matters well managed.\nYou will also strengthen the processes, controls and reconciliations that keep our tax numbers accurate and audit-ready, and guide team members to deliver to statutory timelines. The role works closely with finance, legal and business teams\nManage direct tax compliance for group entities, including income tax returns, tax audit, advance tax, TDS and transfer pricing filings Handle assessment proceedings end-to-end, including preparing submissions and coordinating responses to notices Manage appellate and litigation matters in coordination with external advisors and counsel Work on intercompany transactions, including pricing, agreements, transfer pricing documentation and benchmarking Own tax reconciliations, including Form 26AS/AIS to books, TDS ledgers, tax GL, intercompany balances and return-to-financials Prepare and review tax provisioning, deferred…"
   },
   {
-   "score_rank": 68,
+   "score_rank": 75,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2378,7 +2553,7 @@
    "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.\nWe are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce…"
   },
   {
-   "score_rank": 69,
+   "score_rank": 76,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2413,7 +2588,7 @@
    "description": "About MISUMI Americas\nMISUMI Americas, a division of MISUMI Group, is a leading provider of standard, configurable, and custom manufacturing solutions. By integrating a vast catalog of components with a world-class digital manufacturing platform, MISUMI Americas empowers engineers and procurement teams to accelerate innovation across the entire product lifecycle. With operations in the San Francisco Bay Area and Chicago, the company serves as a vital partner for the most innovative companies in the Americas.\nRole Summary (Impact in this Role): Objective / Purpose of the Position\nThe Senior Manufacturing Engineer – supports and improves critical manufacturing engineering functions across the digital manufacturing platform. The role operates at the interface between customers (product builders), Sales, Operations, Costing &amp; DFM, Quality and manufacturing partners.\nThe role is responsible for reviewing customer engineering packages, assessing CNC manufacturability, defining suitable processes and machine strategies, estimating should-cost and lead time, scrutinising manufacturing partner quotations, and providing practical design-for-manufacturability (DFM/DFx) recommendations. The engineer helps deliver technically robust and commercially competitive quotations so customers can move products into production efficiently.\nThis position reports to the Interim GM, India.\nAreas of Responsibility:&nbsp;\nEngineering Package Review &amp; Feasibility\n○ Review customer RFQ packages, including 3D models, 2D drawings, bills of materials, specifications and revision history, to establish scope, technical requirements and manufacturing feasibility.\n○ Identify missing, conflicting or unclear information and raise technical queries before quotation or process commitment.\n○ Interpret GD&amp;T, datum structures, geometric tolerances, surface-finish requirements and model-based definitions to determine inspection and process implications.\nCNC Process Planning &amp; Manufacturing…"
   },
   {
-   "score_rank": 70,
+   "score_rank": 77,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2448,7 +2623,42 @@
    "description": "About the Team\nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because of Meesho.\nFun fact: Nearly 7% of India’s households shop with us. 😉\nWe are driven by a ‘user-first’ mindset. We have a strong bias for action. Above all, our team is driven by impact, not features. We drive ‘problem discovery’ & delivery - not only obsess over “what to build”, but execute with rigour to create impact.\nBut there’s more – we love to have fun as much as we love to work hard. From movie buffs to sportspersons, we have a super cool team. So, if a game of badminton after a day of brainstorming at work sounds like something you would love to do, then join us!\nAbout the Role\nWe are looking for a Product Manager 2 who is passionate about solving high-impact problems in a fast-paced start-up environment with a high degree of autonomy. This is inherently a cross-functional leadership role where you will work closely with teams such as software engineering, UX design, category management, marketing, operations, finance, etc. to bring a new product to life.\nMarket & Customer Understanding: Understand the e-commerce market and needs of customers/sellers deeply through landscape analysis, customer interviews, user research, competition analysis and other qualitative/quantitative techniques. Problem Identification & Prioritization: Adopt a structured approach to identify what problems need to be solved and break them down into smaller chunks. Prioritize what problems need to be solved now vs. later. Solution Discovery: Facilitate a process to come up with the best technology-led ideas to solve the prioritised problems. Harness the creativity of not just yourself but of…"
   },
   {
-   "score_rank": 79,
+   "score_rank": 78,
+   "score": 47,
+   "section": "Non-IT / Other",
+   "city_group": "Bangalore",
+   "geo_rank": 6,
+   "posted": "2026-12-28",
+   "age_days": 3,
+   "title": "Senior Manager, Technical Consulting - Claudeforce / AIForce",
+   "company": "Salesforce",
+   "location": "India - Bangalore India - Hyderabad India",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "no",
+   "exp_years_est": 10.5,
+   "exp_hint": "Experience: 10–14+ years of experience in technology consulting, ente",
+   "exp_label": "10-14 yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "(Nice to Have) Salesforce Architecture Experience: Strong familiarity with the Salesforce platform ecosystem—such as Agentforce, Data Cloud, Apex, Lightning Web Components (LWC), Salesforce APIs, or enterprise CRM data models—and patterns for integrating external LLMs (Claude, OpenAI, Copilot)",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "JR372345-1",
+   "req_id": "JR372345",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1",
+   "source": "workday",
+   "cities": [
+    "Bangalore"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nCustomer Success\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nAbout the Role We are looking for a hands-on, client-facing Senior Manager, Claudeforce / AIForce to lead the architecture, engineering, and delivery of next-generation agentic AI solutions built primarily on Anthropic’s Claude ecosystem , alongside OpenAI and Microsoft Copilot / Azure OpenAI platforms. Operating at the intersection of frontier AI and enterprise transformation, you will partner directly with business stakeholders and enterprise clients to turn complex operational challenges into secure, scalable, production-grade AI workflows. You will lead a team of AI engineers and solution architects while remaining deeply technical yourself—guiding engagements from initial discovery and rapid prototyping through enterprise deployment and adoption.\nWhat You Will Do\n• Lead Client & Stakeholder Engagements (Discovery → Production) Partner with enterprise clients, business leaders, and delivery teams to identify high-ROI AI use cases, define technical scope, and prove value quickly through working prototypes and MVPs.Translate ambiguous business problems into concrete agentic architectures, leading technical workshops, executive readouts, and solution…"
+  },
+  {
+   "score_rank": 87,
    "score": 44,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2483,7 +2693,7 @@
    "description": "Amazon Advertising operates at the intersection of advertising and ecommerce and offers advertisers a rich array of innovative advertising solutions across Amazon’s mobile and desktop websites, proprietary devices and DSP solution. We believe that advertising, when done well, can enhance the customer experience and generate a positive return on investment for our advertising partners. We are looking for a highly motivated Ad Sales Specialist to join our talented team to help scale our growing Advertising program. Ad Sales Specialists partner with category team and other internal Amazon business stakeholders to drive advertiser success.\nAs an Ad Sales Specialist you must be passionate about understanding the range of advertising products, business drivers for performance etc. and act as a consultant to advertisers and enable them for success.\nYou will play a key role in the Ad Sales team for growing the business by being the subject matter expect & owner of advertising related initiatives for your category.\nYou possess strong analytical ability, and will develop deep expertise in Amazon’s products and proprietary metrics to build winning campaigns and optimizing performance to derive insights and meet our advertisers’ needs. You also thrive in ambiguous situations, with exemplary stakeholder management and communication skills, helping you work across global locations.\nKey job responsibilities\n- Build solid relationships with advertisers, advertising agencies, medium and small brands/ clients, displaying a dedication to delivering first-class service and online advertising solutions\n- Liaise with Marketing, Product management, and Ad operations to help Brand launch on Amazon Advertising by formulating brand-centric projects/program for adoption\n- Educate brands on Amazon Advertising offering. Also help analyze campaign performance against key metrics to identify, recommend, and implement optimizations to help Medium/small brands to increase efficiency, drive high…"
   },
   {
-   "score_rank": 81,
+   "score_rank": 89,
    "score": 42,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2521,7 +2731,7 @@
    "description": "Almost every marketing playbook out there was written before Claude and ChatGPT.\nBack then, a buyer would Google, open ten tabs and fill a form. Today they ask AI, get three names, and have a favourite before they ever see your website.\nNobody in SaaS has written the new playbook yet. We think you could be the one to write it, from Bengaluru, with a team that already works with AI every day.\nYou should be able to build and manage more AI agents and fewer humans. You will work directly with the CEO and have one big goal: triple our marketing pipeline.\nEvery growing company has its data scattered. Some of it sits in the CRM, some in ad accounts, some in payments, some in the product database. Ask one simple question across all of them and somebody loses a week. You have probably sat in a meeting where two dashboards showed two different CAC numbers. Hevo takes care of that. We bring all this data into a warehouse like Snowflake, BigQuery or Databricks, and keep it fresh. Our customers don’t have to build the pipelines or look after them. Here’s what’s live and what’s coming: Connect AI: We’ve built agentic systems that create data connectors and maintain them on their own. No one else in the industry has been able to do this. Reverse ETL is in the works. It sends data from the warehouse back into the tools that sales, marketing and support teams use every day. More AI products are planned. You will help take them to market. Our buyers are data engineers and data leaders at mid-market companies, mainly in the US. They are smart, busy and quick to spot fluff. The most exciting problem statement is how to build a demand generation playbook for the AI world. Getting there means working through questions like these: What makes an AI assistant recommend one data tool over another? How do we put more behind the paid campaigns that bring real buyers? What would make a busy data leader give us an hour for a webinar, or a whole evening for an event? How do we get people who…"
   },
   {
-   "score_rank": 85,
+   "score_rank": 93,
    "score": 41,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2558,7 +2768,7 @@
    "description": "About MISUMI Americas\nMISUMI Americas, a division of MISUMI Group, is a leading provider of standard, configurable, and custom manufacturing solutions. By integrating a vast catalog of components with a world-class digital manufacturing platform, MISUMI Americas empowers engineers and procurement teams to accelerate innovation across the entire product lifecycle. With operations in the San Francisco Bay Area and Chicago, the company serves as a vital partner for the most innovative companies in the Americas.\nImpact In This Role\nThe Senior HR Business Partner will be a key driver in navigating complex organizational change, supporting the integration of Fictiv and MISUMI Americas, and strengthening the People operating model required for the next stage of growth. This role will partner closely with senior leaders to clarify how work gets done, how decisions are made, how leaders communicate, and how teams move from alignment to execution.\nThis role will help shape a unified voice for MISUMI Americas’ Employer of Choice model by&nbsp;reinforcing how we work, how we show up, and how we build a high-performing organization in a growth environment. Success requires strategic judgment, operational discipline, and strong change leadership, along with the ability to constructively challenge the business when unclear ownership, delayed decision-making, or legacy ways of working create friction or slow execution.\nWhat You’ll Be Doing\nThe role will have an approximately 80% focus on HR Business Partnering and 20% on HR.\nOperations, primarily supporting our GCC operations in the US shift with the flexibility to work swing shifts as required. It will own the overall People Operations function for Bangalore and provide leadership and direction to the Senior HR Generalist. Over time, the scope may also expand to include end-to-end HR Operations support as per business requirement.\nA. HR Business Partnering – 80%\n• Strategic business partnering - Partner with Bangalore business…"
   },
   {
-   "score_rank": 86,
+   "score_rank": 94,
    "score": 41,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2593,7 +2803,7 @@
    "description": "• Any location\n• 7+ Years Proven experience as an SAP Functional Consultant with a focus on the SAP Controlling module.\n• Minimum 2 Implementation experience is Mandatory\n• To be able to work as SME for SAP Controlling Module\n• Expertise in SAP S/4 HANA , particularly in Controlling components (EC-PCA, CO-PA, CO-PC, CCA). Minimum 3 Implementation Project experience\n• Proficient in Controlling, Product Costing, Cost Object Controlling\n• Should be Open to Travel\nMaterial Ledger (Actual Costing), Overhead Management, Transfer\nPrice, Cost Center Accounting, Profitability Analysis (COPA), General\nLedger and Asset Accounting\n• Strong customization and configuration skills in SAP Controlling.\n• Strong integration knowledge with other SAP modules like: SAP PP, MM, SD, PM , PS\n• Experience working in global project environments and collaborating with international teams.\n• Ability to work independently, meet project deadlines, and adapt to a dynamic project environment.\n• SAP certification is a plus\nmba , icwa, CMA\n6-10 yrs"
   },
   {
-   "score_rank": 87,
+   "score_rank": 95,
    "score": 41,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2630,7 +2840,7 @@
    "description": "About the role\nTo ensure seamless execution of HR operational activities, employee lifecycle management, employee engagement, talent acquisition support for contractual workforce, office administration, facilities, asset management and management support, ensuring smooth and efficient day-to-day operations and a positive employee experience across MPS locations.\nKey Responsibilities\n1. HR Operations & Employee Lifecycle Management\n•Coordinate joining, onboarding and exit formalities for employees, externals, interns and consultants.\n•Manage offer letters, welcome communications, joining kits, birthday and milestone celebrations.\n•Coordinate employee evaluations, milestone updates and related communications.\n•Manage HRMS data maintenance, employee records and necessary corrections.\n•Coordinate external and intern onboarding with TA, Purchase and HRS teams.\n•Support recruitment activities, CV screening and interview coordination.\n•Address employee queries related to HR policies, procedures, benefits and employee lifecycle processes, ensuring timely resolution or escalation to the concerned teams.\n•Drive employee engagement initiatives and coordinate employee connect programmes, engagement activities and celebrations.\n•Coordinate employee engagement surveys, feedback collection and follow-up on action plans.\n•Support Talent Acquisition activities for the contractual workforce, including manpower requirement coordination, candidate sourcing, CV screening, interview scheduling, selection follow-ups and onboarding coordination.\n2. IT & Asset Management\n•Coordinate IT access requirements, including NT-ID creation/deletion, VPN, MS 365, SAP, folder access and other system permissions.\n•Manage allocation and retrieval of laptops, mobiles, tablets, SIM cards, IT accessories and other company assets.\n•Coordinate with IT and DSP teams for access provisioning, deactivation and asset-related requirements.\n•aintain asset accountability for employees, externals, interns and…"
   },
   {
-   "score_rank": 88,
+   "score_rank": 96,
    "score": 41,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2667,7 +2877,7 @@
    "description": "The Role\nYou will build and run Bosch MPS’s global marketing engine, and you will be measured on one thing: qualified pipeline that turns into revenue. That pipeline comes from three sources: our own digital demand generation, our partners, and our channels. You will own all three. This is a hands-on builder role. You will design and run campaigns yourself, write and ship content, and stand up the partner and channel programmes that multiply a lean team into global reach.\nWhat You Will Own\n1. Positioning and narrative\n• Own the Bosch MPS story globally: one clear, differentiated narrative across products, regions and the vehicle’s life, from factory to road, city, fleet and finance.\n• Turn technical capability into language a buyer understands, for CTOs, CFOs, heads of fleet and partners alike.\n• Balance one global message with local adaptation for Europe, North America and India.\n2. Digital demand generation\n• Build, launch and personally optimise digital-first programmes: LinkedIn, SEO/SEM, webinars, video and account-based campaigns for strategic accounts.\n• Run full-funnel lead scoring and qualification, with accountability from first touch through MQL/SQL to closed-won.\n• Power product-led and self-serve adoption loops for products sold online or through marketplaces.\n3. Partner-led demand generation\n• Build a partner marketing programme that generates pipeline, not just visibility: joint value propositions, joint campaigns and co-sell plays with technology partners, ISVs, system integrators and financial-services partners.\n• Run joint marketing plans per strategic partner, each with goals, budget, campaign execution and ROI measurement; govern market development funds (MDF) and move spend to what works.\n• Turn joint wins into customer stories and references that partners and our sellers actually use.\n4. Channel and marketplace demand generation\n• Design and scale channel programmes (resellers, system integrators, distributors) with the enablement, kits and…"
   },
   {
-   "score_rank": 89,
+   "score_rank": 97,
    "score": 41,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2702,7 +2912,7 @@
    "description": "The L&D Partner translates business priorities into targeted capability-building solutions for BTC-IN. Acting as the single point of contact for L&D, the role partners with business leaders and HRBPs to identify skill gaps, shape learning strategies and drive measurable learning impact. The role owns the learning portfolio, budget, delivery and governance, ensuring focused investments and a future-ready workforce.\nKey Responsibilities\n1. Business Partnering & Needs Assessment: Partner with business leaders and HRBPs to translate business priorities into capability requirements, identify skill gaps and define focused learning plans.\n2. Learning Strategy & Solutions: Develop and execute annual learning plans, designing impactful learning solutions across classroom, digital, blended, on-the-job and AI-enabled formats.\n3. Learning Delivery & Execution: Drive end-to-end execution of learning initiatives, from solution design and stakeholder alignment to delivery and impact assessment.\n4. Portfolio & Budget Management: Own the L&D portfolio and budget, prioritise high-impact interventions, optimise investments and ensure cost-effective utilisation.\n5. Governance & Partner Management: Drive L&D standards, processes and governance while managing external vendors, faculty and learning partners to ensure quality and effectiveness.\n6. Learning Impact & Analytics: Measure learning effectiveness and business outcomes through relevant KPIs, evaluation frameworks and dashboards; translate insights into actionable improvements.\n7. Digital Learning & Adoption: Drive adoption of LMS/LXP and digital learning solutions, leveraging technology and AI to enhance learning accessibility, effectiveness and reach.\n8. Continuous Improvement & Strategic Insights: Anticipate emerging capability needs, identify improvement opportunities and provide data-driven recommendations to business leadership.\n• Postgraduate degree in HR, L&D, organizational psychology, education or a related field.\n• An…"
   },
   {
-   "score_rank": 91,
+   "score_rank": 99,
    "score": 37,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2739,7 +2949,7 @@
    "description": "Amazon, a Fortune 500 company based in Seattle, Washington, is the global leader in e-commerce. Since Jeff Bezos started Amazon in 1995, we have significantly expanded our product offerings, international sites, and worldwide network of fulfillment and customer service centers. Today, Amazon offers everything from books and electronics to tennis rackets and diamond jewelry. We operate sites in Canada, China, France, Germany, Italy, Japan, Spain and United Kingdom and maintain dozens of fulfillment centers around the world which encompass more than 26 million square feet.\nAmazon’s Last Mile Analytics & Quality team is looking for an enthusiastic, customer obsessed Program Manager to manage projects, implement and improve metrics, work in collaboration with Amazon’s technology, product, business and operations teams to create solutions for our internal and external customers.\nTo be successful in this role, you need a passion for making data driven decisions which will have direct impact on the customer experience. Some keys to your success are the ability to be an effective communicator to various audiences. The ability to remain flexible and adept to learning new tools and systems is instrumental your role on the team. Our environment is deadline driven, fast paced and requires you to be detail-oriented and comfortable interacting or working with multiple teams (business and technical).\nThe ideal candidate has a background of running large, cross-functional projects. The candidate is as comfortable working on high-level strategy and design, as they are rolling-up their sleeves and working on implementation. They have demonstrated the ability to build customized logistics solutions, drive process improvement, standardize procedures and eliminate the root cause of defects within current systems. This job will require strong communication skills while having the ability to work independently in a high pressure, and often ambiguous, work environment. Passion and drive…"
   },
   {
-   "score_rank": 92,
+   "score_rank": 100,
    "score": 37,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2774,7 +2984,7 @@
    "description": "Product Managers are the builders at Amazon. They own building new features, tools, processes, and businesses, then scaling them to serve hundreds of millions of customers.\nAmazon is looking for a motivated product leader within the External Fulfillment Organization. The Seller Assurance for E-Commerce Transactions (SAFE-T) product suite enables worldwide sellers across 16 countries to manage their reimbursement claims. We envision SAFE-T as the go-to capability for all seller reimbursements across every fulfillment program on Amazon, providing the highest levels of seller experience and investigator experience. Our goal is to ensure that resolutions are timely, transparent, and accurate while maintaining a high bar on financial prudence. We continuously innovate to improve seller experience, investigator experience, and abuse detection capabilities that help reduce Amazon's cost to serve. SAFE-T captures signals from sellers that are critical for the larger ecosystem to detect and deter abuse.\nOne of our key strategic priorities is to continuously invest in capabilities that make the best use of these seller signals and detect abuse on returns, refunds, and concessions upstream. Building these capabilities requires integration with products and systems managed by partner teams focused on buyer abuse prevention, net cost of refunds and concessions reduction, international machine learning, and cost of business waste. The product leader in this role will understand how these different systems interact, identify opportunities where signals can be leveraged more efficiently upstream, and engage with the relevant teams to build the needed capabilities worldwide for external fulfillment channels. You will work closely with cross-functional teams including global business teams, user experience and research, program management, and transportation to identify new opportunities and develop innovative solutions that reduce cost to serve.\nA successful candidate will be a…"
   },
   {
-   "score_rank": 93,
+   "score_rank": 101,
    "score": 37,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2809,7 +3019,7 @@
    "description": "Do you thrive in fast paced and highly ambiguous environments that challenge your analytical abilities and creativity? Want to be part of an ever-growing third-party sellers in the UAE marketplace team? we are seeking a Category Merchant Manager to shape the future of our 3rd party marketplace.\nThe Category Merchant Manager is responsible for converting data into actionable business insights. They are analysis experts who leverage a variety of data platforms and analytical tools to provide timely, meaningful, and consumable information. They ensure data quality and build scalable tools. They communicate findings with the most effective and influential methods.\nThe ideal candidate will leverage advanced analytical and problem-solving skills, combined with a passion for delivering actionable business insights. We seek individuals who excel in communication, are self-motivated, adaptable, and possess strong prioritization abilities. Candidates with experience working closely with business teams are preferred, as this role combines business analytics with strategic thought partnership alongside the category leader.\nThe breadth and depth of experience gained in the Category Merchant Manager role will equip a candidate to rotate into other roles across Amazon on their path to become among Amazon future leaders.\nKey job responsibilities\n- Retrieving and analyzing large sets of data using Excel, SQL, and other data management systems\n- Designing and implementing reporting solutions to enable stakeholders to manage the business and make effective decisions.\n- Maintain category's on-going reviews: own category's weekly/monthly/quarterly reviews via establishing a tracking mechanisms to enable team track their progress while recommend best track of action to grow/recover\n- Define category's growth opportunities: Work closely with Category Leader and account managers on planning and business strategy, drive best-in-class customer experience and maximize Selling partners…"
   },
   {
-   "score_rank": 94,
+   "score_rank": 102,
    "score": 35,
    "section": "Non-IT / Other",
    "city_group": "Bangalore",
@@ -2881,7 +3091,7 @@
    "description": "The Amazon Books Risk Management team is looking for a Risk reviewer our Kindle Books Self-Publishing Operation. This is an exciting opportunity to work on highly visible projects and be part of history in the making!\nThe BRM Risk Reviewer will:\nEvaluate content appropriateness compliance for books submitted through Amazon.com's Kindle Direct Publishing\nEffectively prioritize work time to ensure productivity and fulfill team standards for time spent in order to consistently achieve service levels\nIdentify opportunities to eliminate process redundancy\nLeverage technology and innovation to bring continuous improvement to the operational processes\nWorks effectively in a cross-functional environment\nCandidate will be responsible for ensuring program compliance by conducting research to minimize risk to the Kindle Store\nDraft SOPs for the team to improve the customer experience and/or internal efficiency\nAssist team with performance improvement efforts\nIdentifies gaps in controls and processes and escalates to manager\nMaintain subject matter expertise specific to job functions and general industry awareness\nDrive root cause analysis of escalations\n- Experience in English-language communication skills, both written and verbal\n- Maturity and ability to review explicit adult content from a clinical perspective. This includes nudity, strong language, etc.\n- Possess accountability for executing the self-publishing review to achieve operational goals.\n- Experience in identifying opportunities to simplify and/or automate complex processes.\n- Educational qualification of Bachelor’s Degree or Higher. (Should have completed graduation and have documentary evidence of the same like Provisional Certificate and/or Degree Certificate)\n- 2+ years of work experience\n- Experience in content creation or copy editing, including online publishing\n- Experience with process improvement, Kaizan, and Six Sigma, or experience in creating process improvements with automation and analysis\n-…"
   },
   {
-   "score_rank": 80,
+   "score_rank": 88,
    "score": 43,
    "section": "Non-IT / Other",
    "city_group": "Chennai",
@@ -2988,7 +3198,44 @@
    "description": "In the Worldwide Returns, ReCommerce & Sustainability (WW RR&S) group at Amazon, we are dedicated to ‘making zero happen’ – zero cost of returns, zero waste, and zero defects – to benefit our customers, company, and environment. We are an agile and inclusive organization that constantly innovates to create long-term value by investing in our people and our planet, not simply focusing on the bottom line.\nWW R&R includes business, product, operations, data, and software engineering teams, who together manage the lifecycle of returned and damaged products. In WW R&R, you will partner across these teams to help customers discover great deals on quality used, rentals, and open box items; get the most value out of Amazon’s products; improve the customer returns experience; and reduce defects, waste, and cost in reverse logistics processes. You will be a leader, a builder, and an owner, collaborating cross-functionally with technical, operations, and business teams to design scalable and automated solutions to customer problems.\nAmazon is Earth’s most customer-centric company and in WW R&R, the Earth is our customer too. Come join us and innovate with the Amazon Worldwide Returns, ReCommerce & Sustainability team!\nWe are hiring an experienced Catalog Specialist to help us grow our business in innovative ways. In this role, you will work closely with our product, technology and science teams to support new Machine Learning (ML) models and data science classification algorithm development – all helping to delight our customers through new experiences throughout their Amazon shopping journey.\nNeed candidates in language proficiency in: German\nKey job responsibilities\n• Work closely with our product, technology, and science teams to support Machine Learning (ML) models\n• Perform data annotation required to train and evaluate ML models effectively\n• Support data scientists in the development of classification algorithms\n• Collaborate with cross-functional teams to ensure data…"
   },
   {
-   "score_rank": 41,
+   "score_rank": 27,
+   "score": 65,
+   "section": "Non-IT / Other",
+   "city_group": "Hyderabad",
+   "geo_rank": 9,
+   "posted": "2026-12-24",
+   "age_days": 7,
+   "title": "Sales Compensation Associate Analyst +AI",
+   "company": "Salesforce",
+   "location": "India - Hyderabad",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "yes",
+   "exp_years_est": 3,
+   "exp_hint": "work experience, etc.) 3+ years of relevant experience in sales compensation",
+   "exp_label": "3+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "Experience with Salesforce, Agentforce, and automated sales compensation platforms such as Salesforce Spiff. Hands-on experience building Claude Skills, custom AI agents, and multi-step agentic workflows. Understanding of Retrieval-Augmented Generation (RAG), knowledge bases, and grounding AI",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": true,
+   "id": "JR366514",
+   "req_id": "JR366514",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+   "source": "workday",
+   "cities": [
+    "Hyderabad"
+   ],
+   "domains": [
+    "Sales & Marketing"
+   ],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nFinance\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nWhat You’ll Be Doing & Why It Matters\nWe are looking for an Associate Analyst to join our Global Incentive Compensation (GIC) team in Hyderabad. The candidate will support Sales inquiries related to variable compensation while maintaining positive relationships with sales representatives and sales management.\nThe ideal candidate will have a strong understanding of sales compensation, data analytics, data science, and hands-on experience in building AI agents. The candidate should be passionate about leveraging AI and automation to improve operational efficiency, accelerate case resolution, and drive process innovation.\nThe candidate should be comfortable working with cross-functional and global teams, investigating complex compensation issues, and delivering accurate solutions while adhering to established policies and processes.\nCore Responsibilities & Scope\n• Manage the monthly commission process for Salesforce direct sales, including understanding and applying commission plans, validating commission calculations, and managing exception requests in accordance with established policies.\n• Design, build, test, deploy, and maintain AI agents to support compensation case…"
+  },
+  {
+   "score_rank": 44,
    "score": 56,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3023,7 +3270,7 @@
    "description": "The Selling Partner Communities (SPC) organization builds lasting connections with and among our Selling Partners, helps drive their success, and ensures that public perception mirrors the reality that Amazon is a great place for our Selling Partners to build and grow thriving businesses. Amazon Seller Forums are used by over one million Selling Partners to connect with each other and Amazon, to get critical information and advice on how to successfully maintain their Amazon Seller business. We are looking for an entrepreneurial Associate Community Manager who wants to play a critical role in shaping our community engagement efforts with Selling Partners across Amazon's Seller Forums and Social Media channels. The ideal candidate has a strong sense of ownership and thrives in an ambiguous environment where they can have a direct impact on the Selling Partner Experience with Amazon. They enjoy building strong internal and external relationships, have excellent communication skills and high judgement. The Seller community landscape is constantly changing and growing - across both Forums and Social Media. This role requires an individual who can simultaneously dive deep into the day-to-day issues of our Selling Partner Community and at the same time think big about emerging community engagement trends and seller experience opportunities.\nGaining a deep understanding of our global Selling community and their needs by building authentic and meaningful relationships with and between Amazon Sellers across Forums and Social Media channels.\nResponding to and resolving Seller cases in Amazon Seller Forums across assigned categories, ensuring timely, high-quality responses that meet defined SLAs.\nModerating Social Media channels to triage escalations, and identifying valuable Seller conversations.\nModerating Seller Forums threads to ensure community guidelines adherence, identifying and escalating policy violations, and managing thread health.\nPartnering with product,…"
   },
   {
-   "score_rank": 45,
+   "score_rank": 48,
    "score": 55,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3058,7 +3305,7 @@
    "description": "Are you an experienced Program Manager?\nHave you ever thought about what it takes to detect and prevent fraudulent purchases among hundreds of millions of e-Commerce transactions in different countries? What would you do to create a trusted marketplace where millions of buyers and sellers can safely transact online? What kinds of processes and systems would you build to maximize customer satisfaction and proactively identify and neutralize new and growing fraud threats? Amazon is seeking an experienced Program Manager with strong bias for action, ability to dive deep, and has experience leading multi-organizational initiatives for our global risk team.\nOur mission in Buyer Risk Prevention (BRP) is to make Amazon the safest place to transact online. BRP safeguards every financial transaction across all Amazon sites, while striving to ensure that these efforts are transparent to our legitimate customers. As such, BRP designs and builds the software systems, risk models and operational processes that minimize risk and maximize trust in Amazon.\nKey job responsibilities\nProgram Management: co-lead global Gift Cards program with cross-functional teams focused on the delivery of new features, service, products, or system. Gather business requirements, document functional and design specifications, identify appropriate resources needed, assemble the right project team, assign individual responsibilities, and develop the milestones and launch schedule to ensure timely and successful delivery of the project.\nChange Management & Innovation: Develops and/or influences new ideas/approaches. Establishes procedures, plans and practices which promote the adoption of appropriate solutions and sustainability of desired results in complex operational environments. Develops strategies to enhance decision making.\nResults & Accountability: Ensures that effective controls are developed and maintained across the organization. Takes corrective action, as appropriate. Strong commitment…"
   },
   {
-   "score_rank": 60,
+   "score_rank": 66,
    "score": 49,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3095,7 +3342,7 @@
    "description": "Amazon’s Last Mile Analytics and Quality team is seeking an experienced program manager to lead program(s) and/or escalations management for the space of worldwide voice of customers in the Amazon Geospatial domain. In this vertical, we drive initiatives by partnering with various teams in Last Mile to reduce delivery defects while improving Last Mile operational efficiency.\nAn ideal candidate has solid program management skills and is eager to develop them further. S/he has the ability to implement and maintain processes and mechanisms to effectively support program execution. S/he should be comfortable with data analysis, assisting in process improvements, and helping to standardize procedures under guidance. The candidate should be able to identify issues within current systems and contribute to resolving them.\nThis job requires good communication and interpersonal skills, with the ability to work collaboratively in a team environment while also managing tasks independently. The successful candidate will be capable of addressing logistical challenges, show initiative in problem-solving, and demonstrate a strong commitment to completing projects and delivering results.\nThe ideal L4 Program Manager will be detail-oriented, organized, and able to juggle multiple priorities effectively. S/he should be proficient in using project management tools and be ready to learn and adapt to new methodologies and technologies in the world of geospatial data.\nKey job responsibilities\nResponsibilities include, but are not limited to:\n- Own the Program, define and achieve KPIs; Drive performance improvement initiatives.\n- Develop and monitor program metrics to identify potential issues in last mile deliveries.\n- Identify patterns of defects that will help us build initiatives to reduce defects at scale.\n- Ability to pull data and perform deep-dives and root-cause analysis as needed.\n- Lead initiatives to identify and eliminate root causes of defects in order to reduce defects and…"
   },
   {
-   "score_rank": 65,
+   "score_rank": 71,
    "score": 48,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3132,7 +3379,42 @@
    "description": "About the Role\nWe are looking for a Senior Workday Integrations Engineer to own the architecture, delivery, and reliability of integrations across our People Tech landscape. You will design and deliver complex integrations between Workday and internal and external systems, set technical standards, mentor engineers, and act as the technical authority for Workday integrations and Workday Extend.&nbsp;\nYou’re excited about this opportunity because you will…\nIntegration Architecture and Delivery&nbsp;\n• Partner with stakeholders and senior leaders to translate business needs into integration architecture, design, and delivery plans.&nbsp;\n• Architect and build scalable, secure integrations between Workday and internal and external systems using Workday Studio, EIB, Core Connectors, PICOF/PECI, Cloud Connectors, and Document Transformation.&nbsp;\n• Define integration patterns, error-handling, monitoring, and data-security standards; review designs and code from other engineers.&nbsp;\n• Own the end-to-end testing strategy, including data accuracy, performance, and exception management. • Act as the escalation point for production issues; drive root-cause analysis and lasting fixes for existing integrations.&nbsp;\n• Maintain integration documentation, runbooks, and a detailed change log.&nbsp;\nPlatform Strategy and Enhancement&nbsp;\n• Lead design and delivery of custom Workday Extend applications, from requirements through release. • Identify, propose, and implement platform improvements and automation that reduce manual effort and technical debt.&nbsp;\n• Lead integration readiness for Workday biannual releases, including impact analysis, regression testing, and remediation.&nbsp;\nCompliance and Collaboration&nbsp;\n• Work with HR, Security, and Audit teams to ensure system security, business process compliance, and alignment with SOC and SOX requirements.&nbsp;\n• Mentor and coach engineers; run design reviews and share best practices across the team. • Engage with the…"
   },
   {
-   "score_rank": 71,
+   "score_rank": 72,
+   "score": 48,
+   "section": "Non-IT / Other",
+   "city_group": "Hyderabad",
+   "geo_rank": 9,
+   "posted": "2026-12-28",
+   "age_days": 3,
+   "title": "Security Solution Product Manager, Office of the CISO",
+   "company": "Salesforce",
+   "location": "India - Hyderabad",
+   "work_mode": "unspecified",
+   "multi_city": false,
+   "fit_0_5": "no",
+   "exp_years_est": 6.5,
+   "exp_hint": "Minimum Requirements 6+ years of product management experience delivering",
+   "exp_label": "6+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "Experience in cybersecurity, governance, risk, and compliance, or enterprise software sold to security leaders. Experience with the Salesforce platform, Agentforce, or AI products. Experience turning internal tools into products for external customers. Unleash Your Potential When you join",
+   "bulletin_pick": "",
+   "new_today": false,
+   "already_sent": false,
+   "id": "JR368736",
+   "req_id": "JR368736",
+   "status": "open (ATS verified)",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
+   "source": "workday",
+   "cities": [
+    "Hyderabad"
+   ],
+   "domains": [],
+   "internship": false,
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nProduct\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nWhat You'll Be Doing & Why It Matters\nGlobal Solutions Development sits in the Office of the Chief Information Security Officer (CISO) at Salesforce. You manage the products we build for our own security and customer engagement teams, then shape them into solutions we offer to the security leaders of our customers.\nThe focus starts with internal products and moves toward external solutions as they go live.\nCore Responsibilities & Scope\n• Own the roadmap and one-year plan for a suite of internal security products, working daily with engineers and security experts.\n• Define requirements and success measures, and turn feedback from users and customers into prioritized work.\n• Package internal products into external solutions, including positioning, launch plans, and pricing input.\n• Share progress and trade-offs with leaders, and use AI tools to speed up research, analysis, and documentation.\nMinimum Requirements\n• 6+ years of product management experience delivering software from idea to launch.\n• Experience writing clear requirements and managing a backlog with engineering teams.\n• Experience communicating with technical and executive stakeholders.\n• Ability to define…"
+  },
+  {
+   "score_rank": 79,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3169,7 +3451,7 @@
    "description": "Designation: Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience\nTeam: Finance Operations Risk, Governance and Experience (FORGE), Finance Operations (FinOps) Controllership\nLocation: Hyderabad, India (Work from Office)\nJob Type: Full Time, Regular\nOVERVIEW\nAmazon is seeking a Senior Risk Manager to join the Finance Operations Risk, Governance and Experience (FORGE) team within Finance Operations (FinOps) Controllership. This is a strategic, high ownership risk leadership role that strengthens Amazons risk and control environment across complex, global Finance Operations processes, with a primary focus on Accounts Receivable (AR) and Payroll.\nYou will operate at the intersection of risk management, internal audit, controllership, process transformation, technology, and business operations. You will assess processes end to end, identify emerging and material risks, evaluate control effectiveness, and partner with senior stakeholders to design and implement sustainable solutions.\nThis role is built for someone who thrives in ambiguity. The risks are not always obvious, ownership often spans multiple organizations, and the right answer frequently requires connecting data, processes, systems, policies, and controls across the company. You will not just identify problems. You will architect solutions, influence stakeholders, and drive measurable risk reduction.\nKEY JOB RESPONSIBILITIES\nLead the scoping, planning, and execution of complex audits, inspections, and risk assessments across Finance Operations, with particular focus on Accounts Receivable and Payroll.\nConduct end to end assessments spanning process design, policy, organization structure, systems, technology, regulatory requirements, and internal controls.\nEvaluate the design and operating effectiveness of controls, identify control gaps, and quantify the potential impact of identified risks.\nIdentify emerging and material risks across Finance Operations and develop data driven…"
   },
   {
-   "score_rank": 72,
+   "score_rank": 80,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3204,7 +3486,7 @@
    "description": "Amazon's Global Real Estate and Facilities (GREF) is seeking a results-driven and agile Program Manager to lead operational excellence initiatives within our Workplace Support function. This role will drive end-to-end project delivery, process standardization, and change management across a global portfolio supporting corporate offices in more than 60 countries and a workforce of 300,000+ employees.\nThe ideal candidate combines strong project management expertise with a passion for continuous improvement and a modern mindset toward AI-enabled operations. You will partner with facilities management teams, service delivery partners, and regional stakeholders to deliver programs that measurably improve service quality, reduce defects, and elevate the employee experience. A secondary but critical dimension of this role involves overseeing the development and adoption of training programs that enable operational teams to perform at their best.\nDriving operational excellence, process standardization, and change management across the Workplace Support portfolio. The role will support and/or lead programs including, Operational Readiness Team, Quality Assurance, Learning & Training (oversight of global training programs for operational teams) and Cross GREF Programs.\nWe are looking for someone who thrives in ambiguity, moves fast, learns faster, and is energized by building scalable solutions in a complex, global environment.\n- 5+ years of working cross functionally with tech and non-tech teams experience\n- 5+ years of program or project management experience\n- 5+ years of delivering cross functional projects experience\n- Experience defining program requirements and using data and metrics to determine improvements\n- 2+ years of driving process improvements experience\n- Master's degree, or MBA in business, operations, human resources, adult education, organizational development, instructional design or related field\nOur inclusive culture empowers Amazonians to deliver the…"
   },
   {
-   "score_rank": 82,
+   "score_rank": 90,
    "score": 42,
    "section": "Non-IT / Other",
    "city_group": "Hyderabad",
@@ -3239,7 +3521,7 @@
    "description": "The Account Health Support team acts as the primary interface between Amazon and our third-party business partners (Sellers). We provide dedicated support to Sellers on the Amazon platform, predicting their needs proactively and delivering solutions that help them better serve customers.\nKey job responsibilities\n•You will support Selling Partners to resolve account health issues via phone and email, managing high volumes of inbound and outbound contacts with effective education, de-escalation and communication in every interaction.\n•You will conduct thorough investigations to identify root causes of account health issues, including policy violations, enforcement actions, and appeals — providing clear, accurate solutions and redirecting difficult conversations with empathy and professionalism.\n•You will serve as a dedicated contact for Sellers throughout their compliance journey, executing structured outreach plans including proactive contacts, follow-ups, and pre-enforcement outreach across applicable legislations.\n•You will document all interactions according to standard operating procedures, managing cases through centralized mechanisms to ensure visibility, consistency, audit readiness, and high data integrity.\n• You will collaborate with internal stakeholders, identify process improvements, flag policy gaps, and consistently achieve productivity and quality performance goals in a metric-driven environment\nA day in the life\nAs an Account Health Support Specialist, you will serve as a dedicated point of contact for Amazon's Selling Partners, guiding them through their compliance journey. You will resolve account health issues, conduct investigations into policy violations, and execute proactive outreach to help Sellers maintain and regain compliant status across Amazon policies and EU regulations — including product compliance, sustainability, and general product safety (GPSR). AHS Specialists work across voice and written channels, supporting Sellers through…"
   },
   {
-   "score_rank": 39,
+   "score_rank": 42,
    "score": 57,
    "section": "Non-IT / Other",
    "city_group": "Other India",
@@ -3276,7 +3558,7 @@
    "description": "•Responsibility for sales in defined territory for Blue tools, SL,MT & HG through active development, maintenance & growth of existing and potential direct dealers\n•Network management of direct dealers & sub-dealers. Provide optimal service to them.\n•With systematic follow-up on visits and planning of next steps for the conversion/development of direct dealers\n•Enhance the quality of existing channel partners\n•Specific initiatives to support products- New launches, Cordless etc\n•Entrepreneurial turnover and GM responsibility optimization in terms product mix\n•Support of dealers in B2B portal\n•Digital tool usage to improve business results\n•Implementation of central marketing activities and strong collaboration with user and retail marketing\n•Information gathering about competitors & market trends\n•Placement of Product in primary and secondary channel\n•Identify opportunities to spread the reach\n•Collaborate across BU team of power tools and Bosch to create opportunities of sales\nEngineer / MBA\n1.Experience in trade (dealer/distributor) sales – minimum 4-8 years\n2. Understanding of market, product or allied products\n3.Working knowledge of distribution business\n4.Excellent communication skills/ conversant with local language as required\n5.Negotiation skills"
   },
   {
-   "score_rank": 73,
+   "score_rank": 81,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Other India",
@@ -3311,7 +3593,7 @@
    "description": "Job Purpose : The purpose of this position is to administer the Plant/rBU strategy, fulfill customer requirements by collaborating with\ninternal and external stakeholders and promote continuous improvement of value stream performance to achieve\noperational excellence (KPI/KPR).\nLeadership & Strategy Management\nDerive VS strategy from Plant/rBU/PSIN/IPN strategies to Lead improvement in VS performance & stakeholder KPI/KPR. Contribute to developing future strategies with Plant Management, IPN & BU. Collaborate with cross-functional teams to build shared goals towards meeting targeted objectives.\nKey Result Areas / Indicators : Customer demand fulfilment: Type wise delivery fulfilment; PPC as per BP\nOperations Management\nUnderstands stakeholder needs & expectations from VS, track & review its fulfilment through SQCD targets.\nAssess VS operational performance trends, efficiency of resources & business process to enable a PDCA approach and collaboratively achieve defined standards & maturity level.\nKey Result Areas / Indicators : Value stream KPIs: Safety incidents, CRI, iDC, Cost/Pc, OEE, VAO, Productivity, Inventory\nChange Initiatives & Continuous Improvement : Drive a systematic approach (SCIP) to review E2E value stream wrt customer, stakeholder & value stream insights to cross- functionally raise maturity & achieve operational excellence. Organise implementation & sustenance of change initiatives deployed e.g. Lakshya,VCS, Agile, i4.0 to continuously improve.\nKey Result Areas / Indicators: S-CIP projects fulfilment, BPS Maturity improvement, RPP\nBusiness Process Management\nEnsure workflows & communications (CI, AVR, ECR, Suggestions, escalations etc.) are processed promptly & comprehensively to efficiently run business processes. Manage & control all value stream related expenditures to adhere to Business plan.\nKey Result Areas / Indicators: Adherence to compliance in Internal and External Audits\nContingency Planning & Compliance\nForesee risks and impediments to…"
   },
   {
-   "score_rank": 74,
+   "score_rank": 82,
    "score": 47,
    "section": "Non-IT / Other",
    "city_group": "Other India",

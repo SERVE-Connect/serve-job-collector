@@ -1,6 +1,6 @@
-# SERVE jobs, collected 2026-12-31 06:40 UTC
-Window: last 7 days. Boards read OK: 50. Boards failed: 8. Jobs: 94 (IT: 34).
-Failed boards: workday:Accenture (HTTP 429); workday:Autodesk (HTTP 429); workday:Broadcom (HTTP 429); workday:Fiserv (HTTP 429); workday:Adobe (HTTP 429); workday:Wells Fargo (HTTP 429); workday:PayPal (HTTP 429); workday:Citi (HTTP 429)
+# SERVE jobs, collected 2026-12-31 06:49 UTC
+Window: last 7 days. Boards read OK: 49. Boards failed: 8. Jobs: 102 (IT: 38).
+Failed boards: workday:Mastercard (HTTP 429); workday:NVIDIA (HTTP 429); workday:BMC Software (HTTP 429); workday:HP (HTTP 429); workday:Barclays (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:Workday (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
@@ -191,9 +191,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10634418 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10634418/support-engineer-ii-cmt-tech-support
 
-## Senior IT roles (5+ yrs) (15)
+## Senior IT roles (5+ yrs) (19)
 
-### Pune (4)
+### Pune (6)
 
 **Software Engineer – C/C++, Linux & SSL/TLS, PKI | SonicWall**
 - Location: Pune, Maharashtra, India | Work mode: unspecified
@@ -211,6 +211,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 15+ yrs
 - ID: 8958152002 / 2923 | Status: open (ATS verified)
 - Apply: https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002
+
+**Salesforce Health Cloud - Manager / Senior Manager | Salesforce**
+- Location: India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified
+- Posted: 2026-12-28 (3 days ago) | New today: no | ALREADY SENT
+- Fit: no | Minimum Requirements 10-18 years of experience leading Salesforce technical c | Score: 61
+- Experience: 10-18 yrs | Qualification: Bachelor
+- Requirements: Salesforce Certification Preferred (Admin, Developer, Sales, and Service Clouds, Application Architect) OmniStudio Developer/Consultant Thorough individual with the ability to rapidly learn and take advantage of new concepts, business models, and technologies, specifically keeping pace with
+- ID: JR372194 / JR372194 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Health-Cloud---Manager---Senior-Manager_JR372194
+
+**Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | Salesforce**
+- Location: India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified
+- Posted: 2026-12-28 (3 days ago) | New today: no | ALREADY SENT
+- Fit: no | contributors. 8+ years of people management and Technical Architect | Score: 61
+- Experience: 8+ yrs | Qualification: Bachelor
+- ID: JR372187 / JR372187 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187
 
 **Principal/Senior Software Engineer, Adtech Platform (Mobile App Monetization) | PubMatic**
 - Location: Pune, IN | Work mode: unspecified
@@ -257,7 +274,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10638352 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10638352/manager-i-mld-ops-go-ai
 
-### Bangalore (6)
+### Bangalore (8)
 
 **Manager, Implementation Engineering - SecOps & Data Security  | Zscaler**
 - Location: Bangalore, IND | Work mode: unspecified
@@ -277,6 +294,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8522283 / 21702 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8522283
 
+**LMTS - Lead AI/ML Engineer (LLM Post-Training) | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-30 (1 days ago) | New today: no
+- Fit: no | Minimum Requirements 10+ years of software engineering experience, includin | Score: 53
+- Experience: 10+ yrs | Qualification: Bachelor
+- Requirements: trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference optimization, RL, distillation, or continued pre-training is strongly valued. API integration alone does not qualify. Hands-on ownership of training-data generation and curation. You
+- ID: JR368314 / JR368314 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314
+
 **Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation) | Zscaler**
 - Location: Bangalore, IND | Work mode: unspecified
 - Posted: 2026-12-29 (2 days ago) | New today: no
@@ -285,6 +311,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX
 - ID: 5324348007 / 261114_B26790 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324348007
+
+**Software Engineering LMTS - Backend Distributed Systems | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-29 (2 days ago) | New today: no
+- Fit: no | You’re Our Person If... 10+ years of experience in software development and la | Score: 50
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: JR338174 / JR338174 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
 
 **Lead Software Development Engineer | Razorpay**
 - Location: Bengaluru | Work mode: unspecified
@@ -331,7 +365,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000169491009 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169491009
 
-## Non-IT / Other (60)
+## Non-IT / Other (64)
 
 ### Pune (6)
 
@@ -453,7 +487,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637303 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637303/sps-associate-sps
 
-### Delhi NCR / Haryana (9)
+### Delhi NCR / Haryana (10)
 
 **Sales Development Representative | PubMatic**
 - Location: Gurugram, IN | Work mode: unspecified
@@ -486,6 +520,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 10637702 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637702/procurement-executive
+
+**Director, Technical Consulting - Consumer Goods | Salesforce**
+- Location: India - Bangalore India - Hyderabad India - Gurgaon India [multi-city] | Work mode: unspecified
+- Posted: 2026-12-29 (2 days ago) | New today: no
+- Fit: no | Score: 51
+- Qualification: Bachelor
+- ID: JR371259 / JR371259 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259
 
 **Manager, Workplace | MongoDB**
 - Location: Gurugram | Work mode: unspecified
@@ -528,7 +570,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8507403 / 4273684739 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8507403
 
-### Bangalore (23)
+### Bangalore (24)
 
 **Vendor Consultant, Vendor Consultant | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -627,6 +669,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4+ yrs | Qualification: Bachelor
 - ID: e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a
+
+**Senior Manager, Technical Consulting - Claudeforce / AIForce | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-28 (3 days ago) | New today: no
+- Fit: no | Experience: 10–14+ years of experience in technology consulting, ente | Score: 47
+- Experience: 10-14 yrs | Qualification: Bachelor
+- Requirements: (Nice to Have) Salesforce Architecture Experience: Strong familiarity with the Salesforce platform ecosystem—such as Agentforce, Data Cloud, Apex, Lightning Web Components (LWC), Salesforce APIs, or enterprise CRM data models—and patterns for integrating external LLMs (Claude, OpenAI, Copilot)
+- ID: JR372345-1 / JR372345 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1
 
 **Advertising Account Specialist, Amazon | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -736,7 +787,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000168883818 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000168883818
 
-### Hyderabad (9)
+### Hyderabad (11)
 
 **BIE II, GCOI | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -753,6 +804,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 1+ yrs | Qualification: Bachelor
 - ID: 10638317 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team
+
+**Sales Compensation Associate Analyst +AI | Salesforce**
+- Location: India - Hyderabad | Work mode: unspecified
+- Posted: 2026-12-24 (7 days ago) | New today: no | ALREADY SENT
+- Fit: yes | work experience, etc.) 3+ years of relevant experience in sales compensation | Score: 65
+- Experience: 3+ yrs | Qualification: Bachelor
+- Requirements: Experience with Salesforce, Agentforce, and automated sales compensation platforms such as Salesforce Spiff. Hands-on experience building Claude Skills, custom AI agents, and multi-step agentic workflows. Understanding of Retrieval-Augmented Generation (RAG), knowledge bases, and grounding AI
+- ID: JR366514 / JR366514 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
 
 **Associate Community Manager, Selling Partner Communities | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -786,6 +846,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: a solid understanding of core HR business practices and apply it effectively in a technical environment.&nbsp; You are proactive, recognized for your technical leadership and organizational skills, and raise the bar for those around you.&nbsp; You want to help maximize the potential of our HR
 - ID: 8517294 / 2026.11213 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/doordashindia/jobs/8517294
+
+**Security Solution Product Manager, Office of the CISO | Salesforce**
+- Location: India - Hyderabad | Work mode: unspecified
+- Posted: 2026-12-28 (3 days ago) | New today: no
+- Fit: no | Minimum Requirements 6+ years of product management experience delivering | Score: 48
+- Experience: 6+ yrs | Qualification: Bachelor
+- Requirements: Experience in cybersecurity, governance, risk, and compliance, or enterprise software sold to security leaders. Experience with the Salesforce platform, Agentforce, or AI products. Experience turning internal tools into products for external customers. Unleash Your Potential When you join
+- ID: JR368736 / JR368736 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736
 
 **Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience, Finance Operations Risk, Governance & Experience (FORGE) | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified

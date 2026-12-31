@@ -1,5 +1,5 @@
-# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-31 06:40 UTC
-8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Senior IT roles (5+ yrs) jobs, collected 2026-12-31 06:49 UTC
+8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Software Engineer – C/C++, Linux & SSL/TLS, PKI | SonicWall**
    - Pune, Maharashtra, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
@@ -44,22 +44,22 @@
    - ID: 8522283 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8522283
 
-6. **IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist | Bosch**
+6. **LMTS - Lead AI/ML Engineer (LLM Post-Training) | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 53
+   - Fit: no | Minimum Requirements 10+ years of software engineering experience, includin
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - Requirements: trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference optimization, RL, distillation, or continued pre-training is strongly valued. API integration alone does not qualify. Hands-on ownership of training-data generation and curation. You
+   - ID: JR368314 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314
+
+7. **IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist | Bosch**
    - Bannikuppe (Bidadi), KA, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-31 (0 days ago) | fresh | Score 51
    - Fit: no
    - Qualification: Bachelor
    - ID: 744000169491009 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169491009
-
-7. **Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation) | Zscaler**
-   - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-29 (2 days ago) | fallback | Score 50 | second job
-   - Fit: no | your functional domain 3+ years of experience building and troubleshooting l
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX
-   - ID: 5324348007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324348007
 
 8. **Testing Lead -Insurance domain only (Claims Testing, Claims Automation, Test Strategy. )Deputy Manager - RNA | WNS**
    - Bangalore, KA, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)

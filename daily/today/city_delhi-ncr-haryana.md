@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-31 06:40 UTC
-6 jobs, best score first: 0 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Delhi NCR / Haryana (all domains, all experience levels), collected 2026-12-31 06:49 UTC
+7 jobs, best score first: 0 from today/yesterday, 7 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Sales Development Representative | PubMatic**
    - Gurugram, IN | Work mode: unspecified | Section: Non-IT / Other
@@ -33,7 +33,15 @@
    - ID: 10637702 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10637702/procurement-executive
 
-5. **Manager, Workplace | MongoDB**
+5. **Director, Technical Consulting - Consumer Goods | Salesforce**
+   - India - Bangalore India - Hyderabad India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-29 (2 days ago) | fallback | Score 51
+   - Fit: no
+   - Qualification: Bachelor
+   - ID: JR371259 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259
+
+6. **Manager, Workplace | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-28 (3 days ago) | fallback | Score 50
    - Fit: no | someone with At least 5 years of experience in hospitality, workplace, emp
@@ -41,7 +49,7 @@
    - ID: 8500341 | open (ATS verified)
    - Apply: https://www.mongodb.com/careers/job/?gh_jid=8500341
 
-6. **Field Marketing Manager | MongoDB**
+7. **Field Marketing Manager | MongoDB**
    - Gurugram | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-24 (7 days ago) | fallback | Score 44 | second job
    - Fit: no | experience. 7+ years of experience in B2B technology marketing, i
