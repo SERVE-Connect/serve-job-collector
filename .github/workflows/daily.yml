@@ -2,15 +2,15 @@ name: Daily job collector
 
 on:
   schedule:
-    - cron: "17 20 * * *"   # 01:47 IST, main run (GitHub often starts these 2 hours late)
-    - cron: "47 21 * * *"   # 03:17 IST, retry, skipped if today's run was good
-    - cron: "17 23 * * *"   # 04:47 IST, last retry, skipped if today's run was good
+    - cron: "17 20 * * *"   # 01:47 IST, first half of the Workday companies (GitHub often starts these 2 hours late)
+    - cron: "17 23 * * *"   # 04:47 IST, second half
   workflow_dispatch:
     inputs:
-      force:
-        description: "Run anyway, even if today's data was already collected successfully"
-        type: boolean
-        default: false
+      part:
+        description: "Which half of the Workday companies to read"
+        type: choice
+        options: [all, "1", "2"]
+        default: all
 
 permissions:
   contents: write
@@ -26,57 +26,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Was today's run already successful?
-        id: chk
-        env:
-          FORCE: ${{ github.event.inputs.force }}
-        run: |
-          python3 - <<'PY'
-          import os, re
-          from datetime import datetime, timedelta, timezone
-          IST = timedelta(hours=5, minutes=30)
-          out = os.environ.get("GITHUB_OUTPUT", "/dev/null")
-          summary = os.environ.get("GITHUB_STEP_SUMMARY", "/dev/null")
-          skip, note = "false", ""
-          try:
-              head = open(os.path.join("daily", "today", "jobs_latest.md"), encoding="utf-8").read(600)
-              m1 = re.search(r"collected (\d{4}-\d\d-\d\d \d\d:\d\d) UTC", head)
-              m2 = re.search(r"Boards read OK: (\d+)\. Boards failed: (\d+)\. Jobs: (\d+)", head)
-              meta = {"job_count": m2.group(3)}
-              last = datetime.strptime(m1.group(1), "%Y-%m-%d %H:%M") + IST
-              today = datetime.now(timezone.utc).replace(tzinfo=None) + IST
-              ok = int(m2.group(1))
-              bad = int(m2.group(2))
-              total = ok + bad
-              good = last.date() == today.date() and total > 0 and bad <= 0.2 * total
-              info = "collected %s IST, %s jobs, %d of %d boards read OK" % (
-                  last.strftime("%d %b %Y %H:%M"), meta.get("job_count"), ok, total)
-              if good and os.environ.get("FORCE") != "true":
-                  skip = "true"
-                  note = ("### These are the latest results\n%s.\n\n"
-                          "Nothing was run. To run anyway, start the workflow again "
-                          "with **Run anyway** ticked.\n" % info)
-              elif not good:
-                  note = "Today's data is missing or incomplete (%s). Collecting now.\n" % info
-          except Exception as e:
-              note = "No usable earlier data (%s). Collecting now.\n" % e
-          open(out, "a").write("skip=%s\n" % skip)
-          open(summary, "a").write(note)
-          print(note)
-          PY
+        with:
+          ref: ${{ github.ref }}   # the newest commit, so a queued run sees the previous run's data
 
       - uses: actions/setup-python@v5
-        if: steps.chk.outputs.skip != 'true'
         with:
           python-version: "3.11"
 
       - name: Collect jobs
-        if: steps.chk.outputs.skip != 'true'
-        run: python collector.py
+        env:
+          PART: ${{ github.event.schedule == '17 20 * * *' && '1' || github.event.schedule == '17 23 * * *' && '2' || github.event.inputs.part }}
+        run: |
+          if [ "$PART" = "1" ] || [ "$PART" = "2" ]; then
+            python collector.py --part "$PART"
+          else
+            python collector.py
+          fi
 
       - name: Save results
-        if: steps.chk.outputs.skip != 'true'
         run: |
           git config user.name "serve-collector"
           git config user.email "actions@users.noreply.github.com"
@@ -94,7 +61,7 @@ jobs:
           exit 1
 
       - name: Start the SERVE Jobs sync
-        if: steps.chk.outputs.skip != 'true'
+        if: github.event.schedule != '17 20 * * *' && github.event.inputs.part != '1'   # sync the site once, after the second half
         env:
           GH_TOKEN: ${{ secrets.SERVE_JOBS_DISPATCH_TOKEN }}
         run: |

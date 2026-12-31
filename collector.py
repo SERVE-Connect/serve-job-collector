@@ -45,8 +45,8 @@ NOW = datetime.now(timezone.utc)
 TODAY = (NOW + timedelta(hours=5, minutes=30)).date()  # India date; a run at 18:30-24:00 UTC is already the next day in IST
 PAUSE = 0.25  # seconds between calls, be polite
 WD_PAUSE = 1.0   # Workday throttles by IP, so go slower: seconds between its calls
-WD_GAP = 6.0     # seconds between two Workday companies
-WD_RETRY = 45.0  # wait before retrying a Workday company that failed (doubles each attempt)
+WD_GAP = 4.0     # seconds between two Workday companies
+WD_RETRY = 20.0  # wait before retrying a Workday company that failed
 WINDOW = 7
 
 
@@ -720,13 +720,49 @@ def board_list(cfg):
         yield "amazon", dict(cfg["amazon"], name="Amazon")
 
 
-def run(cfg):
+def due(cfg, part):
+    """Names of the Workday companies this run reads. part 1 or 2 takes every other one; None takes all."""
+    names = [b["name"] for b in cfg.get("workday", [])]
+    return set(names if part is None else names[part - 1::2])
+
+
+def load_cache():
+    """{company: [jobs]} from each Workday company's last successful read."""
+    try:
+        with open(os.path.join(DATA, "workday_cache.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def save_cache(cache):
+    os.makedirs(DATA, exist_ok=True)
+    with open(os.path.join(DATA, "workday_cache.json"), "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
+
+
+def carried(rows):
+    """Cached jobs with their age recounted; those now outside the window are dropped."""
+    out = []
+    for j in rows:
+        if j["posted"]:
+            j = dict(j, age_days=(TODAY - datetime.fromisoformat(j["posted"]).date()).days)
+            if j["age_days"] > WINDOW:
+                continue
+        out.append(j)
+    return out
+
+
+def run(cfg, part=None):
     global WINDOW
     WINDOW = int(cfg.get("window_days", WINDOW))
     report, pool = {}, []
+    mine = due(cfg, part)
     for src, b in board_list(cfg):
+        if src == "workday" and b["name"] not in mine:
+            continue
         key = "%s:%s" % (src, b.get("name"))
-        for attempt in (1, 2, 3):
+        for attempt in (1, 2):
             try:
                 found = ADAPTERS[src][0](b)
                 report[key] = {"ok": True, "listed": len(found)}
@@ -734,9 +770,9 @@ def run(cfg):
                 break
             except Exception as e:
                 report[key] = {"ok": False, "error": str(e)[:200]}
-                if src != "workday" or attempt == 3:
+                if src != "workday" or attempt == 2:
                     break
-                time.sleep(WD_RETRY * attempt)  # Workday 429s clear after a longer wait: 45s, then 90s
+                time.sleep(WD_RETRY)  # Workday often recovers after a short wait
         time.sleep(WD_GAP if src == "workday" else PAUSE)
 
     # cheap filters first, so we only verify what could be published
@@ -781,6 +817,18 @@ def run(cfg):
             "apply_url": c["apply_url"], "source": c["source"],
         })
         time.sleep(WD_PAUSE if c["source"] == "workday" else PAUSE)
+
+    # Workday: remember what was read now, and keep the other half's jobs from their last read
+    old, cache = load_cache(), {}
+    for b in cfg.get("workday", []):
+        name = b["name"]
+        if name in mine:
+            if report["workday:%s" % name]["ok"]:
+                cache[name] = [j for j in jobs if j["source"] == "workday" and j["company"] == name]
+        elif name in old:
+            cache[name] = carried(old[name])
+            jobs.extend(cache[name])
+    save_cache(cache)
     return jobs, report
 
 
@@ -1331,12 +1379,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int)
     ap.add_argument("--config", default=os.path.join(ROOT, "companies.json"))
+    ap.add_argument("--part", type=int, choices=(1, 2), help="read only this half of the Workday companies")
     a = ap.parse_args()
     with open(a.config) as f:
         cfg = json.load(f)
     if a.days:
         cfg["window_days"] = a.days
-    jobs, report = run(cfg)
+    jobs, report = run(cfg, a.part)
     ats_ok = any(v["ok"] for v in report.values())
     remote_jobs, remote_report = collect_remote(cfg)
     report.update(remote_report)
