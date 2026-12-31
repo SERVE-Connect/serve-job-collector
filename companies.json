@@ -20,7 +20,9 @@
     {"name": "Datadog", "token": "datadog", "note": "unverified, check run_report"},
     {"name": "MongoDB", "token": "mongodb", "note": "unverified, check run_report"},
     {"name": "Netskope", "token": "netskope", "note": "unverified, check run_report"},
-    {"name": "PagerDuty", "token": "pagerduty", "note": "unverified, check run_report"}
+    {"name": "PagerDuty", "token": "pagerduty", "note": "unverified, check run_report"},
+    {"name": "Fictiv", "token": "fictiv", "note": "unverified, check run_report"},
+    {"name": "SonicWall", "token": "sonicwall", "note": "unverified, check run_report"}
   ],
   "lever": [
     {"name": "JumpCloud", "token": "jumpcloud"},
@@ -33,7 +35,12 @@
     {"name": "Mindtickle", "token": "mindtickle"},
     {"name": "CRED", "token": "cred"},
     {"name": "Palantir", "token": "palantir", "note": "unverified, check run_report"},
-    {"name": "Nium", "token": "nium", "note": "unverified, check run_report"}
+    {"name": "Nium", "token": "nium", "note": "unverified, check run_report"},
+    {"name": "Entrata", "token": "entrata", "note": "unverified, check run_report"},
+    {"name": "Parallel Wireless", "token": "parallelwireless", "note": "unverified, check run_report"},
+    {"name": "Beghou Consulting", "token": "beghouconsulting", "note": "unverified, check run_report"},
+    {"name": "Hevo Data", "token": "hevodata", "note": "unverified, check run_report"},
+    {"name": "Acceldata", "token": "acceldata", "note": "unverified, check run_report"}
   ],
   "workday": [
     {"name": "Accenture", "host": "accenture.wd103.myworkdayjobs.com", "tenant": "accenture", "site": "AccentureCareers", "max_pages": 4, "searches": ["Pune", "Mumbai", "Software Engineer India", "Data India", "Cloud India", "Security India", "DevOps India", "Quality India"]},
@@ -48,7 +55,6 @@
     {"name": "HP", "note": "unverified, check run_report", "host": "hp.wd5.myworkdayjobs.com", "tenant": "hp", "site": "ExternalCareerSite", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "Wells Fargo", "note": "unverified, check run_report", "host": "wf.wd1.myworkdayjobs.com", "tenant": "wf", "site": "WellsFargoJobs", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "Barclays", "note": "unverified, check run_report", "host": "barclays.wd3.myworkdayjobs.com", "tenant": "barclays", "site": "External_Career_Site_Barclays", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
-    {"name": "Citi", "note": "unverified, check run_report", "host": "citi.wd5.myworkdayjobs.com", "tenant": "citi", "site": "2", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "Capital One", "note": "unverified, check run_report", "host": "capitalone.wd12.myworkdayjobs.com", "tenant": "capitalone", "site": "Capital_One", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "Intel", "note": "unverified, check run_report", "host": "intel.wd1.myworkdayjobs.com", "tenant": "intel", "site": "External", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "Qualcomm", "note": "unverified, check run_report", "host": "qualcomm.wd12.myworkdayjobs.com", "tenant": "qualcomm", "site": "External", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
@@ -59,9 +65,15 @@
   ],
   "smartrecruiters": [
     {"name": "Bosch", "company": "BoschGroup", "note": "unverified, check run_report"},
-    {"name": "ServiceNow", "company": "ServiceNow", "note": "unverified, check run_report"}
+    {"name": "ServiceNow", "company": "ServiceNow", "note": "unverified, check run_report"},
+    {"name": "WNS", "company": "WNSGlobalServices144", "note": "unverified, check run_report"},
+    {"name": "T-Systems India", "company": "T-SystemsICTIndiaPvtLtd1", "note": "unverified, check run_report"},
+    {"name": "EVERSANA", "company": "eversana1", "note": "unverified, check run_report"}
   ],
-  "ashby": [],
+  "ashby": [
+    {"name": "CertifyOS", "token": "certifyos", "note": "unverified, check run_report"},
+    {"name": "Interview Kickstart", "token": "interview-kickstart", "note": "unverified, check run_report"}
+  ],
   "amazon": {"queries": ["software engineer", "data", "machine learning", "security", "cloud", "devops", "quality assurance", "technical support", "business intelligence"], "max_pages": 3},
   "remote_boards": [
     {"name": "We Work Remotely", "key": "wwr", "feed": "https://weworkremotely.com/remote-jobs.rss", "title_has_company": true},
