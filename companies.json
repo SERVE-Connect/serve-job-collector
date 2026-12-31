@@ -61,14 +61,20 @@
     {"name": "Micron", "note": "unverified, check run_report", "slow": true, "host": "micron.wd1.myworkdayjobs.com", "tenant": "micron", "site": "External", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "PayPal", "note": "unverified, check run_report", "slow": true, "host": "paypal.wd1.myworkdayjobs.com", "tenant": "paypal", "site": "jobs", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
     {"name": "Workday", "note": "unverified, check run_report", "slow": true, "host": "workday.wd5.myworkdayjobs.com", "tenant": "workday", "site": "Workday", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
-    {"name": "Citi", "note": "found by the source probe, unverified, check run_report", "slow": true, "host": "citi.wd5.myworkdayjobs.com", "tenant": "citi", "site": "2", "max_pages": 5, "searches": ["Pune", "Mumbai", "India"]}
+    {"name": "Citi", "note": "found by the source probe, unverified, check run_report", "slow": true, "host": "citi.wd5.myworkdayjobs.com", "tenant": "citi", "site": "2", "max_pages": 5, "searches": ["Pune", "Mumbai", "India"]},
+    {"name": "Concentrix", "note": "unverified, check run_report", "slow": true, "host": "cnx.wd1.myworkdayjobs.com", "tenant": "cnx", "site": "external_global", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
+    {"name": "Teleperformance", "note": "unverified, check run_report", "slow": true, "host": "onetp.wd1.myworkdayjobs.com", "tenant": "onetp", "site": "Teleperformance", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
+    {"name": "Genpact", "note": "unverified, check run_report", "slow": true, "host": "genpact.wd108.myworkdayjobs.com", "tenant": "genpact", "site": "External_Careers", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]},
+    {"name": "Hindustan Unilever", "note": "unverified, check run_report", "slow": true, "host": "unilever.wd3.myworkdayjobs.com", "tenant": "unilever", "site": "Unilever_Experienced_Professionals", "max_pages": 4, "searches": ["Pune", "Mumbai", "India"]}
   ],
   "smartrecruiters": [
     {"name": "Bosch", "company": "BoschGroup", "note": "unverified, check run_report"},
     {"name": "ServiceNow", "company": "ServiceNow", "note": "unverified, check run_report"},
     {"name": "WNS", "company": "WNSGlobalServices144", "note": "unverified, check run_report"},
     {"name": "T-Systems India", "company": "T-SystemsICTIndiaPvtLtd1", "note": "unverified, check run_report"},
-    {"name": "EVERSANA", "company": "eversana1", "note": "unverified, check run_report"}
+    {"name": "EVERSANA", "company": "eversana1", "note": "unverified, check run_report"},
+    {"name": "Freshworks", "company": "Freshworks", "note": "unverified, check run_report"},
+    {"name": "Tech Mahindra", "company": "TechMahindraLtd1", "note": "unverified, check run_report"}
   ],
   "ashby": [
     {"name": "CertifyOS", "token": "certifyos", "note": "unverified, check run_report"},
