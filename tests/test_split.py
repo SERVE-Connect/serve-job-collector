@@ -3,7 +3,7 @@ from datetime import timedelta
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import collector
 
-CFG = {"window_days": 7, "workday": [{"name": n} for n in "ABCD"]}
+CFG = {"window_days": 7, "workday": [{"name": n, "slow": n in "BD"} for n in "ABCD"]}
 
 
 class Split(unittest.TestCase):
@@ -42,6 +42,15 @@ class Split(unittest.TestCase):
         self.broken = {"A"}
         self.assertEqual(self.companies(1), ["B", "C", "D"])
         self.assertEqual(self.companies(2), ["B", "C", "D"])
+
+    def test_slow_boards_get_longer_waits_and_a_third_try(self):
+        waits, self.broken = [], {"A", "B"}
+        collector.time.sleep = waits.append
+        collector.run({"workday": [{"name": "A"}]}, 1)
+        self.assertEqual((waits.count(20.0), waits.count(45.0)), (1, 0))
+        waits.clear()
+        collector.run({"workday": [{"name": "B", "slow": True}]}, 2)
+        self.assertEqual((waits.count(20.0), waits.count(45.0), waits.count(6.0)), (0, 2, 1))
 
     def test_cached_jobs_age_out(self):
         old = (collector.TODAY - timedelta(days=8)).isoformat()

@@ -2,12 +2,12 @@ name: Daily job collector
 
 on:
   schedule:
-    - cron: "17 20 * * *"   # 01:47 IST, first half of the Workday companies (GitHub often starts these 2 hours late)
-    - cron: "17 23 * * *"   # 04:47 IST, second half
+    - cron: "17 20 * * *"   # 01:47 IST, Workday companies that usually get through (GitHub often starts these 2 hours late)
+    - cron: "17 23 * * *"   # 04:47 IST, the "slow" Workday companies
   workflow_dispatch:
     inputs:
       part:
-        description: "Which half of the Workday companies to read"
+        description: "1 = usual Workday companies, 2 = slow ones"
         type: choice
         options: [all, "1", "2"]
         default: all
@@ -61,7 +61,7 @@ jobs:
           exit 1
 
       - name: Start the SERVE Jobs sync
-        if: github.event.schedule != '17 20 * * *' && github.event.inputs.part != '1'   # sync the site once, after the second half
+        if: github.event.schedule != '17 20 * * *' && github.event.inputs.part != '1'   # sync the site once, after part 2
         env:
           GH_TOKEN: ${{ secrets.SERVE_JOBS_DISPATCH_TOKEN }}
         run: |
