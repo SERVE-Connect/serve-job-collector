@@ -1,710 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101827">
-<title>ImageLink Extractor</title>
-
+<title>ImageLink Studio — Media & API Toolkit</title>
 <style>
-:root {
-  --bg: #0b1220;
-  --panel: #131e30;
-  --border: #26364d;
-  --text: #edf3fc;
-  --muted: #93a4ba;
-  --accent: #38bdf8;
-  --green: #34d399;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  padding: 30px 16px;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Inter, system-ui, sans-serif;
-}
-
-.container {
-  max-width: 920px;
-  margin: auto;
-}
-
-header {
-  text-align: center;
-  margin-bottom: 32px;
-}
-
-.logo {
-  font-size: 35px;
-  margin-bottom: 10px;
-}
-
-h1 {
-  font-size: clamp(26px, 5vw, 38px);
-  margin: 0;
-}
-
-h1 span {
-  color: var(--accent);
-}
-
-header p {
-  color: var(--muted);
-  line-height: 1.6;
-}
-
-.card {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 24px;
-  margin-bottom: 20px;
-}
-
-label {
-  display: block;
-  margin-bottom: 10px;
-  font-weight: 600;
-}
-
-input, textarea {
-  width: 100%;
-  background: #0b1424;
-  color: white;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  padding: 14px;
-  font: inherit;
-  outline: none;
-}
-
-input:focus, textarea:focus {
-  border-color: var(--accent);
-}
-
-button {
-  border: 0;
-  border-radius: 9px;
-  padding: 12px 18px;
-  cursor: pointer;
-  font-weight: 650;
-  font-size: 14px;
-}
-
-.primary {
-  background: var(--accent);
-  color: #071522;
-}
-
-.secondary {
-  background: #26364d;
-  color: white;
-}
-
-button:disabled {
-  opacity: .5;
-  cursor: not-allowed;
-}
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
-}
-
-.status {
-  margin-top: 14px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.status.error {
-  color: #fb7185;
-}
-
-.status.success {
-  color: var(--green);
-}
-
-.preview {
-  display: none;
-  margin-top: 22px;
-}
-
-.preview img {
-  display: block;
-  max-width: 100%;
-  max-height: 450px;
-  margin: auto;
-  border-radius: 12px;
-  object-fit: contain;
-  background: #080e18;
-}
-
-.details {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  margin-top: 18px;
-}
-
-.detail {
-  background: #0b1424;
-  padding: 13px;
-  border-radius: 9px;
-  overflow-wrap: anywhere;
-}
-
-.detail small {
-  display: block;
-  color: var(--muted);
-  margin-bottom: 5px;
-}
-
-.detail strong {
-  font-size: 14px;
-}
-
-.result {
-  display: none;
-}
-
-.result textarea {
-  min-height: 90px;
-  resize: vertical;
-  margin-bottom: 10px;
-  font-family: monospace;
-  font-size: 13px;
-}
-
-.section-title {
-  margin: 0 0 16px;
-  font-size: 18px;
-}
-
-.note {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-footer {
-  text-align: center;
-  color: var(--muted);
-  padding: 20px 0;
-  font-size: 13px;
-}
-
-@media(max-width:550px) {
-  .card {
-    padding: 18px;
-  }
-
-  .details {
-    grid-template-columns: 1fr;
-  }
-
-  .actions button {
-    flex: 1;
-  }
-}
+:root{--bg:#0b1220;--panel:#131e30;--panel2:#0b1424;--border:#26364d;--text:#edf3fc;--muted:#93a4ba;--accent:#38bdf8;--green:#34d399;--red:#fb7185;--amber:#fbbf24}
+*{box-sizing:border-box}body{margin:0;padding:24px 15px 40px;background:radial-gradient(ellipse at top,#14243b 0,#0b1220 55%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.container{max-width:1080px;margin:auto}header{text-align:center;padding:24px 8px 18px}.logo{font-size:38px}h1{font-size:clamp(28px,5vw,43px);margin:8px 0}h1 span,.accent{color:var(--accent)}header p{max-width:720px;margin:8px auto;color:var(--muted);line-height:1.65}
+.tabs{display:flex;gap:8px;overflow:auto;padding:8px 0 16px;position:sticky;top:0;background:#0b1220ed;z-index:5}
+.tab{background:#1c2a40;color:#dce8f6;white-space:nowrap}.tab.active{background:var(--accent);color:#071522}
+.panel{display:none}.panel.active{display:block}.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px;margin:0 0 17px;box-shadow:0 10px 30px #0002}
+h2{font-size:19px;margin:0 0 15px}h3{font-size:15px;margin:18px 0 10px}
+label{display:block;font-weight:650;margin:12px 0 8px}input,textarea,select{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:12px;font:inherit;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+textarea{min-height:100px;resize:vertical;font:13px ui-monospace,SFMono-Regular,Consolas,monospace}
+button,.button{border:0;border-radius:9px;padding:11px 15px;font-weight:700;cursor:pointer;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.primary{background:var(--accent);color:#071522}.secondary{background:#293b54;color:white}.green{background:var(--green);color:#052218}.danger{background:#542b3b;color:#ffdce4}
+button:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.note,.muted{color:var(--muted);font-size:13px;line-height:1.65}.status{margin-top:12px;color:var(--muted);font-size:14px;line-height:1.5}.status.error{color:var(--red)}.status.success{color:var(--green)}.preview{display:none;margin-top:16px}.preview img{display:block;max-width:100%;max-height:420px;object-fit:contain;margin:10px auto;border-radius:10px;background:#080e18}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:15px}.meta div,.endpoint{background:var(--panel2);padding:12px;border-radius:9px;overflow-wrap:anywhere}.meta small{display:block;color:var(--muted);margin-bottom:4px}.meta strong{font-size:13px}
+.result{display:none}.result textarea{margin:8px 0}.drop{border:1px dashed #54708e;border-radius:12px;padding:20px;text-align:center;color:var(--muted);margin-top:12px}.endpoint{margin:10px 0;border:1px solid var(--border)}.endpoint code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;color:#bdeaff;font-size:12px;margin:7px 0}.badge{display:inline-block;border-radius:99px;padding:3px 8px;background:#203a51;color:#9fe3ff;font-size:11px;margin:2px}
+hr{border:0;border-top:1px solid var(--border);margin:18px 0}.warning{border-left:3px solid var(--amber);padding:10px 13px;background:#302a1b;border-radius:5px;color:#fce7b0;font-size:13px;line-height:1.6}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:22px 0}
+@media(max-width:680px){.grid,.grid3{grid-template-columns:1fr}.meta{grid-template-columns:repeat(2,1fr)}.card{padding:17px}.tabs{margin:0 -5px}.tabs button{padding:10px 12px}}
 </style>
 </head>
-
 <body>
-
 <div class="container">
+<header><div class="logo">🔗</div><h1>ImageLink <span>Studio</span></h1><p>One workspace for image extraction, optimization, resizing, compression, attribution and inspecting API traffic on websites you are authorized to use.</p></header>
+<nav class="tabs" aria-label="Tools">
+<button class="tab active" data-tab="extract">Image Extractor</button>
+<button class="tab" data-tab="edit">Optimizer & Resizer</button>
+<button class="tab" data-tab="api">API Explorer</button>
+<button class="tab" data-tab="help">Guides</button>
+</nav>
 
-<header>
-  <div class="logo">🔗</div>
-  <h1>ImageLink <span>Extractor</span></h1>
-  <p>
-    Extract direct image URLs, preview photographs
-    and generate ready-to-use HTML.
-  </p>
-</header>
-
-<section class="card">
-
-  <label for="imageUrl">Paste your image or photo page URL</label>
-
-  <input
-    id="imageUrl"
-    type="url"
-    placeholder="https://www.flickr.com/photos/username/123456789/"
-  >
-
-  <div class="actions">
-    <button class="primary" id="extractBtn" onclick="extractImage()">
-      Extract Image →
-    </button>
-
-    <button class="secondary" onclick="clearAll()">
-      Clear
-    </button>
-  </div>
-
-  <div id="status" class="status">
-    Supports Flickr photo pages, flic.kr links and direct image URLs.
-  </div>
-
-</section>
-
-
-<section class="card preview" id="previewSection">
-
-  <h2 class="section-title">Image Preview</h2>
-
-  <img id="previewImage" alt="Extracted image preview">
-
-  <div class="details">
-
-    <div class="detail">
-      <small>Image dimensions</small>
-      <strong id="dimensions">—</strong>
-    </div>
-
-    <div class="detail">
-      <small>Image format</small>
-      <strong id="format">—</strong>
-    </div>
-
-    <div class="detail">
-      <small>Photographer</small>
-      <strong id="photographer">—</strong>
-    </div>
-
-    <div class="detail">
-      <small>Source</small>
-      <strong id="source">—</strong>
-    </div>
-
-    <div class="detail">
-      <small>License</small>
-      <strong id="license">Not provided</strong>
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="card result" id="resultSection">
-
-  <h2 class="section-title">Direct Image URL</h2>
-
-  <textarea id="directUrl" readonly></textarea>
-
-  <div class="actions">
-    <button class="primary" onclick="copyField('directUrl')">
-      Copy Image URL
-    </button>
-
-    <button class="secondary" onclick="openImage()">
-      Open Image
-    </button>
-  </div>
-
-</section>
-
-
-<section class="card result" id="htmlSection">
-
-  <h2 class="section-title">HTML Image Code</h2>
-
-  <textarea id="htmlCode" readonly></textarea>
-
-  <button class="primary" onclick="copyField('htmlCode')">
-    Copy HTML Code
-  </button>
-
-</section>
-
-
-<section class="card result" id="attributionSection">
-
-  <h2 class="section-title">Photo Attribution</h2>
-
-  <textarea id="attributionCode" readonly></textarea>
-
-  <button class="primary" onclick="copyField('attributionCode')">
-    Copy Attribution HTML
-  </button>
-
-</section>
-
-
-<section class="card">
-
-  <h2 class="section-title">How it works</h2>
-
-  <p class="note">
-    1. Paste a Flickr photo page or direct image URL.<br>
-    2. Click Extract Image.<br>
-    3. Preview the image and inspect its details.<br>
-    4. Copy the direct URL or generated HTML.<br><br>
-
-    Note: Image extraction does not grant permission
-    to reuse copyrighted photographs. Always check
-    the photographer's license and attribution requirements.
-  </p>
-
-</section>
-
-
-<footer>
-  ImageLink Extractor · A free utility for creators<br>
-  Built for easier image integration in web projects.
-</footer>
-
+<section class="panel active" id="extract">
+<div class="card">
+<h2>🖼️ Extract a direct image URL</h2>
+<label for="pageUrl">Photo page URL or direct image URL</label>
+<input id="pageUrl" type="url" placeholder="Paste Flickr, flic.kr, Wikimedia Commons, WordPress oEmbed or direct image URL">
+<div class="actions"><button class="primary" id="extractBtn">Extract image →</button><button class="secondary" id="clearExtract">Clear</button></div>
+<p class="note">Built-in: Flickr (including short links), Wikimedia Commons, WordPress sites exposing oEmbed, direct image links, and pasted HTML/source metadata. Other sites vary; platforms requiring keys are listed below.</p>
+<div id="extractStatus" class="status">Paste a photo URL to begin.</div>
+<div id="imagePreviewBox" class="preview card"><h2>Image preview</h2><img id="imagePreview" alt="Extracted image preview"><div class="meta"><div><small>Dimensions</small><strong id="imgDimensions">—</strong></div><div><small>Format</small><strong id="imgFormat">—</strong></div><div><small>Photographer</small><strong id="imgAuthor">—</strong></div><div><small>Provider</small><strong id="imgProvider">—</strong></div><div><small>License</small><strong id="imgLicense">Not supplied</strong></div><div><small>File size</small><strong id="imgSize">Not available</strong></div></div></div>
+<div id="extractResults" class="result card"><h2>Direct image URL</h2><textarea id="directImageUrl" readonly></textarea><div class="actions"><button class="primary" data-copy="directImageUrl">Copy URL</button><button class="secondary" id="openImage">Open image</button></div><h3>Responsive HTML</h3><textarea id="imageHtml" readonly></textarea><button class="primary" data-copy="imageHtml">Copy HTML</button><h3>Attribution HTML</h3><textarea id="imageCredit" readonly></textarea><button class="secondary" data-copy="imageCredit">Copy attribution</button></div>
 </div>
+<div class="card">
+<h2>Optional API connections</h2><p class="note">These providers require a free developer key. Keys are kept only in this browser's local storage; never use a privileged production key in a public repository.</p>
+<div class="grid">
+<div><label for="unsplashKey">Unsplash Access Key</label><input id="unsplashKey" type="password" placeholder="Optional Client-ID"><p class="note">Unsplash API requires hotlinking returned image URLs and photographer attribution.</p></div>
+<div><label for="pexelsKey">Pexels API Key</label><input id="pexelsKey" type="password" placeholder="Optional Authorization key"><p class="note">Pexels API requires attribution/linking and is rate limited.</p></div>
+</div><div class="actions"><button class="secondary" id="saveKeys">Save keys on this device</button><button class="secondary" id="forgetKeys">Forget keys</button></div><div id="keyStatus" class="status"></div>
+</div>
+</section>
 
+<section class="panel" id="edit">
+<div class="card">
+<h2>⚡ Image optimizer, compressor & resizer</h2><p class="note">Choose an image from your device. Processing happens locally in your browser; the file is not uploaded.</p>
+<label for="localImage">Choose image</label><input id="localImage" type="file" accept="image/*">
+<div id="localPreviewBox" class="preview"><img id="localPreview" alt="Selected image preview"><div class="meta"><div><small>Original dimensions</small><strong id="originalDimensions">—</strong></div><div><small>Original size</small><strong id="originalSize">—</strong></div></div></div>
+<div class="grid">
+<div><label for="resizeWidth">Target width (px)</label><input id="resizeWidth" type="number" min="1" max="12000" placeholder="e.g. 1600"></div>
+<div><label for="resizeHeight">Target height (px)</label><input id="resizeHeight" type="number" min="1" max="12000" placeholder="Auto if blank"></div>
+<div><label for="outputFormat">Output format</label><select id="outputFormat"><option value="image/webp">WebP (recommended)</option><option value="image/jpeg">JPEG</option><option value="image/png">PNG</option></select></div>
+<div><label for="quality">Quality: <span id="qualityValue">82%</span></label><input id="quality" type="range" min="40" max="100" value="82"></div>
+</div>
+<label><input type="checkbox" id="keepRatio" checked style="width:auto;margin-right:7px">Maintain aspect ratio</label>
+<div class="actions"><button class="primary" id="processImage" disabled>Optimize & generate</button><button class="secondary" id="downloadImage" disabled>Download optimized image</button></div>
+<div id="editStatus" class="status">Select an image to get started.</div>
+<div id="optimizedBox" class="preview"><h3>Optimized result</h3><img id="optimizedPreview" alt="Optimized result"><div class="meta"><div><small>Output dimensions</small><strong id="outputDimensions">—</strong></div><div><small>Output size</small><strong id="outputSize">—</strong></div><div><small>Size change</small><strong id="sizeChange">—</strong></div></div></div>
+</div>
+<div class="card"><h2>Batch-ready workflow</h2><p class="note">This first release processes one image at a time to keep it reliable on mobile. For multiple images, repeat the process. Animated GIFs are flattened to a still frame; SVG and very large images may have browser-specific limits.</p></div>
+</section>
 
+<section class="panel" id="api">
+<div class="card">
+<h2>🧭 Website API Explorer</h2>
+<p class="note">Inspect network activity from a website you own or are authorized to test. This tool does not break authentication, bypass access controls, or discover private data from the server. The most reliable workflow is to capture requests in your own browser and analyze the export here.</p>
+<div class="warning"><strong>Privacy first:</strong> HAR and cURL exports can contain cookies, bearer tokens, session IDs, personal data and private request bodies. The analyzer runs locally in this page. Redact secrets before sharing, exporting or publishing anything. Never paste credentials into public issues or repositories.</div>
+<h3>Option A — Install the request-capture bookmarklet</h3>
+<p class="note">Create a browser bookmark, edit its name to “Capture API requests”, and paste the code below into its URL field. Visit the target site, click the bookmarklet, use the site normally, then click it again to stop and copy captured requests. It instruments fetch/XHR in that page only; it cannot see requests made before activation or by browser extensions/workers.</p>
+<textarea id="bookmarkletCode" readonly></textarea><div class="actions"><button class="primary" data-copy="bookmarkletCode">Copy bookmarklet code</button></div>
+<h3>Option B — Paste a HAR export</h3>
+<p class="note">In Chrome/Edge DevTools → Network → reproduce the action → right-click the request list → Save all as HAR (sanitized). You can also paste a HAR JSON file below.</p>
+<input id="harFile" type="file" accept=".har,.json,application/json">
+<label for="apiInput">Or paste HAR JSON, copied cURL, or request text</label>
+<textarea id="apiInput" placeholder="Paste HAR JSON, Copy as cURL, or one/more request URLs here..."></textarea>
+<div class="actions"><button class="primary" id="analyzeApi">Analyze requests</button><button class="secondary" id="clearApi">Clear</button></div>
+<div id="apiStatus" class="status">No requests analyzed yet.</div>
+</div>
+<div class="card result" id="apiResults"><h2>Detected endpoints</h2><p class="note">Review each endpoint, method, query parameters and detected data type. Secrets are masked in the display.</p><div id="endpointList"></div><div class="actions"><button class="primary" id="downloadEndpoints">Download sanitized JSON</button><button class="secondary" id="copyEndpoints">Copy endpoint summary</button></div></div>
+<div class="card">
+<h2>Understanding the results</h2>
+<p class="note"><span class="badge">REST</span> Often uses paths such as /api/users and HTTP methods GET/POST/PATCH/DELETE. <span class="badge">GraphQL</span> Often posts to /graphql with a JSON body containing query or operationName. <span class="badge">JSON</span> indicates a likely structured data response, based on captured response metadata when available.</p>
+<p class="note">A website's internal endpoint is not automatically a public or stable API. Its terms, authorization, rate limits and data permissions still apply. Prefer documented APIs for integrations.</p>
+</div>
+</section>
+
+<section class="panel" id="help">
+<div class="card"><h2>Supported image sources</h2>
+<ul class="note">
+<li><strong>Flickr:</strong> public photo pages and flic.kr short links via Flickr oEmbed.</li>
+<li><strong>Wikimedia Commons:</strong> public file pages via the Commons API.</li>
+<li><strong>WordPress:</strong> sites with public oEmbed endpoints, subject to their CORS and discovery settings.</li>
+<li><strong>Unsplash / Pexels:</strong> official APIs when you add your own free developer key; follow their API and attribution rules.</li>
+<li><strong>Direct links:</strong> JPG, PNG, WebP, GIF, AVIF and other browser-supported image URLs.</li>
+<li><strong>Other pages:</strong> paste the page HTML/source into the extractor in a future server-backed version; arbitrary websites often block browser cross-origin requests.</li>
+</ul><p class="note">Pinterest, Instagram, Facebook and many other platforms intentionally restrict automated extraction. Do not rely on undocumented endpoints or attempt to evade their restrictions.</p></div>
+<div class="card"><h2>Find a website's API requests manually</h2><ol class="note"><li>Open the website in your browser and sign in normally if the site requires it.</li><li>Open Developer Tools → Network → select Fetch/XHR.</li><li>Refresh the page or perform the action you want to understand.</li><li>Select a request and inspect Headers, Payload and Response.</li><li>Use Copy → Copy as cURL, or export a sanitized HAR.</li><li>Paste it into API Explorer to identify endpoints and request patterns.</li></ol><p class="note">Do not share raw cURL/HAR files without removing cookies, Authorization headers, API keys and personal data.</p></div>
+<div class="card"><h2>What stays on your device?</h2><p class="note">Image editing uses the browser Canvas API. HAR/cURL parsing is local JavaScript. Optional API keys are saved only in this browser's localStorage if you choose Save. Flickr and other selected provider requests go to those providers. GitHub Pages does not provide a backend or hide API keys.</p></div>
+</section>
+<footer>ImageLink Studio · Free browser-based creator toolkit · Hosted on GitHub Pages</footer>
+</div>
 <script>
-
-let currentImage = "";
-let currentPhotoPage = "";
-let currentAuthor = "";
-let currentTitle = "";
-
-function setStatus(message, type = "") {
-
-  const status = document.getElementById("status");
-
-  status.textContent = message;
-  status.className = "status " + type;
-
-}
-
-function extractImage() {
-
-  const input = document.getElementById("imageUrl").value.trim();
-
-  if (!input) {
-    setStatus("Please enter an image URL.", "error");
-    return;
-  }
-
-  let parsed;
-
-  try {
-    parsed = new URL(input);
-  } catch {
-    setStatus("Please enter a valid URL.", "error");
-    return;
-  }
-
-  if (!["http:", "https:"].includes(parsed.protocol)) {
-    setStatus("Only HTTP and HTTPS URLs are supported.", "error");
-    return;
-  }
-
-  clearResults();
-
-  setStatus("Checking image source...");
-
-  if (isDirectImage(input)) {
-    loadDirectImage(input);
-    return;
-  }
-
-  if (isFlickr(input)) {
-    extractFlickr(input);
-    return;
-  }
-
-  setStatus(
-    "This host needs a dedicated extractor. Try pasting its direct image URL instead.",
-    "error"
-  );
-
-}
-
-function isFlickr(url) {
-
-  const host = new URL(url).hostname.toLowerCase();
-
-  return (
-    host === "flickr.com" ||
-    host.endsWith(".flickr.com") ||
-    host === "flic.kr"
-  );
-
-}
-
-function isDirectImage(url) {
-
-  return /\.(jpg|jpeg|png|webp|gif|avif)(\?.*)?(#.*)?$/i.test(url);
-
-}
-
-function extractFlickr(url) {
-
-  setStatus("Connecting to Flickr...");
-
-  const callbackName =
-    "flickrCallback_" + Date.now() + "_" +
-    Math.random().toString(36).slice(2);
-
-  const script = document.createElement("script");
-
-  const endpoint = new URL(
-    "https://www.flickr.com/services/oembed/"
-  );
-
-  endpoint.searchParams.set("url", url);
-  endpoint.searchParams.set("format", "json");
-  endpoint.searchParams.set("jsoncallback", callbackName);
-  endpoint.searchParams.set("maxwidth", "2048");
-
-  let finished = false;
-
-  const timeout = setTimeout(() => {
-
-    if (finished) return;
-
-    finished = true;
-
-    cleanup();
-
-    setStatus(
-      "Flickr did not respond. Check the URL or try a direct image URL.",
-      "error"
-    );
-
-  }, 15000);
-
-  function cleanup() {
-
-    clearTimeout(timeout);
-
-    script.remove();
-
-    delete window[callbackName];
-
-  }
-
-  window[callbackName] = function(data) {
-
-    if (finished) return;
-
-    finished = true;
-
-    cleanup();
-
-    if (!data || !data.url) {
-
-      setStatus(
-        "Flickr did not return a direct image URL.",
-        "error"
-      );
-
-      return;
-
-    }
-
-    currentImage = data.url;
-    currentPhotoPage = data.web_page || url;
-    currentAuthor = cleanText(data.author_name || "");
-    currentTitle = cleanText(data.title || "");
-
-    showImage(data.url, data);
-
-  };
-
-  script.onerror = function() {
-
-    if (finished) return;
-
-    finished = true;
-
-    cleanup();
-
-    setStatus(
-      "Unable to connect to Flickr. Please try again.",
-      "error"
-    );
-
-  };
-
-  script.src = endpoint.toString();
-
-  document.body.appendChild(script);
-
-}
-
-function cleanText(value) {
-
-  return String(value).replace(/[\u0000-\u001f\u007f-\u009f]/g, "").trim();
-
-}
-
-function loadDirectImage(url) {
-
-  currentImage = url;
-  currentPhotoPage = url;
-  currentAuthor = "";
-  currentTitle = "";
-
-  showImage(url, {});
-
-}
-
-function showImage(url, data) {
-
-  const img = document.getElementById("previewImage");
-
-  setStatus("Verifying image...", "");
-
-  img.onload = function() {
-
-    const width = img.naturalWidth;
-    const height = img.naturalHeight;
-
-    document.getElementById("dimensions").textContent =
-      width + " × " + height + " px";
-
-    document.getElementById("format").textContent =
-      getFormat(url);
-
-    document.getElementById("photographer").textContent =
-      currentAuthor || "Not available";
-
-    document.getElementById("source").textContent =
-      data.provider_name || "Direct image";
-
-    document.getElementById("license").textContent =
-      data.license || "Not provided";
-
-    document.getElementById("previewSection").style.display = "block";
-    document.getElementById("resultSection").style.display = "block";
-    document.getElementById("htmlSection").style.display = "block";
-    document.getElementById("attributionSection").style.display = "block";
-
-    document.getElementById("directUrl").value = url;
-
-    const safeUrl = escapeAttribute(url);
-
-    document.getElementById("htmlCode").value =
-`<img
-  src="${safeUrl}"
-  alt="${escapeAttribute(currentTitle || "Featured image")}"
-  width="${width}"
-  height="${height}"
-  loading="lazy"
-  decoding="async">`;
-
-    const author = currentAuthor || "Photographer";
-    const page = currentPhotoPage;
-
-    document.getElementById("attributionCode").value =
-`<a href="${escapeAttribute(page)}"
-   target="_blank"
-   rel="noopener noreferrer">
-  Photo: ${escapeHtml(author)} · Flickr
-</a>`;
-
-    setStatus("Image extracted successfully!", "success");
-
-  };
-
-  img.onerror = function() {
-
-    setStatus(
-      "The image URL was found, but the image could not be loaded. It may be private, unavailable or blocked.",
-      "error"
-    );
-
-  };
-
-  img.src = url;
-
-}
-
-function getFormat(url) {
-
-  const match = url.match(/\.(jpg|jpeg|png|webp|gif|avif)/i);
-
-  return match ? match[1].toUpperCase() : "Image";
-
-}
-
-function escapeHtml(value) {
-
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  }[char]));
-
-}
-
-function escapeAttribute(value) {
-
-  return escapeHtml(value);
-
-}
-
-async function copyField(id) {
-
-  const field = document.getElementById(id);
-
-  try {
-
-    await navigator.clipboard.writeText(field.value);
-
-    setStatus("Copied to clipboard!", "success");
-
-  } catch {
-
-    field.select();
-    document.execCommand("copy");
-
-    setStatus("Copied!", "success");
-
-  }
-
-}
-
-function openImage() {
-
-  if (currentImage) {
-    window.open(currentImage, "_blank", "noopener");
-  }
-
-}
-
-function clearResults() {
-
-  document.getElementById("previewSection").style.display = "none";
-  document.getElementById("resultSection").style.display = "none";
-  document.getElementById("htmlSection").style.display = "none";
-  document.getElementById("attributionSection").style.display = "none";
-
-  currentImage = "";
-
-}
-
-function clearAll() {
-
-  document.getElementById("imageUrl").value = "";
-
-  clearResults();
-
-  setStatus("Paste an image URL to get started.");
-
-}
-
+"use strict";
+const $=id=>document.getElementById(id);
+let extractedUrl="",photoPage="",author="",photoTitle="",provider="",license="",localFile=null,optimizedBlob=null,detectedEndpoints=[];
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b===btn));document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===btn.dataset.tab));}));
+function status(id,msg,type=""){const el=$(id);el.textContent=msg;el.className="status "+type}
+function safeUrl(value){const u=new URL(value);if(!["http:","https:"].includes(u.protocol))throw Error("Only HTTP/HTTPS URLs are allowed.");return u.href}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function clean(s){return String(s||"").replace(/[\u0000-\u001f\u007f-\u009f]/g,"").trim()}
+function isFlickr(u){const h=new URL(u).hostname.toLowerCase();return h==="flickr.com"||h.endsWith(".flickr.com")||h==="flic.kr"}
+function isDirect(u){return /\.(jpe?g|png|webp|gif|avif|bmp|svg)([?#].*)?$/i.test(u)}
+function jsonp(url,timeoutMs=14000){return new Promise((resolve,reject)=>{const cb="imgStudio_"+Date.now()+"_"+Math.random().toString(36).slice(2),s=document.createElement("script");let done=false;const timer=setTimeout(()=>finish(Error("Provider timed out.")),timeoutMs);function finish(err,data){if(done)return;done=true;clearTimeout(timer);delete window[cb];s.remove();err?reject(err):resolve(data)}window[cb]=d=>finish(null,d);s.onerror=()=>finish(Error("Provider request was blocked or unavailable."));url.searchParams.set("jsoncallback",cb);s.src=url.href;document.head.appendChild(s)})}
+function setExtractMeta(data){author=clean(data.author||"");photoTitle=clean(data.title||"");provider=clean(data.provider||"");license=clean(data.license||"")}
+async function extractImage(){const raw=$("pageUrl").value.trim();if(!raw){status("extractStatus","Paste a URL first.","error");return}let url;try{url=safeUrl(raw)}catch(e){status("extractStatus",e.message,"error");return}resetExtract();status("extractStatus","Checking source...");try{if(isDirect(url)){setExtractMeta({provider:new URL(url).hostname});showExtracted(url);return}if(isFlickr(url)){await extractFlickr(url);return}if(/commons\.wikimedia\.org$/i.test(new URL(url).hostname)&&/wiki\/File:/i.test(new URL(url).pathname)){await extractWikimedia(url);return}if(await tryWordPress(url))return;status("extractStatus","No supported public extractor found. Try a direct image URL or an official provider API. Arbitrary websites often block browser access.","error")}catch(e){status("extractStatus",e.message||"Extraction failed.","error")}}
+function resetExtract(){$("imagePreviewBox").style.display="none";$("extractResults").style.display="none";$("imagePreview").removeAttribute("src");extractedUrl=""}
+async function extractFlickr(url){status("extractStatus","Resolving Flickr photo...");const api=new URL("https://www.flickr.com/services/oembed/");api.searchParams.set("url",url);api.searchParams.set("format","json");api.searchParams.set("maxwidth","2048");const d=await jsonp(api);if(!d||!d.url)throw Error("Flickr did not return an image URL. Check that the photo is public and embeddable.");photoPage=d.web_page||url;setExtractMeta({author:d.author_name,title:d.title,provider:d.provider_name||"Flickr",license:d.license});showExtracted(d.url)}
+async function extractWikimedia(url){status("extractStatus","Looking up Wikimedia Commons file...");const name=decodeURIComponent(new URL(url).pathname.split("/wiki/File:")[1]||"").replace(/_/g," ");if(!name)throw Error("Could not read Wikimedia file title.");const api=new URL("https://commons.wikimedia.org/w/api.php");api.searchParams.set("action","query");api.searchParams.set("format","json");api.searchParams.set("origin","*");api.searchParams.set("titles","File:"+name);api.searchParams.set("prop","imageinfo");api.searchParams.set("iiprop","url|extmetadata");const res=await fetch(api);if(!res.ok)throw Error("Wikimedia API request failed.");const j=await res.json();const page=Object.values(j.query.pages)[0],info=page&&page.imageinfo&&page.imageinfo[0];if(!info)throw Error("Wikimedia did not return a public image file.");const m=info.extmetadata||{};photoPage=url;setExtractMeta({author:stripHtml(m.Artist&&m.Artist.value),title:name,provider:"Wikimedia Commons",license:m.LicenseShortName&&m.LicenseShortName.value});showExtracted(info.thumburl||info.url)}
+function stripHtml(s){const d=document.createElement("div");d.innerHTML=s||"";return clean(d.textContent)}
+async function tryWordPress(url){const api=new URL("https://public-api.wordpress.com/oembed/1.0/");api.searchParams.set("url",url);api.searchParams.set("format","json");try{const r=await fetch(api);if(!r.ok)return false;const d=await r.json();const doc=new DOMParser().parseFromString(d.html||"","text/html"),img=doc.querySelector("img");if(!img||!img.src)return false;photoPage=url;setExtractMeta({author:d.author_name,title:d.title,provider:d.provider_name||"WordPress"});showExtracted(img.src);return true}catch{return false}}
+function showExtracted(url){extractedUrl=url;$("imagePreview").onload=()=>{const im=$("imagePreview");$("imgDimensions").textContent=im.naturalWidth+" × "+im.naturalHeight+" px";$("imgFormat").textContent=(url.match(/\.(jpe?g|png|webp|gif|avif|bmp)/i)||[])[1]?.toUpperCase()||"Browser-detected";$("imgAuthor").textContent=author||"Not supplied";$("imgProvider").textContent=provider||"Unknown";$("imgLicense").textContent=license||"Not supplied";$("imgSize").textContent="Not measured";$("directImageUrl").value=url;$("imageHtml").value='<img src="'+escapeHtml(url)+'" alt="'+escapeHtml(photoTitle||"Featured image")+'" width="'+im.naturalWidth+'" height="'+im.naturalHeight+'" loading="lazy" decoding="async">';const credit=photoPage||url;$("imageCredit").value='<a href="'+escapeHtml(credit)+'" target="_blank" rel="noopener noreferrer">Photo: '+escapeHtml(author||"Photographer")+' · '+escapeHtml(provider||"Source")+'</a>';$("imagePreviewBox").style.display="block";$("extractResults").style.display="block";status("extractStatus","Image extracted successfully. Check the license and attribution before reuse.","success")};$("imagePreview").onerror=()=>status("extractStatus","Image URL found, but preview failed. The host may block hotlinking or the file may be private.","error");$("imagePreview").src=url}
+$("extractBtn").addEventListener("click",extractImage);$("pageUrl").addEventListener("keydown",e=>{if(e.key==="Enter")extractImage()});$("clearExtract").onclick=()=>{$("pageUrl").value="";resetExtract();status("extractStatus","Paste a photo URL to begin.")};$("openImage").onclick=()=>extractedUrl&&window.open(extractedUrl,"_blank","noopener");
+document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copyText($(b.dataset.copy).value));
+async function copyText(t){try{await navigator.clipboard.writeText(t);status("extractStatus","Copied to clipboard.","success")}catch{const x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove();status("extractStatus","Copied.","success")}}
+$("unsplashKey").value=localStorage.getItem("ils_unsplash")||"";$("pexelsKey").value=localStorage.getItem("ils_pexels")||"";
+$("saveKeys").onclick=()=>{localStorage.setItem("ils_unsplash",$("unsplashKey").value.trim());localStorage.setItem("ils_pexels",$("pexelsKey").value.trim());$("keyStatus").textContent="Keys saved in this browser only."};
+$("forgetKeys").onclick=()=>{localStorage.removeItem("ils_unsplash");localStorage.removeItem("ils_pexels");$("unsplashKey").value="";$("pexelsKey").value="";$("keyStatus").textContent="Saved keys removed from this browser."};
+
+// Local image processing: canvas-based resizing and compression.
+$("quality").oninput=()=>$("qualityValue").textContent=$("quality").value+"%";
+$("localImage").onchange=()=>{const f=$("localImage").files[0];if(!f)return;if(!f.type.startsWith("image/")){status("editStatus","Please select an image file.","error");return}localFile=f;const u=URL.createObjectURL(f),im=$("localPreview");im.onload=()=>{$("originalDimensions").textContent=im.naturalWidth+" × "+im.naturalHeight+" px";$("originalSize").textContent=formatBytes(f.size);$("resizeWidth").value=im.naturalWidth;$("resizeHeight").value=im.naturalHeight;$("localPreviewBox").style.display="block";$("processImage").disabled=false;status("editStatus","Image ready for processing.","success")};im.src=u};
+$("keepRatio").onchange=()=>{if(!$("keepRatio").checked||!localFile)return;const im=$("localPreview");$("resizeHeight").value=Math.round(Number($("resizeWidth").value)*im.naturalHeight/im.naturalWidth)};
+$("resizeWidth").oninput=()=>{if($("keepRatio").checked&&localFile){const im=$("localPreview");$("resizeHeight").value=Math.round(Number($("resizeWidth").value)*im.naturalHeight/im.naturalWidth)}};
+function formatBytes(n){if(!Number.isFinite(n))return"—";const u=["B","KB","MB","GB"];let i=0;while(n>=1024&&i<u.length-1){n/=1024;i++}return n.toFixed(i?2:0)+" "+u[i]}
+$("processImage").onclick=async()=>{if(!localFile)return;try{const im=$("localPreview"),ow=im.naturalWidth,oh=im.naturalHeight;let w=Math.round(Number($("resizeWidth").value)||ow),h=Math.round(Number($("resizeHeight").value)||oh);if(!$("keepRatio").checked&&(!h||!w))throw Error("Enter both dimensions.");if($("keepRatio").checked){const ratio=ow/oh;if($("resizeHeight").value&&$("resizeWidth").value){const scale=Math.min(w/ow,h/oh);w=Math.round(ow*scale);h=Math.round(oh*scale)}else h=Math.round(w/ratio)}if(w<1||h<1||w>12000||h>12000)throw Error("Dimensions must be between 1 and 12,000 pixels.");const c=document.createElement("canvas");c.width=w;c.height=h;const ctx=c.getContext("2d");if($("outputFormat").value==="image/jpeg"){ctx.fillStyle="#fff";ctx.fillRect(0,0,w,h)}ctx.drawImage(im,0,0,w,h);optimizedBlob=await new Promise(resolve=>c.toBlob(resolve,$("outputFormat").value,Number($("quality").value)/100));if(!optimizedBlob)throw Error("This browser could not encode the selected format.");const out=URL.createObjectURL(optimizedBlob);$("optimizedPreview").src=out;$("outputDimensions").textContent=w+" × "+h+" px";$("outputSize").textContent=formatBytes(optimizedBlob.size);const diff=(1-optimizedBlob.size/localFile.size)*100;$("sizeChange").textContent=(diff>=0?diff.toFixed(1)+"% smaller":Math.abs(diff).toFixed(1)+"% larger");$("optimizedBox").style.display="block";$("downloadImage").disabled=false;status("editStatus","Optimization complete. Download the result below.","success")}catch(e){status("editStatus",e.message,"error")}};
+$("downloadImage").onclick=()=>{if(!optimizedBlob)return;const ext={"image/webp":"webp","image/jpeg":"jpg","image/png":"png"}[$("outputFormat").value];const a=document.createElement("a");a.href=URL.createObjectURL(optimizedBlob);a.download="optimized-image."+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+
+// API request capture bookmarklet. It only records requests initiated after user activates it.
+const bookmarklet="javascript:(()=>{if(window.__ilsCapture){window.__ilsCapture.stop();return}const logs=[];const origFetch=window.fetch;const xo=XMLHttpRequest.prototype.open;const xs=XMLHttpRequest.prototype.send;const record=(m,u,kind)=>{try{const x=new URL(u,location.href);if(!/^https?:$/.test(x.protocol))return;logs.push({method:m||'GET',url:x.href,kind:kind,time:new Date().toISOString()})}catch{}};window.fetch=function(input,init){record((init&&init.method)||(input&&input.method)||'GET',typeof input==='string'?input:input.url,'fetch');return origFetch.apply(this,arguments)};XMLHttpRequest.prototype.open=function(m,u){this.__ils={m,u};return xo.apply(this,arguments)};XMLHttpRequest.prototype.send=function(){if(this.__ils)record(this.__ils.m,this.__ils.u,'xhr');return xs.apply(this,arguments)};window.__ilsCapture={stop:async()=>{window.fetch=origFetch;XMLHttpRequest.prototype.open=xo;XMLHttpRequest.prototype.send=xs;delete window.__ilsCapture;const text=JSON.stringify({capturedAt:new Date().toISOString(),page:location.href,requests:logs},null,2);try{await navigator.clipboard.writeText(text);alert('Captured '+logs.length+' requests. JSON copied; paste it into ImageLink Studio API Explorer.')}catch{prompt('Copy captured requests:',text)}}};alert('API request capture is ON. Use the site, then click the bookmarklet again to stop and copy.');})();";
+$("bookmarkletCode").value=bookmarklet;
+$("harFile").onchange=async()=>{const f=$("harFile").files[0];if(f)$("apiInput").value=await f.text()};
+function maskSecrets(s){return String(s||"").replace(/(authorization\s*[:=]\s*)(bearer\s+)?[^\s,;"]+/ig,"$1[REDACTED]").replace(/((?:cookie|set-cookie|x-api-key|api_key|access_token|refresh_token|token|password)\s*[:=]\s*)[^&\s,;"]+/ig,"$1[REDACTED]")}
+function classify(url,method,body,mime){const u=String(url).toLowerCase(),b=String(body||"").toLowerCase(),m=String(mime||"").toLowerCase();if(/graphql/.test(u)||/operationname|query\s*[:=]/.test(b))return"GraphQL";if(/json/.test(m)||/\/api\/|\/v\d+\/|\.json(?:\?|$)/.test(u))return"Likely JSON/REST";if(/\/api\/|\/v\d+\//.test(u))return"REST-like";return"Other request"}
+function parseCurl(text){const rows=[];const re=/curl\s+([\s\S]*?)(?=\n\s*curl\s|$)/gi;let match;while((match=re.exec(text))!==null){const chunk=match[1];const url=(chunk.match(/(?:^|\s)(https?:\/\/[^\s'"\\]+)/)||[])[1];if(!url)continue;const method=(chunk.match(/-X\s+['"]?([A-Z]+)/i)||[])[1]||(/--data(?:-raw|-binary)?| -d\s/.test(chunk)?"POST":"GET");const body=(chunk.match(/(?:--data-raw|--data-binary|--data|-d)\s+'([^']*)'/)||[])[1]||"";rows.push({method,url,body,headers:[],kind:"cURL"})}return rows}
+function parseRequests(text){let obj;try{obj=JSON.parse(text)}catch{}const out=[];if(obj&&obj.log&&Array.isArray(obj.log.entries)){for(const e of obj.log.entries){const q=e.request||{},res=e.response||{};out.push({method:q.method||"GET",url:q.url||"",body:q.postData&&q.postData.text||"",headers:q.headers||[],mime:res.content&&res.content.mimeType||"",status:res.status,kind:"HAR"})}}else if(obj&&Array.isArray(obj.requests)){for(const r of obj.requests)out.push({method:r.method||"GET",url:r.url||"",body:r.body||"",headers:[],kind:r.kind||"capture"})}else if(/^\s*curl\s/i.test(text)||/\ncurl\s/i.test(text)){out.push(...parseCurl(text))}else{const lines=text.split(/\r?\n/);for(const line of lines){const m=line.match(/https?:\/\/[^\s"'<>]+/);if(m)out.push({method:"GET",url:m[0].replace(/[),]+$/,""),headers:[],kind:"text"})}}return out.filter(r=>r.url&&/^https?:\/\//i.test(r.url))}
+function renderEndpoints(rows){detectedEndpoints=rows.map(r=>({...r,classification:classify(r.url,r.method,r.body,r.mime)}));$("endpointList").innerHTML="";if(!detectedEndpoints.length){status("apiStatus","No HTTP requests found. Paste HAR JSON, cURL or captured request JSON.","error");return}detectedEndpoints.forEach((r,i)=>{const box=document.createElement("div");box.className="endpoint";const safe=maskSecrets(r.url);const params=(()=>{try{return [...new URL(r.url).searchParams.entries()].map(([k,v])=>k+" = "+maskSecrets(v)).join("\n")||"No query parameters"}catch{return"No query parameters"}})();box.innerHTML='<span class="badge">'+escapeHtml(r.method)+'</span> <span class="badge">'+escapeHtml(r.classification)+'</span> <span class="badge">'+escapeHtml(r.kind||"request")+'</span>'+(r.status?' <span class="badge">HTTP '+r.status+'</span>':'')+'<code>'+escapeHtml(safe)+'</code><p class="note">Query parameters:\n'+escapeHtml(params)+'</p><p class="note">Request body: '+(r.body?'Present ('+r.body.length+' characters)':'None detected')+'</p><button class="secondary" data-endpoint="'+i+'">Copy sanitized URL</button>';box.querySelector("button").onclick=()=>navigator.clipboard.writeText(safe).then(()=>status("apiStatus","Sanitized URL copied.","success")).catch(()=>status("apiStatus","Clipboard unavailable.","error"));$("endpointList").appendChild(box)});$("apiResults").style.display="block";status("apiStatus","Found "+rows.length+" request(s). Review the sanitized results; authentication values are not included in the endpoint summary.","success")}
+$("analyzeApi").onclick=()=>{const t=$("apiInput").value.trim();if(!t){status("apiStatus","Paste HAR JSON, cURL or request text first.","error");return}try{renderEndpoints(parseRequests(t))}catch(e){status("apiStatus","Could not parse input: "+e.message,"error")}};
+$("clearApi").onclick=()=>{$("apiInput").value="";$("harFile").value="";$("apiResults").style.display="none";detectedEndpoints=[];status("apiStatus","No requests analyzed yet.")};
+function sanitizedExport(){return detectedEndpoints.map(r=>({method:r.method,url:maskSecrets(r.url),classification:r.classification,kind:r.kind||"",status:r.status||null,query:[...new URL(r.url).searchParams.entries()].map(([key,value])=>({key,value:maskSecrets(value)})),bodyPresent:!!r.body}))}
+$("downloadEndpoints").onclick=()=>{const blob=new Blob([JSON.stringify(sanitizedExport(),null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="sanitized-api-endpoints.json";a.click();URL.revokeObjectURL(a.href)};
+$("copyEndpoints").onclick=()=>copyText(JSON.stringify(sanitizedExport(),null,2));
 </script>
-
 </body>
 </html>
