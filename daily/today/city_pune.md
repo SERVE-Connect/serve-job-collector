@@ -1,21 +1,15 @@
-# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-31 01:07 UTC
-6 jobs, best score first: 5 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Pune (all domains, all experience levels), collected 2026-12-31 06:40 UTC
+7 jobs, best score first: 3 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Securities & Derivatives Intmd Analyst - C11 - PUNE | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 72
-   - Fit: unknown
-   - ID: 261018131 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Securities---Derivatives-Intmd-Analyst---C11---PUNE_261018131
+1. **Associate Consultant - Data Warehouse (579) | Beghou Consulting**
+   - Pune | Work mode: hybrid | Section: Data / Analytics / AI
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 97
+   - Fit: yes | academic performance. 2-4 years of relevant consulting-industry experience D
+   - Experience: 2-4 yrs | Qualification: Bachelor
+   - ID: 8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0 | open (ATS verified)
+   - Apply: https://jobs.lever.co/beghouconsulting/8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0
 
-2. **Advisor, Network Operations | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Cloud / DevOps / Infrastructure
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 67
-   - Fit: unknown
-   - ID: R-10407557 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
-
-3. **Assistant Manager, Order Processing | Zscaler**
+2. **Assistant Manager, Order Processing | Zscaler**
    - Bangalore, IND; Gurugram, IND; Mohali, IND; Pune, IND [multi-city] | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-30 (1 days ago) | fresh | Score 67
    - Fit: no | a related field Brings 5–7 years of hands-on experience in Order Management,
@@ -24,26 +18,46 @@
    - ID: 5330873007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5330873007
 
-4. **Senior Financial Representative, Order Processing | Zscaler**
+3. **Senior Financial Representative, Order Processing | Zscaler**
    - Bangalore, IND; Gurugram, IND; Mohali, IND; Pune, IND [multi-city] | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-30 (1 days ago) | fresh | Score 67 | second job
-   - Fit: no | or a related field 3–5 years of hands-on experience in Order Management,
+   - Fit: no | a related field Brings 3–5 years of hands-on experience in Order Management,
    - Experience: 3-5 yrs | Qualification: Bachelor
-   - Requirements: a genuine growth mindset and continuously invest in your own development, actively seeking feedback to become a stronger partner and teammate. You operate with urgency and a bias for action, knowing that speed and precision go hand in hand when delivering high-impact results in a fast-moving
-   - ID: 5330869007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5330869007
+   - Requirements: (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving Holds a Master’s degree in Finance, Business Administration, Accounting, Commerce, or a related field
+   - ID: 5330871007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5330871007
 
-5. **Securities & Derivatives  Sr Analyst - C12 - PUNE | Citi**
-   - Pune Maharashtra India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 63 | second job
-   - Fit: no
-   - ID: 261018126 | unchecked (HTTP 429)
-   - Apply: https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Securities---Derivatives--Sr-Analyst---C12---PUNE_261018126
+4. ** REF111473P-Assistant Manager - Record to Report- Qualified CA with 1-3 years of RTR experience- US Shift (5:30pm to 2:30am)- Pune | WNS**
+   - Pune, MH, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-28 (3 days ago) | fallback | Score 66
+   - Fit: no | preferred. Minimum 6 years of accounting experience in a performance-dr
+   - Experience: 6 yrs | Qualification: Bachelor
+   - Requirements: Bachelor’s degree in Accounting is required; CPA, CA, or Master’s degree in related field strongly preferred. Minimum 6 years of accounting experience in a performance-driven environment. Proficiency with U.S. GAAP, accounting principles, reconciliations, and reporting. Proficiency in SAP (ECC 6.0
+   - ID: 744000169088098 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169088098
 
-6. **Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | Salesforce**
-   - India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-28 (3 days ago) | fallback | Score 61
-   - Fit: no | contributors. 8+ years of people management and Technical Architect
-   - Experience: 8+ yrs | Qualification: Bachelor
-   - ID: JR372187 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187
+5. **Software Engineer – C/C++, Linux & SSL/TLS, PKI | SonicWall**
+   - Pune, Maharashtra, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-29 (2 days ago) | fallback | Score 64
+   - Fit: no | &nbsp; Requirements: 6-7+ years of experience in C/C++ systems development f
+   - Experience: 6-7 yrs
+   - Requirements: 6-7+ years of experience in C/C++ systems development for embedded platforms, security appliances, or network operating systems. Strong hands‑on expertise with&nbsp; configuration frameworks, service APIs, CLI development, logging systems, and secure remote access (SSH) . Solid understanding
+   - ID: 8521375 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8521375
+
+6. **REF104265S_2026241302 I Lead Associate - Accounts Receivable (Collections) I UK&US Shift| Immediate Joiners Only | WNS**
+   - Pune, MH, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-24 (7 days ago) | fallback | Score 60 | second job
+   - Fit: no | or related field. 3-5 years of experience in Collections, Accounts Recei
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - Requirements: Experience working in a shared services or global business environment. Knowledge of cash application and reconciliation processes. Exposure to customer-facing collection activities with large enterprise accounts. Understanding of credit risk management and DSO improvement initiatives. Key Skills
+   - ID: 744000168854628 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000168854628
+
+7. **Portfolio Manager | T-Systems India**
+   - Pune, MH, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-25 (6 days ago) | fallback | Score 55
+   - Fit: no | Experience 10 years in enterprise cloud managed services technol
+   - Experience: 10 yrs | Qualification: Bachelor
+   - ID: 744000168972869 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/T-SystemsICTIndiaPvtLtd1/744000168972869

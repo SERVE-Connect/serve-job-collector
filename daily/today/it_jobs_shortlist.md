@@ -1,22 +1,13 @@
-# SERVE jobs, collected 2026-12-31 01:07 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 11. Full list: jobs_latest.md
+# SERVE jobs, collected 2026-12-31 06:40 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 10. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (6)
+## IT / Software (5)
 
-### Bangalore (3)
-
-**Implementation Engineer, SecOps (Exposure Management) | Zscaler**
-- Location: Bangalore, IND | Work mode: unspecified
-- Posted: 2026-12-30 (1 days ago) | New today: yes
-- Fit: yes | workflows 3-5 years of practical experience in technical impleme | Score: 71
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and demonstrated curiosity in leveraging AI-driven tools to optimize data transformation, scripting, and troubleshooting workflows 3-5 years of practical experience in technical implementation, data integration, ETL
-- ID: 5321995007 / 261121_B99516 | Status: open (ATS verified)
-- Apply: https://job-boards.greenhouse.io/zscaler/jobs/5321995007
+### Bangalore (2)
 
 **SDE II - Platform BSP Engineer, SSG | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -63,6 +54,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ## Data / Analytics / AI (3)
 
+### Pune (1)
+
+**Associate Consultant - Data Warehouse (579) | Beghou Consulting**
+- Location: Pune | Work mode: hybrid
+- Posted: 2026-12-30 (1 days ago) | New today: yes
+- Fit: yes | academic performance. 2-4 years of relevant consulting-industry experience D | Score: 97
+- Experience: 2-4 yrs | Qualification: Bachelor
+- ID: 8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0 | Status: open (ATS verified)
+- Apply: https://jobs.lever.co/beghouconsulting/8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0
+
 ### Remote (India) (1)
 
 **Associate, ML Data Operations, GO-AI Operations | Amazon**
@@ -73,34 +74,29 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10639106 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations
 
-### Bangalore (2)
+### Hyderabad (1)
 
-**Data Scientist, International Seller Services | Amazon**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-29 (2 days ago) | New today: no
-- Fit: yes | etc.) experience - 2+ years of data/research scientist, statistician or | Score: 70
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 10637635 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services
+**Associate Consultant - Data Warehouse | Beghou Consulting**
+- Location: Hyderabad | Work mode: hybrid
+- Posted: 2026-12-29 (2 days ago) | New today: yes
+- Fit: yes | academic performance. 2-4 years of relevant consulting-industry experience D | Score: 81
+- Experience: 2-4 yrs | Qualification: Bachelor
+- ID: 5469d13b-cb3b-4ed8-925d-1910f31a84ae | Status: open (ATS verified)
+- Apply: https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae
 
-**Data Engineering SMTS | Salesforce**
-- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+## Cybersecurity (1)
+
+### Mumbai (1)
+
+**Tenable, CVSS, Vulnerability Assessment || 3-7Yrs || Thane | WNS**
+- Location: Mumbai, MH, India | Work mode: unspecified
 - Posted: 2026-12-30 (1 days ago) | New today: yes
-- Fit: unknown | Score: 60
+- Fit: unknown | Score: 73
 - Qualification: Bachelor
-- ID: JR373946-1 / JR373946 | Status: open (ATS verified)
-- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1
+- ID: 744000169391138 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169391138
 
-## Cloud / DevOps / Infrastructure (2)
-
-### Pune (1)
-
-**Advisor, Network Operations | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-30 (1 days ago) | New today: no
-- Fit: unknown | Score: 67
-- ID: R-10407557 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
+## Cloud / DevOps / Infrastructure (1)
 
 ### Bangalore (1)
 
