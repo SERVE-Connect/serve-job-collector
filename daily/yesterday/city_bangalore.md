@@ -1,76 +1,69 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-29 04:53 UTC
-9 jobs, best score first: 7 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2026-12-30 02:15 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Business Intel Engineer I, FinOps | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 78
-   - Fit: yes | - 2+ years of analyzing and interpreting data with Reds
-   - Experience: 2+ yrs
-   - ID: 10635021 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10635021/business-intel-engineer-i-finops
+1. **Data Engineer I, Data Engineer RBS | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 78
+   - Fit: yes | - 2+ years of data engineering experience - Experience
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10638403 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs
 
-2. **BIE, Speed Benchmarking, CXBT Capability Team | Amazon**
+2. **Data Scientist, International Seller Services | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 73 | second job
+   - Fit: yes | etc.) experience - 2+ years of data/research scientist, statistician or
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10637635 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services
+
+3. **Associate Fraud & Claims Operations Representative | Wells Fargo**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 73 | second job
-   - Fit: yes | - 2+ years of analyzing and interpreting data with Reds
-   - Experience: 2+ yrs
-   - ID: 10637852 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10637852/bie-speed-benchmarking-cxbt-capability-team
-
-3. **Communication Designer | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 71
-   - Fit: yes | taste. Who you are 3-6 years in communication design, art direction, or b
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - ID: 4754447005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005
-
-4. **Analyst, Financial Operations | Razorpay**
-   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 65 | second job
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 65
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: 4764211005 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005
+   - ID: R-592049 | open (ATS verified)
+   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049
 
-5. **IN_RBAI_Product Audit – Quality Management_IN | Bosch**
-   - Bengaluru, KA, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-23 (6 days ago) | fallback | Score 65
-   - Fit: yes | with Minimum 2+ years in Quality / Product Audit in automotive or
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 744000168678639 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000168678639
+4. **Data Scientist | PayPal**
+   - Bangalore, Karnataka, India Chennai, Tamil Nadu, India India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-30 (0 days ago) | fresh | Score 63
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science or related field from an accredited college or university. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews,
+   - ID: R0137569 | open (ATS verified)
+   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569
 
-6. **Manager - HR : CoE | Meesho**
-   - Bangalore, Karnataka | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 54
-   - Fit: no | from premium institutes 3+ years of work experience in HR (HR program managem
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: cbc9971c-64e0-4a4c-89e1-1734b2565c91 | open (ATS verified)
-   - Apply: https://jobs.lever.co/meesho/cbc9971c-64e0-4a4c-89e1-1734b2565c91
+5. **Product Manager II - Rize   | Razorpay**
+   - Bengaluru | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 58
+   - Fit: no | qualifications 4+ years of product management experience, with at le
+   - Experience: 4+ yrs | Qualification: Bachelor
+   - Requirements: shipped things real users depend on, and you care about the small details that break trust. Business ownership: You think about conversion, pricing, distribution and market share as much as features. You are comfortable making the call when the data is incomplete. What you’ll do Build customer
+   - ID: 4767351005 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005
 
-7. **Senior Manager, Technical Consulting | Salesforce**
-   - India - Bangalore | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 53
-   - Fit: no | Total Experience: 10-15+ years in software engineering, technical consultin
-   - Experience: 10-15 yrs | Qualification: Bachelor
-   - ID: JR363642 | open (ATS verified)
-   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642
+6. **KAM -Manager - Paytm Ads | Paytm**
+   - Bengaluru, Karnataka | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 54
+   - Fit: no | Qualifications: ● 7+ years of relevant experience. ● Proven experience
+   - Experience: 7+ yrs | Qualification: Bachelor | Salary: rs,21
+   - ID: 3bdc952b-d9f0-4083-a85d-ddddc3220143 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/3bdc952b-d9f0-4083-a85d-ddddc3220143
 
-8. **Senior Manager, Total Rewards | Capital One**
-   - Bangalore, In | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (1 days ago) | fresh | Score 53
-   - Fit: no | operational efficiency 12+ years of experience in Total Rewards 8+ years of e
-   - Experience: 12+ yrs | Qualification: Bachelor
-   - Requirements: Bachelor's Degree At least 9 years of experience in Total Rewards At least 3 years of experience with Excel and developing data-based stories in Powerpoint or Slides Preferred Qualifications : Master’s Degree in Accounting, Statistics, Business Administration, Economics, Finance, or Human Resources
-   - ID: R1007055-1 | open (ATS verified)
-   - Apply: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1
-
-9. **Sr. Threat Researcher | Zscaler**
+7. **Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation) | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-23 (6 days ago) | fallback | Score 41
-   - Fit: no | Threat Researcher with 1 to 3 years of hands-on experience in Windows malware an
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - Requirements: a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and
-   - ID: 5316968007 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5316968007
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 53
+   - Fit: no | your functional domain 3+ years of experience building and troubleshooting l
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain 3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX
+   - ID: 5324348007 | open (ATS verified)
+   - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324348007
+
+8. **Software Engineering LMTS - Backend Distributed Systems | Salesforce**
+   - India - Bangalore India - Hyderabad India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2026-12-29 (1 days ago) | fresh | Score 53
+   - Fit: no | You’re Our Person If... 10+ years of experience in software development and la
+   - Experience: 10+ yrs | Qualification: Bachelor
+   - ID: JR338174 | open (ATS verified)
+   - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
