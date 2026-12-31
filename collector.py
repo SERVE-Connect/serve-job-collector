@@ -47,6 +47,7 @@ PAUSE = 0.25  # seconds between calls, be polite
 WD_PAUSE = 1.0   # Workday throttles by IP, so go slower: seconds between its calls
 WD_GAP = 4.0     # seconds between two Workday companies
 WD_RETRY = 20.0  # wait before retrying a Workday company that failed
+WD_SLOW = (6.0, 45.0, 3)  # gap, retry wait and attempts for companies marked "slow" (the ones Workday often blocks)
 WINDOW = 7
 
 
@@ -721,9 +722,8 @@ def board_list(cfg):
 
 
 def due(cfg, part):
-    """Names of the Workday companies this run reads. part 1 or 2 takes every other one; None takes all."""
-    names = [b["name"] for b in cfg.get("workday", [])]
-    return set(names if part is None else names[part - 1::2])
+    """Names of the Workday companies this run reads. 2 takes those marked "slow", 1 the rest, None all."""
+    return {b["name"] for b in cfg.get("workday", []) if part is None or bool(b.get("slow")) == (part == 2)}
 
 
 def load_cache():
@@ -762,7 +762,8 @@ def run(cfg, part=None):
         if src == "workday" and b["name"] not in mine:
             continue
         key = "%s:%s" % (src, b.get("name"))
-        for attempt in (1, 2):
+        gap, retry, attempts = WD_SLOW if b.get("slow") else (WD_GAP, WD_RETRY, 2)
+        for attempt in range(1, attempts + 1):
             try:
                 found = ADAPTERS[src][0](b)
                 report[key] = {"ok": True, "listed": len(found)}
@@ -770,10 +771,10 @@ def run(cfg, part=None):
                 break
             except Exception as e:
                 report[key] = {"ok": False, "error": str(e)[:200]}
-                if src != "workday" or attempt == 2:
+                if src != "workday" or attempt == attempts:
                     break
-                time.sleep(WD_RETRY)  # Workday often recovers after a short wait
-        time.sleep(WD_GAP if src == "workday" else PAUSE)
+                time.sleep(retry)  # Workday often recovers after a short wait
+        time.sleep(gap if src == "workday" else PAUSE)
 
     # cheap filters first, so we only verify what could be published
     short = []
@@ -1379,7 +1380,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int)
     ap.add_argument("--config", default=os.path.join(ROOT, "companies.json"))
-    ap.add_argument("--part", type=int, choices=(1, 2), help="read only this half of the Workday companies")
+    ap.add_argument("--part", type=int, choices=(1, 2), help="1: Workday companies not marked slow, 2: the slow ones")
     a = ap.parse_args()
     with open(a.config) as f:
         cfg = json.load(f)

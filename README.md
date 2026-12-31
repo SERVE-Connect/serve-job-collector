@@ -1,6 +1,6 @@
 # SERVE daily job collector
 
-Runs twice every morning on GitHub Actions (01:47 and 04:47 IST; GitHub often starts scheduled runs 2 to 5 hours late). Each run reads half of the Workday companies and keeps the other half from their last successful read; all other boards are read both times. The website is synced after the second run. Reads company ATS job boards, keeps India jobs
+Runs twice every morning on GitHub Actions (01:47 and 04:47 IST; GitHub often starts scheduled runs 2 to 5 hours late). The first run reads the Workday companies that usually get through. The second reads those marked `"slow": true` in `companies.json` (often blocked) with longer waits. Each run keeps the other group's jobs from their last successful read; all other boards are read both times. The website is synced after the second run. Reads company ATS job boards, keeps India jobs
 posted in the last 7 days, checks each is still open, and writes:
 
 Files the chat reads are written to `daily/today/`. On the first run of a new IST day the previous `today/` becomes `daily/yesterday/` (the fallback); later runs the same day just overwrite `today/`. The folder names never change, so the chat skills carry fixed links, and each file's "collected" header tells the chat whether it is really from today:
