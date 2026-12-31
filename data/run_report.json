@@ -151,17 +151,85 @@
   "ok": true,
   "listed": 40
  },
- "workday:Salesforce": {
-  "ok": true,
-  "listed": 93
+ "workday:Accenture": {
+  "ok": false,
+  "error": "HTTP 429"
  },
- "workday:Capital One": {
+ "workday:Mastercard": {
   "ok": true,
-  "listed": 7
+  "listed": 41
  },
- "workday:Qualcomm": {
+ "workday:Autodesk": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:NVIDIA": {
+  "ok": true,
+  "listed": 148
+ },
+ "workday:Broadcom": {
+  "ok": true,
+  "listed": 14
+ },
+ "workday:BMC Software": {
   "ok": true,
   "listed": 0
+ },
+ "workday:Fiserv": {
+  "ok": true,
+  "listed": 12
+ },
+ "workday:Adobe": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:HP": {
+  "ok": true,
+  "listed": 80
+ },
+ "workday:Wells Fargo": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:Barclays": {
+  "ok": true,
+  "listed": 42
+ },
+ "workday:Intel": {
+  "ok": true,
+  "listed": 87
+ },
+ "workday:Micron": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:PayPal": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:Workday": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:Citi": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:Concentrix": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:Teleperformance": {
+  "ok": false,
+  "error": "HTTP 429"
+ },
+ "workday:Genpact": {
+  "ok": true,
+  "listed": 180
+ },
+ "workday:Hindustan Unilever": {
+  "ok": false,
+  "error": "HTTP 429"
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -201,7 +269,7 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 313
+  "listed": 312
  },
  "remote:We Work Remotely": {
   "ok": true,

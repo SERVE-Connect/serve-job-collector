@@ -1,5 +1,5 @@
-# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-31 09:11 UTC
-3 jobs, best score first: 2 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Data / Analytics / AI jobs (0-5 years), collected 2026-12-31 09:17 UTC
+6 jobs, best score first: 3 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate Consultant - Data Warehouse (579) | Beghou Consulting**
    - Pune | Work mode: hybrid | Section: Data / Analytics / AI
@@ -17,10 +17,33 @@
    - ID: 5469d13b-cb3b-4ed8-925d-1910f31a84ae | open (ATS verified)
    - Apply: https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae
 
-3. **Associate, ML Data Operations, GO-AI Operations | Amazon**
+3. **Data Engineer 4A | Genpact**
+   - 1401-G-India: 1st floor Nyati tech park, Pune | Work mode: hybrid | Section: Data / Analytics / AI
+   - Posted: 2026-12-29 (2 days ago) | fallback | Score 72
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: Bachelors - Computer Science, Bachelors - Data Science, Bachelors - Statistics, Masters - Data Science Certifications Certified Data Management Professional - Riversand, Databricks Certified Associate Developer for Apache Spark 3.0 - Databricks Academy, Databricks Certified Associate Developer for
+   - ID: JR10043298 | open (ATS verified)
+   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Data-Engineer-4A_JR10043298
+
+4. **Software Engineer (AI) | Barclays**
+   - Pune, Gera Commerzone SEZ | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-29 (2 days ago) | fallback | Score 64
+   - Fit: unknown
+   - ID: JR-0000138838-1 | unchecked (HTTP 429)
+   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer--AI-_JR-0000138838-1
+
+5. **Associate, ML Data Operations, GO-AI Operations | Amazon**
    - Hyderabad - Virtual, India | Work mode: remote | Section: Data / Analytics / AI
    - Posted: 2026-12-30 (1 days ago) | fresh | Score 60
    - Fit: unknown
    - Qualification: Bachelor
    - ID: 10639106 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations
+
+6. **Data Quality and Governance Developer/Analyst | Intel**
+   - India, Bangalore | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 58
+   - Fit: unknown
+   - ID: JR0290381 | unchecked (HTTP 429)
+   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Data-Quality-and-Governance-Developer-Analyst_JR0290381
