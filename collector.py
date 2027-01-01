@@ -721,8 +721,67 @@ class _SFModernRows(HTMLParser):
             self.span_text.append(data)
 
 
+class _SFJobCardRows(HTMLParser):
+    """Parse current SAP xweb job cards using explicit data-testid hooks."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows, self.stack, self.card = [], [], None
+        self.capture, self.capture_parts = None, []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        self.stack.append((tag, attrs))
+        if tag == "li" and attrs.get("data-testid") == "jobCard" and self.card is None:
+            self.card = {"href": "", "title": "", "location": "", "footer": []}
+        if self.card is None:
+            return
+        classes = (attrs.get("class") or "").split()
+        in_footer = any(a.get("data-testid") == "jobCardFooter" for _, a in self.stack)
+        if tag == "a" and "jobCardTitle" in classes:
+            self.card["href"] = attrs.get("href", "")
+            self.capture, self.capture_parts = ("title", tag, len(self.stack)), []
+        elif attrs.get("data-testid") == "jobCardLocation":
+            self.capture, self.capture_parts = ("location", tag, len(self.stack)), []
+        elif tag == "span" and in_footer:
+            self.capture, self.capture_parts = ("footer", tag, len(self.stack)), []
+
+    def handle_data(self, data):
+        if self.capture:
+            self.capture_parts.append(data)
+
+    def handle_endtag(self, tag):
+        if self.capture and self.capture[1] == tag and self.capture[2] == len(self.stack):
+            kind, value = self.capture[0], clean("".join(self.capture_parts))
+            if value and self.card is not None:
+                if kind in ("title", "location"):
+                    self.card[kind] = value
+                elif kind == "footer":
+                    self.card["footer"].append(value)
+            self.capture, self.capture_parts = None, []
+        if tag == "li" and self.card is not None:
+            href, title = self.card["href"], self.card["title"]
+            if href and title and _sf_is_job_href(href):
+                footer = self.card["footer"]
+                req_id = next((v for v in footer if re.fullmatch(r"[0-9]+", v)), "")
+                parts = footer[footer.index(req_id) + 1:] if req_id in footer else []
+                country = next((i for i, v in enumerate(parts) if v.lower() in (
+                    "india", "united states", "united kingdom", "philippines", "canada",
+                    "australia", "germany", "france", "ireland", "singapore")), None)
+                if country is not None:
+                    parts = parts[:country + 1]
+                else:
+                    parts = [self.card["location"]] if self.card["location"] else []
+                self.rows.append((href, title, {"location": ", ".join(parts), "req_id": req_id}, ""))
+            self.card = None
+        if self.stack:
+            self.stack.pop()
+
 def sf_rows(page):
     """[(path, title, location parts by field, date text)] from legacy or modern SF search markup."""
+    current = _SFJobCardRows()
+    current.feed(page)
+    if current.rows:
+        return current.rows
     out = []
     for row in re.split(r'(?=<tr class="data-row|<li class="job-tile )', page)[1:]:
         link = next((a for a in re.findall(r"<a\b[^>]*>.*?</a>", row, re.S) if "jobTitle-link" in a), "")
