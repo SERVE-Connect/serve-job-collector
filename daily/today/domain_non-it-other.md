@@ -1,15 +1,7 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2027-01-01 01:26 UTC
-9 jobs, best score first: 5 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2027-01-01 03:50 UTC
+7 jobs, best score first: 3 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Specialist, Client Support Tier 2 | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-31 (1 days ago) | fresh | Score 91
-   - Fit: yes | Center and/or CLX. • 3+ years of experience in customer support, product s
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: R-10409067 | open (ATS verified)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Product-Support-Analyst_R-10409067
-
-2. **Risk Analyst, Relay Product Excellence | Amazon**
+1. **Risk Analyst, Relay Product Excellence | Amazon**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-31 (1 days ago) | fresh | Score 78
    - Fit: yes | degree or equivalent - 2+ years of work experience in logistics/transportati
@@ -17,7 +9,7 @@
    - ID: 10636719 | open (listed in employer's live search)
    - Apply: https://www.amazon.jobs/en/jobs/10636719/risk-analyst-relay-product-excellence
 
-3. **Sales Development Representative | PubMatic**
+2. **Sales Development Representative | PubMatic**
    - Gurugram, IN | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-29 (3 days ago) | fallback | Score 74
    - Fit: yes | Love for You to Have 2-3 years of experience in an SDR, BDR or outbound sal
@@ -25,15 +17,15 @@
    - ID: 5519982008 | open (ATS verified)
    - Apply: https://pubmatic.com/job/?gh_jid=5519982008
 
-4. **Personal Banker | Barclays**
-   - Pune, Gera Commerzone SEZ | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (2 days ago) | fallback | Score 71
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: JR-0000129792-1 | open (ATS verified)
-   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Personal-Banker_JR-0000129792-1
+3. **Rights Reviewer - Books Risk, Amazon | Amazon**
+   - Chennai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (2 days ago) | fallback | Score 72 | second job
+   - Fit: yes | Degree Certificate) - 2+ years of work experience
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10639260 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10639260/rights-reviewer-books-risk-amazon
 
-5. **Imperva WAF || 3-6Yrs || Thane | WNS**
+4. **Imperva WAF || 3-6Yrs || Thane | WNS**
    - Mumbai, MH, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-30 (2 days ago) | fallback | Score 70
    - Fit: unknown
@@ -41,33 +33,25 @@
    - ID: 744000169390848 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169390848
 
-6. **Product Operation - Associate | Paytm**
-   - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
-   - Posted: 2026-12-31 (1 days ago) | fresh | Score 69
+5. **Associate - F&A - I2C 5A | Genpact**
+   - 1401-G-India: ITES SEZ Building No. 7, Sector-135 Noida | Work mode: unspecified | Also hiring in: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Section: Non-IT / Other
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 68
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: 6fc868eb-1069-4f68-adba-b02be122cf90 | open (ATS verified)
-   - Apply: https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90
+   - Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Accounts Payable Certification - F-TecF-Tec, Certified Anti-Money Laundering Specialist (CAMS) - Professional School of Indian Banking (PSIB)Professional School of Indian
+   - ID: JR10043208 | open (ATS verified)
+   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ITES-SEZ-Building-No-7-Sector-135-Noida/Associate---F-A---I2C-5A_JR10043208
 
-7. **Associate - Insurance - P&C Underwriting 5A | Genpact**
+6. **Associate - Insurance - P&C Underwriting 5A | Genpact**
    - 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: hybrid | Section: Non-IT / Other
-   - Posted: 2026-12-31 (1 days ago) | fresh | Score 67
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 67 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - Requirements: Bachelors - Actuarial Science, Bachelors - Economics, Bachelors - Finance, Bachelors - Risk Management and Insurance, Masters - Statistics Certifications Associate in Claims (AIC) - The Institutes (USA)The Institutes (USA), Associate in Reinsurance (ARe) - American Institute of InsuranceAmerican
    - ID: JR10040483 | open (ATS verified)
    - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---Insurance---P-C-Underwriting-5A_JR10040483
 
-8. **Consultant - Enterprise Risk Advisory 4B | Genpact**
-   - 1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon | Work mode: hybrid | Section: Non-IT / Other
-   - Posted: 2026-12-31 (1 days ago) | fresh | Score 64 | second job
-   - Fit: unknown
-   - Qualification: Bachelor
-   - Requirements: Demonstrated ability in a related field of Audit\ Business \ Financial analytics (Non-banking Preferred qualifications Post Graduates– MCom\ MSc (IT)\ MBA (IT)\ BE Confirmed process skills with an understanding of change control processes and handling critical production environments Understanding
-   - ID: JR10020244 | open (ATS verified)
-   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Consultant---Enterprise-Risk-Advisory-4B_JR10020244
-
-9. **IN_RBIN_Area Sales Manager_Siliguri (Power Tools) | Bosch**
+7. **IN_RBIN_Area Sales Manager_Siliguri (Power Tools) | Bosch**
    - Siliguri, WB, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2026-12-29 (3 days ago) | fallback | Score 54
    - Fit: yes | sales – minimum 4-8 years 2. Understanding of market, product or allie

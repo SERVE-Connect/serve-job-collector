@@ -1,7 +1,7 @@
 {
- "generated_utc": "2027-01-01 01:26",
+ "generated_utc": "2027-01-01 03:50",
  "window_days": 7,
- "job_count": 36,
+ "job_count": 37,
  "jobs": [
   {
    "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
@@ -236,6 +236,23 @@
    "requirements": "",
    "apply_url": "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "id": "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor",
+   "board": "We Work Remotely",
+   "board_key": "wwr",
+   "source": "remote-board",
+   "status": "listed on the board's feed, not checked on an employer page"
+  },
+  {
+   "title": "Mortgage Loan Officer",
+   "company": "Lattitude Recruiting LLC",
+   "location": "USA Only",
+   "posted": "2026-12-31",
+   "age_days": 1,
+   "exp_label": "1+ yrs",
+   "qualification": "Bachelor",
+   "salary": "",
+   "requirements": "",
+   "apply_url": "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "id": "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer",
    "board": "We Work Remotely",
    "board_key": "wwr",
    "source": "remote-board",

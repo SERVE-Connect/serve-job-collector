@@ -1,21 +1,12 @@
-# SERVE jobs, collected 2027-01-01 01:26 UTC
-Window: last 7 days. Boards read OK: 53. Boards failed: 0. Jobs: 165 (IT: 59).
+# SERVE jobs, collected 2027-01-01 03:50 UTC
+Window: last 7 days. Boards read OK: 52. Boards failed: 18. Jobs: 133 (IT: 44).
+Failed boards: workday:Accenture (HTTP 429); workday:Mastercard (HTTP 429); workday:Autodesk (HTTP 429); workday:NVIDIA (HTTP 429); workday:Broadcom (HTTP 429); workday:BMC Software (HTTP 429); workday:Adobe (HTTP 429); workday:HP (HTTP 429); workday:Wells Fargo (HTTP 429); workday:Barclays (HTTP 429); workday:Intel (HTTP 429); workday:Micron (HTTP 429); workday:PayPal (HTTP 429); workday:Workday (HTTP 429); workday:Citi (HTTP 429); workday:Concentrix (HTTP 429); workday:Teleperformance (HTTP 429); workday:Hindustan Unilever (HTTP 429)
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (8)
-
-### Pune (1)
-
-**Resilience Recovery Engineer - Software | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: unknown | Score: 74
-- Qualification: Bachelor
-- ID: JR-0000099121 / JR-0000099121 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Resilience-Recovery-Engineer---Software_JR-0000099121
+## IT / Software (7)
 
 ### Delhi NCR / Haryana (2)
 
@@ -67,7 +58,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Software Development Engineer, Ship With Amazon | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
+- Posted: 2026-12-30 (2 days ago) | New today: no | ALREADY SENT
 - Fit: yes | - 3+ years of non-internship professional software deve | Score: 65
 - Experience: 3+ yrs
 - ID: 10639065 | Status: open (listed in employer's live search)
@@ -81,13 +72,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637688 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii
 
-## Data / Analytics / AI (8)
+## Data / Analytics / AI (6)
 
-### Pune (3)
+### Pune (2)
 
 **Associate Consultant - Data Warehouse (579) | Beghou Consulting**
 - Location: Pune | Work mode: hybrid
-- Posted: 2026-12-30 (2 days ago) | New today: no
+- Posted: 2026-12-30 (2 days ago) | New today: no | ALREADY SENT
 - Fit: yes | academic performance. 2-4 years of relevant consulting-industry experience D | Score: 94
 - Experience: 2-4 yrs | Qualification: Bachelor
 - ID: 8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0 | Status: open (ATS verified)
@@ -95,31 +86,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Data Engineer 4A | Genpact**
 - Location: 1401-G-India: 1st floor Nyati tech park, Pune | Work mode: hybrid
-- Posted: 2026-12-29 (3 days ago) | New today: no
+- Posted: 2026-12-29 (3 days ago) | New today: no | ALREADY SENT
 - Fit: unknown | Score: 69
 - Qualification: Bachelor
 - Requirements: Bachelors - Computer Science, Bachelors - Data Science, Bachelors - Statistics, Masters - Data Science Certifications Certified Data Management Professional - Riversand, Databricks Certified Associate Developer for Apache Spark 3.0 - Databricks Academy, Databricks Certified Associate Developer for
 - ID: JR10043298 / JR10043298 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Data-Engineer-4A_JR10043298
 
-**Software Engineer (AI) | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: unknown | Score: 61
-- ID: JR-0000138838-1 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer--AI-_JR-0000138838-1
-
 ### Remote (India) (1)
 
 **Associate, ML Data Operations, GO-AI Operations | Amazon**
 - Location: Hyderabad - Virtual, India | Work mode: remote
-- Posted: 2026-12-30 (2 days ago) | New today: no
+- Posted: 2026-12-30 (2 days ago) | New today: no | ALREADY SENT
 - Fit: unknown | Score: 57
 - Qualification: Bachelor
 - ID: 10639106 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations
 
-### Bangalore (3)
+### Bangalore (2)
 
 **Data Engineer I, Data Engineer RBS | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -137,18 +121,11 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637635 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services
 
-**Data Quality and Governance Developer/Analyst | Intel**
-- Location: India, Bangalore | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: unknown | Score: 55
-- ID: JR0290381 | Status: unchecked (HTTP 429)
-- Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Data-Quality-and-Governance-Developer-Analyst_JR0290381
-
 ### Hyderabad (1)
 
 **Associate Consultant - Data Warehouse | Beghou Consulting**
 - Location: Hyderabad | Work mode: hybrid
-- Posted: 2026-12-29 (3 days ago) | New today: no
+- Posted: 2026-12-29 (3 days ago) | New today: no | ALREADY SENT
 - Fit: yes | academic performance. 2-4 years of relevant consulting-industry experience D | Score: 78
 - Experience: 2-4 yrs | Qualification: Bachelor
 - ID: 5469d13b-cb3b-4ed8-925d-1910f31a84ae | Status: open (ATS verified)
@@ -177,22 +154,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10041961 / JR10041961 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ISD-Phase-V-Sector-53-Gurugram-HR/Leader--Cybersecurity-2_JR10041961
 
-## Cloud / DevOps / Infrastructure (2)
+## Cloud / DevOps / Infrastructure (1)
 
-### Pune (2)
-
-**Platform Engineering | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: unknown | Score: 65
-- Qualification: Bachelor
-- ID: JR-0000100184 / JR-0000100184 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Platform-Engineering_JR-0000100184
+### Pune (1)
 
 **Advisor, Network Operations | Fiserv**
 - Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 61
+- Posted: 2026-12-30 (2 days ago) | New today: yes | ALREADY SENT
+- Fit: unknown | Score: 64
 - ID: R-10407557 | Status: unchecked (HTTP 429)
 - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
 
@@ -220,17 +189,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000169502229 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169502229
 
-## Senior IT roles (5+ yrs) (37)
+## Senior IT roles (5+ yrs) (26)
 
-### Pune (14)
-
-**Advisor, Software Development Engineering | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | to have: Minimum of 12 years of experience with IBM I (RPG, RPGLE, CL, CL | Score: 68
-- Experience: 12 yrs | Qualification: Bachelor
-- ID: R-10409607 / R-10409607 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Software-Development-Engineering_R-10409607
+### Pune (7)
 
 **Sr. Integration Engineer, Product 4B | Genpact**
 - Location: 1401-G-India: 1st floor Nyati tech park, Pune | Work mode: hybrid
@@ -241,38 +202,22 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10041557 / JR10041557 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Sr-Integration-Engineer--Product-4B_JR10041557
 
-**Senior Business Analyst | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | Score: 63
-- ID: JR-0000111806 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Business-Analyst_JR-0000111806
-
-**Lead Data Engineer 4C | Genpact**
-- Location: 1401-G-India: 1st floor Nyati tech park, Pune | Work mode: hybrid | Also hiring in: 1401-GIPL: Prestige Technology Park IV, Bangalore
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | experience. • Overall 8+ years of experience in IT • Maintains close awaren | Score: 62
-- Experience: 8+ yrs | Qualification: Bachelor
-- Requirements: experience in Data Engineering domain . • Bachelor’s Degree or equivalency (CS, CE, CIS, IS, MIS, or engineering discipline) or equivalent work experience. • Overall 8+ years of experience in IT • Maintains close awareness of new and emerging technologies and their potential application for service
-- ID: JR10043328 / JR10043328 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Lead-Data-Engineer-4C_JR10043328
+**Tech Lead, Software Development Engineering | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2026-12-29 (3 days ago) | New today: no | ALREADY SENT
+- Fit: no | you will need to have 7+ years of experience in software engineering or app | Score: 62
+- Experience: 7+ yrs | Qualification: Bachelor
+- ID: R-10407278 / R-10407278 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Software-Development-Engineering_R-10407278
 
 **Software Engineer – C/C++, Linux & SSL/TLS, PKI | SonicWall**
 - Location: Pune, Maharashtra, India | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
+- Posted: 2026-12-29 (3 days ago) | New today: no | ALREADY SENT
 - Fit: no | &nbsp; Requirements: 6-7+ years of experience in C/C++ systems development f | Score: 61
 - Experience: 6-7 yrs
 - Requirements: 6-7+ years of experience in C/C++ systems development for embedded platforms, security appliances, or network operating systems. Strong hands‑on expertise with&nbsp; configuration frameworks, service APIs, CLI development, logging systems, and secure remote access (SSH) . Solid understanding
 - ID: 8521375 / 21516 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8521375
-
-**Java Kafka Developer - VP | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 59
-- Qualification: Bachelor
-- ID: JR-0000124332 / JR-0000124332 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Java-Kafka-Developer_JR-0000124332
 
 **Director, Information Security | Druva**
 - Location: Pune, Maharashtra, India | Work mode: unspecified
@@ -308,35 +253,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5519989008 / 446 | Status: open (ATS verified)
 - Apply: https://pubmatic.com/job/?gh_jid=5519989008
 
-**Tech Lead, Software Development Engineering | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no | ALREADY SENT
-- Fit: no | Score: 52
-- ID: R-10407278 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Software-Development-Engineering_R-10407278
-
-**Technical Security Projects Delivery Manager | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 52
-- ID: JR-0000044321 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Technical-Security-Projects-Delivery-Manager_JR-0000044321
-
-**Software Engineer – Mainframe AVP | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: JR-0000144479-1 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---Mainframe-AVP_JR-0000144479-1
-
-**Senior Service Engineer | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: JR-0000126844 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Java-Developer_JR-0000126844
-
-### Mumbai (2)
+### Mumbai (1)
 
 **Solutions Architect | Databricks**
 - Location: Mumbai, India | Work mode: unspecified
@@ -346,19 +263,11 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8637779002 / FEQ425R220 | Status: open (ATS verified)
 - Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8637779002
 
-**Quant Analytics Counterparty Credit Risk (CCR) - Vice President | Barclays**
-- Location: Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 55
-- Qualification: Bachelor
-- ID: JR-0000138156-1 / JR-0000138156 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Quant-Analytics-Counterparty-Credit-Risk--CCR----Vice-President_JR-0000138156-1
-
 ### Remote (India) (2)
 
 **Manager - FDE (Forward Deployed Engineering) | Databricks**
 - Location: Remote - India | Work mode: remote
-- Posted: 2026-12-30 (2 days ago) | New today: no
+- Posted: 2026-12-30 (2 days ago) | New today: no | ALREADY SENT
 - Fit: no | We Look For Must Have 11+ years of industry experience in software engineeri | Score: 60
 - Experience: 11+ yrs | Qualification: Bachelor
 - ID: 9004186002 / CSQ427R331 | Status: open (ATS verified)
@@ -373,6 +282,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Apply: https://www.amazon.jobs/en/jobs/10638352/manager-i-mld-ops-go-ai
 
 ### Delhi NCR / Haryana (5)
+
+**Lead Engineer, Application Development 4C | Genpact**
+- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: no | Score: 55
+- Qualification: Bachelor
+- Requirements: Bachelors - Computer Science, Bachelors - Information Technology, Bachelors - Software Engineering, Masters - Advanced Software Design and Development, Masters - Computer Engineering Certifications Developing Enterprise Applications & Web Services Using J2EE - NIIT, Developing Enterprise
+- ID: JR10036521 / JR10036521 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Lead-Engineer--Application-Development-4C_JR10036521
+
+**Sr. Manager - Projects and Engineering 4D | Genpact**
+- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: no | Score: 55
+- Qualification: Bachelor
+- Requirements: Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Business Administration, Masters - Business Analytics Certifications Certified Risk Professional (CRP) - Udemy Required Skills Change Management, Data Quality, Decision Trees, Negotiation, Oracle Database, People
+- ID: JR10030905 / JR10030905 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Sr-Manager---Projects-and-Engineering-4D_JR10030905
 
 **Solution Architect 4D | Genpact**
 - Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid
@@ -392,15 +319,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043347 / JR10043347 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Sr-Developer--Salesforce-4B_JR10043347
 
-**Sr. Engineer, Cloud & Platform 4B | Genpact**
-- Location: 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Minimum Qualifications: 3+ years of experience in Cloud Operations or a simil | Score: 50
-- Experience: 3+ yrs | Qualification: Bachelor
-- Requirements: we seek in you! Minimum Qualifications: 3+ years of experience in Cloud Operations or a similar role. Basic knowledge of Azure CI/CD pipelines. Familiarity with container frameworks like Docker. Understanding of infrastructure automation tools like Terraform or Ansible. Basic knowledge of Windows
-- ID: JR10043284 / JR10043284 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Sr-Engineer--Cloud---Platform-4B_JR10043284
-
 **Principal AI Engineer 3 | Genpact**
 - Location: 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid
 - Posted: 2026-12-29 (3 days ago) | New today: no
@@ -410,24 +328,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043305 / JR10043305 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Principal-AI-Engineer-3_JR10043305
 
-**Sr. Frontend Engineer 4B | Genpact**
-- Location: 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP | Work mode: hybrid
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 49
-- Qualification: Bachelor
-- Requirements: we seek in you Minimum qualifications BE/B Tech/MCA Excellent written and verbal communication skills Preferred qualifications User must have experience in JavaScript, Typescript. Good knowledge in HTML 5,CSS3, Bootstrap 4, LESS, JavaScript. Must have good experience in Angular framework Angular
-- ID: JR10042279 / JR10042279 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Sr-Frontend-Engineer-4B_JR10042279
-
 ### Bangalore (9)
-
-**R&D Engineer Software (For System Test Team) | Broadcom**
-- Location: IND-Bangalore-Kalyani Vista II | Work mode: unspecified
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | or a related field. 8+ years of experience as a QA engineer with strong t | Score: 53
-- Experience: 8+ yrs | Qualification: Bachelor
-- ID: R028473 / R028473 | Status: open (ATS verified)
-- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/R-D-Engineer-Software--For-System-Test-Team-_R028473
 
 **Lead - Growth Analytics 3 | Genpact**
 - Location: 1401-GIPL: Prestige Technology Park IV, Bangalore | Work mode: hybrid
@@ -482,6 +383,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR338174 / JR338174 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
 
+**Lead Data Engineer 4C | Genpact**
+- Location: 1401-GIPL: Prestige Technology Park IV, Bangalore | Work mode: hybrid
+- Posted: 2026-12-29 (3 days ago) | New today: yes
+- Fit: no | Score: 46
+- Qualification: Bachelor
+- Requirements: Bachelors - Computer Science, Bachelors - Data Science, Bachelors - Statistics, Masters - Data Science Certifications Certified Data Management Professional - Riversand, Databricks Certified Associate Developer for Apache Spark 3.0 - Databricks Academy, Databricks Certified Associate Developer for
+- ID: JR10034879 / JR10034879 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Lead-Data-Engineer-4C_JR10034879
+
 **Sr. Data Engineer 4B | Genpact**
 - Location: 1415-GERC: Prestige Technology Park IV, Bangalore | Work mode: hybrid
 - Posted: 2026-12-29 (3 days ago) | New today: no
@@ -498,34 +408,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 5+ yrs | Qualification: Bachelor
 - ID: 4767143005 / 15131 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005
-
-### Chennai (1)
-
-**Infrastructure Engineer-Network operations | Barclays**
-- Location: Chennai, DLF IT Park | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | analysis. Minimum 7 years of network operations/support experience, pr | Score: 46
-- Experience: 7 yrs | Qualification: Bachelor
-- ID: JR-0000133117 / JR-0000133117 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Infrastructure-Engineer-Network-operations_JR-0000133117
-
-### Hyderabad (2)
-
-**Architect - Enterprise Application - SAP N 4D | Genpact**
-- Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 46
-- Qualification: Bachelor
-- Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications Certified Information Systems Security Professional (CISSP) - Workforce Academy Online Required Skills EDI System, Event Driven Architecture (EDA),
-- ID: JR10028792 / JR10028792 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Architect---Enterprise-Application---SAP-N-4D_JR10028792
-
-**Lead Analyst Data Governance and Quality 4C | Genpact**
-- Location: 1401-G-India: 2FL, 14-46, Phoenix Tower, Uppal, Hyderabad | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 44
-- ID: JR10037101 | Status: unchecked (HTTP 403)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2FL-14-46-Phoenix-Tower-Uppal-Hyderabad/Lead-Analyst-Data-Governance-and-Quality-4C_JR10037101
 
 ### Other India (2)
 
@@ -545,55 +427,9 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000169491009 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169491009
 
-## Non-IT / Other (106)
+## Non-IT / Other (89)
 
-### Pune (20)
-
-**Specialist, Client Support Tier 2 | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: yes | Center and/or CLX. • 3+ years of experience in customer support, product s | Score: 91
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: R-10409067 / R-10409067 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Product-Support-Analyst_R-10409067
-
-**Personal Banker | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: unknown | Score: 71
-- Qualification: Bachelor
-- ID: JR-0000129792-1 / JR-0000129792 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Personal-Banker_JR-0000129792-1
-
-**PC Prime Equities Analyst | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: unknown | Score: 69
-- ID: JR-0000133183-1 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/PC-Prime-Equities-Analyst_JR-0000133183-1
-
-**Specialist, Implementations | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: onsite
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | you'll need to have: • 5+ years of experience in technical implementations, | Score: 68
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: R-10409109 / R-10409109 | Status: open (ATS verified)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Specialist--Implementations_R-10409109
-
-**Solution Designer | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: unknown | Score: 68
-- Qualification: Bachelor
-- ID: JR-0000137132 / JR-0000137132 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Solution-Designer_JR-0000137132
-
-**Business Management Analyst | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: unknown | Score: 66
-- ID: JR-0000138795 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Business-Management-Analyst_JR-0000138795
+### Pune (7)
 
 **Specialist - BCM - Retirement 4B | Genpact**
 - Location: 1401-GIPL: EFZ, Kharadi Knowledge Park, Pune | Work mode: hybrid
@@ -603,14 +439,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Business Administration, Masters - Business Analytics Certifications AINS 101 - Increasing Your Insurance IQ - The Institutes (USA)The Institutes (USA), Associate, Life Management Institute (ALMI) - Life Office Management
 - ID: JR10043230 / JR10043230 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Specialist---BCM---Retirement-4B_JR10043230
-
-**Business Manager | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | Score: 65
-- Qualification: Bachelor
-- ID: JR-0000136793-1 / JR-0000136793 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Business-Manager_JR-0000136793-1
 
 **Assistant Manager, Order Processing | Zscaler**
 - Location: Bangalore, IND; Gurugram, IND; Mohali, IND; Pune, IND [multi-city] | Work mode: unspecified
@@ -630,13 +458,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5330869007 / 260327_B20429 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5330869007
 
-**Legal Executive Assistant | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: unknown | Score: 64
-- ID: JR-0000137840-1 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Legal-Executive-Assistant_JR-0000137840-1
-
 ** REF111473P-Assistant Manager - Record to Report- Qualified CA with 1-3 years of RTR experience- US Shift (5:30pm to 2:30am)- Pune | WNS**
 - Location: Pune, MH, India | Work mode: unspecified
 - Posted: 2026-12-28 (4 days ago) | New today: no
@@ -655,20 +476,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043193 / JR10043193 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Specialist---SCM---Logistics-Support-4B_JR10043193
 
-**DNU Consultant - Enterprise Application - Oracle P 4A | Genpact**
-- Location: 1416-Rage Frameworks India: 1st floor Nyati tech park, Pune | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: unknown | Score: 61
-- ID: JR10036866 | Status: unchecked (HTTP 403)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1416-Rage-Frameworks-India-1st-floor-Nyati-tech-park-Pune/DNU-Consultant---Enterprise-Application---Oracle-P-4A_JR10036866
-
-**VP - Post Trade Technology BA/PM | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | Score: 58
-- ID: JR-0000125929 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/VP---Post-Trade-Technology-BA-PM_JR-0000125929
-
 **Portfolio Manager | T-Systems India**
 - Location: Pune, MH, India | Work mode: unspecified
 - Posted: 2026-12-25 (7 days ago) | New today: no
@@ -676,13 +483,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 10 yrs | Qualification: Bachelor
 - ID: 744000168972869 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/T-SystemsICTIndiaPvtLtd1/744000168972869
-
-**Senior Incident Manager | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: no | Score: 55
-- ID: JR-0000144226 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Incident-Manager_JR-0000144226
 
 **Sr. Specialist - SCM - Logistics Support 4C | Genpact**
 - Location: 1401-GIPL: EFZ, Kharadi Knowledge Park, Pune | Work mode: unspecified
@@ -693,21 +493,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043192 / JR10043192 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Sr-Specialist---SCM---Logistics-Support-4C_JR10043192
 
-**Lead Corporate Regression Service | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 49
-- ID: JR-0000082858 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Lead-Corporate-Regression-Service_JR-0000082858
-
-**VP, Technology & Operations Executive Recruiter, India | Barclays**
-- Location: Pune, Gera Commerzone SEZ | Work mode: unspecified
-- Posted: 2026-12-25 (7 days ago) | New today: no
-- Fit: no | Score: 46
-- ID: JR-0000134647-1 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/VP--Technology---Operations-Executive-Recruiter--India_JR-0000134647-1
-
-### Mumbai (8)
+### Mumbai (3)
 
 **Imperva WAF || 3-6Yrs || Thane | WNS**
 - Location: Mumbai, MH, India | Work mode: unspecified
@@ -726,28 +512,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000169095279 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169095279
 
-**AVP - Tax | Barclays**
-- Location: Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor | Work mode: unspecified
-- Posted: 2026-12-31 (1 days ago) | New today: no
-- Fit: no | Score: 57
-- ID: JR-0000134814 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/AVP---Tax_JR-0000134814
-
-**AVP, EQ Office Mumbai APAC | Barclays**
-- Location: Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 55
-- Qualification: Bachelor
-- ID: JR-0000133331 / JR-0000133331 | Status: open (ATS verified)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/AVP--EQ-Office-Mumbai-APAC_JR-0000133331
-
-**Head of Financial Crime BBPLC India & MLRO (Mumbai branch) | Barclays**
-- Location: Mumbai, Nirlon Knowledge Park (IB) , 9th floor | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 51
-- ID: JR-0000129708 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-IB--9th-floor/Business-Oversight-Compliance-Specialist_JR-0000129708
-
 **Channel Relationship Manager | Amazon**
 - Location: Navi Mumbai, India | Work mode: unspecified
 - Posted: 2026-12-27 (5 days ago) | New today: no
@@ -755,20 +519,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 2+ yrs | Qualification: Bachelor
 - ID: 10637650 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637650/channel-relationship-manager
-
-**Enterprise Account Manager | HP**
-- Location: Mumbai, Maharashtra, India | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 48
-- ID: 3171620-1 | Status: unchecked (HTTP 429)
-- Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-Maharashtra-India/Enterprise-Account-Manager_3171620-1
-
-**Assistant VP – BIIC Business Manager | Barclays**
-- Location: Mumbai, Nirlon Knowledge Park (IB) , 9th floor | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | Score: 48
-- ID: JR-0000145543 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-IB--9th-floor/Assistant-VP---BIIC-Business-Manager_JR-0000145543
 
 ### Remote (India) (3)
 
@@ -805,22 +555,22 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5519982008 / 445 | Status: open (ATS verified)
 - Apply: https://pubmatic.com/job/?gh_jid=5519982008
 
-**Specialist - F&A - I2C 4A | Genpact**
-- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid | Also hiring in: 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: yes | field. Experience 3-6 years of experience in Billing, Accounts Receivabl | Score: 72
-- Experience: 3-6 yrs | Qualification: Bachelor
-- Requirements: Education Bachelor's Degree in Commerce, Finance, Accounting, Business Administration, or a related field. Experience 3-6 years of experience in Billing, Accounts Receivable, Order-to-Cash, Finance Operations, or Shared Services. Experience working with ERP systems such as SAP, Oracle, or similar
-- ID: JR10043363 / JR10043363 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---I2C-4A_JR10043363
-
 **Product Operation - Associate | Paytm**
 - Location: Noida, Uttar Pradesh | Work mode: onsite
-- Posted: 2026-12-31 (1 days ago) | New today: no
+- Posted: 2026-12-31 (1 days ago) | New today: no | ALREADY SENT
 - Fit: unknown | Score: 69
 - Qualification: Bachelor
 - ID: 6fc868eb-1069-4f68-adba-b02be122cf90 | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90
+
+**Associate - F&A - I2C 5A | Genpact**
+- Location: 1401-G-India: ITES SEZ Building No. 7, Sector-135 Noida | Work mode: unspecified | Also hiring in: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: unknown | Score: 68
+- Qualification: Bachelor
+- Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Accounts Payable Certification - F-TecF-Tec, Certified Anti-Money Laundering Specialist (CAMS) - Professional School of Indian Banking (PSIB)Professional School of Indian
+- ID: JR10043208 / JR10043208 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ITES-SEZ-Building-No-7-Sector-135-Noida/Associate---F-A---I2C-5A_JR10043208
 
 **Associate - Insurance - P&C Claims 5A | Genpact**
 - Location: 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon | Work mode: hybrid
@@ -909,6 +659,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043370 / JR10043370 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---Treasury-4B_JR10043370
 
+**Specialist - F&A - I2C 4A | Genpact**
+- Location: 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | Work mode: hybrid
+- Posted: 2026-12-29 (3 days ago) | New today: yes
+- Fit: unknown | Score: 58
+- Qualification: Bachelor
+- ID: JR10043335 / JR10043335 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Specialist---F-A---I2C-4A_JR10043335
+
 **Specialist - F&A - FP&A 4B | Genpact**
 - Location: 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid
 - Posted: 2026-12-29 (3 days ago) | New today: no
@@ -980,21 +738,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043369 / JR10043369 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Lead-Associate---Controllership---R2R-4A_JR10043369
 
-**USCB Process Advisor Collections | Barclays**
-- Location: Noida, Candor TechSpace | Work mode: unspecified
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: unknown | Score: 53
-- ID: JR-0000143695-1 | Status: unchecked (HTTP 429)
-- Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Noida-Candor-TechSpace/USCB-Process-Advisor-Collections_JR-0000143695-1
-
-**Sr. Analyst, Domain Analytics, Consumer and Marketing 4A | Genpact**
-- Location: 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | Work mode: unspecified
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: no | Score: 53
+**Tech Lead - Application Development Programming Language/Scripting Languages/Web Technologies N 4C | Genpact**
+- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: no | Score: 55
 - Qualification: Bachelor
-- Requirements: Bachelors - Business Analytics, Bachelors - Computer Science, Bachelors - Statistics, Masters - Data Science Certifications Advanced Google Analytics - Google, Certified Business Analysis Professional (CBAP) - Upgrad, Certified Marketing Executive (CME) - Software University (SoftUni), Google
-- ID: JR10041474-1 / JR10041474 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Sr-Analyst--Domain-Analytics--Consumer-and-Marketing-4A_JR10041474-1
+- Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications AZ-204: Microsoft Azure Developer Associate - Microsoft, BUILD - DIGITAL MARKETING - Genpact, ISTQB Certified Tester - International Society for
+- ID: JR10030903 / JR10030903 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Tech-Lead---Application-Development-Programming-Language-Scripting-Languages-Web-Technologies-N-4C_JR10030903
+
+**Sr. Specialist - F&A - R2R 4C | Genpact**
+- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid | Also hiring in: 1401-GIPL: Centaurus by Phoenix, Floor 1 Hyderabad
+- Posted: 2026-12-30 (2 days ago) | New today: no
+- Fit: no | Score: 52
+- Qualification: Bachelor
+- Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Certified Anti-Money Laundering Specialist (CAMS) - Professional School of Indian Banking (PSIB)Professional School of Indian Banking (PSIB), Certified Compliance Officer (CCO)
+- ID: JR10043344 / JR10043344 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Sr-Specialist---F-A---R2R-4C_JR10043344
 
 **Sr. Specialist - S&P - Procurement Ops 4C | Genpact**
 - Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid | Also hiring in: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad
@@ -1012,15 +772,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: JR10043349-1 / JR10043349 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Sr-Specialist---F-A---AP-4C_JR10043349-1
-
-**Sr. Specialist - F&A - R2R 4C | Genpact**
-- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: no | Score: 52
-- Qualification: Bachelor
-- Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Certified Anti-Money Laundering Specialist (CAMS) - Professional School of Indian Banking (PSIB)Professional School of Indian Banking (PSIB), Certified Compliance Officer (CCO)
-- ID: JR10043344 / JR10043344 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Sr-Specialist---F-A---R2R-4C_JR10043344
 
 **Strategic Account Executive | Saviynt**
 - Location: Delhi | Work mode: hybrid
@@ -1079,7 +830,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10638346 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10638346/team-lead-quick-commerce-f-f-center-var
 
-### Bangalore (18)
+### Bangalore (19)
 
 **Risk Analyst, Relay Product Excellence | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -1130,14 +881,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 4767351005 / 15143 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005
 
-**Program Director, Technology Delivery 3 | Genpact**
-- Location: 1401-GIPL: Prestige Technology Park IV, Bangalore | Work mode: hybrid
-- Posted: 2026-12-30 (2 days ago) | New today: no
-- Fit: no | equivalent is a plus. 12 to 16 years of experience, including at least 6 years in | Score: 51
-- Experience: 12-16 yrs | Qualification: Bachelor
-- Requirements: and experience Must have • Bachelor’s degree in engineering, computer science or a related field; MBA or equivalent is a plus. Qualifications and experience Must have • Bachelor’s degree in engineering, computer science or a related field; MBA or equivalent is a plus. 12 to 16 years of experience,
-- ID: JR10037093 / JR10037093 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Program-Director--Technology-Delivery-3_JR10037093
+**Principal Consultant, EPM 4C | Genpact**
+- Location: 1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore | Work mode: hybrid
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: no | Score: 52
+- Qualification: Bachelor
+- Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications Anaplan Certified Solution Architect - Anaplan, Anaplan Level 1 Certification - Anaplan, Anaplan Level 2 Certification - Anaplan Required Skills Oracle
+- ID: JR10043325 / JR10043325 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Principal-Consultant--EPM-4C_JR10043325
+
+**Lead Consultant, EPM 4B | Genpact**
+- Location: 1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore | Work mode: hybrid
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: no | Score: 52
+- Qualification: Bachelor
+- Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications Anaplan Certified Solution Architect - Anaplan, Anaplan Level 1 Certification - Anaplan, Anaplan Level 2 Certification - Anaplan Required Skills
+- ID: JR10043324-1 / JR10043324 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Lead-Consultant--EPM-4B_JR10043324-1
 
 **Enterprise Account Executive - Digital Native | Elastic**
 - Location: Bangalore, India | Work mode: unspecified
@@ -1266,14 +1026,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10040483 / JR10040483 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---Insurance---P-C-Underwriting-5A_JR10040483
 
-**Associate - F&A - I2C 5A | Genpact**
-- Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: hybrid
-- Posted: 2026-12-29 (3 days ago) | New today: no
-- Fit: unknown | Score: 61
+**Service Delivery Leader - F&A - R2R 3 | Genpact**
+- Location: 1401-G-India: 14-45, Uppal, STPI, Hyderabad | Work mode: hybrid
+- Posted: 2026-12-31 (1 days ago) | New today: yes
+- Fit: unknown | Score: 62
 - Qualification: Bachelor
-- Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Accounts Payable Certification - F-TecF-Tec, Certified Anti-Money Laundering Specialist (CAMS) - Professional School of Indian Banking (PSIB)Professional School of Indian
-- ID: JR10043330 / JR10043330 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---F-A---I2C-5A_JR10043330
+- ID: JR10021664 / JR10021664 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Service-Delivery-Leader---F-A---R2R-3_JR10021664
 
 **Specialist - S&P - Procurement Ops 4A | Genpact**
 - Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: unspecified
@@ -1337,14 +1096,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043358 / JR10043358 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358
 
-**Program Manager I, Last Mile Analytics & Quality (LMAQ) | Amazon**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-28 (4 days ago) | New today: no
-- Fit: no | - 2+ years of program or project management experience | Score: 46
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 10637674 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10637674/program-manager-i-last-mile-analytics-quality-lmaq
-
 **Front Line Manager - Customer Care - Sales & Support 4C | Genpact**
 - Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: unspecified
 - Posted: 2026-12-29 (3 days ago) | New today: no
@@ -1353,6 +1104,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelors - Business Administration, Bachelors - Communication, Bachelors - Marketing, Bachelors - Sales, Masters - Marketing Certifications ITIL Foundation Certificate in IT Service Management - AxelosAxelos Required Skills Customer Care, Customer Service, People Leadership, Process Mining, Sales,
 - ID: JR10043310 / JR10043310 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Front-Line-Manager---Customer-Care---Sales---Support-4C_JR10043310
+
+**Program Manager I, Last Mile Analytics & Quality (LMAQ) | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-28 (4 days ago) | New today: no
+- Fit: no | - 2+ years of program or project management experience | Score: 46
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: 10637674 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10637674/program-manager-i-last-mile-analytics-quality-lmaq
 
 **Technical Integration Lead | DoorDash India**
 - Location: Hyderabad, India | Work mode: unspecified
