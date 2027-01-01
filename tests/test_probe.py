@@ -119,7 +119,8 @@ class StructuredJobPostingTests(unittest.TestCase):
         job = result["jobposting_samples"][0]
         self.assertEqual(job["company"], "Example Ltd")
         self.assertEqual(job["id"], "REQ-42")
-        self.assertEqual(job["apply_url"], "https://careers.example/job/42")
+        self.assertEqual(job["job_url"], "https://careers.example/job/42")
+        self.assertEqual(job["apply_url"], "")
 
     def test_missing_url_is_not_misrepresented_as_apply_url(self):
         result = self.analyse({"@type": "JobPosting", "title": "Analyst"})

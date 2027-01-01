@@ -1,0 +1,62 @@
+name: Validate employer adapters
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: ATS adapter to test
+        required: true
+        type: choice
+        options:
+          - both
+          - workday
+          - successfactors
+        default: both
+      sample_limit:
+        description: Maximum vacancies to verify per employer (1-5)
+        required: true
+        type: choice
+        options:
+          - "1"
+          - "2"
+          - "3"
+          - "4"
+          - "5"
+        default: "3"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: adapter-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Read-only ATS adapter validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out selected branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate selected adapters
+        run: python validate_adapters.py --source "${{ inputs.source }}" --limit "${{ inputs.sample_limit }}"
+
+      - name: Upload validation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: adapter-validation-report
+          path: |
+            adapter_validation_report.json
+            adapter_validation_report.md
+          if-no-files-found: error
+          retention-days: 14
