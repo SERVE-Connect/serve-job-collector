@@ -33,7 +33,7 @@ class AdapterValidationTests(unittest.TestCase):
     def test_adapter_failure_is_reported_without_aborting_other_sources(self):
         def broken(board):
             raise RuntimeError("unexpected parser failure")
-        result = validate_adapters.assess("successfactors", "Wipro", {}, broken, lambda row: False, 2)
+        result = validate_adapters.assess("successfactors", "Example", {}, broken, lambda row: False, 2)
         self.assertEqual(result["status"], "adapter-error")
         self.assertIn("unexpected parser failure", result["error"])
 
@@ -44,7 +44,6 @@ class AdapterValidationTests(unittest.TestCase):
         self.assertEqual(result["status"], "listed-but-not-verified")
         self.assertEqual(result["verified_count"], 0)
         self.assertFalse(result["jobs"][0]["verified_open"])
-
 
     def test_rate_limit_is_reported_as_a_distinct_outcome(self):
         def limited(board):
@@ -57,6 +56,43 @@ class AdapterValidationTests(unittest.TestCase):
         result = validate_adapters.assess("workday", "Example", {}, lambda board: rows, lambda row: True, 2)
         self.assertEqual(len(result["jobs"]), 2)
         self.assertEqual(result["listed_count"], 5)
+
+    def test_wipro_response_diagnostic_counts_markup_and_sanitises_excerpt(self):
+        class Headers(dict):
+            pass
+        class Response:
+            headers = Headers({"Content-Type": "text/html; charset=utf-8"})
+            def read(self):
+                return b'<ul data-testid="jobCardList"><li data-testid="jobCard"><a class="jobCardTitle">Engineer</a> user@example.com</li></ul>'
+            def geturl(self):
+                return "https://careers.wipro.com/search/"
+            def getcode(self):
+                return 200
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+        with patch.object(validate_adapters.request, "urlopen", return_value=Response()):
+            result = validate_adapters.diagnose_wipro_response({"url": "https://careers.wipro.com", "location_search": "India"})
+        self.assertEqual(result["diagnostic_outcome"], "job-card-markup-present")
+        self.assertEqual(result["http_status"], 200)
+        self.assertGreater(result["marker_counts"]["jobCardTitle"], 0)
+        self.assertNotIn("user@example.com", result["excerpt"])
+        self.assertIn("[redacted-email]", result["excerpt"])
+
+    def test_wipro_response_diagnostic_classifies_http_error(self):
+        class Headers(dict):
+            pass
+        exc = validate_adapters.error.HTTPError(
+            "https://careers.wipro.com/search/", 403, "Forbidden",
+            Headers({"Content-Type": "text/html"}), None
+        )
+        exc.read = lambda amount=None: b"<html>Access Denied</html>"
+        with patch.object(validate_adapters.request, "urlopen", side_effect=exc):
+            result = validate_adapters.diagnose_wipro_response({"url": "https://careers.wipro.com", "location_search": "India"})
+        self.assertEqual(result["diagnostic_outcome"], "http-error")
+        self.assertEqual(result["http_status"], 403)
+        self.assertIn("Access Denied", result["excerpt"])
 
 
 if __name__ == "__main__":
