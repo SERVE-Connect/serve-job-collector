@@ -11,6 +11,24 @@ TILE = '''<li class="job-tile job-id-22"><a class="jobTitle-link x" href="https:
  Associate </a><div id="job-22-desktop-section-location-value">Surat, Gujarat</div>
 <div id="job-22-desktop-section-date-value">30 Dec 2026
 </div></li>'''
+
+MODERN_LIST = '''<ul>
+<li><div><a href="https://careers.wipro.com/job/CYBER-SECURITY-ANALYST-L3/220878-en_US">CYBER SECURITY ANALYST L3</a></div>
+<div>Multiple Locations</div><div><div><span></span><span>220878</span></div>
+<div><span></span><span>Mumbai, Mumbai Airoli</span></div><div><span></span><span>Maharashtra</span></div>
+<div><span></span><span>India</span></div></div></li>
+<li><div><a href="/job/DEVELOPER-L2/221016-en_US">DEVELOPER L2</a></div>
+<div>IND-27, IND, </div><div><div><span></span><span>221016</span></div>
+<div><span></span><span>Mumbai Airoli</span></div><div><span></span><span>Maharashtra</span></div>
+<div><span></span><span>India</span></div><div><span></span><span>Digital Experience</span></div></div></li>
+</ul>'''
+MODERN_JOB = '''<h1><span>Job Title:</span><span>BMC Helix ITSM- Senior Developer</span></h1>
+<div><span>Posting Start Date:</span><span>12/30/26</span></div>
+<h2>Job Description</h2><div><p>Develop and customize BMC Helix solutions.</p></div>
+<h2>Responsibilities</h2><ul><li>Build integrations.</li></ul>
+<h2>Technical Skills</h2><ul><li>Python and REST APIs.</li></ul>
+<h2>Get Job Alerts</h2>'''
+
 JOB = '''<meta itemprop="datePosted" content="Wed Dec 30 02:00:00 UTC 2026">
 <span class="jobdescription"><div><p>Sell <span>things</span>.</p></div></span><p>footer</p>'''
 
@@ -44,6 +62,21 @@ class SuccessFactors(unittest.TestCase):
         c = collector.cand(apply_url="https://c.example/job/x/1/")
         self.assertTrue(collector.verify_successfactors(c))
         self.assertEqual((c["text"], c["posted_dt"].date().isoformat()), ("Sell things .", "2026-12-30"))
+
+
+    def test_modern_xweb_search_markup(self):
+        rows = collector.sf_rows(MODERN_LIST)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0][1], "CYBER SECURITY ANALYST L3")
+        self.assertEqual(rows[0][2]["location"], "Mumbai, Mumbai Airoli, Maharashtra, India")
+        self.assertEqual(rows[1][0], "/job/DEVELOPER-L2/221016-en_US")
+
+    def test_modern_job_page_date_and_description(self):
+        collector.http_text = lambda url: MODERN_JOB
+        c = collector.cand(apply_url="https://careers.wipro.com/job/x/1/")
+        self.assertTrue(collector.verify_successfactors(c))
+        self.assertEqual(c["posted_dt"].date().isoformat(), "2026-12-30")
+        self.assertIn("Develop and customize", c["text"])
 
     def test_unreadable_or_removed_job_is_not_published(self):
         def blocked(url):
