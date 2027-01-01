@@ -51,7 +51,8 @@ class AdapterValidationTests(unittest.TestCase):
             raise RuntimeError("HTTP 429 (rate limited; retry later)")
         result = validate_adapters.assess("workday", "Accenture", {}, limited, lambda row: False, 1)
         self.assertEqual(result["status"], "rate-limited")
-\n    def test_sample_limit_is_enforced_by_assessor(self):
+
+    def test_sample_limit_is_enforced_by_assessor(self):
         rows = [candidate(str(i)) for i in range(5)]
         result = validate_adapters.assess("workday", "Example", {}, lambda board: rows, lambda row: True, 2)
         self.assertEqual(len(result["jobs"]), 2)
