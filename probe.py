@@ -189,7 +189,7 @@ def analyse_page(html, base):
                     "employment_type": _plain(job.get("employmentType")),
                     "location": _job_location(job.get("jobLocation")),
                     "job_url": parse.urljoin(base, _plain(job.get("url"))) if _plain(job.get("url")) else "",
-                    "apply_url": parse.urljoin(base, _plain(job.get("url"))) if _plain(job.get("url")) else "",
+                    "apply_url": "",  # JobPosting.url is a job-detail URL, not proof of an application endpoint.
                     **_freshness(_plain(job.get("datePosted")))
                 })
         except (ValueError, TypeError):
