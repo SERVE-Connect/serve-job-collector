@@ -151,85 +151,17 @@
   "ok": true,
   "listed": 40
  },
- "workday:Accenture": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Mastercard": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Autodesk": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:NVIDIA": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Broadcom": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:BMC Software": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Fiserv": {
+ "workday:Salesforce": {
   "ok": true,
-  "listed": 4
+  "listed": 93
  },
- "workday:Adobe": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:HP": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Wells Fargo": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Barclays": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Intel": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:PayPal": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Citi": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Concentrix": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Teleperformance": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Genpact": {
+ "workday:Capital One": {
   "ok": true,
-  "listed": 180
+  "listed": 7
  },
- "workday:Hindustan Unilever": {
-  "ok": false,
-  "error": "HTTP 429"
+ "workday:Qualcomm": {
+  "ok": true,
+  "listed": 0
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -241,7 +173,7 @@
  },
  "smartrecruiters:WNS": {
   "ok": true,
-  "listed": 64
+  "listed": 66
  },
  "smartrecruiters:T-Systems India": {
   "ok": true,
@@ -267,9 +199,41 @@
   "ok": true,
   "listed": 12
  },
+ "successfactors:Sun Pharma": {
+  "ok": true,
+  "listed": 100
+ },
+ "successfactors:Mahindra": {
+  "ok": true,
+  "listed": 40
+ },
+ "successfactors:Tata Motors": {
+  "ok": true,
+  "listed": 25
+ },
+ "successfactors:Nestle India": {
+  "ok": true,
+  "listed": 19
+ },
+ "successfactors:Deloitte": {
+  "ok": true,
+  "listed": 100
+ },
+ "successfactors:Cipla": {
+  "ok": true,
+  "listed": 11
+ },
+ "successfactors:Trent": {
+  "ok": true,
+  "listed": 98
+ },
+ "successfactors:DMart": {
+  "ok": true,
+  "listed": 100
+ },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 310
+  "listed": 311
  },
  "remote:We Work Remotely": {
   "ok": true,
