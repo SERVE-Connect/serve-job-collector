@@ -22,7 +22,15 @@ MODERN_LIST = '''<ul>
 <div><span></span><span>Mumbai Airoli</span></div><div><span></span><span>Maharashtra</span></div>
 <div><span></span><span>India</span></div><div><span></span><span>Digital Experience</span></div></div></li>
 </ul>'''
-MODERN_JOB = '''<h1><span>Job Title:</span><span>BMC Helix ITSM- Senior Developer</span></h1>
+MODERN_NAVIGATION_LINKS = '''<ul>
+<li><a href="/search/?q=&locationsearch=India&locale=ar_SA">العَرَبِيَّة (السعودية)</a></li>
+<li><a href="/search/?q=&locationsearch=India&locale=de_DE">Deutsch (Deutschland)</a></li>
+<li><a href="/search/?q=&locationsearch=India&locale=en_US">English (United States)</a></li>
+<li><a href="/job/CYBER-SECURITY-ANALYST-L3/220878-en_US">CYBER SECURITY ANALYST L3</a>
+<span>220878</span><span>Mumbai, Mumbai Airoli</span><span>Maharashtra</span><span>India</span></li>
+</ul>'''
+
+JOB = '''<h1><span>Job Title:</span><span>BMC Helix ITSM- Senior Developer</span></h1>
 <div><span>Posting Start Date:</span><span>12/30/26</span></div>
 <h2>Job Description</h2><div><p>Develop and customize BMC Helix solutions.</p></div>
 <h2>Responsibilities</h2><ul><li>Build integrations.</li></ul>
@@ -70,6 +78,17 @@ class SuccessFactors(unittest.TestCase):
         self.assertEqual(rows[0][1], "CYBER SECURITY ANALYST L3")
         self.assertEqual(rows[0][2]["location"], "Mumbai, Mumbai Airoli, Maharashtra, India")
         self.assertEqual(rows[1][0], "/job/DEVELOPER-L2/221016-en_US")
+        self.assertEqual(rows[1][2]["req_id"], "221016")
+
+    def test_navigation_and_language_links_are_not_jobs(self):
+        rows = collector.sf_rows(NAVIGATION_LINKS)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0][1], "CYBER SECURITY ANALYST L3")
+        self.assertEqual(rows[0][2]["req_id"], "220878")
+
+    def test_non_job_links_are_rejected_even_when_nested_in_legacy_rows(self):
+        page = '''<tr class="data-row"><td><a class="jobTitle-link" href="/search/?locale=en_US">English (United States)</a></td></tr>'''
+        self.assertEqual(collector.sf_rows(page), [])
 
     def test_modern_job_page_date_and_description(self):
         collector.http_text = lambda url: MODERN_JOB
