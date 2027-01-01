@@ -1,62 +1,68 @@
-# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-30 02:15 UTC
+# SERVE ranked list: Non-IT / Other jobs (0-5 years), collected 2026-12-31 09:17 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Sales Development Representative | PubMatic**
-   - Gurugram, IN | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-29 (1 days ago) | fresh | Score 80
-   - Fit: yes | Love for You to Have 2-3 years of experience in an SDR, BDR or outbound sal
-   - Experience: 2-3 yrs | Qualification: Bachelor
-   - ID: 5519982008 | open (ATS verified)
-   - Apply: https://pubmatic.com/job/?gh_jid=5519982008
+1. **Accounts Payable - Associate - Fresher's can apply ( BCom, BBI, BMS, BAF, BBA ) - Thane - US Shift ( Night Shift ) | WNS**
+   - Mumbai, MH, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-31 (0 days ago) | fresh | Score 98
+   - Fit: yes | Accounting Knowledge 0 - 1 year work experienceShould be flexible for all sh
+   - Experience: 0-1 yrs | Qualification: Bachelor
+   - Requirements: et PTPJob Description 'Minimum qualification - University (Bachelor’s) degree in accounting/commerce / M.COMSound Accounting Knowledge 0 - 1 year work experienceShould be flexible for all shiftsGood CommunicationEfficient query management and resolution as defined by the ProcessEscalation to the
+   - ID: 744000169496063 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169496063
 
-2. **Catalog Specialist, WWRR Science Annotation Team | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-29 (1 days ago) | fresh | Score 74
-   - Fit: yes | and applications - 1+ years of proven experience in data annotation and
-   - Experience: 1+ yrs | Qualification: Bachelor
-   - ID: 10638317 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team
+2. **Specialist, Client Support Tier 2 | Fiserv**
+   - Pune - Trion Business Park, India | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-31 (0 days ago) | fresh | Score 94
+   - Fit: yes | Center and/or CLX. • 3+ years of experience in customer support, product s
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - ID: R-10409067 | open (ATS verified)
+   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Product-Support-Analyst_R-10409067
 
-3. **Business Operations Analysis - Professional | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (0 days ago) | fresh | Score 70
-   - Fit: unknown
-   - ID: R-10409074 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Business-Operations-Analysis---Professional_R-10409074
+3. **Specialist - F&A - I2C 4A | Genpact**
+   - 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid | Also hiring in: 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | Section: Non-IT / Other
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 75
+   - Fit: yes | field. Experience 3-6 years of experience in Billing, Accounts Receivabl
+   - Experience: 3-6 yrs | Qualification: Bachelor
+   - Requirements: Education Bachelor's Degree in Commerce, Finance, Accounting, Business Administration, or a related field. Experience 3-6 years of experience in Billing, Accounts Receivable, Order-to-Cash, Finance Operations, or Shared Services. Experience working with ERP systems such as SAP, Oracle, or similar
+   - ID: JR10043363 | open (ATS verified)
+   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---I2C-4A_JR10043363
 
-4. **Professional, Operations Management | Fiserv**
-   - Pune - Trion Business Park, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (0 days ago) | fresh | Score 70 | second job
-   - Fit: unknown
-   - ID: R-10409088 | unchecked (HTTP 429)
-   - Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Professional--Operations-Management_R-10409088
+4. **Rights Reviewer - Books Risk, Amazon | Amazon**
+   - Chennai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 75
+   - Fit: yes | Degree Certificate) - 2+ years of work experience
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - ID: 10639260 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10639260/rights-reviewer-books-risk-amazon
 
-5. **Enterprise Account Executive - Large Enterprise | Workday**
-   - India, Mumbai | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (0 days ago) | fresh | Score 69
-   - Fit: unknown
-   - ID: JR-0111923 | unchecked (HTTP 429)
-   - Apply: https://workday.wd5.myworkdayjobs.com/Workday/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0111923
-
-6. **VRMO Seller Onboard Asc - ES,  In-Person Verification - VAR | Amazon**
-   - Bangalore - Virtual, India | Work mode: remote | Section: Non-IT / Other
-   - Posted: 2026-12-29 (1 days ago) | fresh | Score 66 | second job
-   - Fit: unknown
-   - ID: 10638938 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10638938/vrmo-seller-onboard-asc-es-in-person-verification-var
-
-7. **Associate Fraud & Claims Operations Representative | Wells Fargo**
-   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-29 (1 days ago) | fresh | Score 65
+5. **Personal Banker | Barclays**
+   - Pune, Gera Commerzone SEZ | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 74
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: R-592049 | open (ATS verified)
-   - Apply: https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049
+   - ID: JR-0000129792-1 | open (ATS verified)
+   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Personal-Banker_JR-0000129792-1
 
-8. **IN_RBIN_Area Sales Manager_Siliguri (Power Tools) | Bosch**
-   - Siliguri, WB, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-29 (1 days ago) | fresh | Score 60
-   - Fit: yes | sales – minimum 4-8 years 2. Understanding of market, product or allie
-   - Experience: 4-8 yrs | Qualification: Bachelor
-   - ID: 744000169196039 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169196039
+6. **Imperva WAF || 3-6Yrs || Thane | WNS**
+   - Mumbai, MH, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 73 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 744000169390848 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169390848
+
+7. **Vendor Consultant, Vendor Consultant | Amazon**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 73 | second job
+   - Fit: yes | BQ #1: 2+ years experience of interacting with customers/sta
+   - Experience: 2+ yrs
+   - ID: 10639186 | open (listed in employer's live search)
+   - Apply: https://www.amazon.jobs/en/jobs/10639186/vendor-consultant-vendor-consultant
+
+8. **Product Operation - Associate | Paytm**
+   - Noida, Uttar Pradesh | Work mode: onsite | Section: Non-IT / Other
+   - Posted: 2026-12-31 (0 days ago) | fresh | Score 72
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 6fc868eb-1069-4f68-adba-b02be122cf90 | open (ATS verified)
+   - Apply: https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90

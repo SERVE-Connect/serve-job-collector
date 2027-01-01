@@ -1,9 +1,9 @@
-# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2026-12-31 09:17 UTC
-1 jobs, best score first: 1 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Internships, apprenticeships and trainee roles (all domains, matched by title), collected 2027-01-01 01:26 UTC
+1 jobs, best score first: 0 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Interns | Genpact**
    - 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | Work mode: hybrid | Also hiring in: 1401-G-India: D-4, Sec 59, Noida | Section: Non-IT / Other
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 64
+   - Posted: 2026-12-30 (2 days ago) | fallback | Score 61
    - Fit: unknown
    - Qualification: Bachelor
    - Requirements: Currently pursuing a bachelor’s or master’s degree in business, finance, computer science, engineering, or a related field • Strong analytical and problem-solving skills • Excellent communication and interpersonal skills • Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint) • Ability

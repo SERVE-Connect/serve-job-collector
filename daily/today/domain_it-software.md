@@ -1,9 +1,9 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2026-12-31 09:17 UTC
-4 jobs, best score first: 3 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2027-01-01 01:26 UTC
+4 jobs, best score first: 2 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Resilience Recovery Engineer - Software | Barclays**
    - Pune, Gera Commerzone SEZ | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 77
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 74
    - Fit: unknown
    - Qualification: Bachelor
    - ID: JR-0000099121 | open (ATS verified)
@@ -11,7 +11,7 @@
 
 2. **Software Development Engineer, Ship With Amazon | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 68
+   - Posted: 2026-12-30 (2 days ago) | fallback | Score 65
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs
    - ID: 10639065 | open (listed in employer's live search)
@@ -19,7 +19,7 @@
 
 3. **Developer, Enterprise Applications 5B | Genpact**
    - 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid | Section: IT / Software
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 67
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 64
    - Fit: unknown
    - Qualification: Bachelor
    - Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications MuleSoft Certified Developer - Level 1 - Trailhead, Salesforce Certified Javascript Developer 1 - Salesforce, ServiceNow Certified Application Developer
@@ -28,7 +28,7 @@
 
 4. **Software Development Engineer - II | Amazon**
    - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-28 (3 days ago) | fallback | Score 67 | second job
+   - Posted: 2026-12-28 (4 days ago) | fallback | Score 64 | second job
    - Fit: yes | - 3+ years of non-internship professional software deve
    - Experience: 3+ yrs
    - ID: 10637688 | open (listed in employer's live search)

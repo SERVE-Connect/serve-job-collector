@@ -1,19 +1,19 @@
-# SERVE ranked list: Cybersecurity jobs (0-5 years), collected 2026-12-30 02:15 UTC
-2 jobs, best score first: 1 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Cybersecurity jobs (0-5 years), collected 2026-12-31 09:17 UTC
+2 jobs, best score first: 2 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Cyber Security Engineer – Intern | PayPal**
-   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-30 (0 days ago) | fresh | Score 63
+1. **Tenable, CVSS, Vulnerability Assessment || 3-7Yrs || Thane | WNS**
+   - Mumbai, MH, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 73
    - Fit: unknown
    - Qualification: Bachelor
-   - Requirements: Currently pursuing a degree in Computer Science, Information Technology, Cyber Security, Information Security, Data Science, or a related field (or equivalent self-study), with the following. Security basics Understanding of concepts: confidentiality, integrity, availability, authentication vs.
-   - ID: R0139912 | open (ATS verified)
-   - Apply: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912
+   - ID: 744000169391138 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169391138
 
-2. **Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP | Amazon**
-   - Bengaluru, India | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-23 (7 days ago) | fallback | Score 60
-   - Fit: yes | - 3+ years of analyzing and interpreting data with Reds
-   - Experience: 3+ yrs | Qualification: Bachelor
-   - ID: 10629376 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp
+2. **Leader, Cybersecurity | Genpact**
+   - 1401-G-India: ISD Phase V, Sector 53, Gurugram, HR | Work mode: hybrid | Also hiring in: 1401-G-India: 2FL, 14-46, Phoenix Tower, Uppal, Hyderabad | Section: Cybersecurity
+   - Posted: 2026-12-30 (1 days ago) | fresh | Score 64
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: Certifications such as AWS Certified Security – Specialty, Microsoft AZ-500 or SC-100, Google Professional Cloud Security Engineer, CCSP or CCSK. Experience with cloud detection and response and SIEM integration. Experience with FedRAMP, HITRUST or PCI DSS cloud environments. Experience scoping
+   - ID: JR10041961 | open (ATS verified)
+   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ISD-Phase-V-Sector-53-Gurugram-HR/Leader--Cybersecurity-2_JR10041961

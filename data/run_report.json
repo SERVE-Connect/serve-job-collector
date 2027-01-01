@@ -13,11 +13,11 @@
  },
  "greenhouse:Rubrik": {
   "ok": true,
-  "listed": 235
+  "listed": 239
  },
  "greenhouse:Elastic": {
   "ok": true,
-  "listed": 295
+  "listed": 294
  },
  "greenhouse:Druva": {
   "ok": true,
@@ -29,7 +29,7 @@
  },
  "greenhouse:PubMatic": {
   "ok": true,
-  "listed": 83
+  "listed": 82
  },
  "greenhouse:DoorDash India": {
   "ok": true,
@@ -45,11 +45,11 @@
  },
  "greenhouse:Databricks": {
   "ok": true,
-  "listed": 684
+  "listed": 683
  },
  "greenhouse:Cloudflare": {
   "ok": true,
-  "listed": 533
+  "listed": 531
  },
  "greenhouse:Stripe": {
   "ok": true,
@@ -61,7 +61,7 @@
  },
  "greenhouse:Okta": {
   "ok": true,
-  "listed": 307
+  "listed": 306
  },
  "greenhouse:Datadog": {
   "ok": true,
@@ -69,11 +69,11 @@
  },
  "greenhouse:MongoDB": {
   "ok": true,
-  "listed": 430
+  "listed": 427
  },
  "greenhouse:Netskope": {
   "ok": true,
-  "listed": 127
+  "listed": 126
  },
  "greenhouse:PagerDuty": {
   "ok": true,
@@ -105,11 +105,11 @@
  },
  "lever:Paytm": {
   "ok": true,
-  "listed": 188
+  "listed": 189
  },
  "lever:Coupa": {
   "ok": true,
-  "listed": 38
+  "listed": 37
  },
  "lever:Saviynt": {
   "ok": true,
@@ -151,85 +151,17 @@
   "ok": true,
   "listed": 40
  },
- "workday:Accenture": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Mastercard": {
+ "workday:Salesforce": {
   "ok": true,
-  "listed": 41
+  "listed": 93
  },
- "workday:Autodesk": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:NVIDIA": {
+ "workday:Capital One": {
   "ok": true,
-  "listed": 148
+  "listed": 7
  },
- "workday:Broadcom": {
-  "ok": true,
-  "listed": 14
- },
- "workday:BMC Software": {
+ "workday:Qualcomm": {
   "ok": true,
   "listed": 0
- },
- "workday:Fiserv": {
-  "ok": true,
-  "listed": 12
- },
- "workday:Adobe": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:HP": {
-  "ok": true,
-  "listed": 80
- },
- "workday:Wells Fargo": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Barclays": {
-  "ok": true,
-  "listed": 42
- },
- "workday:Intel": {
-  "ok": true,
-  "listed": 87
- },
- "workday:Micron": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:PayPal": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Workday": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Citi": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Concentrix": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Teleperformance": {
-  "ok": false,
-  "error": "HTTP 429"
- },
- "workday:Genpact": {
-  "ok": true,
-  "listed": 180
- },
- "workday:Hindustan Unilever": {
-  "ok": false,
-  "error": "HTTP 429"
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -241,7 +173,7 @@
  },
  "smartrecruiters:WNS": {
   "ok": true,
-  "listed": 66
+  "listed": 64
  },
  "smartrecruiters:T-Systems India": {
   "ok": true,
@@ -269,12 +201,12 @@
  },
  "amazon:Amazon": {
   "ok": true,
-  "listed": 312
+  "listed": 310
  },
  "remote:We Work Remotely": {
   "ok": true,
   "listed": 100,
-  "kept": 35,
+  "kept": 34,
   "undated_skipped": 0,
   "without_company": 0
  },
