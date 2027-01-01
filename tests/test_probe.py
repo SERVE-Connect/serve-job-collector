@@ -71,13 +71,15 @@ class EndToEnd(unittest.TestCase):
         return probe.probe_target(dict(name="t", urls=[self.base + path], **kw), "company")
 
     def test_verdicts(self):
-        self.assertTrue(self.run_t("/wd")["verdict"].startswith("ATS FOUND: workday"))
+        workday = self.run_t("/wd")
+        self.assertIn("workday", workday["supported_adapters"])
+        self.assertTrue(workday["verdict"].startswith("EXISTING ADAPTER CANDIDATE: workday"), workday["verdict"])
         self.assertTrue(self.run_t("/ld")["verdict"].startswith("JobPosting"))
         self.assertTrue(self.run_t("/spa")["verdict"].startswith("NO MACHINE-READABLE"))
         self.assertTrue(self.run_t("/nope")["verdict"].startswith("UNREACHABLE"))
 
     def test_feed_guess_found_and_link_host_reported(self):
-        r = self.run_t("/spa", guess_feeds=True)  # /feed is guessed from the site root
+        r = self.run_t("/spa", guess_feeds=True)
         self.assertTrue(r["verdict"].startswith("FEED OK: 2 jobs"), r["verdict"])
         self.assertIn("employer.example", r["verdict"])
 
@@ -100,7 +102,6 @@ class EndToEnd(unittest.TestCase):
     def test_report_renders(self):
         md = probe.markdown([self.run_t("/wd")])
         self.assertIn("suggested companies.json entry", md)
-
 
 
 class StructuredJobPostingTests(unittest.TestCase):
