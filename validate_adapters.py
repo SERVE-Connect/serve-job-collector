@@ -82,9 +82,9 @@ def assess(source, company, board, list_fn, verify_fn, limit):
             result["status"] = "listed-but-not-verified"
     except Exception as exc:
         message = str(exc)
-        if re.search(r"\\b429\\b|rate.?limit", message, re.I):
+        if re.search(r"\b429\b|rate.?limit", message, re.I):
             result["status"] = "rate-limited"
-        elif re.search(r"\\b403\\b|forbidden|access denied", message, re.I):
+        elif re.search(r"\b403\b|forbidden|access denied", message, re.I):
             result["status"] = "access-blocked"
         else:
             result["status"] = "adapter-error"
