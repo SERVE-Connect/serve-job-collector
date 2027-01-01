@@ -80,6 +80,16 @@
     {"name": "CertifyOS", "token": "certifyos", "note": "unverified, check run_report"},
     {"name": "Interview Kickstart", "token": "interview-kickstart", "note": "unverified, check run_report"}
   ],
+  "successfactors": [
+    {"name": "Sun Pharma", "url": "https://careers.sunpharma.com", "location_search": "India", "note": "unverified, check run_report"},
+    {"name": "Mahindra", "url": "https://jobs.mahindracareers.com", "location_search": "India", "note": "unverified, check run_report"},
+    {"name": "Tata Motors", "url": "https://careers.tatamotors.com", "location_search": "India", "note": "unverified, check run_report"},
+    {"name": "Nestle India", "url": "https://jobdetails.nestle.com", "location_search": "India", "note": "unverified, check run_report"},
+    {"name": "Deloitte", "url": "https://southasiacareers.deloitte.com", "location_search": "India", "note": "unverified, check run_report"},
+    {"name": "Cipla", "url": "https://careers.cipla.com", "location_search": "India", "location_fields": ["customfield2", "customfield3", "customfield4"], "note": "unverified, check run_report"},
+    {"name": "Trent", "url": "https://careers.trentlimited.com", "india_only": true, "note": "unverified, check run_report"},
+    {"name": "DMart", "url": "https://careers.dmartindia.com/ASL", "india_only": true, "note": "unverified, check run_report"}
+  ],
   "amazon": {"queries": ["software engineer", "data", "machine learning", "security", "cloud", "devops", "quality assurance", "technical support", "business intelligence"], "max_pages": 3},
   "remote_boards": [
     {"name": "We Work Remotely", "key": "wwr", "feed": "https://weworkremotely.com/remote-jobs.rss", "title_has_company": true},
