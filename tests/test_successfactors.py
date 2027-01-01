@@ -30,7 +30,7 @@ MODERN_NAVIGATION_LINKS = '''<ul>
 <span>220878</span><span>Mumbai, Mumbai Airoli</span><span>Maharashtra</span><span>India</span></li>
 </ul>'''
 
-JOB = '''<h1><span>Job Title:</span><span>BMC Helix ITSM- Senior Developer</span></h1>
+MODERN_JOB = '''<h1><span>Job Title:</span><span>BMC Helix ITSM- Senior Developer</span></h1>
 <div><span>Posting Start Date:</span><span>12/30/26</span></div>
 <h2>Job Description</h2><div><p>Develop and customize BMC Helix solutions.</p></div>
 <h2>Responsibilities</h2><ul><li>Build integrations.</li></ul>
@@ -81,7 +81,7 @@ class SuccessFactors(unittest.TestCase):
         self.assertEqual(rows[1][2]["req_id"], "221016")
 
     def test_navigation_and_language_links_are_not_jobs(self):
-        rows = collector.sf_rows(NAVIGATION_LINKS)
+        rows = collector.sf_rows(MODERN_NAVIGATION_LINKS)
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0][1], "CYBER SECURITY ANALYST L3")
         self.assertEqual(rows[0][2]["req_id"], "220878")
