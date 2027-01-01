@@ -642,7 +642,7 @@ class _Element(HTMLParser):
 def _sf_is_job_href(href):
     """Accept only SuccessFactors vacancy detail paths, never search/navigation URLs."""
     path = parse.urlparse(html.unescape(href or "")).path
-    return bool(re.search(r"/job/[^/?#]+/\\d+(?:-[A-Za-z0-9_-]+)?/?$", path, re.I))
+    return bool(re.search(r"/job/[^/?#]+/[0-9]+(?:-[A-Za-z0-9_-]+)?/?$", path, re.I))
 
 
 class _SFModernRows(HTMLParser):
@@ -706,7 +706,7 @@ class _SFModernRows(HTMLParser):
                         location_parts = location_parts[:country_index + 1]
                     else:
                         location_parts = []
-                    req_id = spans[0] if spans and re.fullmatch(r"\\d+", spans[0]) else ""
+                    req_id = spans[0] if spans and re.fullmatch(r"[0-9]+", spans[0]) else ""
                     fields = {"location": ", ".join(location_parts), "req_id": req_id}
                     if _sf_is_job_href(self.row["href"]):
                         self.rows.append((self.row["href"], self.row["title"], fields, ""))
@@ -768,7 +768,7 @@ def list_successfactors(b):
             dates.append(posted)
             out.append(cand(
                 company=b["name"], title=title,
-                id=fields.get("req_id") or re.search(r"/(\\d+)(?:-[A-Za-z0-9_-]+)?/?$", parse.urlparse(path).path).group(1),
+                id=fields.get("req_id") or re.search(r"/([0-9]+)(?:-[A-Za-z0-9_-]+)?/?$", parse.urlparse(path).path).group(1),
                 req_id=fields.get("req_id") or "",
                 location=loc, posted_dt=posted,
                 apply_url=parse.urljoin(b["url"] + "/", path), source="successfactors", token=""))
