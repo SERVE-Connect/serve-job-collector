@@ -34,6 +34,7 @@ import shutil
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 from urllib import error, parse, request
 
@@ -227,7 +228,7 @@ def to_dt(v):
     if isinstance(v, (int, float)):
         return datetime.fromtimestamp(v / 1000, timezone.utc)
     s = str(v).strip()
-    for fmt in ("%B %d, %Y", "%b %d, %Y"):
+    for fmt in ("%B %d, %Y", "%b %d, %Y", "%d %b %Y", "%a %b %d %H:%M:%S UTC %Y"):
         try:
             return datetime.strptime(s, fmt).replace(tzinfo=timezone.utc)
         except ValueError:
@@ -599,6 +600,113 @@ def verify_ashby(c):
     return True
 
 
+# SAP SuccessFactors career sites: no public API, so the search and job pages are read as HTML.
+# Only /search/ and /job/ pages are fetched; their robots.txt disallows /services/ (the RSS feed).
+class _Element(HTMLParser):
+    """Inner HTML of the first element carrying the given class."""
+
+    def __init__(self, cls):
+        super().__init__(convert_charrefs=False)
+        self.cls, self.tag, self.depth, self.parts = cls, None, 0, []
+
+    def handle_starttag(self, tag, attrs):
+        if self.depth:
+            self.parts.append(self.get_starttag_text())
+            self.depth += tag == self.tag
+        elif self.tag is None and self.cls in (dict(attrs).get("class") or "").split():
+            self.tag, self.depth = tag, 1
+
+    def handle_startendtag(self, tag, attrs):
+        if self.depth:
+            self.parts.append(self.get_starttag_text())
+
+    def handle_endtag(self, tag):
+        if self.depth:
+            self.depth -= tag == self.tag
+            if self.depth:
+                self.parts.append("</%s>" % tag)
+
+    def handle_data(self, data):
+        if self.depth:
+            self.parts.append(data)
+
+    def handle_entityref(self, name):
+        self.handle_data("&%s;" % name)
+
+    def handle_charref(self, name):
+        self.handle_data("&#%s;" % name)
+
+
+def sf_rows(page):
+    """[(path, title, location parts by field, date text)] from a search page: table layout or tile layout."""
+    out = []
+    for row in re.split(r'(?=<tr class="data-row|<li class="job-tile )', page)[1:]:
+        link = next((a for a in re.findall(r"<a\b[^>]*>.*?</a>", row, re.S) if "jobTitle-link" in a), "")
+        href = re.search(r'href="([^"]+)"', link)
+        if not href:
+            continue
+        fields = {k: clean(v) for k, v in re.findall(
+            r'id="job-\d+-desktop-section-(\w+)-value"[^>]*>(.*?)</div>', row, re.S)}
+        loc = re.search(r'class="jobLocation">(.*?)<', row, re.S)
+        if loc:
+            fields.setdefault("location", clean(loc.group(1)))
+        date = re.search(r'class="jobDate[^"]*">(.*?)<', row, re.S)
+        out.append((html.unescape(href.group(1)), clean(link), fields,
+                    fields.get("date") or (clean(date.group(1)) if date else "")))
+    return out
+
+
+def list_successfactors(b):
+    out, seen, start = [], set(), 0
+    for _ in range(int(b.get("max_pages", 4))):
+        url = "%s/search/?%s" % (b["url"], parse.urlencode(
+            {"q": "", "locationsearch": b.get("location_search", ""), "sortColumn": "referencedate",
+             "sortDirection": "desc", "startrow": start}))
+        page = http_text(url)
+        rows = sf_rows(page)
+        if not rows and not start:  # a blocked or redesigned page must show as a failed board, not as "no jobs"
+            raise RuntimeError("no job rows found on the search page")
+        new = [r for r in rows if r[0] not in seen]
+        if not new:
+            break
+        dates = []
+        for path, title, fields, date in new:
+            seen.add(path)
+            loc = ", ".join(fields[k] for k in b.get("location_fields", ["location"]) if fields.get(k))
+            loc = re.sub(r",\s*IN\b(?!-)", ", India", loc)
+            if b.get("india_only") and not re.search(r"\bindia\b", loc, re.I):
+                loc = (loc + ", India").lstrip(", ")
+            posted = to_dt(date)
+            dates.append(posted)
+            out.append(cand(
+                company=b["name"], title=title, id=path.rstrip("/").rsplit("/", 1)[-1], location=loc,
+                posted_dt=posted, apply_url=parse.urljoin(b["url"] + "/", path), source="successfactors",
+                token=""))
+        if all(d and age_days(d) > WINDOW for d in dates):  # newest first: the rest is older still
+            break
+        start += len(rows)
+        time.sleep(PAUSE)
+    return out
+
+
+def verify_successfactors(c):
+    try:
+        page = http_text(c["apply_url"])
+    except RuntimeError:  # never publish one we could not open: some of these have no date until read
+        return False
+    body = _Element("jobdescription")
+    body.feed(page)
+    posted = re.search(r'itemprop="datePosted" content="([^"]+)"', page)
+    dt = to_dt(posted.group(1)) if posted else c["posted_dt"]
+    if not body.parts or not dt:  # removed job, or no date to prove it is recent
+        return False
+    c["posted_dt"] = dt
+    c["desc"] = "".join(body.parts)
+    c["text"] = clean(c["desc"])
+    c["status"] = "open (ATS verified)"
+    return True
+
+
 ADAPTERS = {
     "greenhouse": (list_greenhouse, verify_greenhouse),
     "lever": (list_lever, verify_lever),
@@ -606,6 +714,7 @@ ADAPTERS = {
     "amazon": (list_amazon, verify_amazon),
     "smartrecruiters": (list_smartrecruiters, verify_smartrecruiters),
     "ashby": (list_ashby, verify_ashby),
+    "successfactors": (list_successfactors, verify_successfactors),
 }
 
 
@@ -617,7 +726,7 @@ def http_text(url, tries=3, timeout=30):
     last = "failed"
     for i in range(tries):
         try:
-            req = request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+            req = request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, text/html, */*"})
             with request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", "replace")
         except error.HTTPError as e:
@@ -714,7 +823,7 @@ def write_remote(jobs, meta):
 
 # ---------------------------------------------------------------- main
 def board_list(cfg):
-    for src in ("greenhouse", "lever", "workday", "smartrecruiters", "ashby"):
+    for src in ("greenhouse", "lever", "workday", "smartrecruiters", "ashby", "successfactors"):
         for b in cfg.get(src, []):
             yield src, b
     if cfg.get("amazon"):
