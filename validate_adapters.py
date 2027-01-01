@@ -124,7 +124,7 @@ def main():
             lines.append("- **{0}:** {1}".format(item["employer"], item["error"]))
         for job in item["jobs"]:
             lines.append("- {employer}: **{title}** · {location} · posted {posting_date} · verified open: {verified_open} · URL: {application_url_status}".format(
-                employer=item["employer"], **job))
+                **job))
             if job["verification_error"]:
                 lines.append("  - Verification note: " + job["verification_error"])
     markdown = "\n".join(lines) + "\n"
