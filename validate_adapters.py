@@ -29,6 +29,7 @@ def sources(config):
         "location_search": "India",
         "max_pages": 1,
     }
+    workday = dict(workday, searches=["Pune", "India"], max_pages=1)
     return {
         "workday": ("Accenture", workday, collector.list_workday, collector.verify_workday),
         "successfactors": ("Wipro", wipro, collector.list_successfactors, collector.verify_successfactors),
