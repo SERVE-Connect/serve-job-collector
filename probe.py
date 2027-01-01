@@ -103,23 +103,98 @@ def _types(node):
             yield from _types(v)
 
 
+def _walk_job_postings(node):
+    """Yield schema.org JobPosting objects, including those nested in @graph."""
+    if isinstance(node, dict):
+        t = node.get("@type")
+        types = t if isinstance(t, list) else [t]
+        if "JobPosting" in types:
+            yield node
+        for value in node.values():
+            yield from _walk_job_postings(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from _walk_job_postings(value)
+
+
+def _plain(value):
+    if isinstance(value, dict):
+        return value.get("name") or value.get("value") or value.get("@id") or ""
+    if isinstance(value, list):
+        return ", ".join(filter(None, (_plain(v) for v in value)))
+    return str(value or "")
+
+
+def _job_location(value):
+    locations = value if isinstance(value, list) else [value]
+    out = []
+    for loc in locations:
+        if not isinstance(loc, dict):
+            continue
+        address = loc.get("address", {})
+        if isinstance(address, dict):
+            parts = [address.get(k) for k in ("addressLocality", "addressRegion", "addressCountry")]
+            label = ", ".join(str(x) for x in parts if x)
+            if label:
+                out.append(label)
+    return " | ".join(dict.fromkeys(out))
+
+
+def _freshness(date_value):
+    """Classify a source-supplied date; never infer a posting date from page timestamps."""
+    value = str(date_value or "").strip()
+    if not value:
+        return {"date": "", "freshness": "undated", "age_days": None}
+    try:
+        from datetime import date, datetime, timezone
+        normalized = value.replace("Z", "+00:00")
+        try:
+            posted = datetime.fromisoformat(normalized).date()
+        except ValueError:
+            posted = date.fromisoformat(value[:10])
+        age = (datetime.now(timezone.utc).date() - posted).days
+        if age < 0:
+            state = "future-dated"
+        elif age <= 7:
+            state = "within-7-days"
+        else:
+            state = "older-than-7-days"
+        return {"date": posted.isoformat(), "freshness": state, "age_days": age}
+    except (ValueError, TypeError):
+        return {"date": value, "freshness": "unparseable-date", "age_days": None}
+
+
 def analyse_page(html, base):
     p = _Links()
     try:
         p.feed(html)
     except Exception:
         pass
-    postings = 0
+    jobs = []
     for blob in p.ld:
         try:
-            postings += sum(1 for t in _types(json.loads(blob)) if t == "JobPosting")
-        except ValueError:
+            data = json.loads(blob)
+            for job in _walk_job_postings(data):
+                org = job.get("hiringOrganization", {})
+                identifier = job.get("identifier", {})
+                jobs.append({
+                    "title": _plain(job.get("title")),
+                    "id": _plain(identifier),
+                    "company": _plain(org),
+                    "date_posted": _plain(job.get("datePosted")),
+                    "valid_through": _plain(job.get("validThrough")),
+                    "employment_type": _plain(job.get("employmentType")),
+                    "location": _job_location(job.get("jobLocation")),
+                    "apply_url": parse.urljoin(base, _plain(job.get("url"))),
+                    **_freshness(_plain(job.get("datePosted")))
+                })
+        except (ValueError, TypeError):
             pass
     ats = {}
     for name, pat in ATS_PATTERNS.items():
         if re.search(pat, html, re.I):
             ats[name] = True
-    return {"ats": sorted(ats), "jobposting": postings,
+    return {"ats": sorted(ats), "jobposting": len(jobs), "jobposting_samples": jobs[:20],
             "feeds": [parse.urljoin(base, f) for f in p.feeds],
             "js_only": len(html) < 4000 or "__NEXT_DATA__" in html or 'id="root"></div>' in html,
             "suggest": suggest(html)}
@@ -208,7 +283,7 @@ def probe_target(t, kind):
         page.update(status=r["status"], final=r["url"], error=r.get("error", ""))
         if r["status"] == 200:
             a = analyse_page(r["body"].decode("utf-8", "replace"), r["url"])
-            page.update(ats=a["ats"], jobposting=a["jobposting"], js_only=a["js_only"])
+            page.update(ats=a["ats"], jobposting=a["jobposting"], jobposting_samples=a["jobposting_samples"], js_only=a["js_only"])
             if kind == "company":  # a job board's page links to other firms' ATS, which says nothing about the board
                 res["ats"] = sorted(set(res["ats"]) | set(a["ats"]))
                 res["suggest"].update(a["suggest"])
