@@ -32,10 +32,10 @@ class AdapterValidationTests(unittest.TestCase):
 
     def test_adapter_failure_is_reported_without_aborting_other_sources(self):
         def broken(board):
-            raise RuntimeError("HTTP 403")
+            raise RuntimeError("unexpected parser failure")
         result = validate_adapters.assess("successfactors", "Wipro", {}, broken, lambda row: False, 2)
         self.assertEqual(result["status"], "adapter-error")
-        self.assertIn("HTTP 403", result["error"])
+        self.assertIn("unexpected parser failure", result["error"])
 
     def test_failed_vacancy_verification_is_not_counted_as_open(self):
         result = validate_adapters.assess(
