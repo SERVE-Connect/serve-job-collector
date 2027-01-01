@@ -639,6 +639,12 @@ class _Element(HTMLParser):
         self.handle_data("&#%s;" % name)
 
 
+def _sf_is_job_href(href):
+    """Accept only SuccessFactors vacancy detail paths, never search/navigation URLs."""
+    path = parse.urlparse(html.unescape(href or "")).path
+    return bool(re.search(r"/job/[^/?#]+/[0-9]+(?:-[A-Za-z0-9_-]+)?/?$", path, re.I))
+
+
 class _SFModernRows(HTMLParser):
     """Parser for SAP SuccessFactors' newer xweb jobs-search list markup."""
 
@@ -700,8 +706,10 @@ class _SFModernRows(HTMLParser):
                         location_parts = location_parts[:country_index + 1]
                     else:
                         location_parts = []
-                    fields = {"location": ", ".join(location_parts)}
-                    self.rows.append((self.row["href"], self.row["title"], fields, ""))
+                    req_id = spans[0] if spans and re.fullmatch(r"[0-9]+", spans[0]) else ""
+                    fields = {"location": ", ".join(location_parts), "req_id": req_id}
+                    if _sf_is_job_href(self.row["href"]):
+                        self.rows.append((self.row["href"], self.row["title"], fields, ""))
                 self.row = None
 
     def handle_data(self, data):
@@ -719,7 +727,7 @@ def sf_rows(page):
     for row in re.split(r'(?=<tr class="data-row|<li class="job-tile )', page)[1:]:
         link = next((a for a in re.findall(r"<a\b[^>]*>.*?</a>", row, re.S) if "jobTitle-link" in a), "")
         href = re.search(r'href="([^"]+)"', link)
-        if not href:
+        if not href or not _sf_is_job_href(href.group(1)):
             continue
         fields = {k: clean(v) for k, v in re.findall(
             r'id="job-\d+-desktop-section-(\w+)-value"[^>]*>(.*?)</div>', row, re.S)}
@@ -759,9 +767,11 @@ def list_successfactors(b):
             posted = to_dt(date)
             dates.append(posted)
             out.append(cand(
-                company=b["name"], title=title, id=path.rstrip("/").rsplit("/", 1)[-1], location=loc,
-                posted_dt=posted, apply_url=parse.urljoin(b["url"] + "/", path), source="successfactors",
-                token=""))
+                company=b["name"], title=title,
+                id=fields.get("req_id") or re.search(r"/([0-9]+)(?:-[A-Za-z0-9_-]+)?/?$", parse.urlparse(path).path).group(1),
+                req_id=fields.get("req_id") or "",
+                location=loc, posted_dt=posted,
+                apply_url=parse.urljoin(b["url"] + "/", path), source="successfactors", token=""))
         if all(d and age_days(d) > WINDOW for d in dates):  # newest first: the rest is older still
             break
         start += len(rows)
