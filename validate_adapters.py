@@ -7,8 +7,6 @@ It lists a small sample and verifies each vacancy through the existing adapter.
 import argparse
 import json
 import os
-import sys
-from datetime import timezone
 
 import collector
 
@@ -27,7 +25,7 @@ def sources(config):
     # Wipro is intentionally a temporary test configuration, not a production registration.
     wipro = {
         "name": "Wipro",
-        "url": "https://careers.wipro.com",
+        "url": "https://careers.wipro.com/content/India",
         "location_search": "India",
         "max_pages": 1,
     }
