@@ -50,10 +50,10 @@ def _safe_excerpt(page, limit=600):
     positions = [p for p in positions if p >= 0]
     start = max(0, (min(positions) if positions else 0) - 180)
     excerpt = page[start:start + limit]
-    excerpt = re.sub(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}", "[redacted-email]", excerpt, flags=re.I)
-    excerpt = re.sub(r"(?i)(csrf|token|authorization|session)(\\s*[:=]\\s*|\\s*\\\">)[^&\\s<>\\\"]+", r"\\1=[redacted]", excerpt)
-    excerpt = re.sub(r"(?i)(<input[^>]+(?:value|name)=)[\\\"'][^\\\"']*[\\\"']", r"\\1\\"[redacted]\\"", excerpt)
-    return re.sub(r"\\s+", " ", excerpt).strip()
+    excerpt = re.sub(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", "[redacted-email]", excerpt, flags=re.I)
+    excerpt = re.sub(r'(?i)(csrf|token|authorization|session)(\s*[:=]\s*|\s*">)[^&\s<>"]+', r"\1=[redacted]", excerpt)
+    excerpt = re.sub(r"""(?i)(<input[^>]+(?:value|name)=)[\"'][^\"']*[\"']""", r'\1"[redacted]"', excerpt)
+    return re.sub(r"\s+", " ", excerpt).strip()
 
 
 def diagnose_wipro_response(board):
