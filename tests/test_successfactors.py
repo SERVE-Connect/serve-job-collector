@@ -22,6 +22,15 @@ MODERN_LIST = '''<ul>
 <div><span></span><span>Mumbai Airoli</span></div><div><span></span><span>Maharashtra</span></div>
 <div><span></span><span>India</span></div><div><span></span><span>Digital Experience</span></div></div></li>
 </ul>'''
+CURRENT_WIPRO_CARDS = '''<ul data-testid="jobCardList">
+<li data-testid="jobCard"><a class="jobCardTitle" href="https://careers.wipro.com/job/CYBER-SECURITY-ANALYST-L3/220878-en_US">CYBER SECURITY ANALYST L3</a>
+<div data-testid="jobCardLocation">Multiple Locations</div><div data-testid="jobCardFooter">
+<span>220878</span><span>Mumbai, Mumbai Airoli</span><span>Maharashtra</span><span>India</span></div></li>
+<li data-testid="jobCard"><a class="jobCardTitle" href="/job/DEVELOPER-L2/221016-en_US">DEVELOPER L2</a>
+<div data-testid="jobCardLocation">IND-27, IND, </div><div data-testid="jobCardFooter">
+<span>221016</span><span>Mumbai Airoli</span><span>Maharashtra</span><span>India</span><span>Digital Experience</span></div></li>
+</ul>'''
+
 MODERN_NAVIGATION_LINKS = '''<ul>
 <li><a href="/search/?q=&locationsearch=India&locale=ar_SA">العَرَبِيَّة (السعودية)</a></li>
 <li><a href="/search/?q=&locationsearch=India&locale=de_DE">Deutsch (Deutschland)</a></li>
@@ -79,6 +88,15 @@ class SuccessFactors(unittest.TestCase):
         self.assertEqual(rows[0][2]["location"], "Mumbai, Mumbai Airoli, Maharashtra, India")
         self.assertEqual(rows[1][0], "/job/DEVELOPER-L2/221016-en_US")
         self.assertEqual(rows[1][2]["req_id"], "221016")
+
+    def test_current_wipro_xweb_job_cards(self):
+        rows = collector.sf_rows(CURRENT_WIPRO_CARDS)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0][1], "CYBER SECURITY ANALYST L3")
+        self.assertEqual(rows[0][2], {"location": "Mumbai, Mumbai Airoli, Maharashtra, India", "req_id": "220878"})
+        self.assertEqual(rows[1][1], "DEVELOPER L2")
+        self.assertEqual(rows[1][2]["req_id"], "221016")
+        self.assertEqual(rows[1][2]["location"], "Mumbai Airoli, Maharashtra, India")
 
     def test_navigation_and_language_links_are_not_jobs(self):
         rows = collector.sf_rows(MODERN_NAVIGATION_LINKS)
