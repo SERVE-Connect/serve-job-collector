@@ -600,6 +600,38 @@ def verify_ashby(c):
     return True
 
 
+# For boards marked "tech_only": IT, emerging technology and research roles, judged from the title.
+TECH = re.compile(
+    r"software|developer|programmer|full[- ]?stack|devops|\bsre\b|cloud|cyber|security|\bsoc\b|database|\bdba\b|"
+    r"network (engineer|security|admin|architect)|data (scien|engineer|analy)|analytics|machine learning|artificial intelligence|\bai\b|genai|\bml\b|"
+    r"(?-i:\bIT\b|\bITSM\b|\bUI\b|\bUX\b)|information technology|digital|\bsap\b|oracle|salesforce|servicenow|sailpoint|"
+    r"workday|anaplan|kinaxis|\bd365\b|\bfusion\b|\bebs\b|\bapex\b|\bjava|python|\.net\b|react|angular|flutter|"
+    r"automation|sdet|quality engineering|business analy(st|sis)|solutions? architect|scrum|"
+    r"embedded|firmware|semiconductor|\bvlsi\b|\brtl\b|\basic\b|silicon|\bchip\b|robot|mechatronic|aero ?space|"
+    r"aeronautic|avionic|satellite|quantum|research (scientist|engineer|associate|(and|&) development)|\br ?& ?d\b|"
+    r"scientist|biotech|bioinformatic|biologics|biosimilar|microbiolog|genomic|material(s)? (science|research|engineer)|"
+    r"metallurg|nanotech|virtual reality|augmented|\bar/vr\b|\bxr\b|metaverse|\biot\b|blockchain|\badas\b|"
+    r"autonomous|battery|\bbms\b|power electronics", re.I)
+NOT_TECH = re.compile(
+    r"\bsales\b|marketing|(?-i:\bHR\b)|human resources|talent acqui|recruit|procurement|purchas|\bbuyer\b|"
+    r"accountant|accounts officer|accounting|\btax\b|financial crime|product manager|regulatory affairs", re.I)
+
+
+def is_tech(title):
+    t = title.replace("_", " ")
+    return bool(TECH.search(t)) and not NOT_TECH.search(t)
+
+
+def tidy_place(loc):
+    """'Pune, Pune, Maharashtra, 9006, India' -> 'Pune, Maharashtra, India': no repeats, postcodes or site codes."""
+    parts, seen = [], set()
+    for p in (x.strip() for x in loc.split(",")):
+        if p and p.lower() not in seen and not p.isdigit() and not re.fullmatch(r"[A-Za-z]+(-[A-Z]{2,4})+(\([A-Z]+\))?", p):
+            seen.add(p.lower())
+            parts.append(p)
+    return ", ".join(parts)
+
+
 # SAP SuccessFactors career sites: no public API, so the search and job pages are read as HTML.
 # Only /search/ and /job/ pages are fetched; their robots.txt disallows /services/ (the RSS feed).
 class _Element(HTMLParser):
@@ -678,8 +710,10 @@ def list_successfactors(b):
                 loc = (loc + ", India").lstrip(", ")
             posted = to_dt(date)
             dates.append(posted)
+            if b.get("tech_only") and not is_tech(title):
+                continue
             out.append(cand(
-                company=b["name"], title=title, id=path.rstrip("/").rsplit("/", 1)[-1], location=loc,
+                company=b["name"], title=title, id=path.rstrip("/").rsplit("/", 1)[-1], location=tidy_place(loc),
                 posted_dt=posted, apply_url=parse.urljoin(b["url"] + "/", path), source="successfactors",
                 token=""))
         if all(d and age_days(d) > WINDOW for d in dates):  # newest first: the rest is older still

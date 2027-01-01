@@ -51,7 +51,7 @@ Edit `companies.json`.
   `{"name": "X", "host": "TENANT.wdN.myworkdayjobs.com", "tenant": "TENANT", "site": "SITE", "search": "India"}`
 - SmartRecruiters: `{"name": "X", "company": "COMPANYID"}` in `smartrecruiters`
 - Ashby: `{"name": "X", "token": "TOKEN"}` in `ashby`
-- SAP SuccessFactors: `{"name": "X", "url": "https://careers.x.com", "location_search": "India"}` in `successfactors`. Use `"india_only": true` for a site that only lists India jobs, and `location_fields` when the location is split over several fields. Reads the newest 4 search pages (`max_pages`).
+- SAP SuccessFactors: `{"name": "X", "url": "https://careers.x.com", "location_search": "India"}` in `successfactors`. Use `"india_only": true` for a site that only lists India jobs, and `location_fields` when the location is split over several fields. Reads the newest 4 search pages (`max_pages`). `"tech_only": true` keeps only IT, emerging technology and research titles (`TECH` in collector.py).
 
 Check `data/run_report.json` after the next run. A board that shows `"ok": false` has a wrong token or blocks bots.
 

@@ -52,6 +52,17 @@ class SuccessFactors(unittest.TestCase):
             collector.http_text = fetch
             self.assertFalse(collector.verify_successfactors(collector.cand(apply_url="u")))
 
+    def test_tech_only_keeps_technology_and_research_titles(self):
+        for title in ("AI Engineer", "Research Scientist", "T&T_ET&P_Manager_SAP IBP", "VLSI Design Engineer", "Robotics Trainee"):
+            self.assertTrue(collector.is_tech(title), title)
+        for title in ("Sales Officer", "Executive - HR", "Civil Engineer", "Purchase - IT Procurement", "Manager, Network Strategy"):
+            self.assertFalse(collector.is_tech(title), title)
+        self.assertEqual(self.listing(TABLE.replace("Engineer &amp; Lead", "Sales Officer"), tech_only=True), [])
+
+    def test_places_are_tidied(self):
+        self.assertEqual(collector.tidy_place("Pune, Pune, Maharashtra, 9006, India"), "Pune, Maharashtra, India")
+        self.assertEqual(collector.tidy_place("Chennai, Chennai-MRV-AD, India"), "Chennai, India")
+
 
 if __name__ == "__main__":
     unittest.main()
