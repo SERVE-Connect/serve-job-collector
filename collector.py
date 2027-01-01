@@ -75,7 +75,9 @@ def http(url, body=None, tries=3, timeout=30):
             if e.code in (404, 410):
                 return e.code, None
             last = "HTTP %s" % e.code
-            if e.code < 500 and e.code not in (403, 429):
+            if e.code == 429:
+                raise RuntimeError("HTTP 429 (rate limited; retry later)")
+            if e.code < 500 and e.code != 403:
                 break
         except Exception as e:  # network, timeout, bad json
             last = str(e)[:120]
@@ -228,7 +230,7 @@ def to_dt(v):
     if isinstance(v, (int, float)):
         return datetime.fromtimestamp(v / 1000, timezone.utc)
     s = str(v).strip()
-    for fmt in ("%B %d, %Y", "%b %d, %Y", "%d %b %Y", "%a %b %d %H:%M:%S UTC %Y"):
+    for fmt in ("%B %d, %Y", "%b %d, %Y", "%d %b %Y", "%m/%d/%y", "%m/%d/%Y", "%a %b %d %H:%M:%S UTC %Y"):
         try:
             return datetime.strptime(s, fmt).replace(tzinfo=timezone.utc)
         except ValueError:
@@ -637,8 +639,82 @@ class _Element(HTMLParser):
         self.handle_data("&#%s;" % name)
 
 
+class _SFModernRows(HTMLParser):
+    """Parser for SAP SuccessFactors' newer xweb jobs-search list markup."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows = []
+        self.row = None
+        self.li_depth = 0
+        self.anchor_depth = 0
+        self.anchor_text = []
+        self.span_depth = 0
+        self.span_text = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "li":
+            if self.row is None:
+                self.row = {"href": "", "title": "", "spans": []}
+                self.li_depth = 1
+            else:
+                self.li_depth += 1
+        elif self.row is not None and tag == "a" and not self.row["href"]:
+            self.row["href"] = attrs.get("href", "")
+            self.anchor_depth = 1
+            self.anchor_text = []
+        elif self.row is not None and tag == "span":
+            self.span_depth += 1
+            if self.span_depth == 1:
+                self.span_text = []
+
+    def handle_endtag(self, tag):
+        if self.row is None:
+            return
+        if tag == "a" and self.anchor_depth:
+            self.anchor_depth = 0
+            self.row["title"] = clean("".join(self.anchor_text))
+        elif tag == "span" and self.span_depth:
+            self.span_depth -= 1
+            if self.span_depth == 0:
+                value = clean("".join(self.span_text))
+                if value:
+                    self.row["spans"].append(value)
+        elif tag == "li":
+            self.li_depth -= 1
+            if self.li_depth == 0:
+                if self.row["href"] and self.row["title"]:
+                    spans = self.row["spans"]
+                    # The first span is the requisition ID. The following spans
+                    # are city, state and country; any category follows country.
+                    location_parts = spans[1:]
+                    country_index = next(
+                        (i for i, value in enumerate(location_parts)
+                         if value.lower() in ("india", "united states", "united kingdom",
+                                               "philippines", "canada", "australia",
+                                               "germany", "france", "ireland", "singapore")),
+                        None,
+                    )
+                    if country_index is not None:
+                        location_parts = location_parts[:country_index + 1]
+                    else:
+                        location_parts = []
+                    fields = {"location": ", ".join(location_parts)}
+                    self.rows.append((self.row["href"], self.row["title"], fields, ""))
+                self.row = None
+
+    def handle_data(self, data):
+        if self.row is None:
+            return
+        if self.anchor_depth:
+            self.anchor_text.append(data)
+        if self.span_depth:
+            self.span_text.append(data)
+
+
 def sf_rows(page):
-    """[(path, title, location parts by field, date text)] from a search page: table layout or tile layout."""
+    """[(path, title, location parts by field, date text)] from legacy or modern SF search markup."""
     out = []
     for row in re.split(r'(?=<tr class="data-row|<li class="job-tile )', page)[1:]:
         link = next((a for a in re.findall(r"<a\b[^>]*>.*?</a>", row, re.S) if "jobTitle-link" in a), "")
@@ -653,7 +729,11 @@ def sf_rows(page):
         date = re.search(r'class="jobDate[^"]*">(.*?)<', row, re.S)
         out.append((html.unescape(href.group(1)), clean(link), fields,
                     fields.get("date") or (clean(date.group(1)) if date else "")))
-    return out
+    if out:
+        return out
+    modern = _SFModernRows()
+    modern.feed(page)
+    return modern.rows
 
 
 def list_successfactors(b):
@@ -697,11 +777,27 @@ def verify_successfactors(c):
     body = _Element("jobdescription")
     body.feed(page)
     posted = re.search(r'itemprop="datePosted" content="([^"]+)"', page)
-    dt = to_dt(posted.group(1)) if posted else c["posted_dt"]
-    if not body.parts or not dt:  # removed job, or no date to prove it is recent
+    if posted:
+        dt = to_dt(posted.group(1))
+    else:
+        # Newer SuccessFactors job pages expose "Posting Start Date" as visible
+        # label/value fields instead of Schema.org datePosted metadata.
+        visible_date = re.search(
+            r'Posting Start Date:\s*</span>\s*<span[^>]*>(.*?)</span>', page, re.S | re.I
+        )
+        dt = to_dt(clean(visible_date.group(1))) if visible_date else c.get("posted_dt")
+    description = "".join(body.parts)
+    if not description:
+        # New xweb job-detail template has no .jobdescription wrapper.
+        modern_description = re.search(
+            r'<h2[^>]*>\s*Job Description\s*</h2>(.*?)<h2[^>]*>\s*Get Job Alerts\s*</h2>',
+            page, re.S | re.I,
+        )
+        description = modern_description.group(1) if modern_description else ""
+    if not description or not dt:  # removed job, or no date to prove it is recent
         return False
     c["posted_dt"] = dt
-    c["desc"] = "".join(body.parts)
+    c["desc"] = description
     c["text"] = clean(c["desc"])
     c["status"] = "open (ATS verified)"
     return True
@@ -731,7 +827,9 @@ def http_text(url, tries=3, timeout=30):
                 return r.read().decode("utf-8", "replace")
         except error.HTTPError as e:
             last = "HTTP %s" % e.code
-            if e.code < 500 and e.code not in (403, 429):
+            if e.code == 429:
+                raise RuntimeError("HTTP 429 (rate limited; retry later)")
+            if e.code < 500 and e.code != 403:
                 break
         except Exception as e:
             last = str(e)[:120]

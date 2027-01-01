@@ -32,10 +32,10 @@ class AdapterValidationTests(unittest.TestCase):
 
     def test_adapter_failure_is_reported_without_aborting_other_sources(self):
         def broken(board):
-            raise RuntimeError("HTTP 403")
+            raise RuntimeError("unexpected parser failure")
         result = validate_adapters.assess("successfactors", "Wipro", {}, broken, lambda row: False, 2)
         self.assertEqual(result["status"], "adapter-error")
-        self.assertIn("HTTP 403", result["error"])
+        self.assertIn("unexpected parser failure", result["error"])
 
     def test_failed_vacancy_verification_is_not_counted_as_open(self):
         result = validate_adapters.assess(
@@ -44,6 +44,13 @@ class AdapterValidationTests(unittest.TestCase):
         self.assertEqual(result["status"], "listed-but-not-verified")
         self.assertEqual(result["verified_count"], 0)
         self.assertFalse(result["jobs"][0]["verified_open"])
+
+
+    def test_rate_limit_is_reported_as_a_distinct_outcome(self):
+        def limited(board):
+            raise RuntimeError("HTTP 429 (rate limited; retry later)")
+        result = validate_adapters.assess("workday", "Accenture", {}, limited, lambda row: False, 1)
+        self.assertEqual(result["status"], "rate-limited")
 
     def test_sample_limit_is_enforced_by_assessor(self):
         rows = [candidate(str(i)) for i in range(5)]

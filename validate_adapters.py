@@ -7,6 +7,7 @@ It lists a small sample and verifies each vacancy through the existing adapter.
 import argparse
 import json
 import os
+import re
 
 import collector
 
@@ -25,7 +26,7 @@ def sources(config):
     # Wipro is intentionally a temporary test configuration, not a production registration.
     wipro = {
         "name": "Wipro",
-        "url": "https://careers.wipro.com/content/India",
+        "url": "https://careers.wipro.com",
         "location_search": "India",
         "max_pages": 1,
     }
@@ -80,8 +81,14 @@ def assess(source, company, board, list_fn, verify_fn, limit):
         elif candidates:
             result["status"] = "listed-but-not-verified"
     except Exception as exc:
-        result["status"] = "adapter-error"
-        result["error"] = str(exc)[:240]
+        message = str(exc)
+        if re.search(r"\b429\b|rate.?limit", message, re.I):
+            result["status"] = "rate-limited"
+        elif re.search(r"\b403\b|forbidden|access denied", message, re.I):
+            result["status"] = "access-blocked"
+        else:
+            result["status"] = "adapter-error"
+        result["error"] = message[:240]
     return result
 
 
