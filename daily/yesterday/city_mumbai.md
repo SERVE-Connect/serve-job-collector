@@ -1,58 +1,68 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2026-12-31 09:17 UTC
-7 jobs, best score first: 3 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2027-01-01 10:09 UTC
+8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Accounts Payable - Associate - Fresher's can apply ( BCom, BBI, BMS, BAF, BBA ) - Thane - US Shift ( Night Shift ) | WNS**
+1. **Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only) | WNS**
    - Mumbai, MH, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 98
-   - Fit: yes | Accounting Knowledge 0 - 1 year work experienceShould be flexible for all sh
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 98
+   - Fit: yes | player 'Job Description 0-1 years’ experience in Accounts Payables process in
    - Experience: 0-1 yrs | Qualification: Bachelor
-   - Requirements: et PTPJob Description 'Minimum qualification - University (Bachelor’s) degree in accounting/commerce / M.COMSound Accounting Knowledge 0 - 1 year work experienceShould be flexible for all shiftsGood CommunicationEfficient query management and resolution as defined by the ProcessEscalation to the
-   - ID: 744000169496063 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169496063
+   - Requirements: et ' * Good Communication skills written and verbal * ERP knowledge * Good analytical skills * Proficient in MS Office *Ability to Work independently and a strong team player 'Job Description 0-1 years’ experience in Accounts Payables process in BPO environment- Should be Commerce graduate /
+   - ID: 744000169629198 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169629198
 
-2. **Tenable, CVSS, Vulnerability Assessment || 3-7Yrs || Thane | WNS**
-   - Mumbai, MH, India | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 73 | second job
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 744000169391138 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169391138
-
-3. **Consultant - Enterprise Risk Advisory 4B | Genpact**
-   - 1401-G-India: 7th fl, Raiaskaran Tech Park, Sakinaka, Mumbai | Work mode: hybrid | Also hiring in: 1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon | Section: Non-IT / Other
-   - Posted: 2026-12-24 (7 days ago) | fallback | Score 62
-   - Fit: unknown
-   - Qualification: Bachelor
-   - Requirements: Bachelors - Economics, Bachelors - Finance, Bachelors - Statistics, Masters - Business Administration, Masters - Risk Management Certifications Certified Fraud Examiner (CFE) - ACFE, CISA - ISACA – Information Systems Audit and Control Association, ITIL 4 Foundation Certificate in IT Service
-   - ID: JR10041803-1 | open (ATS verified)
-   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10041803-1
-
-4. **AVP - Tax | Barclays**
-   - Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 60
-   - Fit: no
-   - ID: JR-0000134814 | unchecked (HTTP 429)
-   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/AVP---Tax_JR-0000134814
-
-5. **Quant Analytics Counterparty Credit Risk (CCR) - Vice President | Barclays**
-   - Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-28 (3 days ago) | fallback | Score 58 | second job
-   - Fit: no
-   - Qualification: Bachelor
-   - ID: JR-0000138156-1 | open (ATS verified)
-   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Mumbai-Nirlon-Knowledge-Park-BX-9th--11-12-floor/Quant-Analytics-Counterparty-Credit-Risk--CCR----Vice-President_JR-0000138156-1
-
-6. **Channel Relationship Manager | Amazon**
-   - Navi Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-27 (4 days ago) | fallback | Score 53
-   - Fit: no | - 2+ years of employee and performance management exper
+2. **T&T | Cyber - DPT | Consultant | CyberArk, Beyondtrust | Mumbai | Deloitte**
+   - Mumbai, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 93
+   - Fit: yes | Key skills required: 2+ years of experience working in PAM Domain (CyberAr
    - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 10637650 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10637650/channel-relationship-manager
+   - Requirements: required: 2+ years of experience working in PAM Domain (CyberArk, BeyondTrust, Delinea) B.E / B.Tech (Tier 1/2) in Computer Science, Information Technology or related fields CyberArk Stack: Mastery of EPV, PVWA, CPM, PSM, and PTA. Hands-on experience with Distributed Vaults or CVM (Cluster Vault
+   - ID: 62072744 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Mumbai-T&T-Cyber-DPT-Consultant-CyberArk%2C-Beyondtrust-Mumbai/62072744/
 
-7. **Enterprise Account Manager | HP**
+3. **T&T | Cyber: D&R I Consultant | SOC - L2 Analyst | Mumbai | Deloitte**
+   - Mumbai, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 92 | second job
+   - Fit: yes | Key Skills required: 3–5 years of hands-on experience in SOC operations. St
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - Requirements: required: 3–5 years of hands-on experience in SOC operations. Strong working knowledge of SIEM tools such as IBM QRadar, Splunk, or Microsoft Sentinel. Good understanding of network security, Windows/Linux logs, Active Directory, and endpoint security. Hands-on experience with EDR, Firewall,
+   - ID: 62075644 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Mumbai-T&T-Cyber-D&R-I-Consultant-SOC-L2-Analyst-Mumbai/62075644/
+
+4. **Analyst - Tenable, CVSS, Vulnerability Assessment || 1-5 Yrs || Thane | WNS**
+   - Mumbai, MH, India | Work mode: unspecified | Section: Cybersecurity
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 78 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 744000169513059 | open (ATS verified)
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169513059
+
+5. **PURCHASE OFFICERS | DMart**
+   - Mumbai, Mumbai, Maharashtra, India | Work mode: unspecified | Also hiring in: Nagpur, Nagpur, Maharashtra, India; Warangal, Telangana, India | Section: Non-IT / Other
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 76
+   - Fit: unknown
+   - ID: 1372197566 | open (ATS verified)
+   - Apply: https://careers.dmartindia.com/ASL/job/Mumbai-PURCHASE-OFFICERS-Mumb/1372197566/
+
+6. **Information Technology | Trent**
    - Mumbai, Maharashtra, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-28 (3 days ago) | fallback | Score 51
-   - Fit: no
-   - ID: 3171620-1 | unchecked (HTTP 429)
-   - Apply: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-Maharashtra-India/Enterprise-Account-Manager_3171620-1
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 73
+   - Fit: unknown
+   - ID: 60354044 | open (ATS verified)
+   - Apply: https://careers.trentlimited.com/job/Mumbai-Information-Technology-Maha/60354044/
+
+7. **Group Product Manager - Avesta (Opthal) | Sun Pharma**
+   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 69
+   - Fit: no | & MBA OR Experience 6-12 years Your Success Matters to Us At Sun Pharma, yo
+   - Experience: 6-12 yrs | Qualification: Bachelor
+   - ID: 56622444 | open (ATS verified)
+   - Apply: https://careers.sunpharma.com/job/Mumbai-Group-Product-Manager-Avesta-%28Opthal%29/56622444/
+
+8. **Lead - Exchange Business | Mahindra**
+   - Mumbai H.O, Patna, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 69
+   - Fit: no | governance. Experience 10-15 years of experience At least 3 years of Sales Expe
+   - Experience: 10-15 yrs | Qualification: Diploma
+   - Requirements: Diploma in Engineering; Bachelor of Engineering General Requirements Effective communicator and change agent Channel partner, internal and external stakeholder management Extensive travelling is involved in this role. Good communication skills
+   - ID: 1455457200 | open (ATS verified)
+   - Apply: https://jobs.mahindracareers.com/job/Mumbai-H_O-Lead-Exchange-Business-Patn/1455457200/

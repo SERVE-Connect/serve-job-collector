@@ -1,35 +1,44 @@
-# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2026-12-31 09:17 UTC
-4 jobs, best score first: 4 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Banking & Finance jobs (0-5 years, matched by keyword), collected 2027-01-01 10:09 UTC
+5 jobs, best score first: 4 from today/yesterday, 1 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Accounts Payable - Associate - Fresher's can apply ( BCom, BBI, BMS, BAF, BBA ) - Thane - US Shift ( Night Shift ) | WNS**
-   - Mumbai, MH, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 98
-   - Fit: yes | Accounting Knowledge 0 - 1 year work experienceShould be flexible for all sh
-   - Experience: 0-1 yrs | Qualification: Bachelor
-   - Requirements: et PTPJob Description 'Minimum qualification - University (Bachelor’s) degree in accounting/commerce / M.COMSound Accounting Knowledge 0 - 1 year work experienceShould be flexible for all shiftsGood CommunicationEfficient query management and resolution as defined by the ProcessEscalation to the
-   - ID: 744000169496063 | open (ATS verified)
-   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169496063
+1. **Consultant | OFSAA ERM | Mumbai | Oracle | Deloitte**
+   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-01 (0 days ago) | fresh | Score 87
+   - Fit: yes | or related fields. 3+ years in Risk / Finance / Regulatory Reporting tea
+   - Experience: 3+ yrs | Qualification: Bachelor
+   - Requirements: Required Bachelor’s or master’s degree or related fields. 3+ years in Risk / Finance / Regulatory Reporting teams within a Banking/ Upper Layer NBFC CA or Engineer + MBA (Finance) with strong exposure to Liquidity Risk or ALM 3+ years of experience in OFSAA/SAS implementation or management Strong
+   - ID: 62080544 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Mumbai-Consultant-OFSAA-ERM-Mumbai-Oracle/62080544/
 
-2. **Specialist - F&A - I2C 4A | Genpact**
-   - 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid | Also hiring in: 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | Section: Non-IT / Other
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 75
-   - Fit: yes | field. Experience 3-6 years of experience in Billing, Accounts Receivabl
-   - Experience: 3-6 yrs | Qualification: Bachelor
-   - Requirements: Education Bachelor's Degree in Commerce, Finance, Accounting, Business Administration, or a related field. Experience 3-6 years of experience in Billing, Accounts Receivable, Order-to-Cash, Finance Operations, or Shared Services. Experience working with ERP systems such as SAP, Oracle, or similar
-   - ID: JR10043363 | open (ATS verified)
-   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---I2C-4A_JR10043363
+2. **Analyst | D365 F&O - Functional Finance | Bengaluru | Emerging ERP Solutions | Deloitte**
+   - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 82 | second job
+   - Fit: yes | ET&P Your work profile 0-3 years of experience working on Microsoft Dynamics
+   - Experience: 0-3 yrs | Qualification: Bachelor
+   - Requirements: required Any Bachelors or MBA Finance Ability to work in a multi-vendor environment. Flexible with work hours and comfortable working in an Onsite-Offshore Global Delivery Model, including travel if required. Primary Skillset: D365 F&O Finance & Accounting processes, including General Ledger,
+   - ID: 61242744 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-D365-F&O-Functional-Finance-Bengaluru-Emerging-ERP-Solutions/61242744/
 
-3. **Personal Banker | Barclays**
-   - Pune, Gera Commerzone SEZ | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-30 (1 days ago) | fresh | Score 74
+3. **Executive - Indirect Taxation | Sun Pharma**
+   - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2026-12-26 (6 days ago) | fallback | Score 78
+   - Fit: yes | LLB / LLM Experience 1-3 Years in Indirect Tax Field Your Success Matters t
+   - Experience: 1-3 yrs | Qualification: Bachelor
+   - ID: 61909744 | open (ATS verified)
+   - Apply: https://careers.sunpharma.com/job/Mumbai-Executive-Indirect-Taxation/61909744/
+
+4. **Associate - F&A - I2C 5A | Genpact**
+   - 1401-G-India: ITES SEZ Building No. 7, Sector-135 Noida | Work mode: unspecified | Also hiring in: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Section: Non-IT / Other
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 68
    - Fit: unknown
    - Qualification: Bachelor
-   - ID: JR-0000129792-1 | open (ATS verified)
-   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Personal-Banker_JR-0000129792-1
+   - Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Accounts Payable Certification - F-TecF-Tec, Certified Anti-Money Laundering Specialist (CAMS) - Professional School of Indian Banking (PSIB)Professional School of Indian
+   - ID: JR10043208 | open (ATS verified)
+   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ITES-SEZ-Building-No-7-Sector-135-Noida/Associate---F-A---I2C-5A_JR10043208
 
-4. **Associate - Insurance - P&C Underwriting 5A | Genpact**
+5. **Associate - Insurance - P&C Underwriting 5A | Genpact**
    - 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: hybrid | Section: Non-IT / Other
-   - Posted: 2026-12-31 (0 days ago) | fresh | Score 70 | second job
+   - Posted: 2026-12-31 (1 days ago) | fresh | Score 67 | second job
    - Fit: unknown
    - Qualification: Bachelor
    - Requirements: Bachelors - Actuarial Science, Bachelors - Economics, Bachelors - Finance, Bachelors - Risk Management and Insurance, Masters - Statistics Certifications Associate in Claims (AIC) - The Institutes (USA)The Institutes (USA), Associate in Reinsurance (ARe) - American Institute of InsuranceAmerican

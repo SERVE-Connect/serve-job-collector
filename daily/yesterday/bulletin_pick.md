@@ -1,65 +1,67 @@
-# SERVE bulletin picks, 2026-12-31 09:17 UTC
+# SERVE bulletin picks, 2027-01-01 10:09 UTC
 8 jobs: 8 from today/yesterday, 0 from the 7-day fallback. One job per company; a second job only when short (max 2 companies). Already-sent jobs are skipped.
 
-1. **Associate Consultant - Data Warehouse (579) | Beghou Consulting**
-   - Pune | Work mode: hybrid | Posted: 2026-12-30 (1 days ago) | fresh
-   - Fit: yes | academic performance. 2-4 years of relevant consulting-industry experience D | Score 97
-   - ID: 8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0 | open (ATS verified)
-   - Experience: 2-4 yrs | Qualification: Bachelor
-   - Apply: https://jobs.lever.co/beghouconsulting/8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0
+1. **T&T | Cyber - DPT | Consultant | CyberArk, Beyondtrust | Mumbai | Deloitte**
+   - Mumbai, India | Work mode: unspecified | Posted: 2027-01-01 (0 days ago) | fresh
+   - Fit: yes | Key skills required: 2+ years of experience working in PAM Domain (CyberAr | Score 93
+   - ID: 62072744 | open (ATS verified)
+   - Experience: 2+ yrs | Qualification: Bachelor
+   - Requirements: required: 2+ years of experience working in PAM Domain (CyberArk, BeyondTrust, Delinea) B.E / B.Tech (Tier 1/2) in Computer Science, Information Technology or related fields CyberArk Stack: Mastery of EPV, PVWA, CPM, PSM, and PTA. Hands-on experience with Distributed Vaults or CVM (Cluster Vault
+   - Apply: https://southasiacareers.deloitte.com/job/Mumbai-T&T-Cyber-DPT-Consultant-CyberArk%2C-Beyondtrust-Mumbai/62072744/
 
-2. **Resilience Recovery Engineer - Software | Barclays**
-   - Pune, Gera Commerzone SEZ | Work mode: unspecified | Posted: 2026-12-31 (0 days ago) | fresh
-   - Fit: unknown | Score 77
-   - ID: JR-0000099121 | open (ATS verified)
+2. **Engineer - Body Systems CoE | Mahindra**
+   - Chennai, Chennai-MRV-AD, India | Work mode: unspecified | Posted: 2027-01-01 (0 days ago) | fresh
+   - Fit: yes | initiatives Experience 2-3 years Industry Preferred Qualifications Graduate/P | Score 82
+   - ID: 1455472900 | open (ATS verified)
+   - Experience: 2-3 yrs | Qualification: Bachelor
+   - Apply: https://jobs.mahindracareers.com/job/Chennai-Engineer-Body-Systems-CoE-Chen/1455472900/
+
+3. **Quality Assurance Engineer I, Global Logistics | Amazon**
+   - Hyderabad, India | Work mode: unspecified | Posted: 2026-12-31 (1 days ago) | fresh
+   - Fit: yes | - 1+ years of quality assurance engineering experience | Score 79
+   - ID: 10640267 | open (listed in employer's live search)
+   - Experience: 1+ yrs | Qualification: Bachelor
+   - Apply: https://www.amazon.jobs/en/jobs/10640267/quality-assurance-engineer-i-global-logistics
+
+4. **Analyst - Tenable, CVSS, Vulnerability Assessment || 1-5 Yrs || Thane | WNS**
+   - Mumbai, MH, India | Work mode: unspecified | Posted: 2026-12-31 (1 days ago) | fresh
+   - Fit: unknown | Score 78
+   - ID: 744000169513059 | open (ATS verified)
    - Qualification: Bachelor
-   - Apply: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Resilience-Recovery-Engineer---Software_JR-0000099121
-
-3. **Tenable, CVSS, Vulnerability Assessment || 3-7Yrs || Thane | WNS**
-   - Mumbai, MH, India | Work mode: unspecified | Posted: 2026-12-30 (1 days ago) | fresh
-   - Fit: unknown | Score 73
-   - ID: 744000169391138 | open (ATS verified)
-   - Qualification: Bachelor
-   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169391138
-
-4. **Software Development Engineer, Ship With Amazon | Amazon**
-   - Hyderabad, India | Work mode: unspecified | Posted: 2026-12-30 (1 days ago) | fresh
-   - Fit: yes | - 3+ years of non-internship professional software deve | Score 68
-   - ID: 10639065 | open (listed in employer's live search)
-   - Experience: 3+ yrs
-   - Apply: https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon
+   - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169513059
 
 5. **Developer, Enterprise Applications 5B | Genpact**
-   - 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid | Posted: 2026-12-31 (0 days ago) | fresh
-   - Fit: unknown | Score 67
+   - 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid | Posted: 2026-12-31 (1 days ago) | fresh
+   - Fit: unknown | Score 64
    - ID: JR10043405 | open (ATS verified)
    - Qualification: Bachelor
    - Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications MuleSoft Certified Developer - Level 1 - Trailhead, Salesforce Certified Javascript Developer 1 - Salesforce, ServiceNow Certified Application Developer
    - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Developer--Enterprise-Applications-5B_JR10043405
 
-6. **Group Leader of  Technical Support and Services | Bosch**
-   - Kanchipuram, TAMILNADU, India | Work mode: unspecified | Posted: 2026-12-31 (0 days ago) | fresh
+6. **E&A Engineer | Nestle India**
+   - Moga, India | Work mode: unspecified | Posted: 2027-01-01 (0 days ago) | fresh
    - Fit: unknown | Score 60
+   - ID: 1461535733 | open (ATS verified)
+   - Qualification: Bachelor
+   - Apply: https://jobdetails.nestle.com/job/Moga-E&A-Engineer/1461535733/
+
+7. **Group Leader of  Technical Support and Services | Bosch**
+   - Kanchipuram, TAMILNADU, India | Work mode: unspecified | Posted: 2026-12-31 (1 days ago) | fresh
+   - Fit: unknown | Score 57
    - ID: 744000169502229 | open (ATS verified)
    - Qualification: Diploma
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169502229
 
-7. **Data Quality and Governance Developer/Analyst | Intel**
-   - India, Bangalore | Work mode: unspecified | Posted: 2026-12-30 (1 days ago) | fresh
-   - Fit: unknown | Score 58
-   - ID: JR0290381 | unchecked (HTTP 429)
-   - Apply: https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Data-Quality-and-Governance-Developer-Analyst_JR0290381
-
-8. **Leader, Cybersecurity | Genpact**
-   - 1401-G-India: ISD Phase V, Sector 53, Gurugram, HR | Work mode: hybrid | Posted: 2026-12-30 (1 days ago) | fresh
-   - Fit: unknown | Score 64 | second job
-   - ID: JR10041961 | open (ATS verified)
-   - Qualification: Bachelor
-   - Requirements: Certifications such as AWS Certified Security – Specialty, Microsoft AZ-500 or SC-100, Google Professional Cloud Security Engineer, CCSP or CCSK. Experience with cloud detection and response and SIEM integration. Experience with FedRAMP, HITRUST or PCI DSS cloud environments. Experience scoping
-   - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ISD-Phase-V-Sector-53-Gurugram-HR/Leader--Cybersecurity-2_JR10041961
+8. **T&T | Cyber: D&R I Consultant | SOC - L2 Analyst | Mumbai | Deloitte**
+   - Mumbai, India | Work mode: unspecified | Posted: 2027-01-01 (0 days ago) | fresh
+   - Fit: yes | Key Skills required: 3–5 years of hands-on experience in SOC operations. St | Score 92 | second job
+   - ID: 62075644 | open (ATS verified)
+   - Experience: 3-5 yrs | Qualification: Bachelor
+   - Requirements: required: 3–5 years of hands-on experience in SOC operations. Strong working knowledge of SIEM tools such as IBM QRadar, Splunk, or Microsoft Sentinel. Good understanding of network security, Windows/Linux logs, Active Directory, and endpoint security. Hands-on experience with EDR, Firewall,
+   - Apply: https://southasiacareers.deloitte.com/job/Mumbai-T&T-Cyber-D&R-I-Consultant-SOC-L2-Analyst-Mumbai/62075644/
 
 After you post, paste this line into data/sent_ids.txt:
 
 ```
-2026-12-31 8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0 JR-0000099121 744000169391138 10639065 JR10043405 744000169502229 JR0290381 JR10041961
+2027-01-01 62072744 1455472900 10640267 744000169513059 JR10043405 1461535733 744000169502229 62075644
 ```
