@@ -77,7 +77,7 @@
  },
  "greenhouse:PagerDuty": {
   "ok": true,
-  "listed": 47
+  "listed": 48
  },
  "greenhouse:Fictiv": {
   "ok": true,
@@ -151,17 +151,85 @@
   "ok": true,
   "listed": 40
  },
- "workday:Salesforce": {
-  "ok": true,
-  "listed": 93
+ "workday:Accenture": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
  },
- "workday:Capital One": {
-  "ok": true,
-  "listed": 7
+ "workday:Mastercard": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
  },
- "workday:Qualcomm": {
+ "workday:Autodesk": {
+  "ok": true,
+  "listed": 1
+ },
+ "workday:NVIDIA": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Broadcom": {
+  "ok": true,
+  "listed": 14
+ },
+ "workday:BMC Software": {
   "ok": true,
   "listed": 0
+ },
+ "workday:Fiserv": {
+  "ok": true,
+  "listed": 4
+ },
+ "workday:Adobe": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:HP": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Wells Fargo": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Barclays": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Intel": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Micron": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:PayPal": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Workday": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Citi": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Concentrix": {
+  "ok": true,
+  "listed": 92
+ },
+ "workday:Teleperformance": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
+ },
+ "workday:Genpact": {
+  "ok": true,
+  "listed": 180
+ },
+ "workday:Hindustan Unilever": {
+  "ok": false,
+  "error": "HTTP 429 (rate limited; retry later)"
  },
  "smartrecruiters:Bosch": {
   "ok": true,
@@ -209,7 +277,7 @@
  },
  "successfactors:Tata Motors": {
   "ok": true,
-  "listed": 25
+  "listed": 75
  },
  "successfactors:Nestle India": {
   "ok": true,

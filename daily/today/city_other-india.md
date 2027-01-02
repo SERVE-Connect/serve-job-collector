@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2027-01-02 01:16 UTC
-10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Other India (all domains, all experience levels), collected 2027-01-02 03:32 UTC
+10 jobs, best score first: 7 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **PURCHASE OFFICERS | DMart**
    - Mumbai, Mumbai, Maharashtra, India | Work mode: unspecified | Also hiring in: Nagpur, Nagpur, Maharashtra, India; Warangal, Telangana, India | Section: Non-IT / Other
@@ -47,35 +47,33 @@
    - ID: 744000169502229 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169502229
 
-7. **Manager - Human Resources | Mahindra**
+7. **Senior Manager (L5) - TSM-TMA | Tata Motors**
+   - Kochi, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 53
+   - Fit: no | MBA Work Experience 3 - 6 Years( preferable from pre owned car business) Tat
+   - Experience: 3-6 yrs | Qualification: Bachelor
+   - ID: 925751401 | open (ATS verified)
+   - Apply: https://careers.tatamotors.com/job/Kochi-Senior-Manager-%28L5%29-TSM-TMA/925751401/
+
+8. **Manager Production Planner | Sun Pharma**
+   - Guwahati, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 53 | second job
+   - Fit: no | Experience Tenure : : 15 to 18 years Your Success Matters to Us At Sun Pharma, yo
+   - Experience: 15-18 yrs | Qualification: Bachelor
+   - ID: 61315744 | open (ATS verified)
+   - Apply: https://careers.sunpharma.com/job/Guwahati-Manager-Production-Planner/61315744/
+
+9. **Area Parts Manager - Service Network (CVBU | Tata Motors**
+   - Kochi, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 51 | second job
+   - Fit: no
+   - ID: 926619401 | open (ATS verified)
+   - Apply: https://careers.tatamotors.com/job/Kochi-Area-Parts-Manager-Service-Network-%28CVBU/926619401/
+
+10. **Manager - Human Resources | Mahindra**
    - Mohali, Mohali, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2027-01-01 (1 days ago) | fresh | Score 50
    - Fit: no | organization Experience 3 to 7 Years Industry Preferred Qualifications Post Gradu
    - Experience: 3-7 yrs | Qualification: Bachelor
    - ID: 1455518400 | open (ATS verified)
    - Apply: https://jobs.mahindracareers.com/job/Mohali-Manager-Human-Resources-Moha/1455518400/
-
-8. **Deputy Manager - Environmental Cell | Mahindra**
-   - Nagpur, Nagpur Plant, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2027-01-01 (1 days ago) | fresh | Score 50 | second job
-   - Fit: no | General Experience 4-8 Years Critical Experience System Generated Core Sk
-   - Experience: 4-8 yrs | Qualification: Bachelor
-   - ID: 1455462300 | open (ATS verified)
-   - Apply: https://jobs.mahindracareers.com/job/Nagpur-Deputy-Manager-Environmental-Cell-Nagp/1455462300/
-
-9. **Manager | OT- Change Management | Coimbatore | Organizational Transformation | Deloitte**
-   - Coimbatore, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2026-12-31 (2 days ago) | fallback | Score 47
-   - Fit: no | decision-making. 10+ years of experience in Learning, Organizational Ch
-   - Experience: 10+ yrs | Qualification: Bachelor
-   - Requirements: required Education: Any Bachelor's / master's degree Proficient in MS Office Suite (Excel, PowerPoint, Word, Outlook, SharePoint, Teams) for communication, reporting, analysis, and project management. Experienced in using collaboration tools (e.g., MS Teams, Miro) and knowledge-sharing platforms to
-   - ID: 61241844 | open (ATS verified)
-   - Apply: https://southasiacareers.deloitte.com/job/Coimbatore-Manager-OT-Change-Management-Coimbatore-Organizational-Transformation/61241844/
-
-10. **Training Specialist, Last Mile - Training Team | Amazon**
-   - Faridabad, India | Work mode: unspecified | Also hiring in: Amritsar, India; Dehradun, India; New Delhi, India | Section: Non-IT / Other
-   - Posted: 2026-12-28 (5 days ago) | fallback | Score 47
-   - Fit: unknown
-   - Qualification: Bachelor
-   - ID: 10637700 | open (listed in employer's live search)
-   - Apply: https://www.amazon.jobs/en/jobs/10637700/training-specialist-last-mile-training-team

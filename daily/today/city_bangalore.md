@@ -1,13 +1,13 @@
-# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2027-01-02 01:16 UTC
-10 jobs, best score first: 4 from today/yesterday, 6 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Bangalore (all domains, all experience levels), collected 2027-01-02 03:32 UTC
+10 jobs, best score first: 5 from today/yesterday, 5 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Consultant | Oracle security and risk management cloud | Bengaluru | Oracle | Deloitte**
-   - Bengaluru, India | Work mode: unspecified | Section: Cybersecurity
-   - Posted: 2027-01-01 (1 days ago) | fresh | Score 77
-   - Fit: yes | ET&P Your work Profile 2 to 5 years of experience delivering full cycle of Oracl
-   - Experience: 2-5 yrs | Qualification: Bachelor
-   - ID: 62070844 | open (ATS verified)
-   - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Oracle-security-and-risk-management-cloud-Bengaluru-Oracle/62070844/
+1. **Analyst | Java Backend | Bengaluru | Engineering | Data Modernization & Migration | Deloitte**
+   - Bengaluru, India | Work mode: unspecified | Section: Data / Analytics / AI
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 79
+   - Fit: yes | experience). • 3-6 years of experience as a BackEnd Developer. Design
+   - Experience: 3-6 yrs | Qualification: Bachelor
+   - ID: 61327244 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-Java-Backend-Bengaluru-Engineering-Data-Modernization-&-Migration/61327244/
 
 2. **T&T_Customer_M&C - Consultant | SEO | Bengaluru | Deloitte**
    - Bengaluru, India | Work mode: unspecified | Section: Non-IT / Other
@@ -40,7 +40,15 @@
    - ID: 1372125966 | open (ATS verified)
    - Apply: https://careers.dmartindia.com/ASL/job/EXECUTIVE-ACCOUNTS-Mumb/1372125966/
 
-6. **Manager - Battery Pack & MCU | Mahindra**
+6. **ESG Sales Manager (India) | Broadcom**
+   - IND-Bangalore-Kalyani Vista II | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-01 (1 days ago) | fresh | Score 53
+   - Fit: no | : Bachelors and 5+ years of related experience or Masters degree and
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: R028482 | open (ATS verified)
+   - Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/ESG-Sales-Manager--India-_R028482
+
+7. **Manager - Battery Pack & MCU | Mahindra**
    - Bangalore, BLR Plant & IC, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2027-01-01 (1 days ago) | fresh | Score 53
    - Fit: no | performance. Experience 15+ yrs. Industry Preferred Qualifications B.E./B.Te
@@ -48,7 +56,7 @@
    - ID: 1455480200 | open (ATS verified)
    - Apply: https://jobs.mahindracareers.com/job/Bangalore-Manager-Battery-Pack-&-MCU-BLR/1455480200/
 
-7. **Assistant Manager - MCU Assembly | Mahindra**
+8. **Assistant Manager - MCU Assembly | Mahindra**
    - Bangalore, BLR Plant & IC, India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2027-01-01 (1 days ago) | fresh | Score 53 | second job
    - Fit: no | activities. Experience 3 to 8 years of experience in Automotive, EV Manufacturin
@@ -56,7 +64,7 @@
    - ID: 1455480300 | open (ATS verified)
    - Apply: https://jobs.mahindracareers.com/job/Bangalore-Assistant-Manager-MCU-Assembly-BLR/1455480300/
 
-8. **Lead - Growth Analytics 3 | Genpact**
+9. **Lead - Growth Analytics 3 | Genpact**
    - 1401-GIPL: Prestige Technology Park IV, Bangalore | Work mode: hybrid | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-31 (2 days ago) | fallback | Score 49
    - Fit: no
@@ -65,7 +73,7 @@
    - ID: JR10041469 | open (ATS verified)
    - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Lead---Growth-Analytics-3_JR10041469
 
-9. **Manager, Implementation Engineering - SecOps & Data Security  | Zscaler**
+10. **Manager, Implementation Engineering - SecOps & Data Security  | Zscaler**
    - Bangalore, IND | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
    - Posted: 2026-12-30 (3 days ago) | fallback | Score 47
    - Fit: no | and delivery velocity 7+ years of progressive experience in technical profe
@@ -73,12 +81,3 @@
    - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and demonstrated success implementing AI-driven tools to optimize team workflows, code/script generation, and delivery velocity 7+ years of progressive experience in technical professional services, data/integration
    - ID: 5321993007 | open (ATS verified)
    - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5321993007
-
-10. **Test Senior Engineer- networking background is a must | SonicWall**
-   - Bangalore, Karnataka, India | Work mode: unspecified | Section: Senior IT roles (5+ yrs)
-   - Posted: 2026-12-30 (3 days ago) | fallback | Score 47
-   - Fit: no | &amp; Qualifications 8–12 years of experience in Quality Assurance / Softwar
-   - Experience: 8-12 yrs | Qualification: Bachelor
-   - Requirements: 8–12 years of experience in Quality Assurance / Software Testing, preferably with networking and cybersecurity products. Strong hands-on experience in Python-based test automation and framework Proven experience in leading technical teams and mentoring QA Strong understanding of networking
-   - ID: 8522283 | open (ATS verified)
-   - Apply: https://job-boards.greenhouse.io/sonicwall/jobs/8522283

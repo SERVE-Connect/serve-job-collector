@@ -1,21 +1,24 @@
-# SERVE jobs, collected 2027-01-02 01:16 UTC
-Window: last 7 days. Boards read OK: 61. Boards failed: 0. Jobs: 356 (IT: 118).
+# SERVE jobs, collected 2027-01-02 03:32 UTC
+Window: last 7 days. Boards read OK: 64. Boards failed: 14. Jobs: 397 (IT: 122).
+Failed boards: workday:Accenture (HTTP 429 (rate limited; retry later)); workday:Mastercard (HTTP 429 (rate limited; retry later)); workday:NVIDIA (HTTP 429 (rate limited; retry later)); workday:Adobe (HTTP 429 (rate limited; retry later)); workday:HP (HTTP 429 (rate limited; retry later)); workday:Wells Fargo (HTTP 429 (rate limited; retry later)); workday:Barclays (HTTP 429 (rate limited; retry later)); workday:Intel (HTTP 429 (rate limited; retry later)); workday:Micron (HTTP 429 (rate limited; retry later)); workday:PayPal (HTTP 429 (rate limited; retry later)); workday:Workday (HTTP 429 (rate limited; retry later)); workday:Citi (HTTP 429 (rate limited; retry later)); workday:Teleperformance (HTTP 429 (rate limited; retry later)); workday:Hindustan Unilever (HTTP 429 (rate limited; retry later))
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (16)
+## IT / Software (14)
 
-### Mumbai (2)
+### Pune (1)
 
-**Consultant | SAP Treasury | Mumbai | SAP | DSA Consumer & TMT | Deloitte**
-- Location: Mumbai, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | Key Requirements 4-6 years of hands-on SAP Treasury and Risk Management | Score: 76
-- Experience: 4-6 yrs | Qualification: Bachelor
-- ID: 60409044 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Mumbai-Consultant-SAP-Treasury-Mumbai-SAP-DSA-Consumer-&-TMT/60409044/
+**Durability and Reliability PAT Engineer | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 77
+- Qualification: Bachelor
+- ID: 925755001 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Durability-and-Reliability-PAT-Engineer-MH/925755001/
+
+### Mumbai (1)
 
 **Executive - SAP SD | Sun Pharma**
 - Location: Mumbai, India | Work mode: unspecified
@@ -25,16 +28,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 54015044 | Status: open (ATS verified)
 - Apply: https://careers.sunpharma.com/job/Mumbai-Executive-SAP-SD/54015044/
 
-### Delhi NCR / Haryana (3)
-
-**T&T - ET&P - Consultant - SAP SD - Gurugram | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: yes | Key skills required 3 -5 years of relevant experience in SAP SD Configure a | Score: 71
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: required 3 -5 years of relevant experience in SAP SD Configure and implement SAP SD processes, including Sales Order Management, Quotation Management, Pricing & Condition Techniques, Shipping & Delivery Processing, Transportation Processing, Billing & Invoicing, Returns Management, Credit
-- ID: 61233544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-T&T-ET&P-Consultant-SAP-SD-Gurugram/61233544/
+### Delhi NCR / Haryana (2)
 
 **Developer, Enterprise Applications 5B | Genpact**
 - Location: 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid
@@ -53,7 +47,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8358109 / 4273612229 | Status: open (ATS verified)
 - Apply: https://www.mongodb.com/careers/job/?gh_jid=8358109
 
-### Bangalore (3)
+### Bangalore (4)
 
 **Business Intel Engineer I, FinOps | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -71,6 +65,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: (Minimum Qualifications) Foundational understanding of AI/ML technologies and demonstrated curiosity in leveraging AI-driven tools to optimize data transformation, scripting, and troubleshooting workflows 3-5 years of practical experience in technical implementation, data integration, ETL
 - ID: 5321995007 / 261121_B99516 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5321995007
+
+**Consultant | SAP SD | Bengaluru | SAP | DSA Consumer & TMT | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: Required SAP SD Solution Delivery Lead the design, configuration, implementation, and support of SAP SD solutions across multiple business functions and industry domains. Own end-to-end Order-to-Cash processes including: Inquiry and Quotation Management Sales Order Processing Delivery Processing
+- ID: 60441744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-SAP-SD-Bengaluru-SAP-DSA-Consumer-&-TMT/60441744/
 
 **SDE II - Platform BSP Engineer, SSG | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -92,24 +95,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ### Kolkata (1)
 
-**Consultant | SAP ISU | Kolkata | SAP | DSA Oil, Gas and Utilities | Deloitte**
+**Analyst | SAP Compliance - All SAP modules | Kolkata | SAP | DSA Oil, Gas and Utilities | Deloitte**
 - Location: Kolkata, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: yes | Key skills required 3–6 years of experience in Power Utilities, Energy Man | Score: 69
-- Experience: 3-6 yrs | Qualification: Bachelor
-- ID: 57901344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Kolkata-Consultant-SAP-ISU-Kolkata-SAP-DSA-Oil%2C-Gas-and-Utilities/57901344/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 69
+- Qualification: Bachelor
+- Requirements: required: Education Any Bachelor’s/Master’s Incident Management Receive, log, categorize, prioritize, and assign incidents in the ITSM tool. Service Request Management Register and route access requests, user queries, password-related requests and standard service requests. Initial Troubleshooting
+- ID: 62097844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Kolkata-Analyst-SAP-Compliance-All-SAP-modules-Kolkata-SAP-DSA-Oil%2C-Gas-and-Utilities/62097844/
 
-### Hyderabad (3)
-
-**Associate | Full Stack Developer | Hyderabad | Engineering as a Service/ Operate | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | work experience. 1-3 years of relevant experience in software engineeri | Score: 83
-- Experience: 1-3 yrs | Qualification: Bachelor
-- Requirements: Bachelor's degree or equivalent work experience. 1-3 years of relevant experience in software engineering. Preferred Skills/Experience: Experience developing maintainable, extensible, and testable distributed systems. Hands-on experience with Node, NPM, and React framework, producing secure
-- ID: 62078044 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Associate-Full-Stack-Developer-Hyderabad-Engineering-as-a-Service-Operate/62078044/
+### Hyderabad (2)
 
 **Software Development Engineer, Ship With Amazon | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -126,16 +121,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10637688 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii
-
-### Ahmedabad (1)
-
-**Consultant | SAP FICO | Ahmedabad | SAP | DSA SAP Accounts | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: unknown | Score: 61
-- Qualification: Bachelor
-- ID: 61287144 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-SAP-FICO-Ahmedabad-SAP-DSA-SAP-Accounts/61287144/
 
 ### Other India (2)
 
@@ -155,7 +140,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1461535733 | Status: open (ATS verified)
 - Apply: https://jobdetails.nestle.com/job/Moga-E&A-Engineer/1461535733/
 
-## Data / Analytics / AI (9)
+## Data / Analytics / AI (13)
 
 ### Pune (2)
 
@@ -211,7 +196,42 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10639106 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations
 
-### Bangalore (2)
+### Bangalore (6)
+
+**Analyst | Java Backend | Bengaluru | Engineering | Data Modernization & Migration | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | experience). • 3-6 years of experience as a BackEnd Developer. Design | Score: 79
+- Experience: 3-6 yrs | Qualification: Bachelor
+- ID: 61327244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-Java-Backend-Bengaluru-Engineering-Data-Modernization-&-Migration/61327244/
+
+**T&T | Engineering | AI-Augmented Data Engineer | Google Cloud | Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | CI/CD Success Metrics 3–6 years of relevant experience. Production SQL and P | Score: 74
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: & Competencies Build batch and streaming pipelines using BigQuery, Cloud Storage, Dataflow, Dataproc, Pub/Sub, Cloud Composer and Dataform. Use Gemini and Antigravity for repository analysis, implementation, testing, debugging and documentation. Develop SQL, Python, Apache Beam, PySpark or Dataform
+- ID: 62108344 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Engineer-Google-Cloud-Consultant-Bengaluru/62108344/
+
+**T&T | Engineering | Data Orchestration engineer | Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | limits. Success Metrics 3–6 years of data, AI or software-engineering experien | Score: 74
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: & Competencies Build LangGraph workflows for metadata discovery, mapping, pipeline diagnosis and quality investigation. Implement MCP tools for catalogues, query engines, orchestrators, lineage systems and data-quality platforms. Develop specialist agents and controlled hand-offs between them.
+- ID: 62107944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-Data-Orchestration-engineer-Consultant-Bengaluru/62107944/
+
+**T&T | Engineering | AI-Augmented Data Engineer | AWS | Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | Success Metrics 3–6 years of total experience in data engineering, sof | Score: 74
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: & Competencies Develop batch, streaming and event-driven pipelines using services such as Amazon S3, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Kinesis, AWS Lambda and Amazon Managed Workflows for Apache Airflow. Use Kiro specifications, steering files, hooks and agentic coding capabilities to
+- ID: 62109744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Engineer-AWS-Consultant-Bengaluru/62109744/
 
 **Data Engineer I, Data Engineer RBS | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -239,7 +259,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5469d13b-cb3b-4ed8-925d-1910f31a84ae | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae
 
-## Cybersecurity (7)
+## Cybersecurity (6)
 
 ### Mumbai (3)
 
@@ -288,16 +308,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10041961 / JR10041961 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ISD-Phase-V-Sector-53-Gurugram-HR/Leader--Cybersecurity-2_JR10041961
 
-### Bangalore (1)
-
-**Consultant | Oracle security and risk management cloud | Bengaluru | Oracle | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | ET&P Your work Profile 2 to 5 years of experience delivering full cycle of Oracl | Score: 77
-- Experience: 2-5 yrs | Qualification: Bachelor
-- ID: 62070844 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Oracle-security-and-risk-management-cloud-Bengaluru-Oracle/62070844/
-
 ### Ahmedabad (1)
 
 **Consultant | SAP Security & GRC AC | Ahmedabad | SAP | DSA Metals, Mining and Industrial | Deloitte**
@@ -310,14 +320,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ## Cloud / DevOps / Infrastructure (1)
 
-### Pune (1)
+### Bangalore (1)
 
-**Advisor, Network Operations | Fiserv**
-- Location: Pune - Trion Business Park, India | Work mode: unspecified
-- Posted: 2026-12-30 (3 days ago) | New today: no | ALREADY SENT
-- Fit: unknown | Score: 61
-- ID: R-10407557 | Status: unchecked (HTTP 429)
-- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Network-Operations_R-10407557
+**Consultant | GCP DevOps | Bengaluru | Engineering | Hybrid Cloud Engineering | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: required: Education-Bachelors in Engineering Cloud Platform: Strong hands-on expertise in GCP (GKE, VPC, IAM, Load Balancing, KMS, BigQuery, Pub/Sub). Infrastructure as Code: Proficient in Terraform (ability to write and debug code from scratch). GCP DevOps - consultant HDFC Page 1 Infrastructure
+- ID: 61301844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-GCP-DevOps-Bengaluru-Engineering-Hybrid-Cloud-Engineering/61301844/
 
 ## QA / Testing (1)
 
@@ -343,26 +355,34 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 744000169502229 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169502229
 
-## Senior IT roles (5+ yrs) (83)
+## Senior IT roles (5+ yrs) (86)
 
-### Pune (10)
+### Pune (11)
 
-**T&T-EAID-Quality Engineering-Senior Consultant-Automation Testing-Pune | Deloitte**
+**Manager | Business Analyst Regulatory | Pune | Regulatory & Financial Risk | Deloitte**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Test Engineer with 6–10 years of Quality Engineering experience to lead We | Score: 67
-- Experience: 6-10 yrs | Qualification: Bachelor
-- Requirements: required 6-9 years of exp SQA Automation Engineer (UI + API) Minimum five (5) years’ experience in automated testing practices (e.g. QTest, Tools Selenium, Karate Framework SoapUI/ReadyAPI, DevTest, Bobcat, Mocha, Saucelabs, Perfecto, Azure Data Studio, Github actions, Jenkins and Jira etc.) and
-- ID: 61279044 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Pune-T&T-EAID-Quality-Engineering-Senior-Consultant-Automation-Testing-Pune/61279044/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | or related field 3 to 5 years of experience in modelling or validation of | Score: 75
+- Experience: 3-5 yrs | Qualification: Bachelor
+- ID: 58711544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Pune-Manager-Business-Analyst-Regulatory-Pune-Regulatory-&-Financial-Risk/58711544/
 
-**Assistant Manager | UI Developer - HTML, CSS and JavaScript | Pune | Engineering as a Service/ Opera | Deloitte**
+**Sr. Manager Engineering Change Management | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience Experience : 3-6 Years Industry : Automobile Tata Motors Leadership | Score: 70
+- Experience: 3-6 yrs | Qualification: Bachelor
+- ID: 855266801 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Sr_-Manager-Engineering-Change-Management-MH/855266801/
+
+**Assistant Manager | Testing Automation | Pune | Engineering as a Service/ Operate | Deloitte**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | | UI Developer | 6-10 years | Pune ﻿ Must Have : Angular, HTML/CSS, Web | Score: 67
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Automation Engineer | 6-10 years | Pune ﻿ Must Have: Testing Fundamentals, Ja | Score: 70
 - Experience: 6-10 yrs | Qualification: Bachelor
-- ID: 62058244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Pune-Assistant-Manager-UI-Developer-HTML%2C-CSS-and-JavaScript-Pune-Engineering-as-a-Service-Opera/62058244/
+- Requirements: Bachelor's degree in Computer Science, CIS, or related field and Minimum six (6) years experience in SQA, software testing or related field. · Additional equivalent work experience may be substituted for the degree requirement. · Minimum two (2) years of Appium mobile automation or other mobile
+- ID: 62097644 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Pune-Assistant-Manager-Testing-Automation-Pune-Engineering-as-a-Service-Operate/62097644/
 
 **Assistant Manager | Java Springboot | Pune | Engineering as a Service/ Operate | Deloitte**
 - Location: Pune, India | Work mode: unspecified
@@ -417,7 +437,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 **Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | Salesforce**
 - Location: India - Bangalore India - Hyderabad India - Pune India - Gurgaon India [multi-city] | Work mode: unspecified
-- Posted: 2026-12-28 (5 days ago) | New today: no | ALREADY SENT
+- Posted: 2026-12-28 (5 days ago) | New today: yes | ALREADY SENT
 - Fit: no | contributors. 8+ years of people management and Technical Architect | Score: 55
 - Experience: 8+ yrs | Qualification: Bachelor
 - ID: JR372187 / JR372187 | Status: open (ATS verified)
@@ -432,7 +452,24 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5519989008 / 446 | Status: open (ATS verified)
 - Apply: https://pubmatic.com/job/?gh_jid=5519989008
 
-### Mumbai (5)
+### Mumbai (7)
+
+**Senior Consultant | Business Analyst | Mumbai | Engineering | Platform Development & Integration | Deloitte**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | BA with 4 - 6 & 6+ years of relevant experience. Past Experience of w | Score: 74
+- Experience: 6+ yrs | Qualification: Bachelor
+- ID: 62107044 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Mumbai-Senior-Consultant-Business-Analyst-Mumbai-Engineering-Platform-Development-&-Integration/62107044/
+
+**T&T | ET&P | SAP | Senior Consultant | SAP MM | Mumbai | Deloitte**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key skills required 6-10 years of SAP MM consulting experience. Minimum 2 e | Score: 69
+- Experience: 6-10 yrs | Qualification: Bachelor
+- Requirements: required 6-10 years of SAP MM consulting experience. Minimum 2 end-to-end SAP implementation projects. Strong expertise in: Purchasing, Inventory Management, Vendor Management, Material Master, Invoice Verification, STO and Procurement Processes,Release Procedures Experience with SAP S/4HANA.
+- ID: 61302344 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Mumbai-T&T-ET&P-SAP-Senior-Consultant-SAP-MM-Mumbai/61302344/
 
 **Senior Consultant | Business Analysis | Mumbai | Engineering | Platform Development & Integration | Deloitte**
 - Location: Mumbai, India | Work mode: unspecified
@@ -494,7 +531,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10638352 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10638352/manager-i-mld-ops-go-ai
 
-### Delhi NCR / Haryana (17)
+### Delhi NCR / Haryana (10)
 
 **Lead Senior Associate | AI/ML/GenAI Integration | Gurugram | Engineering as a Service/ Operate | Deloitte**
 - Location: Gurugram, India | Work mode: unspecified
@@ -504,14 +541,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 61270744 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Gurugram-Lead-Senior-Associate-AIMLGenAI-Integration-Gurugram-Engineering-as-a-Service-Operate/61270744/
 
-**Lead Senior Associate | Google Cloud Platform Data Engineering | Gurugram | Engineering as a Service | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | or a related field. • 5+ years of experience in data engineering, with at l | Score: 58
-- Experience: 5+ yrs | Qualification: Bachelor
-- Requirements: GCP Professional Data Engineer Certification or equivalent. • Experience with Looker, dbt (data build tool), or similar data modeling tools. • Prior work with streaming data architectures and technologies such as Kafka, Spark Streaming, or Flink. • Experience in data privacy, GDPR/CCPA
-- ID: 60968544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-Lead-Senior-Associate-Google-Cloud-Platform-Data-Engineering-Gurugram-Engineering-as-a-Service/60968544/
+**Senior Consultant | Oracle Cloud ERP -SCM | Delhi | Oracle | Deloitte**
+- Location: Delhi, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | with a minimum of 7 years in Oracle Fusion Cloud. Strong expertise in | Score: 59
+- Experience: 7 yrs | Qualification: Bachelor
+- Requirements: Required Overall 5+ years of experience in End-to-End Supply Chain Management, with a minimum of 7 years in Oracle Fusion Cloud. Strong expertise in majority of the SCM functions like Planning, Procurement, Inventory, MFG, Maintenance, OM, Pricing, Configuration, PIM, & Quality Management. Proven
+- ID: 60436744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Delhi-Senior-Consultant-Oracle-Cloud-ERP-SCM-Delhi-Oracle/60436744/
+
+**Senior Executive | ISO:27001 | Delhi | Cyber Strategy & Transformation | Deloitte**
+- Location: Delhi, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Required: Minimum 1+ years of relevant experience in Cyber Security, In | Score: 59
+- Experience: 1+ yrs | Qualification: Bachelor
+- Requirements: Required Experience Required: Minimum 1+ years of relevant experience in Cyber Security, Information Security, Compliance, Governance, or related domains. Perform internal and external information security audit engagements to evaluate compliance with applicable security standards, regulatory
+- ID: 58539944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Delhi-Senior-Executive-ISO27001-Delhi-Cyber-Strategy-&-Transformation/58539944/
 
 **T&T | ET&P | SAP | Senior Consultant | SAP BTP | Delhi | | Deloitte**
 - Location: Delhi, India | Work mode: unspecified
@@ -521,76 +567,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: required: Looking for 5-8 Years for Senior Consultant Design and implement solutions on SAP BTP aligned with business and technical requirements. Develop and maintain applications using SAP BTP, SAP HANA Cloud, CAP, and SAP Fiori/UI5 . Lead technical discussions, provide estimations, conduct code
 - ID: 61274144 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Delhi-T&T-ET&P-SAP-Senior-Consultant-SAP-BTP-Delhi/61274144/
-
-**ET&P - Senior Consultant - SAP BTP - Gurugram | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key skills required 3–6 years of experience in SAP BTP along with CAPM/CAP | Score: 56
-- Experience: 3-6 yrs | Qualification: Bachelor
-- Requirements: required 3–6 years of experience in SAP BTP along with CAPM/CAP/Cloud Application Programming/Fiori/ SAP Build /SAP Build Process Automation (BPA), Joule, AI Core Strong analytical aptitude and ownership mindset Education: Graduate degree (Science or Engineering)
-- ID: 62058944 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-ET&P-Senior-Consultant-SAP-BTP-Gurugram/62058944/
-
-**T&T-ET&P-Assistant Manager-SAP GRC & Security-Pan India | Deloitte**
-- Location: Delhi, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | Experience of 3 - 5yrs Willingness to travel for short and long ter | Score: 53
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: required Graduate degree (Science or Engineering) from premier institutes. Experience of 3 - 5yrs Willingness to travel for short and long term durations. Strong communication skills (written & verbal).
-- ID: 54985444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Delhi-T&T-ET&P-Assistant-Manager-SAP-GRC-&-Security-Pan-India/54985444/
-
-**T&T - Customer - M&C-Senior Consultant | SAP Commerce Developer | Gurugram | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | 3+ years’ experience in Java Web Application Developm | Score: 53
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 60367744 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-T&T-Customer-M&C-Senior-Consultant-SAP-Commerce-Developer-Gurugram/60367744/
-
-**T&T - Customer - M&C-Manager | SAP Commerce Developer | Gurugram | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | 3+ years’ experience in Java Web Application Developm | Score: 53
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 60367344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-T&T-Customer-M&C-Manager-SAP-Commerce-Developer-Gurugram/60367344/
-
-**T&T - ET&P - Manager - SAP FICO - Delhi | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | Resources sector . 8+ years of specific experience and expertise in SAP | Score: 53
-- Experience: 8+ yrs | Qualification: Bachelor
-- Requirements: required We are seeking an experienced SAP FICO Manager to lead and support SAP Finance and Controlling functions across the organization. The ideal candidate will possess strong expertise in SAP FICO modules, finance transformation initiatives, and end-to-end business process integration,
-- ID: 61248244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-T&T-ET&P-Manager-SAP-FICO-Delhi/61248244/
-
-**T&T - ET&P - Senior Consultant - SAP SD - Gurugram | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | Key skills required 5+ years of relevant experience in SAP SD Configure a | Score: 53
-- Experience: 5+ yrs | Qualification: Bachelor
-- Requirements: required 5+ years of relevant experience in SAP SD Configure and implement SAP SD processes, including Sales Order Management, Quotation Management, Pricing & Condition Techniques, Shipping & Delivery Processing, Transportation Processing, Billing & Invoicing, Returns Management, Credit Management,
-- ID: 61233344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-T&T-ET&P-Senior-Consultant-SAP-SD-Gurugram/61233344/
-
-**Senior Executive | ISO:27001 | Delhi | Cyber Strategy & Transformation | Deloitte**
-- Location: Delhi, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | Required: Minimum 1+ years of relevant experience in Cyber Security, In | Score: 53
-- Experience: 1+ yrs | Qualification: Bachelor
-- Requirements: Required Experience Required: Minimum 1+ years of relevant experience in Cyber Security, Information Security, Compliance, Governance, or related domains. Perform internal and external information security audit engagements to evaluate compliance with applicable security standards, regulatory
-- ID: 62023744 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Delhi-Senior-Executive-ISO27001-Delhi-Cyber-Strategy-&-Transformation/62023744/
-
-**T&T | Cyber: ES | Assistant Manager | Cloud Security | Delhi | Deloitte**
-- Location: Delhi, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | – CEH, AWS/Azure/GCP. 3+ years of working experience in Cyber Security Cons | Score: 53
-- Experience: 3+ yrs | Qualification: Bachelor
-- Requirements: required Assess, configure, and optimize cloud security services such as Microsoft Defender for Cloud, AWS Security Hub, GuardDuty, Inspector, Azure Security Center, Azure Policy, IAM, and Key Management Services (KMS). Lead implementation and operationalization of CSPM (Cloud Security Posture
-- ID: 62047544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Delhi-T&T-Cyber-ES-Assistant-Manager-Cloud-Security-Delhi/62047544/
 
 **Lead Engineer, Application Development 4C | Genpact**
 - Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid
@@ -645,7 +621,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 61553844 | Status: open (ATS verified)
 - Apply: https://careers.sunpharma.com/job/Gurgaon-Exe_Sr_Exe_-Research-Scientist/61553844/
 
-### Bangalore (27)
+### Bangalore (39)
 
 **Lead Senior Associate | AI/ML/GenAI Integration | Bengaluru | Engineering as a Service/ Operate | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -655,14 +631,154 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 61265844 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Lead-Senior-Associate-AIMLGenAI-Integration-Bengaluru-Engineering-as-a-Service-Operate/61265844/
 
-**Associate Director | SAP SDM | Bengaluru | SAP | DSA Consumer & TMT | Deloitte**
+**Senior Consultant | Mainframe Modernization | Bengaluru | Engineering | PDI | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key skills required 12 years of experience in SAP application support/AMS | Score: 58
-- Experience: 12 yrs | Qualification: Bachelor
-- Requirements: required 12 years of experience in SAP application support/AMS. Should have handled 1-2 E2E implementation projects and multiple AMS projects as project manager Strong understanding of SAP S/4HANA and SAP ECC environments with functional background . Strong Analytical and MIS Skills Experience
-- ID: 62070644 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Associate-Director-SAP-SDM-Bengaluru-SAP-DSA-Consumer-&-TMT/62070644/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience: 5-9 Years Employment Type: Full-Time About the Role We | Score: 56
+- Experience: 5-9 yrs | Qualification: Bachelor
+- ID: 62100744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-Mainframe-Modernization-Bengaluru-Engineering-PDI/62100744/
+
+**T&T | Engineering | Data Orchestration Architect | Manager | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Success Metrics 9–12 years of relevant experience. Multi-workstream dat | Score: 56
+- Experience: 9-12 yrs | Qualification: Bachelor
+- Requirements: & Competencies Own agentic architecture across data-development, quality, governance and operations use cases. Define autonomy boundaries and human approvals. Govern multi-agent patterns, shared state, failure isolation and recovery. Establish MCP trust boundaries, identity, least privilege and
+- ID: 62107544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-Data-Orchestration-Architect-Manager-Bengaluru/62107544/
+
+**T&T | Engineering | Data Orchestration engineer | Senior Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Success Metrics 6–9 years of relevant experience. Ownership of product | Score: 56
+- Experience: 6-9 yrs | Qualification: Bachelor
+- Requirements: & Competencies Own workstream design and acceptance. Select deterministic, single-agent or multi-agent patterns. Design LangGraph state, checkpoints, subgraphs, retries and resumability. Define MCP server and tool boundaries. Establish read-only, recommendation, approval-gated and prohibited
+- ID: 62107844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-Data-Orchestration-engineer-Senior-Consultant-Bengaluru/62107844/
+
+**Manager | SAP FICO | Bengaluru | SAP | DSA CoE | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Relevant experience of 10 years+ of experience in SAP FICO.  Prior domain e | Score: 56
+- Experience: 10 yrs | Qualification: Bachelor
+- Requirements: required:  Financial Accounting – General Ledger, Accounts Receivable, Accounts Payable, Cash & Bank,Asset  Accounting  Controlling – Cost Centre Accounting, Profit Center Accounting, Internal Orders, Product Costing, Profitability Analysis/Margin Analysis  Country India Version (CIN) 
+- ID: 61322544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Manager-SAP-FICO-Bengaluru-SAP-DSA-CoE/61322544/
+
+**Deputy Manager | Integration Engineer | Bengaluru | Sustainability & Emerging Assurance | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | • Overall 5-10 years of technology experience, including at least | Score: 56
+- Experience: 5-10 yrs | Qualification: Bachelor
+- Requirements: required Design, develop, and maintain integration solutions using Azure Logic Apps, Azure Functions, Azure API Management, Event Grid, Azure Data Factory, and Azure Service Bus. Develop reusable integration components using C# and .NET, following scalable design and secure coding practices.
+- ID: 62098844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Deputy-Manager-Integration-Engineer-Bengaluru-Sustainability-&-Emerging-Assurance/62098844/
+
+**Manager | SAP FICO | Bengaluru | SAP | DSA Oil, Gas and Utilities | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Mandatory skills: 10+ years of IT experience with minimum 8 years of rel | Score: 56
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: 61323944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Manager-SAP-FICO-Bengaluru-SAP-DSA-Oil%2C-Gas-and-Utilities/61323944/
+
+**Senior Consultant | GCP Cloud Engineer | Bengaluru | Engineering | Hybrid Cloud Engineering | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Cloud Engineer with 5–8 years of hands-on experience in designing, impleme | Score: 56
+- Experience: 5-8 yrs | Qualification: Bachelor
+- Requirements: required: Education-Bachelors in Engineering Technology Area Required Skills Cloud Platform Google Cloud Platform (GCP) Compute Compute Engine, Instance Groups, Managed Instance Groups Storage Cloud Storage, Persistent Disk, Filestore Database Cloud SQL, AlloyDB, BigQuery (basic understanding)
+- ID: 61302244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-GCP-Cloud-Engineer-Bengaluru-Engineering-Hybrid-Cloud-Engineering/61302244/
+
+**T&T | Engineering | AI-Augmented Data Engineer | Google Cloud | Senior Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Success Metrics 6–9 years of relevant experience. Ownership of a Googl | Score: 56
+- Experience: 6-9 yrs | Qualification: Bachelor
+- Requirements: & Competencies Own a Google Cloud data workstream from design through production. Design BigQuery, Dataflow, Dataproc, Pub/Sub, Composer and Dataform components. Establish repository context, tool instructions, review rules and validation procedures. Decide partitioning, clustering, batch or
+- ID: 62109244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Engineer-Google-Cloud-Senior-Consultant-Bengaluru/62109244/
+
+**Senior Consultant | SAP MDG | Bengaluru | SAP | DSA Oil, Gas and Utilities | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key skills required 3–12 years of hands-on SAP MDG experience. Strong exper | Score: 56
+- Experience: 3-12 yrs | Qualification: Bachelor
+- Requirements: required 3–12 years of hands-on SAP MDG experience. Strong expertise in MDG Implementation. Education: B.Tech
+- ID: 62111144 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-SAP-MDG-Bengaluru-SAP-DSA-Oil%2C-Gas-and-Utilities/62111144/
+
+**T&T | Engineering | AI-Augmented Data Engineer | Google Cloud | Manager | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | and access records. 9–12 years of relevant experience. Multi-workstream Goo | Score: 56
+- Experience: 9-12 yrs | Qualification: Bachelor
+- Requirements: & Competencies Own target architecture across BigQuery, Dataflow, Dataproc, Pub/Sub, Composer, Dataform and governance services. Define AI development-tool access, execution and review boundaries. Govern workload architecture, data modelling, streaming, security, resilience and cost. Establish
+- ID: 62108544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Engineer-Google-Cloud-Manager-Bengaluru/62108544/
+
+**T&T | Engineering | AI-Augmented Data Architect | AWS | Manager | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | data-quality evidence. 9–12 years of relevant total experience. Production arc | Score: 56
+- Experience: 9-12 yrs | Qualification: Bachelor
+- Requirements: & Competencies Own the AWS target data architecture across ingestion, storage, processing, serving, governance and operations. Define approved use of Kiro and other AI development tools across requirements, coding, testing, infrastructure and incident analysis. Establish guardrails for repository
+- ID: 62109944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Architect-AWS-Manager-Bengaluru/62109944/
+
+**T&T | ET&P | SAP | Senior Consultant | SAP PS | Bengaluru | | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key skills required: 8 to 10 years of experience SAP PS Experience in SAP imple | Score: 56
+- Experience: 8-10 yrs | Qualification: Bachelor
+- Requirements: required: 8 to 10 years of experience SAP PS Experience in SAP implementation, Support and Global Roll out Projects. Expertise in SAP PS Module and responsible for delivering the design, development, customizations, and implementation in SAP PS functionality. Experience in various areas of PS such
+- ID: 62102944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-ET&P-SAP-Senior-Consultant-SAP-PS-Bengaluru/62102944/
+
+**Manager | Mainframe | Bengaluru | Engineering | Platform Development & Integration | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience: 8-13 Years Employment Type: Full-Time About the Role We | Score: 56
+- Experience: 8-13 yrs | Qualification: Bachelor
+- ID: 62100244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Manager-Mainframe-Bengaluru-Engineering-Platform-Development-&-Integration/62100244/
+
+**ET&P| SAP | Director | SAP CO | Bengaluru | | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key skills required: 15+ years of overall SAP experience , with extensive e | Score: 56
+- Experience: 15+ yrs | Qualification: Bachelor
+- Requirements: required: 15+ years of overall SAP experience , with extensive experience in SAP CO/Controlling and SAP S/4HANA Finance. Strong experience in leading large-scale SAP S/4HANA implementations, global rollouts, and Finance transformation programs . Deep functional expertise across SAP CO, Product
+- ID: 59568544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-ET&P-SAP-Director-SAP-CO-Bengaluru/59568544/
+
+**Senior Consultant | Oracle security and risk management cloud | Bengaluru | Oracle | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | ET&P Your work Profile 5 years of Experience delivering full cycle of Oracl | Score: 56
+- Experience: 5 yrs | Qualification: Bachelor
+- ID: 60385544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-Oracle-security-and-risk-management-cloud-Bengaluru-Oracle/60385544/
+
+**Senior Consultant | GCP SRE | Bengaluru | Engineering | HCE | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | impact users. • Tenure: 3–6 years of relevant and progressive experience in SR | Score: 56
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: required: Education-Bachelors in Engineering Cloud Platform: Strong expertise in GCP (GKE, VPC, IAM, Load Balancing, KMS, BigQuery, Pub/Sub). • Infrastructure as Code: Hands-on experience with Terraform; ability to write and debug code. • Containers: Deep expertise in Kubernetes (GKE) and Docker
+- ID: 61301644 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-GCP-SRE-Bengaluru-Engineering-HCE/61301644/
+
+**Consultant | GCP SRE | Bengaluru | Engineering | Hybrid Cloud Engineering | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | in Engineering Tenure: 5–8 years of relevant and progressive experience in SR | Score: 56
+- Experience: 5-8 yrs | Qualification: Bachelor
+- Requirements: required: Education-Bachelors in Engineering Tenure: 5–8 years of relevant and progressive experience in SRE / DevOps / Cloud Engineering. • Production: Hands-on experience managing production-grade systems in 24x7 environments. Cloud Platform: Strong expertise in GCP (GKE, VPC, IAM, Load
+- ID: 61301744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-GCP-SRE-Bengaluru-Engineering-Hybrid-Cloud-Engineering/61301744/
 
 **T&T_Customer_M&C - Manager | Business Analyst | Bengaluru | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -672,14 +788,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62061944 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T_Customer_M&C-Manager-Business-Analyst-Bengaluru/62061944/
 
-**Senior Analyst | Infra/Network | Bengaluru | Engineering | Hybrid Cloud Engineering | Deloitte**
+**T&T | Cyber:ES | Assistant Manager | Enterprise Security | Bengaluru | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | Data Your work profile 3-5 years of work experience with engineering backgrou | Score: 55
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: required: Education Any Bachelor’s/Master’s Participate in regular meetings with stakeholders to provide updates on network status and future plans. Proven experience in network engineering and project management. Strong knowledge in configuring Switch, Router, and Load Balancer. Familiarity with
-- ID: 62034244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Analyst-InfraNetwork-Bengaluru-Engineering-Hybrid-Cloud-Engineering/62034244/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 54
+- Qualification: Bachelor
+- Requirements: required Experience with SAP Cloud Identity Services such as Identity Authentication Service (IAS), in addition to IPS. Knowledge of SAP S/4HANA, SAP SuccessFactors, SAP BTP, or other SAP cloud solutions. Experience with REST/SOAP APIs, web services, certificates, and secure connectivity.
+- ID: 62092544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-CyberES-Assistant-Manager-Enterprise-Security-Bengaluru/62092544/
+
+**T&T | Cyber: CST | Assistant Manager | Security Frameworks and Standards | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 54
+- Qualification: Bachelor
+- Requirements: Required Develop, implement, and maintain risk and governance frameworks. Guide teams/Handle client information security posture, identify the gaps/risks in the existing environment and develop solutions to mitigate the identified gaps/risk. Recommend security solutions and enhancements aligned
+- ID: 59567344 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Cyber-CST-Assistant-Manager-Security-Frameworks-and-Standards-Bengaluru/59567344/
 
 **Deputy Manager - Senior Data Analyst | Mahindra**
 - Location: Bangalore, Banglore CO, India | Work mode: unspecified
@@ -714,24 +839,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 61280144 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-SAP-SD-Bengaluru-SAP-DSA-LS&HC/61280144/
 
-**T&T | Cyber - DTP | Manager | Sailpoint Identity IQ, Saviynt | Bengaluru | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key skills required: 8+ years of experience working in Identity-IGA Domain | Score: 53
-- Experience: 8+ yrs | Qualification: Bachelor
-- Requirements: required: 8+ years of experience working in Identity-IGA Domain with minimum 8 years of experience in Saviynt Identity Platform. Strong understanding of identity and access management principles. Proficiency in programming languages such as Java, Python, or PowerShell. Experience in working with
-- ID: 62071244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Cyber-DTP-Manager-Sailpoint-Identity-IQ%2C-Saviynt-Bengaluru/62071244/
-
-**Senior Consultant | SAP MDG | Bengaluru | SAP | DSA Oil, Gas and Utilities | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key skills required 3–12 years of hands-on SAP MDG experience. Strong exper | Score: 53
-- Experience: 3-12 yrs | Qualification: Master
-- Requirements: required 3–12 years of hands-on SAP MDG experience. Strong expertise in MDG Implementation.
-- ID: 61291244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-SAP-MDG-Bengaluru-SAP-DSA-Oil%2C-Gas-and-Utilities/61291244/
-
 **T&T | Cyber: D&R | Manager | Vulnerability Assessment & Penetration Testing (VAPT) | Bengaluru | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2027-01-01 (1 days ago) | New today: no
@@ -741,24 +848,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 60232544 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Cyber-D&R-Manager-Vulnerability-Assessment-&-Penetration-Testing-%28VAPT%29-Bengaluru/60232544/
 
-**Manager | Solution Architect | Bengaluru | Sustainability & Emerging Assurance | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | experience. • Overall 10-15+ years of technology experience, with significant e | Score: 53
-- Experience: 10-15 yrs | Qualification: Bachelor
-- Requirements: required: Architectural leadership • Set direction for Azure and enterprise solution architecture, aligned with organizational strategy and applicable energy-industry standards. • Create target-state architectures, architecture decision records, reference patterns, guardrails, and technology
-- ID: 62073944 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Manager-Solution-Architect-Bengaluru-Sustainability-&-Emerging-Assurance/62073944/
-
-**T&T | ET&P | SAP | Senior Consultant | SAP FICO | Bengaluru | | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key skills required 7+ years of relevant SAP FICO Experience as Consultan | Score: 53
-- Experience: 7+ yrs | Qualification: Bachelor
-- Requirements: worked in either Finance or Controlling or both Collaborate with business users to understand their financial processes, data requirements, and reporting needs. Configure SAP FI and/or CO modules to meet the specific needs of the organization, including general ledger, accounts receivable, accounts
-- ID: 60421344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-ET&P-SAP-Senior-Consultant-SAP-FICO-Bengaluru/60421344/
-
 **Senior Consultant | SAP FICO | Bengaluru | SAP | DSA Oil, Gas and Utilities | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2027-01-01 (1 days ago) | New today: no
@@ -767,22 +856,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 59549344 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-SAP-FICO-Bengaluru-SAP-DSA-Oil%2C-Gas-and-Utilities/59549344/
 
-**Manager | SAP FICO | Bengaluru | SAP | DSA Oil, Gas and Utilities | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Score: 51
-- Qualification: Bachelor
-- ID: 61276744 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Manager-SAP-FICO-Bengaluru-SAP-DSA-Oil%2C-Gas-and-Utilities/61276744/
-
-**Assistant Manager | Project Management (PMO) | Bengaluru | Engineering as a Service/ Operate | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | / Must have: 8+ years of experience in business operations, strate | Score: 50
+**R&D Engineer Software (For System Test Team) | Broadcom**
+- Location: IND-Bangalore-Kalyani Vista II | Work mode: unspecified
+- Posted: 2026-12-31 (2 days ago) | New today: no
+- Fit: no | or a related field. 8+ years of experience as a QA engineer with strong t | Score: 50
 - Experience: 8+ yrs | Qualification: Bachelor
-- Requirements: / Good to Have: Exposure to IT services, vendor management, procurement, finance, or enterprise transformation programs. Hands-on experience with dashboards, workflow automation, AI tools, low-code/no-code platforms, or scripting. Comfort working across geographies and time zones with global
-- ID: 58083444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Assistant-Manager-Project-Management-%28PMO%29-Bengaluru-Engineering-as-a-Service-Operate/58083444/
+- ID: R028473 / R028473 | Status: open (ATS verified)
+- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/R-D-Engineer-Software--For-System-Test-Team-_R028473
 
 **Lead - Growth Analytics 3 | Genpact**
 - Location: 1401-GIPL: Prestige Technology Park IV, Bangalore | Work mode: hybrid
@@ -829,14 +909,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 5324348007 / 261114_B26790 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/zscaler/jobs/5324348007
 
-**Software Engineering LMTS - Backend Distributed Systems | Salesforce**
-- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
-- Posted: 2026-12-29 (4 days ago) | New today: no
-- Fit: no | You’re Our Person If... 10+ years of experience in software development and la | Score: 44
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: JR338174 / JR338174 | Status: open (ATS verified)
-- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
-
 **Senior Executive QA | Sun Pharma**
 - Location: Bangalore, India | Work mode: unspecified
 - Posted: 2026-12-29 (4 days ago) | New today: no
@@ -853,6 +925,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 11 yrs | Qualification: Bachelor
 - ID: 1433295200 | Status: open (ATS verified)
 - Apply: https://jobs.mahindracareers.com/job/Bangalore-Manager-Lighting%2C-Vehicle-Engineering-Bang/1433295200/
+
+**Software Engineering LMTS - Backend Distributed Systems | Salesforce**
+- Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
+- Posted: 2026-12-29 (4 days ago) | New today: no
+- Fit: no | You’re Our Person If... 10+ years of experience in software development and la | Score: 44
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: JR338174 / JR338174 | Status: open (ATS verified)
+- Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174
 
 **Lead Data Engineer 4C | Genpact**
 - Location: 1401-GIPL: Prestige Technology Park IV, Bangalore | Work mode: hybrid
@@ -880,7 +960,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 4767143005 / 15131 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005
 
-### Chennai (3)
+### Chennai (4)
+
+**Senior Consultant | .Net Azure Full Stack | Chennai | Engineering | Platform Development & Integrati | Deloitte**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | or a related field. 8+ years of professional experience in backend softwa | Score: 58
+- Experience: 8+ yrs | Qualification: Bachelor
+- Requirements: Required Education - Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field. 8+ years of professional experience in backend software development. Advanced proficiency in .NET, C#, Azure Functions, Microservices Architecture, Containerization, DevOps, and
+- ID: 60455244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Chennai-Senior-Consultant-_Net-Azure-Full-Stack-Chennai-Engineering-Platform-Development-&-Integrati/60455244/
 
 **Manager | SAP SD | Chennai | SAP | DSA Metals, Mining and Industrial | Deloitte**
 - Location: Chennai, India | Work mode: unspecified
@@ -917,63 +1006,41 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62074544 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Kolkata-Senior-Consultant-Business-Analyst-Engineering-Platform-Development-&-Integration/62074544/
 
-### Hyderabad (6)
+### Hyderabad (2)
 
-**Senior Associate | Data Engineering | Hyderabad | Engineering as a Service/ Operate | Deloitte**
+**Lead Senior Associate | Others | Hyderabad | Engineering as a Service/ Operate | Deloitte**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Mid-Level Data Engineer (3-7 Years) Job Summary We are seeking a Data Engineer | Score: 59
-- Experience: 3-7 yrs | Qualification: Bachelor
-- Requirements: Bachelor's degree in Computer Science, Engineering, Analytics, or related field. 3-7 years of experience in Data Engineering. Strong SQL and Python programming skills. Experience with Redshift, Spark, Airflow, Kafka, MQTT, and cloud-based data architectures. Experience supporting Tableau reporting
-- ID: 60406144 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Associate-Data-Engineering-Hyderabad-Engineering-as-a-Service-Operate/60406144/
-
-**Lead Senior Associate | ITSM (IT Service Management) | Hyderabad | Engineering as a Service/ Operate | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | & Skills: · Minimum 7 to 9 years of SAP FICO experience, including hands-on e | Score: 59
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Business Experience 7-9 Years of experience Key Experience/Competencies - | Score: 62
 - Experience: 7-9 yrs | Qualification: Bachelor
-- Requirements: & Skills: · Minimum 7 to 9 years of SAP FICO experience, including hands-on expertise in inter-company transactions, tax procedures, and group reporting configuration/support. · Bachelor’s/master’s degree in accounting, Finance, or related field; CA or equivalent professional certification
-- ID: 62077744 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Lead-Senior-Associate-ITSM-%28IT-Service-Management%29-Hyderabad-Engineering-as-a-Service-Operate/62077744/
-
-**Senior Associate | ITSM (IT Service Management) | Hyderabad | Engineering as a Service/ Operate | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | & Skills: · Minimum 3 to 7 years of SAP FICO experience, including hands-on e | Score: 59
-- Experience: 3-7 yrs | Qualification: Bachelor
-- Requirements: & Skills: · Minimum 3 to 7 years of SAP FICO experience, including hands-on expertise in inter-company transactions, tax procedures, and group reporting configuration/support. · Bachelor’s/master’s degree in accounting, Finance, or related field; CA or equivalent professional certification
-- ID: 62077944 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Associate-ITSM-%28IT-Service-Management%29-Hyderabad-Engineering-as-a-Service-Operate/62077944/
+- ID: 62093444 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Lead-Senior-Associate-Others-Hyderabad-Engineering-as-a-Service-Operate/62093444/
 
 **Senior Consultant | SAP FICO | Hyderabad | SAP | DSA SAP Accounts | Deloitte**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Experience: Minimum 8 to 10 years of SAP FI experience. Project Count: Success | Score: 54
-- Experience: 8-10 yrs | Qualification: Bachelor
-- Requirements: BE / B.Tech / MBA / MCA , bachelor’s degree in computer science, information systems, or a related field.
-- ID: 59786944 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Consultant-SAP-FICO-Hyderabad-SAP-DSA-SAP-Accounts/59786944/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 55
+- Qualification: Bachelor
+- ID: 62111044 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Consultant-SAP-FICO-Hyderabad-SAP-DSA-SAP-Accounts/62111044/
 
-**Senior Consultant | Management Consulting | Hyderabad | Artificial Intelligence & Data | AI Insights | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Teams. Experience 2-6 years of professional experience post-MBA. Experie | Score: 54
-- Experience: 2-6 yrs | Qualification: Bachelor
-- Requirements: Required Business Process Assessment and Process Improvement. Business Transformation and Operating Model Design. AI Transformation and Intelligent Automation. Current-State and Future-State Process Design. Business Analysis and Requirement Gathering. Transformation Roadmaps and Implementation
-- ID: 62070144 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Consultant-Management-Consulting-Hyderabad-Artificial-Intelligence-&-Data-AI-Insights/62070144/
+### Ahmedabad (5)
 
-**Manager | Guidewire Billing Centre | Hyderabad | Engineering as a Service/ Operate | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | · 6 - 10 years of hands-on experience in Guidewire Configur | Score: 51
-- Experience: 6-10 yrs | Qualification: Bachelor
-- Requirements: Must Have Skills/Project Experience/Certifications: · 6 - 10 years of hands-on experience in Guidewire Configuration / Integration · Should be able to design and develop Guidewire Integration Components/ Configure Billing configuration · Experience in Application Maintenance and Production support
-- ID: 60006344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Manager-Guidewire-Billing-Centre-Hyderabad-Engineering-as-a-Service-Operate/60006344/
+**Senior Consultant | SAP CPI | Ahmedabad | SAP | DSA Metals, Mining and Industrial | Deloitte**
+- Location: Ahmedabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | SAP CPI Analyst with 6-9 years of experience in SAP integration technologie | Score: 57
+- Experience: 6-9 yrs | Qualification: Bachelor
+- ID: 60440644 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-SAP-CPI-Ahmedabad-SAP-DSA-Metals%2C-Mining-and-Industrial/60440644/
 
-### Ahmedabad (8)
+**Senior Consultant | SAP CPI | Ahmedabad | SAP | DSA LS&HC | Deloitte**
+- Location: Ahmedabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | SAP CPI Analyst with 6-9 years of experience in SAP integration technologie | Score: 57
+- Experience: 6-9 yrs | Qualification: Bachelor
+- ID: 60440244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-SAP-CPI-Ahmedabad-SAP-DSA-LS&HC/60440244/
 
 **Lead Associate | ServiceNow | Across Locations | Engineering as a Service/ Operate | Deloitte**
 - Location: Ahmedabad, India | Work mode: unspecified
@@ -1000,48 +1067,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 60417544 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-SAP-MM%2BWM-Ahmedabad-SAP-DSA-Metals%2C-Mining-and-Industrial/60417544/
 
-**Senior Consultant | SAP SD | Ahmedabad | SAP | DSA Metals, Mining and Industrial | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key Requirements 5+ years of hands-on SAP SD consulting experience wit | Score: 54
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: 60415444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-SAP-SD-Ahmedabad-SAP-DSA-Metals%2C-Mining-and-Industrial/60415444/
+### Other India (5)
 
-**Senior Consultant | SAP MM | Ahmedabad | SAP | DSA Metals, Mining and Industrial | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key Requirements 6-10+ years of SAP MM consulting experience with strong | Score: 54
-- Experience: 6-10 yrs | Qualification: Bachelor
-- ID: 60417644 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-SAP-MM-Ahmedabad-SAP-DSA-Metals%2C-Mining-and-Industrial/60417644/
-
-**Senior Consultant | SAP Security & GRC AC | Ahmedabad | SAP | DSA Metals, Mining and Industrial | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Key Requirements 4-7 years of hands-on SAP Security and Authorization e | Score: 54
-- Experience: 4-7 yrs | Qualification: Bachelor
-- ID: 60411344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-SAP-Security-&-GRC-AC-Ahmedabad-SAP-DSA-Metals%2C-Mining-and-Industrial/60411344/
-
-**Manager | SAP WM | Ahmedabad | SAP | DSA LS&HC | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | work profile Experience12+ years of overall SAP experience with strong hands- | Score: 51
-- Experience: 12+ yrs | Qualification: Bachelor
-- ID: 61236444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Manager-SAP-WM-Ahmedabad-SAP-DSA-LS&HC/61236444/
-
-**T&T - ET&P - SAP MM - Senior Consultant - Pan India | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | Key skills required 6 to 8 years of SAP MM experience with strong S/4HANA exp | Score: 51
-- Experience: 6-8 yrs | Qualification: Bachelor
-- Requirements: required 6 to 8 years of SAP MM experience with strong S/4HANA exposure. Minimum 2 end-to-end SAP implementation projects. Strong hands-on configuration and troubleshooting experience. Excellent understanding of procurement and inventory management processes. Strong cross-functional integration
-- ID: 62030244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-T&T-ET&P-SAP-MM-Senior-Consultant-Pan-India/62030244/
-
-### Other India (4)
+**Area Parts Manager - Service Network (CVBU | Tata Motors**
+- Location: Kochi, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 51
+- ID: 926619401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Kochi-Area-Parts-Manager-Service-Network-%28CVBU/926619401/
 
 **IN_RBIN_Senior Engineer_Front Line Manager _NaP/MFC14 | Bosch**
 - Location: Nashik, Maharashtra, India | Work mode: unspecified
@@ -1103,9 +1136,18 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 57269644 | Status: open (ATS verified)
 - Apply: https://careers.sunpharma.com/job/Gurgaon-Senior-Manager%2C-Regulatory-Affairs-%28Biologics%29/57269644/
 
-## Non-IT / Other (235)
+## Non-IT / Other (272)
 
-### Pune (17)
+### Pune (38)
+
+**Specialist, Client Support Tier 2 | Fiserv**
+- Location: Pune - Trion Business Park, India | Work mode: onsite
+- Posted: 2027-01-01 (1 days ago) | New today: yes
+- Fit: yes | work experience. • 3-5 years of progressively responsible industry experi | Score: 91
+- Experience: 3-5 yrs | Qualification: Bachelor
+- Requirements: for Consideration: • 4-year degree or equivalent work experience. • 3-5 years of progressively responsible industry experience in a customer-facing role. • Knowledge of Original First Data’s products, platforms, systems, and operational areas a plus Preferred Skills, Experience, and Education: •
+- ID: R-10409062 / R-10409062 | Status: open (ATS verified)
+- Apply: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/CMM-Client-Service-Manager_R-10409062
 
 **Consultant | Transformation Excellence | Pune | Technology Strategy & Transformation | Deloitte**
 - Location: Pune, India | Work mode: unspecified
@@ -1116,21 +1158,189 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62075944 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Pune-Consultant-Transformation-Excellence-Pune-Technology-Strategy-&-Transformation/62075944/
 
-**Consultant | Oracle - EPBCS | Pune | Finance Transformation | Business Finance | Deloitte**
+**Consultant | MES/PLM | Pune | Supply Chain & Network Operations | Deloitte**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: yes | on PBCS/EPBCS 3 - 6 year of experience Hands-on implementation experi | Score: 82
-- Experience: 3-6 yrs
-- ID: 59463644 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Pune-Consultant-Oracle-EPBCS-Pune-Finance-Transformation-Business-Finance/59463644/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | ET&P Your work profile 3-6 years of experience in Windchill data migration us | Score: 88
+- Experience: 3-6 yrs | Qualification: Bachelor
+- ID: 62091844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Pune-Consultant-MESPLM-Pune-Supply-Chain-&-Network-Operations/62091844/
 
-**Associate Director | Workday Planning | Pune | Finance Transformation | Business Finance | Deloitte**
+**Communications Trainer II | Concentrix**
+- Location: IND Pune - RMZ 1st Floor (Sublease to CIND) | Work mode: unspecified
+- Posted: 2026-12-29 (4 days ago) | New today: yes
+- Fit: yes | YEARS OF EXPERIENCE: 1 to 3 Years Concentrix is a technology-enabled global bu | Score: 87
+- Experience: 1-3 yrs | Qualification: Bachelor
+- Requirements: and knowledge: · Excellent communications skills (>=6.5 on CAT) -This is essential for the candidates to move to the next level of interviews · Good facilitation skills · Proficient with MS Office · No leave in the pipeline for the next 60 days · Master Trainer would be preferable · Good knowledge
+- ID: R1771585 / R1771585 | Status: open (ATS verified)
+- Apply: https://cnx.wd1.myworkdayjobs.com/external_global/job/IND-Pune---RMZ-1st-Floor-Sublease-to-CIND/Communications-Trainer-II_R1771585
+
+**FBV NPI GOODS APPLICATIONS | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | Work Experience Min 4-6 years’ experience in supply chain management, vend | Score: 80
+- Experience: 4-6 yrs | Qualification: Bachelor
+- ID: 854416901 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-FBV-NPI-GOODS-APPLICATIONS-MH/854416901/
+
+**Sr. Manager - Maintenance BIW | Tata Motors**
 - Location: Pune, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Financials is a plus 10+ years of experience with at least 7 end to end imp | Score: 72
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: 59870244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Pune-Associate-Director-Workday-Planning-Pune-Finance-Transformation-Business-Finance/59870244/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience 10 years Tata Motors Leadership Competencies Developi | Score: 70
+- Experience: 10 yrs | Qualification: Bachelor
+- ID: 970250001 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Sr_-Manager-Maintenance-BIW/970250001/
+
+**Senior Manger BIW Production | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | overall experience of 3-8 years in the Shop technology, and must possess sou | Score: 70
+- Experience: 3-8 yrs | Qualification: Bachelor
+- ID: 1021933201 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manger-BIW-Production/1021933201/
+
+**Senior Manager - Project Planning and Execution TCF (End of line) | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | B.E/B. Tech. About 8-12 years end to end Experience in Automobiles & Skill | Score: 70
+- Experience: 8-12 yrs | Qualification: Bachelor
+- Requirements: & Competencies Functional/Technical Technical services processes-BOM, Estimation sheets, etc. Knowledge of Manufacturing processes Soft skills – MS Office Decision making skills Project management skills Interpersonal Effectiveness Knowledge of legal compliance requirements
+- ID: 1021366401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-Project-Planning-and-Execution-TCF-%28End-of-line%29/1021366401/
+
+**Sr. Manager Project Execution BIW | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | B.E/B. Tech. About 8-12 years end to end Experience in Automobiles & Skill | Score: 70
+- Experience: 8-12 yrs | Qualification: Bachelor
+- Requirements: & Competencies Functional/Technical Technical services processes-BOM, Estimation sheets, etc. Knowledge of Manufacturing processes Soft skills – MS Office Decision making skills Project management skills Interpersonal Effectiveness Knowledge of legal compliance requirements
+- ID: 1021366501 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Sr_-Manager-Project-Execution-BIW/1021366501/
+
+**Sr. Manager- BIW Maintenance | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience : Minimum 5 Years of Industry experience-BIW Maintenance Skill | Score: 70
+- Experience: 5 yrs | Qualification: Bachelor
+- ID: 1004749101 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Sr_-Manager-BIW-Maintenance/1004749101/
+
+**Senior Manager - SCM Warehousing | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | overall experience of 3-8 years in the Supply Chain management, and must pos | Score: 70
+- Experience: 3-8 yrs | Qualification: Diploma
+- ID: 993356401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-SCM-Warehousing/993356401/
+
+**Senior Manager-Advance Quality | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience Min 5 Years Tata Motors Leadership Competencies Customer | Score: 70
+- Experience: 5 yrs | Qualification: Bachelor
+- ID: 855263301 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-Advance-Quality-MH/855263301/
+
+**Senior Manager-Process Planning-PV Operations | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience : 1. About 8-12 years end to end Experience in Automobiles & Skill | Score: 70
+- Experience: 8-12 yrs | Qualification: Bachelor
+- Requirements: / Competencies Functional/Technical 1. Technical services processes-BOM, Estimation sheets, etc. Knowledge of Manufacturing processes Soft skills – MS Office 2. Decision making skills Project management skills 3. Interpersonal Effectiveness Knowledge of legal compliance requirements Relevant
+- ID: 855265301 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-Process-Planning-PV-Operations-MH/855265301/
+
+**SMTE- Active Safety | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience 5-7 Years Name Ticket No Mail ID Contact No Reporting | Score: 70
+- Experience: 5-7 yrs | Qualification: Bachelor
+- ID: 992389701 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-SMTE-Active-Safety/992389701/
+
+**Senior Manager (L5) - Digital Solutions ( NVH Simulation ) | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Relevant Experience: 3+ Years in automotive Vehicle subsystem and system e | Score: 70
+- Experience: 3+ yrs | Qualification: Bachelor
+- ID: 937402901 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-%28L5%29-Digital-Solutions-%28-NVH-Simulation-%29-MH/937402901/
+
+**Senior Manager (5) -JLR Assembly | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | overall experience of 3-8 years in the Shop technology, and must possess sou | Score: 70
+- Experience: 3-8 yrs | Qualification: Bachelor
+- Requirements: / Competencies: 1. Driving Execution 2. Customer Centricity 3. Leading Change 4. Operations Management 5. Business and financial acumen 6. Problem solving orientation. 7. Risk management Relevant Experience : 1. Must possess overall experience of 3-8 years in the Shop technology, and must possess
+- ID: 855268401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-%285%29-JLR-Assembly-MH/855268401/
+
+**Senior Manager - BIW Production | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified | Also hiring in: Pune, India
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience: Around 5~8 years Tata Motors Leadership Competencies Customer | Score: 70
+- Experience: 8 yrs | Qualification: Diploma
+- ID: 855264501 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-BIW-Production-MH/855264501/
+
+**Senior Manager (L5) – Current Quality | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Min-10 years Maxx-15 Years Tata Motors Leadership Competencies Customer | Score: 70
+- Experience: 10 yrs | Qualification: Bachelor
+- ID: 855258001 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-%28L5%29-Current-Quality-MH/855258001/
+
+**Sr Manager Current Qlty EV | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Relevant Experience: 1-5 years of relevant experience in auto manufacturing | Score: 70
+- Experience: 1-5 yrs | Qualification: Bachelor
+- ID: 855258201 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Sr-Manager-Current-Qlty-EV-MH/855258201/
+
+**SM Body Electronics Engg PVBU | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience 8 ~ 10 Years "Experience of automotive communication and | Score: 70
+- Experience: 10 yrs | Qualification: Bachelor
+- ID: 850658201 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-SM-Body-Electronics-Engg-PVBU-MH/850658201/
+
+**Senior Manager (L5) - Cost Engineer - Electrical Prop | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience : 1. 3 to 7 years of experience in the domain of technology ty | Score: 70
+- Experience: 3-7 yrs | Qualification: Bachelor
+- Requirements: / Competencies 1. Model should cost tools and databases to develop the most cost-effective design and manufacturing options for key components or subassemblies 2. Function-cost-value analysis & cost reduction idea generation levers 3. Supply chain & value stream mapping 4. Category specific
+- ID: 854415301 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-%28L5%29-Cost-Engineer-Electrical-Prop-MH/854415301/
+
+**Senior Manager (L5)- Project Planning and Execution TCF (End of line) | Tata Motors**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 68
+- Qualification: Bachelor
+- Requirements: / Competencies 1. Driving Execution 2. Customer Centricity 3. Leading Change 4. Operations Management 5. Business and financial acumen 6. Problem solving orientation. 7. Risk management Relevant Experience : 1.Knowledge of car Electrical & electronics 2.Experience of employment Software change
+- ID: 936977701 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-%28L5%29-Project-Planning-and-Execution-TCF-%28End-of-line%29/936977701/
+
+**Senior Manager – Product line Development | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 68
+- Qualification: Bachelor
+- ID: 854414401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Senior-Manager-Product-line-Development-MH/854414401/
+
+**Manager | Oracle EPM: ARCS | Pune | Finance Transformation | Business Finance | Deloitte**
+- Location: Pune, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 68
+- Qualification: Bachelor
+- Requirements: good knowledge ARCS. • Must have a complete project lifecycle experience in Account Reconciliation Compliance / Transaction Matching Project. • Must have Hands on Experience with ARM/ARCS. • Ability to understand Aging concept based on client requirement. • Must be able to articulate the workflow
+- ID: 59378044 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Pune-Manager-Oracle-EPM-ARCS-Pune-Finance-Transformation-Business-Finance/59378044/
 
 **Deputy Manager - Imports | Mahindra**
 - Location: Mumbai A.O, Pune-AD, India | Work mode: unspecified
@@ -1163,6 +1373,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043230 / JR10043230 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Specialist---BCM---Retirement-4B_JR10043230
 
+**Specialist - SCM - Logistics Support 4B | Genpact**
+- Location: 1401-GIPL: EFZ, Kharadi Knowledge Park, Pune | Work mode: unspecified | Also hiring in: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad
+- Posted: 2026-12-27 (6 days ago) | New today: no
+- Fit: unknown | Score: 62
+- Qualification: Bachelor
+- Requirements: Bachelors - Business Administration, Bachelors - Industrial Engineering, Bachelors - Logistics, Bachelors - Supply Chain Management, Masters - Operations Management Certifications BUILD- SOURCE TO PAY /SAP ARIBA - GenpactGenpact, Certified Professional Services Marketer (CPSM) - Society for
+- ID: JR10043193 / JR10043193 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Specialist---SCM---Logistics-Support-4B_JR10043193
+
 **Deputy Manager-Steering | Mahindra**
 - Location: Pune, MT-ChakanOffice, India | Work mode: unspecified
 - Posted: 2026-12-31 (2 days ago) | New today: no
@@ -1176,15 +1395,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: no | Score: 62
 - ID: 1461999800 | Status: open (ATS verified)
 - Apply: https://jobs.mahindracareers.com/job/Pune-Deputy-Manager-Front-Axle-MT-C/1461999800/
-
-**Specialist - SCM - Logistics Support 4B | Genpact**
-- Location: 1401-GIPL: EFZ, Kharadi Knowledge Park, Pune | Work mode: unspecified | Also hiring in: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad
-- Posted: 2026-12-27 (6 days ago) | New today: no
-- Fit: unknown | Score: 62
-- Qualification: Bachelor
-- Requirements: Bachelors - Business Administration, Bachelors - Industrial Engineering, Bachelors - Logistics, Bachelors - Supply Chain Management, Masters - Operations Management Certifications BUILD- SOURCE TO PAY /SAP ARIBA - GenpactGenpact, Certified Professional Services Marketer (CPSM) - Society for
-- ID: JR10043193 / JR10043193 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Specialist---SCM---Logistics-Support-4B_JR10043193
 
 **Assistant Manager, Order Processing | Zscaler**
 - Location: Bangalore, IND; Gurugram, IND; Mohali, IND; Pune, IND [multi-city] | Work mode: unspecified
@@ -1247,7 +1457,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043192 / JR10043192 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Sr-Specialist---SCM---Logistics-Support-4C_JR10043192
 
-### Mumbai (41)
+### Mumbai (47)
 
 **Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only) | WNS**
 - Location: Mumbai, MH, India | Work mode: unspecified
@@ -1299,12 +1509,30 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 61909744 | Status: open (ATS verified)
 - Apply: https://careers.sunpharma.com/job/Mumbai-Executive-Indirect-Taxation/61909744/
 
+**Manager | Financials - (AP, AR, GL, CM, FA, i-Expense) | Mumbai | Oracle | Deloitte**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | related fields. Minimum 9 years of Oracle Financials experience, with at lea | Score: 74
+- Experience: 9 yrs | Qualification: Bachelor
+- Requirements: Required Bachelor’s or master’s degree or related fields. Minimum 9 years of Oracle Financials experience, with at least 3 Oracle Cloud Finance implementations. Experience in Oracle Financials and Project Portfolio Management PPM Strong functional expertise in Oracle Cloud modules: GL, AP, AR, FA,
+- ID: 59081144 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Mumbai-Manager-Financials-%28AP%2C-AR%2C-GL%2C-CM%2C-FA%2C-i-Expense%29-Mumbai-Oracle/59081144/
+
 **PURCHASE OFFICERS | DMart**
 - Location: Mumbai, Mumbai, Maharashtra, India | Work mode: unspecified | Also hiring in: Nagpur, Nagpur, Maharashtra, India; Warangal, Telangana, India
 - Posted: 2027-01-01 (1 days ago) | New today: no
 - Fit: unknown | Score: 73
 - ID: 1372197566 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/Mumbai-PURCHASE-OFFICERS-Mumb/1372197566/
+
+**Team Leader, FAO | Concentrix**
+- Location: IND Mumbai - Symphony IT Park - Mumbai02 | Work mode: unspecified
+- Posted: 2026-12-28 (5 days ago) | New today: yes
+- Fit: yes | preferred. · Approx 3 – 5 years of relevant experience · Candidates can be f | Score: 72
+- Experience: 3-5 yrs | Qualification: Bachelor
+- Requirements: Shift time will be India General shift / UK shift · 6 day working Monday – Saturday · Location – Mumbai, Symphony IT Park · Qualification – Bachelor in Business, Supply Chain, Procurement, Commerce, related field · Experience supporting both IT and Non-IT procurement categories preferred. ·
+- ID: R1782949 / R1782949 | Status: open (ATS verified)
+- Apply: https://cnx.wd1.myworkdayjobs.com/external_global/job/IND-Mumbai---Symphony-IT-Park---Mumbai02/Team-Leader--FAO_R1782949
 
 **Sales Associate | Trent**
 - Location: W111-Mumbai-Maharashtra, Maharashtra, India | Work mode: unspecified | Also hiring in: Karnataka- Bangalore, India; W213-Vadodara-Gujarat(W213), Gujarat, India; W393-Bangalore-Karnataka, Karnataka- Bangalore, India; W409-Bangalore-Karnataka, Karnataka- Bangalore, India
@@ -1352,6 +1580,38 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1371197266 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/Mumbai-Procurement-Engineer-Mumb-4010%28HEAD/1371197266/
 
+**Manager - Legal (Emerging Market) | Sun Pharma**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience Tenure : 5+ years of post-qualification experience, ideally in | Score: 69
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: 62106244 | Status: open (ATS verified)
+- Apply: https://careers.sunpharma.com/job/Mumbai-Manager-Legal-%28Emerging-Market%29/62106244/
+
+**Manager - Commercial Procurement (API) | Sun Pharma**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience Tenure : 5-8 years Your Success Matters to Us At Sun Pharma, yo | Score: 69
+- Experience: 5-8 yrs | Qualification: Bachelor
+- ID: 62106944 | Status: open (ATS verified)
+- Apply: https://careers.sunpharma.com/job/Mumbai-Manager-Commercial-Procurement-%28API%29/62106944/
+
+**Executive - Distribution | Sun Pharma**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience Tenure : 5-6 years Your Success Matters to Us At Sun Pharma, yo | Score: 69
+- Experience: 5-6 yrs | Qualification: Bachelor
+- ID: 62106744 | Status: open (ATS verified)
+- Apply: https://careers.sunpharma.com/job/Mumbai-Executive-Distribution/62106744/
+
+**Manufacturing Digital Initiatives | Sun Pharma**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | digital tools. Tenure : 10+ years of experience Your Success Matters to Us At | Score: 69
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: 57071444 | Status: open (ATS verified)
+- Apply: https://careers.sunpharma.com/job/Mumbai-Manufacturing-Digital-Initiatives/57071444/
+
 **Imperva WAF || 3-6Yrs || Thane | WNS**
 - Location: Mumbai, MH, India | Work mode: unspecified
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -1359,6 +1619,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 744000169390848 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169390848
+
+**Senior Consultant | Enterprise Architect | Mumbai | Technology Strategy & Transformation | Deloitte**
+- Location: Mumbai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 67
+- Qualification: Bachelor
+- Requirements: required Enterprise Architecture Technology Strategy Target-State Architecture Technology Roadmap Application Rationalization Architecture Governance TOGAF Any Graduate
+- ID: 60465944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Mumbai-Senior-Consultant-Enterprise-Architect-Mumbai-Technology-Strategy-&-Transformation/60465944/
 
 **Group Product Manager - Avesta (Opthal) | Sun Pharma**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1392,15 +1661,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Diploma in Engineering; Bachelor of Engineering General Requirements Effective communicator and change agent Channel partner, internal and external stakeholder management Extensive travelling is involved in this role. Good communication skills
 - ID: 1455457200 | Status: open (ATS verified)
 - Apply: https://jobs.mahindracareers.com/job/Mumbai-H_O-Lead-Exchange-Business-Patn/1455457200/
-
-**T&T_ET&P_Manager_SAP IBP_Mumbai/Bangalore | Deloitte**
-- Location: Mumbai, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | work profile • 10 yr to 12 years of overall relevant experience in SAP relate | Score: 66
-- Experience: 10 yrs | Qualification: Bachelor
-- Requirements: required • 3 to 8 years of overall relevant experience in SAP related engagement with a focus on IBP Demand or IBP for Supply & Response or Detailed Scheduling. • Strong understanding of demand planning processes, supply planning methodologies, including heuristic, optimizer cost modelling, and
-- ID: 58227444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Mumbai-T&T_ET&P_Manager_SAP-IBP_MumbaiBangalore/58227444/
 
 **Manager 2, Renewable Energy Coordinator | Sun Pharma**
 - Location: Mumbai, India | Work mode: unspecified
@@ -1600,7 +1860,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043232-1 / JR10043232 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Sr-Manager---Supply-Chain---Procurement-Advisory-4D_JR10043232-1
 
-### Delhi NCR / Haryana (48)
+### Delhi NCR / Haryana (49)
 
 **Sales Officer | Nestle India**
 - Location: Gurugram, India | Work mode: unspecified
@@ -1686,6 +1946,32 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 60
 - ID: 1371197866 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/Ghaziabad-REAL-ESTATE-Ghaz-4010%28HEAD/1371197866/
+
+**Manager | Primavera | Delhi | Oracle | Deloitte**
+- Location: Delhi, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | organizational skills 9+ years Experience in coordinating with development | Score: 59
+- Experience: 9+ yrs | Qualification: Bachelor
+- ID: 56867544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Delhi-Manager-Primavera-Delhi-Oracle/56867544/
+
+**Senior Consultant | Manufacturing Cloud | Delhi | Oracle | Deloitte**
+- Location: Delhi, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Skills Required Overall 6+ years of experience in End-to-End Supply Chain Man | Score: 59
+- Experience: 6+ yrs | Qualification: Bachelor
+- Requirements: Required Overall 6+ years of experience in End-to-End Supply Chain Management, with a minimum of 2 years in Oracle Fusion Cloud. Strong expertise in majority of the SCM functions like Planning, Procurement, Inventory, MFG, Maintenance, OM, Pricing, Configuration, PIM, & Quality Management. Proven
+- ID: 60437344 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Delhi-Senior-Consultant-Manufacturing-Cloud-Delhi-Oracle/60437344/
+
+**Manager | Fusion Financials | Gurugram | Oracle | Deloitte**
+- Location: Gurugram, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | related fields. Minimum 9 years of Oracle Financials experience, with at lea | Score: 59
+- Experience: 9 yrs | Qualification: Bachelor
+- Requirements: Required Bachelor’s or master’s degree or related fields. Minimum 9 years of Oracle Financials experience, with at least 3 Oracle Cloud Finance implementations. Experience in Oracle Financials and Project Portfolio Management PPM Strong functional expertise in Oracle Cloud modules: GL, AP, AR, FA,
+- ID: 61309944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Gurugram-Manager-Fusion-Financials-Gurugram-Oracle/61309944/
 
 **Specialist - S&P - Sourcing 4B | Genpact**
 - Location: 1401-G-India: Pegasus 2, Plot A 8A, Noida, UP | Work mode: hybrid
@@ -1843,22 +2129,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10041169 / JR10041169 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---F-A---MDM-4A_JR10041169
 
-**Senior Executive | Financial Crime | Delhi | Forensic & Financial Crime | Deloitte**
-- Location: Delhi, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | inclusive. pls make it 3 to 8 years of exp [PC1] refer to my comments at Non-NR | Score: 53
-- Experience: 3-8 yrs | Qualification: Bachelor
-- ID: 61222144 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Delhi-Senior-Executive-Financial-Crime-Delhi-Forensic-&-Financial-Crime/61222144/
-
-**Manager | D365 F&O - Functional Finance | Delhi | Emerging ERP Solutions | Deloitte**
-- Location: Delhi, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | ET&P Your work profile 10+ years of experience in leading and managing Micros | Score: 53
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: 61242344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Delhi-Manager-D365-F&O-Functional-Finance-Delhi-Emerging-ERP-Solutions/61242344/
-
 **Sr. Associate - F&A - MDM 5B | Genpact**
 - Location: 1401-G-India: Stellar, STPI, Noida | Work mode: unspecified
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -1894,14 +2164,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62730644 | Status: open (ATS verified)
 - Apply: https://careers.sunpharma.com/job/Gurgaon-Data-Coordinator/62730644/
 
-**Manager 1, Statistical Programming | Sun Pharma**
-- Location: Gurgaon, India | Work mode: unspecified
-- Posted: 2026-12-27 (6 days ago) | New today: no
-- Fit: no | discipline. Experience: 10+ years of programming experience in processing clin | Score: 49
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: 59413744 | Status: open (ATS verified)
-- Apply: https://careers.sunpharma.com/job/Gurgaon-Manager-1%2C-Statistical-Programming/59413744/
-
 **Sr. Specialist - F&A - R2R 4C | Genpact**
 - Location: 1401-G-India: Stellar, STPI, Noida | Work mode: hybrid | Also hiring in: 1401-GIPL: Centaurus by Phoenix, Floor 1 Hyderabad
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -1928,6 +2190,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043349-1 / JR10043349 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Sr-Specialist---F-A---AP-4C_JR10043349-1
 
+**Manager 1, Statistical Programming | Sun Pharma**
+- Location: Gurgaon, India | Work mode: unspecified
+- Posted: 2026-12-27 (6 days ago) | New today: no
+- Fit: no | discipline. Experience: 10+ years of programming experience in processing clin | Score: 49
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: 59413744 | Status: open (ATS verified)
+- Apply: https://careers.sunpharma.com/job/Gurgaon-Manager-1%2C-Statistical-Programming/59413744/
+
 **Strategic Account Executive | Saviynt**
 - Location: Delhi | Work mode: hybrid
 - Posted: 2026-12-29 (4 days ago) | New today: no
@@ -1935,6 +2205,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 15+ yrs | Qualification: Bachelor
 - ID: 1b00b186-ed10-4cf0-86af-a3adf6fb41da | Status: open (ATS verified)
 - Apply: https://jobs.lever.co/saviynt/1b00b186-ed10-4cf0-86af-a3adf6fb41da
+
+**Manager - Controllership - R2R 4C | Genpact**
+- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: unspecified
+- Posted: 2026-12-30 (3 days ago) | New today: no
+- Fit: no | Score: 48
+- Qualification: Bachelor
+- Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Certified Financial Analyst (CFA) - SkillabSkillab, Certified Public Accountant (CPA) - Perfekt SzolnokPerfekt Szolnok Required Skills Balance Sheet Accounting, Balance Sheet
+- ID: JR10043367 / JR10043367 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Manager---Controllership---R2R-4C_JR10043367
 
 **Talent Acquisition Solution Manager- Hyderabad | Nestle India**
 - Location: Gurgaon, India, 122016 | Work mode: unspecified
@@ -1952,15 +2231,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Qualification: Bachelor
 - ID: 1469737433 | Status: open (ATS verified)
 - Apply: https://jobdetails.nestle.com/job/Gurgaon-Senior-Officer-Brand-Operations/1469737433/
-
-**Manager - Controllership - R2R 4C | Genpact**
-- Location: 1401-G-India: Stellar, STPI, Noida | Work mode: unspecified
-- Posted: 2026-12-30 (3 days ago) | New today: no
-- Fit: no | Score: 48
-- Qualification: Bachelor
-- Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Certified Financial Analyst (CFA) - SkillabSkillab, Certified Public Accountant (CPA) - Perfekt SzolnokPerfekt Szolnok Required Skills Balance Sheet Accounting, Balance Sheet
-- ID: JR10043367 / JR10043367 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Manager---Controllership---R2R-4C_JR10043367
 
 **Training Specialist, Last Mile - Training Team | Amazon**
 - Location: Faridabad, India | Work mode: unspecified | Also hiring in: Amritsar, India; Dehradun, India; New Delhi, India
@@ -2011,16 +2281,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10638346 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10638346/team-lead-quick-commerce-f-f-center-var
 
-### Bangalore (41)
-
-**Analyst | D365 F&O - Functional Finance | Bengaluru | Emerging ERP Solutions | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: yes | ET&P Your work profile 0-3 years of experience working on Microsoft Dynamics | Score: 79
-- Experience: 0-3 yrs | Qualification: Bachelor
-- Requirements: required Any Bachelors or MBA Finance Ability to work in a multi-vendor environment. Flexible with work hours and comfortable working in an Onsite-Offshore Global Delivery Model, including travel if required. Primary Skillset: D365 F&O Finance & Accounting processes, including General Ledger,
-- ID: 61242744 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-D365-F&O-Functional-Finance-Bengaluru-Emerging-ERP-Solutions/61242744/
+### Bangalore (37)
 
 **T&T_Customer_M&C - Consultant | SEO | Bengaluru | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2048,31 +2309,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62075544 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Apex-Bengaluru-Oracle/62075544/
 
-**T&T_Customer_M&C - Consultant | Adobe Target | Bengaluru | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | Key Responsibilities: 3+ Years of experience in implementing multiple ends | Score: 71
-- Experience: 3+ yrs | Qualification: Bachelor
-- ID: 62064044 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T_Customer_M&C-Consultant-Adobe-Target-Bengaluru/62064044/
-
-**Consultant | SAP EPM: SAC Planning | Mumbai | Finance Transformation | Business Finance | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: yes | Core SAC Planning: 3+ years of hands-on experience specifically in SAP A | Score: 68
-- Experience: 3+ yrs | Qualification: Bachelor
-- Requirements: required Core SAC Planning: 3+ years of hands-on experience specifically in SAP Analytics Cloud (SAC) Planning. Advanced Logic: Expert-level knowledge of Data Actions, Advanced Formulas (Scripting), and Allocations. EPM Knowledge: Practical understanding of EPM processes (Budgeting, Forecasting,
-- ID: 62020244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-SAP-EPM-SAC-Planning-Mumbai-Finance-Transformation-Business-Finance/62020244/
-
-**T&T_ET&P_Consultant_SAP BW HANA _Bengaluru | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: yes | Key skills required 3–6 years of experience in SAP BW on HANA Hands‑on exp | Score: 68
-- Experience: 3-6 yrs | Qualification: Bachelor
-- ID: 60340644 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T_ET&P_Consultant_SAP-BW-HANA-_Bengaluru/60340644/
-
 **Vendor Consultant, Vendor Consultant | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -2089,13 +2325,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637640 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology
 
-**T&T_Customer_M&C - Consultant | Flutter | Bengaluru | Deloitte**
+**Associate Director | Oracle - FCCS | Bengaluru | Finance Transformation | Business Finance | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | & Flutter Experience: 4–8 Years Role: Flutter Engineer – Android Native Inte | Score: 63
-- Experience: 4-8 yrs | Qualification: Bachelor
-- ID: 61277544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T_Customer_M&C-Consultant-Flutter-Bengaluru/61277544/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key Responsibilities 9 -12 years of relevant experience in Oracle EPM FCCS, H | Score: 61
+- Experience: 9-12 yrs
+- ID: 60468244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Associate-Director-Oracle-FCCS-Bengaluru-Finance-Transformation-Business-Finance/60468244/
 
 **BIE, Speed Benchmarking, CXBT Capability Team | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2105,14 +2341,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637852 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637852/bie-speed-benchmarking-cxbt-capability-team
 
-**Senior Analyst | Record to Report | Bengaluru Eco space | Finance Transformation | Finance Operate | Deloitte**
-- Location: Bengaluru Eco space, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | Accounting, Finance. · 4-6 years of proven experience in financial accounting | Score: 58
-- Experience: 4-6 yrs | Qualification: Bachelor
-- Requirements: Bachelor’s degree in Accounting, Finance. · 4-6 years of proven experience in financial accounting, reporting, and analysis. · Strong understanding of accounting principles, financial reporting, and internal controls. · Proficiency in accounting software and Microsoft Excel (experience with ERP
-- ID: 62066444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Eco-space-Senior-Analyst-Record-to-Report-Bengaluru-Eco-space-Finance-Transformation-Finance-Operate/62066444/
+**Associate Director | L&D | Bengaluru | Talent | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 59
+- Qualification: Bachelor
+- Requirements: Proactive, self-motivated and demonstrated ability to work independently and virtually with minimal guidance. · Extremely strong attention to detail and work ethic. · Ability to deal with ambiguity, and proactively address change in direction and friction points. · Demonstrated experience leading
+- ID: 60437244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Associate-Director-L&D-Bengaluru-Talent/60437244/
 
 **Associate Director | APS - Kinaxis | Bengaluru | Supply Chain & Network Operations | Deloitte**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -2128,6 +2364,40 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Fit: unknown | Score: 57
 - ID: 1371175166 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/DC-Purchase-Bang/1371175166/
+
+**Manager | Oracle Design Experience | Bengaluru | Oracle | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key Skills Required 12+ years of experience in front-end development, with | Score: 56
+- Experience: 12+ yrs | Qualification: Bachelor
+- Requirements: Required 12+ years of experience in front-end development, with strong expertise in Angular 18+ and the latest Angular versions and features. Strong knowledge of modern Angular capabilities, including Signals, standalone components, built-in control flow, deferrable views, and performance
+- ID: 62086244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Manager-Oracle-Design-Experience-Bengaluru-Oracle/62086244/
+
+**Senior Consultant | OCRP - Peoplesoft | Bengaluru | Oracle | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key Skill Required 5+ years of expertise in implementing, supporting, en | Score: 56
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: 60460444 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-OCRP-Peoplesoft-Bengaluru-Oracle/60460444/
+
+**Senior Consultant | Oracle Design Experience | Bengaluru | Oracle | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | acceptance criteria. 5+ years of experience in front-end development, with | Score: 56
+- Experience: 5+ yrs | Qualification: Bachelor
+- Requirements: Required Drive AI-native development using GitHub Copilot, Claude, Devin, or equivalent AI-powered development tools. Define and maintain coding rules, repository instructions, project guidelines, and AI agent workflows. Promote PRD-driven and specification-driven development, translating
+- ID: 62086644 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-Oracle-Design-Experience-Bengaluru-Oracle/62086644/
+
+**ESG Sales Manager (India) | Broadcom**
+- Location: IND-Bangalore-Kalyani Vista II | Work mode: unspecified
+- Posted: 2027-01-01 (1 days ago) | New today: yes
+- Fit: no | : Bachelors and 5+ years of related experience or Masters degree and | Score: 53
+- Experience: 5+ yrs | Qualification: Bachelor
+- ID: R028482 / R028482 | Status: open (ATS verified)
+- Apply: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Kalyani-Vista-II/ESG-Sales-Manager--India-_R028482
 
 **Manager - Battery Pack & MCU | Mahindra**
 - Location: Bangalore, BLR Plant & IC, India | Work mode: unspecified
@@ -2161,23 +2431,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62076744 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Executive-Income-Tax-Laws-Mumbai-Business-Tax/62076744/
 
-**T&T_Customer_M&C - Consultant | AEP and Real-Time CDP | Bengaluru | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | (Mandatory — 5 Years) 5+ yrs hands-on AEP across schema design, ingestion | Score: 53
-- Experience: 5 yrs | Qualification: Bachelor
-- ID: 62062544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T_Customer_M&C-Consultant-AEP-and-Real-Time-CDP-Bengaluru/62062544/
-
-**T&T_Customer_M&C - Senior Consultant | Adobe Journey Optimizer (AJO) | Bengaluru | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: no | with 5+ years of experience in digital marketing technolog | Score: 53
-- Experience: 5+ yrs | Qualification: Bachelor
-- Requirements: Adobe Certified Professional or Expert certifications in Adobe Journey Optimizer or Adobe Experience Platform. Experience with Adobe Target personalization. Experience with Adobe Campaign migration projects. Knowledge of customer identity management and consent management. Familiarity with
-- ID: 62064444 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T_Customer_M&C-Senior-Consultant-Adobe-Journey-Optimizer-%28AJO%29-Bengaluru/62064444/
-
 **Senior Treasury Analyst, Regional Treasury Center APAC | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-31 (2 days ago) | New today: no
@@ -2194,14 +2447,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelor’s degree in electrical engineering / Electronics Engineering / Mechatronics. General Requirements Good understanding of EV3 – Wheeler architecture and systems Strong understanding of: Suspension, Steering, Braking System Chassis and Structural Components Powertrain and Driveline Components
 - ID: 1461999000 | Status: open (ATS verified)
 - Apply: https://jobs.mahindracareers.com/job/Bangalore-Deputy-Manager-Field-Engineer-PE-BLR/1461999000/
-
-**Senior Consultant | D365 F&O - Functional Finance | Bengaluru | Emerging ERP Solutions | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | ET&P Your work profile 5+ years of experience in leading and managing Micros | Score: 50
-- Experience: 5+ yrs | Qualification: Bachelor
-- ID: 61242544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-D365-F&O-Functional-Finance-Bengaluru-Emerging-ERP-Solutions/61242544/
 
 **Product Manager II - Rize   | Razorpay**
 - Location: Bengaluru | Work mode: unspecified
@@ -2229,14 +2474,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering Certifications Anaplan Certified Solution Architect - Anaplan, Anaplan Level 1 Certification - Anaplan, Anaplan Level 2 Certification - Anaplan Required Skills
 - ID: JR10043324-1 / JR10043324 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Lead-Consultant--EPM-4B_JR10043324-1
-
-**Senior Consultant | Finance | Bengaluru | SAP | DSA Practice | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | Score: 48
-- Qualification: Bachelor
-- ID: 62037644 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-Finance-Bengaluru-SAP-DSA-Practice/62037644/
 
 **Accounts Officer | Trent**
 - Location: Bangalore, Karnataka, India | Work mode: unspecified
@@ -2325,6 +2562,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 8998482002 / 1106 | Status: open (ATS verified)
 - Apply: https://job-boards.greenhouse.io/fictiv/jobs/8998482002
 
+**BGSW_SAP_Controlling_Consultant | Bosch**
+- Location: bangalore, India | Work mode: unspecified
+- Posted: 2026-12-26 (7 days ago) | New today: no
+- Fit: no | region. Any location 7+ Years Proven experience as an SAP Functional Consu | Score: 41
+- Experience: 7+ yrs | Qualification: Bachelor
+- ID: 744000169000548 | Status: open (ATS verified)
+- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169000548
+
 **Senior Manager, Technical Consulting - Claudeforce / AIForce | Salesforce**
 - Location: India - Bangalore India - Hyderabad India | Work mode: unspecified
 - Posted: 2026-12-28 (5 days ago) | New today: no
@@ -2334,14 +2579,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR372345-1 / JR372345 | Status: open (ATS verified)
 - Apply: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1
 
-**BGSW_SAP_Controlling_Consultant | Bosch**
-- Location: bangalore, India | Work mode: unspecified
-- Posted: 2026-12-26 (7 days ago) | New today: no
-- Fit: no | region. Any location 7+ Years Proven experience as an SAP Functional Consu | Score: 41
-- Experience: 7+ yrs | Qualification: Bachelor
-- ID: 744000169000548 | Status: open (ATS verified)
-- Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169000548
-
 **Senior Product Manager, Technical | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
 - Posted: 2026-12-26 (7 days ago) | New today: no
@@ -2350,7 +2587,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637633 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical
 
-### Chennai (9)
+### Chennai (14)
 
 **GODOWN OFFICERS | DMart**
 - Location: Chennai, Chennai, Tamil Nadu, India | Work mode: unspecified | Also hiring in: Amritsar, Amritsar, Punjab, India; Chennai, Tamil Nadu, India
@@ -2386,6 +2623,50 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Required Overall 10+ years of experience in End-to-End Supply Chain Management, with a minimum of 2 years in Oracle Fusion Cloud. Bachelor’s or master’s degree or related fields. Strong knowledge of Oracle Fusion Maintenance module. Hands-on experience in Oracle Fusion Maintenance setups and
 - ID: 62081544 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Chennai-Associate-Director-EBS-SCM-Chennai-Oracle/62081544/
+
+**Senior Manager (l5) - Territory Sales Manager CV Passenger | Tata Motors**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience 4-7 years of experience in Sales & Marketing preferabl | Score: 58
+- Experience: 4-7 yrs | Qualification: Bachelor
+- ID: 927392401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Chennai-Senior-Manager-%28l5%29-Territory-Sales-Manager-CV-Passenger/927392401/
+
+**Senior Team Lead | EBS SCM | Chennai | Deloitte**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | or master’s degree 5+ years of experience in Oracle EBS SCM Costing modu | Score: 58
+- Experience: 5+ yrs | Qualification: Bachelor
+- Requirements: required Education : Any bachelor’s or master’s degree 5+ years of experience in Oracle EBS SCM Costing modules, with a minimum of 3 years in Oracle EBS. Excellent problem-solving abilities, communication skills, and client-facing experience. Oracle certification in Manufacturing/Costing
+- ID: 60467544 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Chennai-Senior-Team-Lead-EBS-SCM-Chennai/60467544/
+
+**Delivery Manager | EBS SCM | Chennai | Oracle | Deloitte**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | or Master’s Degree 8+ years of experience in Oracle EBS SCM Costing modu | Score: 58
+- Experience: 8+ yrs | Qualification: Bachelor
+- Requirements: required Education - Any Bachelor’s or Master’s Degree 8+ years of experience in Oracle EBS SCM Costing modules, with a minimum of 5 years in Oracle EBS. Excellent problem-solving abilities, communication skills, and client-facing experience. Oracle certification in Manufacturing/Costing
+- ID: 60467444 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Chennai-Delivery-Manager-EBS-SCM-Chennai-Oracle/60467444/
+
+**Delivery Manager | EBS Financial | Chennai | Oracle | Deloitte**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Methodology (AIM). 5+ years of experience in Oracle EBS Financials with | Score: 58
+- Experience: 5+ yrs | Qualification: Bachelor
+- Requirements: required Education - Any Bachelor’s or Master’s degree Lead and support Oracle EBS Financials modules (General Ledger, Accounts Payable, Accounts Receivable, Fixed Assets, Cash Management, India Taxation, etc.). Added advantage to the candidate having the ability to lead the enhancement,
+- ID: 60467044 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Chennai-Delivery-Manager-EBS-Financial-Chennai-Oracle/60467044/
+
+**Senior Team Lead | EBS Financial | Chennai | Oracle | Deloitte**
+- Location: Chennai, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Methodology (AIM). 5+ years of experience in Oracle EBS Financials with | Score: 58
+- Experience: 5+ yrs | Qualification: Bachelor
+- Requirements: required Subject matter expert to support Oracle EBS Financials modules (General Ledger, Accounts Payable, Accounts Receivable, Fixed Assets, Cash Management, India Taxation, etc.). Added advantage to the candidate having the ability to lead the enhancement, implementation, and configuration of
+- ID: 60467244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Chennai-Senior-Team-Lead-EBS-Financial-Chennai-Oracle/60467244/
 
 **Platform Program Manager - Domestic | Mahindra**
 - Location: Chennai, Chennai-MRV(FD), India | Work mode: unspecified
@@ -2430,16 +2711,23 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1370996166 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/EXECUTIVE-FLOOR_NON-CORE-GMTS-Chen/1370996166/
 
-### Kolkata (2)
+### Kolkata (3)
 
-**Consultant | Anaplan | Kolkata | Finance Transformation | Business Finance | Deloitte**
+**Std- Customer Support Manager | Tata Motors**
 - Location: Kolkata, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: yes | Key skills required 0-3 years of hands-on experience in Anaplan model deve | Score: 75
-- Experience: 0-3 yrs | Qualification: Bachelor
-- Requirements: required 0-3 years of hands-on experience in Anaplan model development, solution design, and implementation. Strong experience in leading end-to-end Anaplan or SCM projects. Excellent stakeholder management and client-facing communication skills. Proven experience in sprint management, solution
-- ID: 61240244 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Kolkata-Consultant-Anaplan-Kolkata-Finance-Transformation-Business-Finance/61240244/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Transport Undertaking) 3-7 years of experience in a technical and/or customer | Score: 57
+- Experience: 3-7 yrs | Qualification: Bachelor
+- ID: 925871301 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Kolkata-Std-Customer-Support-Manager/925871301/
+
+**Sr Manager(L5) -Parts Institutional sales | Tata Motors**
+- Location: Kolkata, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience : 1. 10 years 2. Experience in Automobile Industry 3. Prod | Score: 57
+- Experience: 10 yrs | Qualification: Bachelor
+- ID: 926631101 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Kolkata-Sr-Manager%28L5%29-Parts-Institutional-sales/926631101/
 
 **Sr. Territory Manager - Service | Mahindra**
 - Location: Kolkata, Kolkata, India | Work mode: unspecified
@@ -2449,7 +2737,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1461775000 | Status: open (ATS verified)
 - Apply: https://jobs.mahindracareers.com/job/Kolkata-Sr_-Territory-Manager-Service-Kolk/1461775000/
 
-### Hyderabad (21)
+### Hyderabad (23)
+
+**Analyst | MES/PLM | Hyderabad | Supply Chain & Network Operations | Deloitte**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | work profile Required: 1 to 3 years of Windchill Experience Basic knowledge on W | Score: 86
+- Experience: 1-3 yrs | Qualification: Bachelor
+- ID: 62091644 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Analyst-MESPLM-Hyderabad-Supply-Chain-&-Network-Operations/62091644/
 
 **BIE II, GCOI | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2484,14 +2780,29 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10021664 / JR10021664 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Service-Delivery-Leader---F-A---R2R-3_JR10021664
 
-**Lead Senior Associate | Engineering Foundry & Managed Services | Hyderabad | Engineering as a Servic | Deloitte**
+**Senior Manager (l5) - Territory Sales Manager HCV | Tata Motors**
 - Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | resource with 1.8+ years of Guidewire Experience (PolicyCenter/Billin | Score: 56
-- Experience: 8+ yrs | Qualification: Bachelor
-- Requirements: Must Have Skills/Project Experience/Certifications: · 2 - 3 years of hands-on experience in Guidewire Configuration / Integration · Should have Platform Upgrade Experience · Hands-on experience with GOSU, Web Services and XML · Should be able to understand GW Integration / Configuration concepts ·
-- ID: 53288544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Lead-Senior-Associate-Engineering-Foundry-&-Managed-Services-Hyderabad-Engineering-as-a-Servic/53288544/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience 4-7 years of experience in Sales & Marketing preferabl | Score: 57
+- Experience: 4-7 yrs | Qualification: Bachelor
+- ID: 927392301 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Hyderabad-Senior-Manager-%28l5%29-Territory-Sales-Manager-HCV/927392301/
+
+**Senior Manager(L5) - Territory Sales Manager SCV Neev Sales | Tata Motors**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience 4-7 years of experience in Sales & Marketing preferabl | Score: 57
+- Experience: 4-7 yrs | Qualification: Bachelor
+- ID: 927393501 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Hyderabad-Senior-Manager%28L5%29-Territory-Sales-Manager-SCV-Neev-Sales/927393501/
+
+**Senior Manager(L5) - Territory Sales Manager SCV | Tata Motors**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Work Experience 4-7 years of experience in Sales & Marketing preferabl | Score: 57
+- Experience: 4-7 yrs | Qualification: Bachelor
+- ID: 927393901 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Hyderabad-Senior-Manager%28L5%29-Territory-Sales-Manager-SCV/927393901/
 
 **Manager | Product Manager | Hyderabad | Engineering as a Service/ Operate | Deloitte**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2538,15 +2849,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043304 / JR10043304 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Specialist---Procurement-4B_JR10043304
 
-**Assistant Manager | Engineering Foundry & Managed Services | Hyderabad | Engineering as a Service/ O | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: no | 6 - 10 years of hands-on experience in Guidewire Configur | Score: 51
-- Experience: 6-10 yrs | Qualification: Bachelor
-- Requirements: Must Have Skills/Project Experience/Certifications: 6 - 10 years of hands-on experience in Guidewire Configuration / Integration Experience on functional and technical systems analysis & design, system architectural design, presentation, process interfaces design, process flow design, and system
-- ID: 61182844 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Assistant-Manager-Engineering-Foundry-&-Managed-Services-Hyderabad-Engineering-as-a-Service-O/61182844/
-
 **Program Manager, II | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -2554,14 +2856,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs | Qualification: Bachelor
 - ID: 10639287 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10639287/program-manager-ii
-
-**BD Manager - BESS | Mahindra**
-- Location: Hyderabad, Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-30 (3 days ago) | New today: no
-- Fit: no | Experience 8-10 years of experience in channel sales, distribution | Score: 48
-- Experience: 8-10 yrs | Qualification: Bachelor
-- ID: 1461774900 | Status: open (ATS verified)
-- Apply: https://jobs.mahindracareers.com/job/Hyderabad-BD-Manager-BESS-Hyde/1461774900/
 
 **Sr. Associate - Customer Care - Sales & Support 5B | Genpact**
 - Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: unspecified
@@ -2572,6 +2866,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043311 / JR10043311 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Associate---Customer-Care---Sales---Support-5B_JR10043311
 
+**BD Manager - BESS | Mahindra**
+- Location: Hyderabad, Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-30 (3 days ago) | New today: no
+- Fit: no | Experience 8-10 years of experience in channel sales, distribution | Score: 48
+- Experience: 8-10 yrs | Qualification: Bachelor
+- ID: 1461774900 | Status: open (ATS verified)
+- Apply: https://jobs.mahindracareers.com/job/Hyderabad-BD-Manager-BESS-Hyde/1461774900/
+
 **Sr. Director, EPM | Genpact**
 - Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: hybrid
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -2581,14 +2883,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043358 / JR10043358 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Director--EPM-2_JR10043358
 
-**Program Manager I, Last Mile Analytics & Quality (LMAQ) | Amazon**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2026-12-28 (5 days ago) | New today: no
-- Fit: no | - 2+ years of program or project management experience | Score: 43
-- Experience: 2+ yrs | Qualification: Bachelor
-- ID: 10637674 | Status: open (listed in employer's live search)
-- Apply: https://www.amazon.jobs/en/jobs/10637674/program-manager-i-last-mile-analytics-quality-lmaq
-
 **Front Line Manager - Customer Care - Sales & Support 4C | Genpact**
 - Location: 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad | Work mode: unspecified
 - Posted: 2026-12-29 (4 days ago) | New today: no
@@ -2597,6 +2891,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelors - Business Administration, Bachelors - Communication, Bachelors - Marketing, Bachelors - Sales, Masters - Marketing Certifications ITIL Foundation Certificate in IT Service Management - AxelosAxelos Required Skills Customer Care, Customer Service, People Leadership, Process Mining, Sales,
 - ID: JR10043310 / JR10043310 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Front-Line-Manager---Customer-Care---Sales---Support-4C_JR10043310
+
+**Program Manager I, Last Mile Analytics & Quality (LMAQ) | Amazon**
+- Location: Hyderabad, India | Work mode: unspecified
+- Posted: 2026-12-28 (5 days ago) | New today: no
+- Fit: no | - 2+ years of program or project management experience | Score: 43
+- Experience: 2+ yrs | Qualification: Bachelor
+- ID: 10637674 | Status: open (listed in employer's live search)
+- Apply: https://www.amazon.jobs/en/jobs/10637674/program-manager-i-last-mile-analytics-quality-lmaq
 
 **Technical Integration Lead | DoorDash India**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -2631,7 +2933,33 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 10637798 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637798/ahs-sr-specialist-english-german-account-health-support
 
-### Ahmedabad (1)
+### Ahmedabad (4)
+
+**Manager | Fusion Financials - (AP, AR, GL, CM, FA, i-Expense) | Ahmedabad | Oracle | Deloitte**
+- Location: Ahmedabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | related fields. Minimum 9 years of Oracle Financials experience, with at lea | Score: 62
+- Experience: 9 yrs | Qualification: Bachelor
+- Requirements: Required Bachelor’s or master’s degree or related fields. Minimum 9 years of Oracle Financials experience, with at least 5 Oracle Cloud Finance implementations. Strong functional expertise in Oracle Cloud modules: GL, AP, AR, FA, CM, Tax, Expenses, and SLA. Good understanding of financial
+- ID: 61309644 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Manager-Fusion-Financials-%28AP%2C-AR%2C-GL%2C-CM%2C-FA%2C-i-Expense%29-Ahmedabad-Oracle/61309644/
+
+**Senior Consultant | Oracle - EPBCS | Ahmedabad | Finance Transformation | Business Finance | Deloitte**
+- Location: Ahmedabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Key Skills Required 7–10 years of experience in Oracle EPM solutions, with | Score: 57
+- Experience: 7-10 yrs | Qualification: Bachelor
+- ID: 62108044 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-Oracle-EPBCS-Ahmedabad-Finance-Transformation-Business-Finance/62108044/
+
+**Manager | Fusion Financials | Ahmedabad | Oracle | Deloitte**
+- Location: Ahmedabad, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | related fields. Minimum 9 years of Oracle Financials experience, with at lea | Score: 57
+- Experience: 9 yrs | Qualification: Bachelor
+- Requirements: Required Bachelor’s or master’s degree or related fields. Minimum 9 years of Oracle Financials experience, with at least 2 Oracle Cloud Finance implementations. Experience in Oracle Financials and Project Portfolio Management PPM Strong functional expertise in Oracle Cloud modules: GL, AP, AR, FA,
+- ID: 61309744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Manager-Fusion-Financials-Ahmedabad-Oracle/61309744/
 
 **Sales Officer | Trent**
 - Location: W377-Ahmedabad-Gujarat (W377), Gujarat, India | Work mode: unspecified
@@ -2640,7 +2968,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62734544 | Status: open (ATS verified)
 - Apply: https://careers.trentlimited.com/job/W377-Ahmedabad-Gujarat-%28W377%29-Sales-Officer-Guja/62734544/
 
-### Other India (52)
+### Other India (54)
 
 **Management Associate (Grade 2) | Sun Pharma**
 - Location: Halol, India | Work mode: unspecified
@@ -2721,6 +3049,15 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 62753944 | Status: open (ATS verified)
 - Apply: https://careers.trentlimited.com/job/Westside-sale-associate-part-t-Sales-Associate-Part-Time-Guja/62753944/
 
+**Service Delivery Leader - Banking & Capital Market 3 | Genpact**
+- Location: 1401-G-India: JLN Marg, STPI, Jaipur | Work mode: unspecified
+- Posted: 2026-12-31 (2 days ago) | New today: no
+- Fit: unknown | Score: 54
+- Qualification: Bachelor
+- Requirements: Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Business Administration, Masters - Business Analytics Certifications CCP – Certified Credit Professional - Credit Institute of CanadaCredit Institute of Canada, Certified Financial Analyst (CFA) - SkillabSkillab, Certified
+- ID: JR10035290 / JR10035290 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Service-Delivery-Leader---Banking---Capital-Market-3_JR10035290
+
 **Officer | Sun Pharma**
 - Location: Baska, India | Work mode: unspecified | Also hiring in: Ahilyanagar, India; Halol, India
 - Posted: 2026-12-31 (2 days ago) | New today: no
@@ -2743,14 +3080,21 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1372192866 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/ACCOUNTS-OFFICERS-Vija/1372192866/
 
-**Service Delivery Leader - Banking & Capital Market 3 | Genpact**
-- Location: 1401-G-India: JLN Marg, STPI, Jaipur | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: unknown | Score: 54
-- Qualification: Bachelor
-- Requirements: Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Business Administration, Masters - Business Analytics Certifications CCP – Certified Credit Professional - Credit Institute of CanadaCredit Institute of Canada, Certified Financial Analyst (CFA) - SkillabSkillab, Certified
-- ID: JR10035290 / JR10035290 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Service-Delivery-Leader---Banking---Capital-Market-3_JR10035290
+**Manager Production Planner | Sun Pharma**
+- Location: Guwahati, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Experience Tenure : : 15 to 18 years Your Success Matters to Us At Sun Pharma, yo | Score: 53
+- Experience: 15-18 yrs | Qualification: Bachelor
+- ID: 61315744 | Status: open (ATS verified)
+- Apply: https://careers.sunpharma.com/job/Guwahati-Manager-Production-Planner/61315744/
+
+**Senior Manager (L5) - TSM-TMA | Tata Motors**
+- Location: Kochi, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | MBA Work Experience 3 - 6 Years( preferable from pre owned car business) Tat | Score: 53
+- Experience: 3-6 yrs | Qualification: Bachelor
+- ID: 925751401 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Kochi-Senior-Manager-%28L5%29-TSM-TMA/925751401/
 
 **IN_RBIN_Area Sales Manager_Siliguri (Power Tools) | Bosch**
 - Location: Siliguri, WB, India | Work mode: unspecified
@@ -2759,6 +3103,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4-8 yrs | Qualification: Bachelor
 - ID: 744000169196039 | Status: open (ATS verified)
 - Apply: https://jobs.smartrecruiters.com/BoschGroup/744000169196039
+
+**Deputy General Manager (L4) - Painting | Tata Motors**
+- Location: MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: no | Score: 51
+- Qualification: Bachelor
+- ID: 855261901 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Bhurai-In-Deputy-General-Manager-%28L4%29-Painting-MH/855261901/
 
 **STORE / DC HR OFFICERS | DMart**
 - Location: Raipur, Raipur, Chhattisgarh, India | Work mode: unspecified | Also hiring in: Coimbatore, Tamil Nadu, India
@@ -2856,14 +3208,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1462001200 | Status: open (ATS verified)
 - Apply: https://jobs.mahindracareers.com/job/Chakan-Deputy-Manager-TA-assembly-Chak/1462001200/
 
-**Manager | OT- Change Management | Coimbatore | Organizational Transformation | Deloitte**
-- Location: Coimbatore, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: yes
-- Fit: no | decision-making. 10+ years of experience in Learning, Organizational Ch | Score: 47
-- Experience: 10+ yrs | Qualification: Bachelor
-- Requirements: required Education: Any Bachelor's / master's degree Proficient in MS Office Suite (Excel, PowerPoint, Word, Outlook, SharePoint, Teams) for communication, reporting, analysis, and project management. Experienced in using collaboration tools (e.g., MS Teams, Miro) and knowledge-sharing platforms to
-- ID: 61241844 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Coimbatore-Manager-OT-Change-Management-Coimbatore-Organizational-Transformation/61241844/
+**Sr. Associate - F&A - R2R 5B | Genpact**
+- Location: 1401-G-India: E-145/146, Sitapura, STPI, Jaipur | Work mode: hybrid
+- Posted: 2026-12-29 (4 days ago) | New today: no
+- Fit: no | Score: 45
+- Qualification: Bachelor
+- ID: JR10043334 / JR10043334 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-E-145146-Sitapura-STPI-Jaipur/Sr-Associate---F-A---R2R-5B_JR10043334
 
 **Universal Position | Sun Pharma**
 - Location: Baska, India | Work mode: unspecified
@@ -2893,13 +3244,13 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1372099566 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/EXECUTIVE-FLOOR_CORE-FMCG-NFOOD-Sura/1372099566/
 
-**Sr. Associate - F&A - R2R 5B | Genpact**
-- Location: 1401-G-India: E-145/146, Sitapura, STPI, Jaipur | Work mode: hybrid
+**Sr. Associate - F&A - AP 5B | Genpact**
+- Location: 1401-G-India: Indiabulls Mega Mall, Jodhpur, RJ | Work mode: unspecified
 - Posted: 2026-12-29 (4 days ago) | New today: no
-- Fit: no | Score: 45
+- Fit: no | Score: 44
 - Qualification: Bachelor
-- ID: JR10043334 / JR10043334 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-E-145146-Sitapura-STPI-Jaipur/Sr-Associate---F-A---R2R-5B_JR10043334
+- ID: JR10031206 / JR10031206 | Status: open (ATS verified)
+- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Indiabulls-Mega-Mall-Jodhpur-RJ/Sr-Associate---F-A---AP-5B_JR10031206
 
 **Sr. Executive - Project Management | Sun Pharma**
 - Location: Baroda, India | Work mode: unspecified
@@ -2973,22 +3324,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1372179866 | Status: open (ATS verified)
 - Apply: https://careers.dmartindia.com/ASL/job/CASH-OFFICERS-Nash/1372179866/
 
-**Sr. Associate - F&A - AP 5B | Genpact**
-- Location: 1401-G-India: Indiabulls Mega Mall, Jodhpur, RJ | Work mode: unspecified
-- Posted: 2026-12-29 (4 days ago) | New today: no
-- Fit: no | Score: 44
-- Qualification: Bachelor
-- ID: JR10031206 / JR10031206 | Status: open (ATS verified)
-- Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Indiabulls-Mega-Mall-Jodhpur-RJ/Sr-Associate---F-A---AP-5B_JR10031206
-
-**STORE MANAGER TRAINEE | DMart**
-- Location: Coimbatore, Coimbatore, Tamil Nadu, India | Work mode: unspecified
-- Posted: 2026-12-27 (6 days ago) | New today: no
-- Fit: no | Experience 10+ Years Position Reporting to Area Manager Job Respo | Score: 43
-- Experience: 10+ yrs | Qualification: Bachelor
-- ID: 1371017866 | Status: open (ATS verified)
-- Apply: https://careers.dmartindia.com/ASL/job/Coimbatore-STORE-MANAGER-TRAINEE-Coim/1371017866/
-
 **Front Line Manager - F&A - R2R 4B | Genpact**
 - Location: 1401-G-India: E-145/146, Sitapura, STPI, Jaipur | Work mode: hybrid
 - Posted: 2026-12-30 (3 days ago) | New today: no
@@ -2997,6 +3332,14 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Requirements: Bachelors - Accounting, Bachelors - Commerce, Bachelors - Economics, Bachelors - Finance, Masters - Finance Certifications Certified Financial Analyst (CFA) - SkillabSkillab, Financial Risk Manager (FRM) - LinkedIn LearningLinkedIn Learning Required Skills Financial Analysis Reporting, Record To
 - ID: JR10043396 / JR10043396 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-E-145146-Sitapura-STPI-Jaipur/Front-Line-Manager---F-A---R2R-4B_JR10043396
+
+**STORE MANAGER TRAINEE | DMart**
+- Location: Coimbatore, Coimbatore, Tamil Nadu, India | Work mode: unspecified
+- Posted: 2026-12-27 (6 days ago) | New today: no
+- Fit: no | Experience 10+ Years Position Reporting to Area Manager Job Respo | Score: 43
+- Experience: 10+ yrs | Qualification: Bachelor
+- ID: 1371017866 | Status: open (ATS verified)
+- Apply: https://careers.dmartindia.com/ASL/job/Coimbatore-STORE-MANAGER-TRAINEE-Coim/1371017866/
 
 **IN_RBIN_Plant Physical Logistics and Packaging_GanP | Bosch**
 - Location: Gangaikondan, TN, India | Work mode: unspecified

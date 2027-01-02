@@ -1,16 +1,7 @@
-# SERVE ranked list: IT / Software jobs (0-5 years), collected 2027-01-02 01:16 UTC
-8 jobs, best score first: 4 from today/yesterday, 4 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: IT / Software jobs (0-5 years), collected 2027-01-02 03:32 UTC
+8 jobs, best score first: 5 from today/yesterday, 3 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
-1. **Associate | Full Stack Developer | Hyderabad | Engineering as a Service/ Operate | Deloitte**
-   - Hyderabad, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2027-01-01 (1 days ago) | fresh | Score 83
-   - Fit: yes | work experience. 1-3 years of relevant experience in software engineeri
-   - Experience: 1-3 yrs | Qualification: Bachelor
-   - Requirements: Bachelor's degree or equivalent work experience. 1-3 years of relevant experience in software engineering. Preferred Skills/Experience: Experience developing maintainable, extensible, and testable distributed systems. Hands-on experience with Node, NPM, and React framework, producing secure
-   - ID: 62078044 | open (ATS verified)
-   - Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Associate-Full-Stack-Developer-Hyderabad-Engineering-as-a-Service-Operate/62078044/
-
-2. **Engineer - Body Systems CoE | Mahindra**
+1. **Engineer - Body Systems CoE | Mahindra**
    - Chennai, Chennai-MRV-AD, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2027-01-01 (1 days ago) | fresh | Score 79
    - Fit: yes | initiatives Experience 2-3 years Industry Preferred Qualifications Graduate/P
@@ -18,15 +9,15 @@
    - ID: 1455472900 | open (ATS verified)
    - Apply: https://jobs.mahindracareers.com/job/Chennai-Engineer-Body-Systems-CoE-Chen/1455472900/
 
-3. **Consultant | SAP Treasury | Mumbai | SAP | DSA Consumer & TMT | Deloitte**
-   - Mumbai, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2027-01-01 (1 days ago) | fresh | Score 76 | second job
-   - Fit: yes | Key Requirements 4-6 years of hands-on SAP Treasury and Risk Management
-   - Experience: 4-6 yrs | Qualification: Bachelor
-   - ID: 60409044 | open (ATS verified)
-   - Apply: https://southasiacareers.deloitte.com/job/Mumbai-Consultant-SAP-Treasury-Mumbai-SAP-DSA-Consumer-&-TMT/60409044/
+2. **Durability and Reliability PAT Engineer | Tata Motors**
+   - Pune, MH, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 77
+   - Fit: unknown
+   - Qualification: Bachelor
+   - ID: 925755001 | open (ATS verified)
+   - Apply: https://careers.tatamotors.com/job/Pune-Durability-and-Reliability-PAT-Engineer-MH/925755001/
 
-4. **Executive - SAP SD | Sun Pharma**
+3. **Executive - SAP SD | Sun Pharma**
    - Mumbai, India | Work mode: unspecified | Section: IT / Software
    - Posted: 2026-12-28 (5 days ago) | fallback | Score 72
    - Fit: yes | Experience 3 – 5+ years of experience in SAP SD functional. SAP SD C
@@ -34,13 +25,23 @@
    - ID: 54015044 | open (ATS verified)
    - Apply: https://careers.sunpharma.com/job/Mumbai-Executive-SAP-SD/54015044/
 
-5. **Executive - Engineering - Plant maintenance | Sun Pharma**
-   - Halol, India | Work mode: unspecified | Section: IT / Software
-   - Posted: 2026-12-26 (7 days ago) | fallback | Score 62 | second job
-   - Fit: yes | – BE Experience – 2+ years Person has responsibilities of Level Summary
-   - Experience: 2+ yrs | Qualification: Bachelor
-   - ID: 61908344 | open (ATS verified)
-   - Apply: https://careers.sunpharma.com/job/Halol-Executive-Engineering-Plant-maintenance/61908344/
+4. **Analyst | SAP Compliance - All SAP modules | Kolkata | SAP | DSA Oil, Gas and Utilities | Deloitte**
+   - Kolkata, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 69
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: required: Education Any Bachelor’s/Master’s Incident Management Receive, log, categorize, prioritize, and assign incidents in the ITSM tool. Service Request Management Register and route access requests, user queries, password-related requests and standard service requests. Initial Troubleshooting
+   - ID: 62097844 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Kolkata-Analyst-SAP-Compliance-All-SAP-modules-Kolkata-SAP-DSA-Oil%2C-Gas-and-Utilities/62097844/
+
+5. **Consultant | SAP SD | Bengaluru | SAP | DSA Consumer & TMT | Deloitte**
+   - Bengaluru, India | Work mode: unspecified | Section: IT / Software
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 63 | second job
+   - Fit: unknown
+   - Qualification: Bachelor
+   - Requirements: Required SAP SD Solution Delivery Lead the design, configuration, implementation, and support of SAP SD solutions across multiple business functions and industry domains. Own end-to-end Order-to-Cash processes including: Inquiry and Quotation Management Sales Order Processing Delivery Processing
+   - ID: 60441744 | open (ATS verified)
+   - Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-SAP-SD-Bengaluru-SAP-DSA-Consumer-&-TMT/60441744/
 
 6. **Developer, Enterprise Applications 5B | Genpact**
    - 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid | Section: IT / Software

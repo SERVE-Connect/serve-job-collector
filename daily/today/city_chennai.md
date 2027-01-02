@@ -1,5 +1,5 @@
-# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2027-01-02 01:16 UTC
-6 jobs, best score first: 4 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
+# SERVE ranked list: Jobs in Chennai (all domains, all experience levels), collected 2027-01-02 03:32 UTC
+7 jobs, best score first: 5 from today/yesterday, 2 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Engineer - Body Systems CoE | Mahindra**
    - Chennai, Chennai-MRV-AD, India | Work mode: unspecified | Section: IT / Software
@@ -44,7 +44,15 @@
    - ID: 62081544 | open (ATS verified)
    - Apply: https://southasiacareers.deloitte.com/job/Chennai-Associate-Director-EBS-SCM-Chennai-Oracle/62081544/
 
-6. **Platform Program Manager - Domestic | Mahindra**
+6. **Senior Manager (l5) - Territory Sales Manager CV Passenger | Tata Motors**
+   - Chennai, India | Work mode: unspecified | Section: Non-IT / Other
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 58
+   - Fit: no | Work Experience 4-7 years of experience in Sales & Marketing preferabl
+   - Experience: 4-7 yrs | Qualification: Bachelor
+   - ID: 927392401 | open (ATS verified)
+   - Apply: https://careers.tatamotors.com/job/Chennai-Senior-Manager-%28l5%29-Territory-Sales-Manager-CV-Passenger/927392401/
+
+7. **Platform Program Manager - Domestic | Mahindra**
    - Chennai, Chennai-MRV(FD), India | Work mode: unspecified | Section: Non-IT / Other
    - Posted: 2027-01-01 (1 days ago) | fresh | Score 55 | second job
    - Fit: no | ideally exceeding 15 years, within the automotive or related sectors. P

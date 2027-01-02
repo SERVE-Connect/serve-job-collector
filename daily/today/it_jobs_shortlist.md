@@ -1,21 +1,23 @@
-# SERVE jobs, collected 2027-01-02 01:16 UTC
-Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 24. Full list: jobs_latest.md
+# SERVE jobs, collected 2027-01-02 03:32 UTC
+Shortlist: IT sections only, fit_0_5 = yes or unknown. Jobs: 26. Full list: jobs_latest.md
 
 Cities are listed in this order: Pune, Mumbai, Chhatrapati Sambhajinagar, Remote (India), Delhi NCR / Haryana, Bangalore, Chennai, Kolkata, Hyderabad, Ahmedabad, Other India.
 Work mode comes from the employer's own listing (remote / hybrid / onsite / unspecified). [multi-city] means the job is open in 3 or more cities.
 fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ years (listed under Senior IT roles).
 
-## IT / Software (12)
+## IT / Software (10)
 
-### Mumbai (2)
+### Pune (1)
 
-**Consultant | SAP Treasury | Mumbai | SAP | DSA Consumer & TMT | Deloitte**
-- Location: Mumbai, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | Key Requirements 4-6 years of hands-on SAP Treasury and Risk Management | Score: 76
-- Experience: 4-6 yrs | Qualification: Bachelor
-- ID: 60409044 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Mumbai-Consultant-SAP-Treasury-Mumbai-SAP-DSA-Consumer-&-TMT/60409044/
+**Durability and Reliability PAT Engineer | Tata Motors**
+- Location: Pune, MH, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 77
+- Qualification: Bachelor
+- ID: 925755001 | Status: open (ATS verified)
+- Apply: https://careers.tatamotors.com/job/Pune-Durability-and-Reliability-PAT-Engineer-MH/925755001/
+
+### Mumbai (1)
 
 **Executive - SAP SD | Sun Pharma**
 - Location: Mumbai, India | Work mode: unspecified
@@ -25,16 +27,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 54015044 | Status: open (ATS verified)
 - Apply: https://careers.sunpharma.com/job/Mumbai-Executive-SAP-SD/54015044/
 
-### Delhi NCR / Haryana (2)
-
-**T&T - ET&P - Consultant - SAP SD - Gurugram | Deloitte**
-- Location: Gurugram, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: yes | Key skills required 3 -5 years of relevant experience in SAP SD Configure a | Score: 71
-- Experience: 3-5 yrs | Qualification: Bachelor
-- Requirements: required 3 -5 years of relevant experience in SAP SD Configure and implement SAP SD processes, including Sales Order Management, Quotation Management, Pricing & Condition Techniques, Shipping & Delivery Processing, Transportation Processing, Billing & Invoicing, Returns Management, Credit
-- ID: 61233544 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Gurugram-T&T-ET&P-Consultant-SAP-SD-Gurugram/61233544/
+### Delhi NCR / Haryana (1)
 
 **Developer, Enterprise Applications 5B | Genpact**
 - Location: 1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida | Work mode: hybrid
@@ -45,7 +38,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10043405 / JR10043405 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Developer--Enterprise-Applications-5B_JR10043405
 
-### Bangalore (1)
+### Bangalore (2)
+
+**Consultant | SAP SD | Bengaluru | SAP | DSA Consumer & TMT | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: Required SAP SD Solution Delivery Lead the design, configuration, implementation, and support of SAP SD solutions across multiple business functions and industry domains. Own end-to-end Order-to-Cash processes including: Inquiry and Quotation Management Sales Order Processing Delivery Processing
+- ID: 60441744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-SAP-SD-Bengaluru-SAP-DSA-Consumer-&-TMT/60441744/
 
 **SDE II - Platform BSP Engineer, SSG | Amazon**
 - Location: Bengaluru, India | Work mode: unspecified
@@ -67,24 +69,16 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 
 ### Kolkata (1)
 
-**Consultant | SAP ISU | Kolkata | SAP | DSA Oil, Gas and Utilities | Deloitte**
+**Analyst | SAP Compliance - All SAP modules | Kolkata | SAP | DSA Oil, Gas and Utilities | Deloitte**
 - Location: Kolkata, India | Work mode: unspecified
-- Posted: 2026-12-31 (2 days ago) | New today: no
-- Fit: yes | Key skills required 3–6 years of experience in Power Utilities, Energy Man | Score: 69
-- Experience: 3-6 yrs | Qualification: Bachelor
-- ID: 57901344 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Kolkata-Consultant-SAP-ISU-Kolkata-SAP-DSA-Oil%2C-Gas-and-Utilities/57901344/
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 69
+- Qualification: Bachelor
+- Requirements: required: Education Any Bachelor’s/Master’s Incident Management Receive, log, categorize, prioritize, and assign incidents in the ITSM tool. Service Request Management Register and route access requests, user queries, password-related requests and standard service requests. Initial Troubleshooting
+- ID: 62097844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Kolkata-Analyst-SAP-Compliance-All-SAP-modules-Kolkata-SAP-DSA-Oil%2C-Gas-and-Utilities/62097844/
 
-### Hyderabad (2)
-
-**Associate | Full Stack Developer | Hyderabad | Engineering as a Service/ Operate | Deloitte**
-- Location: Hyderabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | work experience. 1-3 years of relevant experience in software engineeri | Score: 83
-- Experience: 1-3 yrs | Qualification: Bachelor
-- Requirements: Bachelor's degree or equivalent work experience. 1-3 years of relevant experience in software engineering. Preferred Skills/Experience: Experience developing maintainable, extensible, and testable distributed systems. Hands-on experience with Node, NPM, and React framework, producing secure
-- ID: 62078044 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Hyderabad-Associate-Full-Stack-Developer-Hyderabad-Engineering-as-a-Service-Operate/62078044/
+### Hyderabad (1)
 
 **Software Development Engineer - II | Amazon**
 - Location: Hyderabad, India | Work mode: unspecified
@@ -93,16 +87,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 3+ yrs
 - ID: 10637688 | Status: open (listed in employer's live search)
 - Apply: https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii
-
-### Ahmedabad (1)
-
-**Consultant | SAP FICO | Ahmedabad | SAP | DSA SAP Accounts | Deloitte**
-- Location: Ahmedabad, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: unknown | Score: 61
-- Qualification: Bachelor
-- ID: 61287144 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-SAP-FICO-Ahmedabad-SAP-DSA-SAP-Accounts/61287144/
 
 ### Other India (2)
 
@@ -122,7 +106,7 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 1461535733 | Status: open (ATS verified)
 - Apply: https://jobdetails.nestle.com/job/Moga-E&A-Engineer/1461535733/
 
-## Data / Analytics / AI (3)
+## Data / Analytics / AI (7)
 
 ### Mumbai (3)
 
@@ -149,7 +133,44 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: 55814544 | Status: open (ATS verified)
 - Apply: https://careers.trentlimited.com/job/Mumbai-Data-Scientist-Maha/55814544/
 
-## Cybersecurity (7)
+### Bangalore (4)
+
+**Analyst | Java Backend | Bengaluru | Engineering | Data Modernization & Migration | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | experience). • 3-6 years of experience as a BackEnd Developer. Design | Score: 79
+- Experience: 3-6 yrs | Qualification: Bachelor
+- ID: 61327244 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-Java-Backend-Bengaluru-Engineering-Data-Modernization-&-Migration/61327244/
+
+**T&T | Engineering | AI-Augmented Data Engineer | Google Cloud | Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | CI/CD Success Metrics 3–6 years of relevant experience. Production SQL and P | Score: 74
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: & Competencies Build batch and streaming pipelines using BigQuery, Cloud Storage, Dataflow, Dataproc, Pub/Sub, Cloud Composer and Dataform. Use Gemini and Antigravity for repository analysis, implementation, testing, debugging and documentation. Develop SQL, Python, Apache Beam, PySpark or Dataform
+- ID: 62108344 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Engineer-Google-Cloud-Consultant-Bengaluru/62108344/
+
+**T&T | Engineering | Data Orchestration engineer | Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | limits. Success Metrics 3–6 years of data, AI or software-engineering experien | Score: 74
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: & Competencies Build LangGraph workflows for metadata discovery, mapping, pipeline diagnosis and quality investigation. Implement MCP tools for catalogues, query engines, orchestrators, lineage systems and data-quality platforms. Develop specialist agents and controlled hand-offs between them.
+- ID: 62107944 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-Data-Orchestration-engineer-Consultant-Bengaluru/62107944/
+
+**T&T | Engineering | AI-Augmented Data Engineer | AWS | Consultant | Bengaluru | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: yes | Success Metrics 3–6 years of total experience in data engineering, sof | Score: 74
+- Experience: 3-6 yrs | Qualification: Bachelor
+- Requirements: & Competencies Develop batch, streaming and event-driven pipelines using services such as Amazon S3, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Kinesis, AWS Lambda and Amazon Managed Workflows for Apache Airflow. Use Kiro specifications, steering files, hooks and agentic coding capabilities to
+- ID: 62109744 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Engineering-AI-Augmented-Data-Engineer-AWS-Consultant-Bengaluru/62109744/
+
+## Cybersecurity (6)
 
 ### Mumbai (3)
 
@@ -198,16 +219,6 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - ID: JR10041961 / JR10041961 | Status: open (ATS verified)
 - Apply: https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-ISD-Phase-V-Sector-53-Gurugram-HR/Leader--Cybersecurity-2_JR10041961
 
-### Bangalore (1)
-
-**Consultant | Oracle security and risk management cloud | Bengaluru | Oracle | Deloitte**
-- Location: Bengaluru, India | Work mode: unspecified
-- Posted: 2027-01-01 (1 days ago) | New today: no
-- Fit: yes | ET&P Your work Profile 2 to 5 years of experience delivering full cycle of Oracl | Score: 77
-- Experience: 2-5 yrs | Qualification: Bachelor
-- ID: 62070844 | Status: open (ATS verified)
-- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Oracle-security-and-risk-management-cloud-Bengaluru-Oracle/62070844/
-
 ### Ahmedabad (1)
 
 **Consultant | SAP Security & GRC AC | Ahmedabad | SAP | DSA Metals, Mining and Industrial | Deloitte**
@@ -217,6 +228,19 @@ fit_0_5: yes = asks under 5 years, unknown = no years found, no = senior or 5+ y
 - Experience: 4-7 yrs | Qualification: Bachelor
 - ID: 60411144 | Status: open (ATS verified)
 - Apply: https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-SAP-Security-&-GRC-AC-Ahmedabad-SAP-DSA-Metals%2C-Mining-and-Industrial/60411144/
+
+## Cloud / DevOps / Infrastructure (1)
+
+### Bangalore (1)
+
+**Consultant | GCP DevOps | Bengaluru | Engineering | Hybrid Cloud Engineering | Deloitte**
+- Location: Bengaluru, India | Work mode: unspecified
+- Posted: 2027-01-02 (0 days ago) | New today: yes
+- Fit: unknown | Score: 63
+- Qualification: Bachelor
+- Requirements: required: Education-Bachelors in Engineering Cloud Platform: Strong hands-on expertise in GCP (GKE, VPC, IAM, Load Balancing, KMS, BigQuery, Pub/Sub). Infrastructure as Code: Proficient in Terraform (ability to write and debug code from scratch). GCP DevOps - consultant HDFC Page 1 Infrastructure
+- ID: 61301844 | Status: open (ATS verified)
+- Apply: https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-GCP-DevOps-Bengaluru-Engineering-Hybrid-Cloud-Engineering/61301844/
 
 ## QA / Testing (1)
 

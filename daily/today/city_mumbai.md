@@ -1,4 +1,4 @@
-# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2027-01-02 01:16 UTC
+# SERVE ranked list: Jobs in Mumbai (all domains, all experience levels), collected 2027-01-02 03:32 UTC
 8 jobs, best score first: 8 from today/yesterday, 0 from the 7-day fallback. One job per company (a 2nd job only when short, max 2 companies). Already-sent jobs are excluded. Use them in this order, do not re-rank.
 
 1. **Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only) | WNS**
@@ -51,13 +51,13 @@
    - ID: 744000169628948 | open (ATS verified)
    - Apply: https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169628948
 
-7. **Group Product Manager - Avesta (Opthal) | Sun Pharma**
+7. **Manager - Legal (Emerging Market) | Sun Pharma**
    - Mumbai, India | Work mode: unspecified | Section: Non-IT / Other
-   - Posted: 2027-01-01 (1 days ago) | fresh | Score 66
-   - Fit: no | & MBA OR Experience 6-12 years Your Success Matters to Us At Sun Pharma, yo
-   - Experience: 6-12 yrs | Qualification: Bachelor
-   - ID: 56622444 | open (ATS verified)
-   - Apply: https://careers.sunpharma.com/job/Mumbai-Group-Product-Manager-Avesta-%28Opthal%29/56622444/
+   - Posted: 2027-01-02 (0 days ago) | fresh | Score 69
+   - Fit: no | Experience Tenure : 5+ years of post-qualification experience, ideally in
+   - Experience: 5+ yrs | Qualification: Bachelor
+   - ID: 62106244 | open (ATS verified)
+   - Apply: https://careers.sunpharma.com/job/Mumbai-Manager-Legal-%28Emerging-Market%29/62106244/
 
 8. **Lead - Exchange Business | Mahindra**
    - Mumbai H.O, Patna, India | Work mode: unspecified | Section: Non-IT / Other
